@@ -1,6 +1,6 @@
 {
   "mission_version": 4,
-  "mission_id": "7cfbf7ab-c48d-4f2a-af71-e94f120b4ff3",
+  "mission_id": "83b2429f-67b6-41e2-a74f-448451b86aaa",
   "next_mission_id": "d664b05d-0baa-42f8-80ed-10fee2b03eba",
   "mission_content": {
     "title": "HDD, SSD, NVMe и преносими носители",
@@ -621,68 +621,12 @@
         }
       },
       {
-        "id": "parts-practice",
-        "step_content": {
-          "type": "open_answer",
-          "title": "Разпознай частите по снимките",
-          "instruction": "<style>\n.storage-step{box-sizing:border-box;max-width:880px;margin:0 auto;padding:10px clamp(10px,3vw,24px) 16px;color:#202c36;background:#fff;font:18px/1.65 \"Segoe UI\",Arial,sans-serif}\n.storage-step p{margin:12px 0}.storage-step strong{color:#184950}.storage-step a{color:#174e84;text-underline-offset:3px}\n.storage-step ul,.storage-step ol{padding-inline-start:1.55em;margin:12px 0}.storage-step li{margin:7px 0}\n.storage-step h3{margin:20px 0 8px;font-size:20px;line-height:1.35}\n.storage-step .lesson-visual{margin:20px 0;padding:clamp(8px,2vw,14px);background:#f1f6f8;border:1px solid #d5e2e8;border-radius:10px}\n.storage-step figure{margin:0}.storage-step .image-link{display:block;width:fit-content;max-width:100%;margin:auto;cursor:zoom-in}\n.storage-step .lesson-visual img{display:block;width:auto;height:auto;max-width:100%;max-height:380px;margin:auto}\n.storage-step .detail img{max-height:510px}\n.storage-step .lesson-scheme img{max-height:350px}\n.storage-step figcaption{max-width:68ch;margin:10px auto 0;color:#405463;font-size:14px;line-height:1.5}\n.storage-step .example,.storage-step .prompt-card{padding:10px 14px;background:#eff7f5;border-left:3px solid #398277;border-radius:0 8px 8px 0}\n.storage-step .prompt-card p{margin:0}\n.storage-step .comparison-table{overflow-x:auto;margin:16px 0}\n.storage-step table{width:100%;border-collapse:collapse;font-size:16px;line-height:1.45}\n.storage-step caption{text-align:left;font-weight:650;padding:8px 10px;background:#e9f3f2}\n.storage-step td,.storage-step th{border:1px solid #d9e2e9;padding:8px 10px;text-align:left;vertical-align:top}\n.storage-step th,.storage-step tr:nth-child(even) td{background:#f5f8fa}\n@media(max-width:560px){.storage-step{font-size:17px}.storage-step td,.storage-step th{padding:6px}.storage-step table{font-size:15px}}\n</style><main class=\"storage-step\"><div class=\"prompt-card\"><p>Върни се към снимките на HDD и SSD. Опиши с две кратки изречения кои части разпознаваш в HDD и какво виждаш вместо тях в SSD.</p></div></main>",
-          "reference_answer": "Пример: В HDD се виждат плочата, шпинделът и рамото с главите. В SSD виждам платка с чипове за памет и управление.\nСамопроверка: Посочи механичните части на HDD и разграничи платката и паметта на SSD."
-        },
-        "step_rules": {
-          "allow_ai_hint": false,
-          "automatic_feedback": true,
-          "ai_feedback": false
-        }
-      },
-      {
-        "id": "choose-practice",
-        "step_content": {
-          "type": "open_answer",
-          "title": "Подбери носители за три задачи",
-          "instruction": "<style>\n.storage-step{box-sizing:border-box;max-width:880px;margin:0 auto;padding:10px clamp(10px,3vw,24px) 16px;color:#202c36;background:#fff;font:18px/1.65 \"Segoe UI\",Arial,sans-serif}\n.storage-step p{margin:12px 0}.storage-step strong{color:#184950}.storage-step a{color:#174e84;text-underline-offset:3px}\n.storage-step ul,.storage-step ol{padding-inline-start:1.55em;margin:12px 0}.storage-step li{margin:7px 0}\n.storage-step h3{margin:20px 0 8px;font-size:20px;line-height:1.35}\n.storage-step .lesson-visual{margin:20px 0;padding:clamp(8px,2vw,14px);background:#f1f6f8;border:1px solid #d5e2e8;border-radius:10px}\n.storage-step figure{margin:0}.storage-step .image-link{display:block;width:fit-content;max-width:100%;margin:auto;cursor:zoom-in}\n.storage-step .lesson-visual img{display:block;width:auto;height:auto;max-width:100%;max-height:380px;margin:auto}\n.storage-step .detail img{max-height:510px}\n.storage-step .lesson-scheme img{max-height:350px}\n.storage-step figcaption{max-width:68ch;margin:10px auto 0;color:#405463;font-size:14px;line-height:1.5}\n.storage-step .example,.storage-step .prompt-card{padding:10px 14px;background:#eff7f5;border-left:3px solid #398277;border-radius:0 8px 8px 0}\n.storage-step .prompt-card p{margin:0}\n.storage-step .comparison-table{overflow-x:auto;margin:16px 0}\n.storage-step table{width:100%;border-collapse:collapse;font-size:16px;line-height:1.45}\n.storage-step caption{text-align:left;font-weight:650;padding:8px 10px;background:#e9f3f2}\n.storage-step td,.storage-step th{border:1px solid #d9e2e9;padding:8px 10px;text-align:left;vertical-align:top}\n.storage-step th,.storage-step tr:nth-child(even) td{background:#f5f8fa}\n@media(max-width:560px){.storage-step{font-size:17px}.storage-step td,.storage-step th{padding:6px}.storage-step table{font-size:15px}}\n</style><main class=\"storage-step\"><div class=\"prompt-card\"><p>За система и програми, за голяма колекция и за пренос на малък проект предложи по един носител. За всеки посочи две причини и къде ще остане отделното копие. Напиши по един ред за случай.</p></div></main>",
-          "reference_answer": "Пример: Система — съвместим SSD заради бърз достъп и наличен слот, важните файлове са копирани на външен HDD. Колекция — HDD заради голям капацитет и цена на GB, копие на отделен носител. Пренос — USB флашка заради удобството и подходящ порт, оригиналът остава на компютъра.\nСамопроверка: Провери съвместимостта и дали загубата на едното устройство оставя друго копие."
-        },
-        "step_rules": {
-          "allow_ai_hint": false,
-          "automatic_feedback": true,
-          "ai_feedback": false
-        }
-      },
-      {
-        "id": "m2-practice",
-        "step_content": {
-          "type": "open_answer",
-          "title": "Провери съвместимостта на модул",
-          "instruction": "<style>\n.storage-step{box-sizing:border-box;max-width:880px;margin:0 auto;padding:10px clamp(10px,3vw,24px) 16px;color:#202c36;background:#fff;font:18px/1.65 \"Segoe UI\",Arial,sans-serif}\n.storage-step p{margin:12px 0}.storage-step strong{color:#184950}.storage-step a{color:#174e84;text-underline-offset:3px}\n.storage-step ul,.storage-step ol{padding-inline-start:1.55em;margin:12px 0}.storage-step li{margin:7px 0}\n.storage-step h3{margin:20px 0 8px;font-size:20px;line-height:1.35}\n.storage-step .lesson-visual{margin:20px 0;padding:clamp(8px,2vw,14px);background:#f1f6f8;border:1px solid #d5e2e8;border-radius:10px}\n.storage-step figure{margin:0}.storage-step .image-link{display:block;width:fit-content;max-width:100%;margin:auto;cursor:zoom-in}\n.storage-step .lesson-visual img{display:block;width:auto;height:auto;max-width:100%;max-height:380px;margin:auto}\n.storage-step .detail img{max-height:510px}\n.storage-step .lesson-scheme img{max-height:350px}\n.storage-step figcaption{max-width:68ch;margin:10px auto 0;color:#405463;font-size:14px;line-height:1.5}\n.storage-step .example,.storage-step .prompt-card{padding:10px 14px;background:#eff7f5;border-left:3px solid #398277;border-radius:0 8px 8px 0}\n.storage-step .prompt-card p{margin:0}\n.storage-step .comparison-table{overflow-x:auto;margin:16px 0}\n.storage-step table{width:100%;border-collapse:collapse;font-size:16px;line-height:1.45}\n.storage-step caption{text-align:left;font-weight:650;padding:8px 10px;background:#e9f3f2}\n.storage-step td,.storage-step th{border:1px solid #d9e2e9;padding:8px 10px;text-align:left;vertical-align:top}\n.storage-step th,.storage-step tr:nth-child(even) td{background:#f5f8fa}\n@media(max-width:560px){.storage-step{font-size:17px}.storage-step td,.storage-step th{padding:6px}.storage-step table{font-size:15px}}\n</style><main class=\"storage-step\"><div class=\"prompt-card\"><p>В обява пише „M.2 2280“, а в компютъра има M.2 слот. В две изречения обясни каква информация още ти е нужна, преди да избереш устройството.</p></div></main>",
-          "reference_answer": "Пример: Проверявам дали слотът приема 80 mm модули и дали поддържа SATA или PCIe/NVMe. Сравнявам това със спецификацията на конкретния SSD.\nСамопроверка: Формата и размерът не доказват съвпадение на връзката."
-        },
-        "step_rules": {
-          "allow_ai_hint": false,
-          "automatic_feedback": true,
-          "ai_feedback": false
-        }
-      },
-      {
         "id": "photo-plan",
         "step_content": {
           "type": "open_answer",
           "title": "Планирай архив за десет години",
           "instruction": "<style>\n.storage-step{box-sizing:border-box;max-width:880px;margin:0 auto;padding:10px clamp(10px,3vw,24px) 16px;color:#202c36;background:#fff;font:18px/1.65 \"Segoe UI\",Arial,sans-serif}\n.storage-step p{margin:12px 0}.storage-step strong{color:#184950}.storage-step a{color:#174e84;text-underline-offset:3px}\n.storage-step ul,.storage-step ol{padding-inline-start:1.55em;margin:12px 0}.storage-step li{margin:7px 0}\n.storage-step h3{margin:20px 0 8px;font-size:20px;line-height:1.35}\n.storage-step .lesson-visual{margin:20px 0;padding:clamp(8px,2vw,14px);background:#f1f6f8;border:1px solid #d5e2e8;border-radius:10px}\n.storage-step figure{margin:0}.storage-step .image-link{display:block;width:fit-content;max-width:100%;margin:auto;cursor:zoom-in}\n.storage-step .lesson-visual img{display:block;width:auto;height:auto;max-width:100%;max-height:380px;margin:auto}\n.storage-step .detail img{max-height:510px}\n.storage-step .lesson-scheme img{max-height:350px}\n.storage-step figcaption{max-width:68ch;margin:10px auto 0;color:#405463;font-size:14px;line-height:1.5}\n.storage-step .example,.storage-step .prompt-card{padding:10px 14px;background:#eff7f5;border-left:3px solid #398277;border-radius:0 8px 8px 0}\n.storage-step .prompt-card p{margin:0}\n.storage-step .comparison-table{overflow-x:auto;margin:16px 0}\n.storage-step table{width:100%;border-collapse:collapse;font-size:16px;line-height:1.45}\n.storage-step caption{text-align:left;font-weight:650;padding:8px 10px;background:#e9f3f2}\n.storage-step td,.storage-step th{border:1px solid #d9e2e9;padding:8px 10px;text-align:left;vertical-align:top}\n.storage-step th,.storage-step tr:nth-child(even) td{background:#f5f8fa}\n@media(max-width:560px){.storage-step{font-size:17px}.storage-step td,.storage-step th{padding:6px}.storage-step table{font-size:15px}}\n</style><main class=\"storage-step\"><div class=\"prompt-card\"><p>Предложи план за десет години в три кратки точки. Посочи местата на копията, пробата за възстановяване и кога ще прехвърлиш архива.</p></div></main>",
-          "reference_answer": "Пример: Пазя работно копие на компютъра, второ на външен HDD и трето на друго място. Проверявам и възстановявам пробни файлове например всяка година. При грешки или остаряла връзка прехвърлям копие от проверен източник и отново тествам.\nСамопроверка: Свържи местата с различни рискове и посочи конкретна проверка на възстановяване."
-        },
-        "step_rules": {
-          "allow_ai_hint": false,
-          "automatic_feedback": true,
-          "ai_feedback": false
-        }
-      },
-      {
-        "id": "reflect",
-        "step_content": {
-          "type": "open_answer",
-          "title": "Какво ще приложиш?",
-          "instruction": "<style>\n.storage-step{box-sizing:border-box;max-width:880px;margin:0 auto;padding:10px clamp(10px,3vw,24px) 16px;color:#202c36;background:#fff;font:18px/1.65 \"Segoe UI\",Arial,sans-serif}\n.storage-step p{margin:12px 0}.storage-step strong{color:#184950}.storage-step a{color:#174e84;text-underline-offset:3px}\n.storage-step ul,.storage-step ol{padding-inline-start:1.55em;margin:12px 0}.storage-step li{margin:7px 0}\n.storage-step h3{margin:20px 0 8px;font-size:20px;line-height:1.35}\n.storage-step .lesson-visual{margin:20px 0;padding:clamp(8px,2vw,14px);background:#f1f6f8;border:1px solid #d5e2e8;border-radius:10px}\n.storage-step figure{margin:0}.storage-step .image-link{display:block;width:fit-content;max-width:100%;margin:auto;cursor:zoom-in}\n.storage-step .lesson-visual img{display:block;width:auto;height:auto;max-width:100%;max-height:380px;margin:auto}\n.storage-step .detail img{max-height:510px}\n.storage-step .lesson-scheme img{max-height:350px}\n.storage-step figcaption{max-width:68ch;margin:10px auto 0;color:#405463;font-size:14px;line-height:1.5}\n.storage-step .example,.storage-step .prompt-card{padding:10px 14px;background:#eff7f5;border-left:3px solid #398277;border-radius:0 8px 8px 0}\n.storage-step .prompt-card p{margin:0}\n.storage-step .comparison-table{overflow-x:auto;margin:16px 0}\n.storage-step table{width:100%;border-collapse:collapse;font-size:16px;line-height:1.45}\n.storage-step caption{text-align:left;font-weight:650;padding:8px 10px;background:#e9f3f2}\n.storage-step td,.storage-step th{border:1px solid #d9e2e9;padding:8px 10px;text-align:left;vertical-align:top}\n.storage-step th,.storage-step tr:nth-child(even) td{background:#f5f8fa}\n@media(max-width:560px){.storage-step{font-size:17px}.storage-step td,.storage-step th{padding:6px}.storage-step table{font-size:15px}}\n</style><main class=\"storage-step\"><div class=\"prompt-card\"><p>Напиши едно понятие, което вече можеш да обясниш, и една грешка, която би избегнал при избор или съхранение на носител.</p></div></main>",
-          "reference_answer": "Пример: Мога да обясня разликата между M.2 и NVMe. Преди покупка ще проверя каква връзка поддържа слотът.\nСамопроверка: С назованото понятие свържи конкретно действие, което ще ти помогне да избегнеш грешката."
+          "reference_answer": "Пример: Пазя работно копие на компютъра, второ на външен HDD и трето в облачна услуга с история на версиите. Проверявам и възстановявам пробни файлове например всяка година. При грешки или остаряла връзка прехвърлям копие от проверен източник и отново тествам.\nСамопроверка: Свържи местата с различни рискове и посочи конкретна проверка на възстановяване."
         },
         "step_rules": {
           "allow_ai_hint": false,

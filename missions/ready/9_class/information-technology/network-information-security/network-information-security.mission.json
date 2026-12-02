@@ -1,0 +1,825 @@
+{
+  "mission_version": 4,
+  "mission_id": "f81742c0-d594-4883-a13f-596e7c637a13",
+  "next_mission_id": null,
+  "mission_content": {
+    "title": "Защита на информацията в мрежова среда",
+    "class_name": "9. клас",
+    "subject": "Информационни технологии",
+    "category": "Мисия за стандартен урок",
+    "lesson": "Защита на информацията в мрежова среда",
+    "description": "По конспекта на урок 9, стр. 27–28, Домино: акаунти, потребителско име, парола, сесия, права, защитна стена, обновления, шпионски софтуер и антивирусна защита. Теоретични обяснения и примерни ситуации, без промяна на настройки.",
+    "content_format": "html",
+    "steps": [
+      {
+        "id": "intro",
+        "step_content": {
+          "type": "information",
+          "title": "За какво е този урок?",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><style>*{box-sizing:border-box}body{margin:0;padding:24px;font:19px/1.7 Arial,sans-serif;color:#20354b;background:#fff}main{max-width:900px;margin:auto}p{margin:16px 0}strong{color:#12677a}figure{margin:22px 0;padding:12px;border:1px solid #d5e7ee;background:#f0f7fa;border-radius:18px}img{display:block;width:100%;height:auto;max-width:720px;margin:auto}.example{margin:20px 0;padding:16px 20px;background:#fff3d9;border-left:5px solid #dfa635;border-radius:8px}.key{margin:20px 0;padding:16px 20px;background:#e8f5ed;border-left:5px solid #40916c;border-radius:8px}li{margin:10px 0}a{color:#12698d;overflow-wrap:anywhere}code{font:0.95em Consolas,monospace;background:#edf2f6;padding:2px 4px}small{font-size:14px;color:#526b7b}h3{font-size:21px;color:#12677a}@media(max-width:550px){body{padding:14px;font-size:18px}figure{padding:5px}.example,.key{padding:12px 14px}}</style></head><body><main><p>Как да използваме общ компютър, без да даваме достъп до чужди файлове? Защо са необходими различни акаунти, защитна стена, обновления и антивирусна програма?</p><div class=\"key\">Ще разпознаваш ролята на всяко средство и ще обясняваш как да постъпиш в примерни ситуации. Не се изискват промени по настройките или създаване на истински акаунти.</div><figure><img src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/9_class/information-technology/network-information-security/images/intro.svg\" alt=\"Няколко мерки работят заедно. Акаунти: кой работи; Разрешения: какво може; Защита: намалява риска\"></figure><div class=\"example\"><strong>Пример:</strong> Анна и Борис работят на един училищен компютър. Ще проследим как пазят своите акаунти, как използват споделени материали и как реагират на предупреждение за заплаха.</div></main></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "allow_ai_hint": false,
+          "ai_feedback": false
+        }
+      },
+      {
+        "id": "account",
+        "step_content": {
+          "type": "information",
+          "title": "Потребителски акаунт",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><style>*{box-sizing:border-box}body{margin:0;padding:24px;font:19px/1.7 Arial,sans-serif;color:#20354b;background:#fff}main{max-width:900px;margin:auto}p{margin:16px 0}strong{color:#12677a}figure{margin:22px 0;padding:12px;border:1px solid #d5e7ee;background:#f0f7fa;border-radius:18px}img{display:block;width:100%;height:auto;max-width:720px;margin:auto}.example{margin:20px 0;padding:16px 20px;background:#fff3d9;border-left:5px solid #dfa635;border-radius:8px}.key{margin:20px 0;padding:16px 20px;background:#e8f5ed;border-left:5px solid #40916c;border-radius:8px}li{margin:10px 0}a{color:#12698d;overflow-wrap:anywhere}code{font:0.95em Consolas,monospace;background:#edf2f6;padding:2px 4px}small{font-size:14px;color:#526b7b}h3{font-size:21px;color:#12677a}@media(max-width:550px){body{padding:14px;font-size:18px}figure{padding:5px}.example,.key{padding:12px 14px}}</style></head><body><main><p>Потребителският акаунт е отделен профил, чрез който човек използва компютър или услуга. Към него се отнасят лични настройки, файлове и разрешения за работа. Един компютър може да има няколко акаунта за различни хора. Така всеки влиза в своята работна среда. Самото наличие на отделни профили не означава, че всички файлове автоматично са защитени: достъпът зависи и от зададените разрешения.</p><figure><img src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/9_class/information-technology/network-information-security/images/account.svg\" alt=\"Един компютър — отделни профили. Анна: свой профил; Общ компютър: различни акаунти; Борис: свой профил\"></figure><div class=\"example\"><strong>Пример:</strong> Анна и Борис използват един компютър, но имат различни акаунти. Анна вижда своя фон и своите документи, а Борис — своите. Споделена папка може да е достъпна и за двамата според правата им.</div><p><small><a href=\"https://support.microsoft.com/en-gb/windows/security/identity-signin/manage-user-accounts-in-windows\">Microsoft: потребителски акаунти и права</a></small></p></main></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "allow_ai_hint": false,
+          "ai_feedback": false
+        }
+      },
+      {
+        "id": "account-check",
+        "step_content": {
+          "type": "multiple_choice",
+          "title": "Проверка: Потребителски акаунт",
+          "instruction": "<p>Кои твърдения за <strong>Потребителски акаунт</strong> са верни? Отбележи всички верни отговори.</p>",
+          "instruction_format": "html",
+          "options": [
+            {
+              "id": "a3",
+              "text": "Всеки акаунт задължително изисква отделен компютър."
+            },
+            {
+              "id": "a4",
+              "text": "Акаунтът е физическа част от монитора."
+            },
+            {
+              "id": "a5",
+              "text": "Отделните профили автоматично забраняват достъпа до всички файлове."
+            },
+            {
+              "id": "a6",
+              "text": "Всички потребители задължително споделят едни настройки."
+            },
+            {
+              "id": "a1",
+              "text": "Един компютър може да има няколко потребителски акаунта."
+            },
+            {
+              "id": "a2",
+              "text": "Акаунтът е свързан с настройки и разрешения за работа."
+            }
+          ],
+          "correct_option_ids": [
+            "a1",
+            "a2"
+          ],
+          "feedback": "Акаунтът отделя работната среда на потребителя. Достъпът до конкретни файлове се определя от разрешенията, затова отделен профил не е обещание за пълна изолация."
+        },
+        "step_rules": {
+          "allow_ai_hint": false,
+          "ai_feedback": false,
+          "automatic_feedback": true
+        }
+      },
+      {
+        "id": "username",
+        "step_content": {
+          "type": "information",
+          "title": "Потребителско име",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><style>*{box-sizing:border-box}body{margin:0;padding:24px;font:19px/1.7 Arial,sans-serif;color:#20354b;background:#fff}main{max-width:900px;margin:auto}p{margin:16px 0}strong{color:#12677a}figure{margin:22px 0;padding:12px;border:1px solid #d5e7ee;background:#f0f7fa;border-radius:18px}img{display:block;width:100%;height:auto;max-width:720px;margin:auto}.example{margin:20px 0;padding:16px 20px;background:#fff3d9;border-left:5px solid #dfa635;border-radius:8px}.key{margin:20px 0;padding:16px 20px;background:#e8f5ed;border-left:5px solid #40916c;border-radius:8px}li{margin:10px 0}a{color:#12698d;overflow-wrap:anywhere}code{font:0.95em Consolas,monospace;background:#edf2f6;padding:2px 4px}small{font-size:14px;color:#526b7b}h3{font-size:21px;color:#12677a}@media(max-width:550px){body{padding:14px;font-size:18px}figure{padding:5px}.example,.key{padding:12px 14px}}</style></head><body><main><p>Потребителското име посочва кой акаунт искаш да използваш. То може да е кратко име или електронен адрес, според системата. Двама души с еднакви истински имена могат да имат различни потребителски имена. Името само по себе си не доказва, че имаш право да влезеш. За удостоверяване обикновено се използва парола или друг начин за вход. Потребителското име и паролата имат различни роли.</p><figure><img src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/9_class/information-technology/network-information-security/images/username.svg\" alt=\"Името посочва акаунта. Потребителско име: anna9a; Избран акаунт: на Анна; Удостоверяване: отделна проверка\"></figure><div class=\"example\"><strong>Пример:</strong> В учебна система Анна използва потребителското име anna9a. То посочва нейния акаунт. Ако Борис знае това име, знанието само по себе си не му дава право или възможност да влезе в акаунта.</div><p><small><a href=\"https://support.microsoft.com/en-gb/windows/security/identity-signin/manage-user-accounts-in-windows\">Microsoft: потребителски акаунти и права</a></small></p></main></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "allow_ai_hint": false,
+          "ai_feedback": false
+        }
+      },
+      {
+        "id": "username-check",
+        "step_content": {
+          "type": "multiple_choice",
+          "title": "Проверка: Потребителско име",
+          "instruction": "<p>Кои твърдения за <strong>Потребителско име</strong> са верни? Отбележи всички верни отговори.</p>",
+          "instruction_format": "html",
+          "options": [
+            {
+              "id": "a5",
+              "text": "Двама души с еднакво име задължително имат един акаунт."
+            },
+            {
+              "id": "a6",
+              "text": "Потребителското име е адресът на мрежовия кабел."
+            },
+            {
+              "id": "a1",
+              "text": "Потребителското име посочва акаунта."
+            },
+            {
+              "id": "a2",
+              "text": "В някои системи електронният адрес служи като потребителско име."
+            },
+            {
+              "id": "a3",
+              "text": "Потребителското име винаги е тайна парола."
+            },
+            {
+              "id": "a4",
+              "text": "Самото познаване на името доказва правото за вход."
+            }
+          ],
+          "correct_option_ids": [
+            "a1",
+            "a2"
+          ],
+          "feedback": "Името отговаря на въпроса „Кой акаунт?“. Паролата или другият метод за вход участва в проверката кой го използва; това не са едно и също."
+        },
+        "step_rules": {
+          "allow_ai_hint": false,
+          "ai_feedback": false,
+          "automatic_feedback": true
+        }
+      },
+      {
+        "id": "password",
+        "step_content": {
+          "type": "information",
+          "title": "Парола",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><style>*{box-sizing:border-box}body{margin:0;padding:24px;font:19px/1.7 Arial,sans-serif;color:#20354b;background:#fff}main{max-width:900px;margin:auto}p{margin:16px 0}strong{color:#12677a}figure{margin:22px 0;padding:12px;border:1px solid #d5e7ee;background:#f0f7fa;border-radius:18px}img{display:block;width:100%;height:auto;max-width:720px;margin:auto}.example{margin:20px 0;padding:16px 20px;background:#fff3d9;border-left:5px solid #dfa635;border-radius:8px}.key{margin:20px 0;padding:16px 20px;background:#e8f5ed;border-left:5px solid #40916c;border-radius:8px}li{margin:10px 0}a{color:#12698d;overflow-wrap:anywhere}code{font:0.95em Consolas,monospace;background:#edf2f6;padding:2px 4px}small{font-size:14px;color:#526b7b}h3{font-size:21px;color:#12677a}@media(max-width:550px){body{padding:14px;font-size:18px}figure{padding:5px}.example,.key{padding:12px 14px}}</style></head><body><main><p>Паролата е тайна за удостоверяване на достъпа до акаунт. Използвай дълга, уникална парола или паролна фраза, която не се отгатва лесно. Не използвай една парола за всички акаунти и не я изпращай на други хора. За помощ администраторът може да нулира парола; не е необходимо да знае текущата ти тайна. Когато услугата предлага допълнително потвърждение на входа, то добавя още една проверка.</p><figure><img src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/9_class/information-technology/network-information-security/images/password.svg\" alt=\"Тайната остава при притежателя. Дълга парола: трудна за отгатване; Различни услуги: уникални пароли; Помощ при проблем: без разкриване на тайната\"></figure><div class=\"example\"><strong>Пример:</strong> Анна използва различни пароли за учебната платформа и електронната си поща. Ако някой научи едната, тя не му дава автоматично достъп и до другата услуга. В учебен отговор никога не записвай истинска парола.</div><p><small><a href=\"https://support.microsoft.com/en-us/windows/create-and-use-strong-passwords-c5cebb49-8c53-4f5e-2bc4-fe357ca048eb\">Microsoft: създаване и използване на силни пароли</a></small></p></main></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "allow_ai_hint": false,
+          "ai_feedback": false
+        }
+      },
+      {
+        "id": "password-check",
+        "step_content": {
+          "type": "multiple_choice",
+          "title": "Проверка: Парола",
+          "instruction": "<p>Кои твърдения за <strong>Парола</strong> са верни? Отбележи всички верни отговори.</p>",
+          "instruction_format": "html",
+          "options": [
+            {
+              "id": "a1",
+              "text": "Добрата практика е различните акаунти да имат уникални пароли."
+            },
+            {
+              "id": "a2",
+              "text": "Администраторът не е необходимо да знае текущата ти парола, за да помогне с нулиране."
+            },
+            {
+              "id": "a3",
+              "text": "Изпращай истинската си парола в учебните отговори."
+            },
+            {
+              "id": "a4",
+              "text": "Името ти и годината на раждане винаги са силна парола."
+            },
+            {
+              "id": "a5",
+              "text": "Една парола за всички услуги премахва риска от пробив."
+            },
+            {
+              "id": "a6",
+              "text": "Паролата трябва да е известна на всички съученици."
+            }
+          ],
+          "correct_option_ids": [
+            "a1",
+            "a2"
+          ],
+          "feedback": "Дължината и уникалността намаляват риска. Нулиране на парола и разкриване на текущата парола са различни действия. Истински пароли не се споделят в отговори."
+        },
+        "step_rules": {
+          "allow_ai_hint": false,
+          "ai_feedback": false,
+          "automatic_feedback": true
+        }
+      },
+      {
+        "id": "session",
+        "step_content": {
+          "type": "information",
+          "title": "Потребителска сесия",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><style>*{box-sizing:border-box}body{margin:0;padding:24px;font:19px/1.7 Arial,sans-serif;color:#20354b;background:#fff}main{max-width:900px;margin:auto}p{margin:16px 0}strong{color:#12677a}figure{margin:22px 0;padding:12px;border:1px solid #d5e7ee;background:#f0f7fa;border-radius:18px}img{display:block;width:100%;height:auto;max-width:720px;margin:auto}.example{margin:20px 0;padding:16px 20px;background:#fff3d9;border-left:5px solid #dfa635;border-radius:8px}.key{margin:20px 0;padding:16px 20px;background:#e8f5ed;border-left:5px solid #40916c;border-radius:8px}li{margin:10px 0}a{color:#12698d;overflow-wrap:anywhere}code{font:0.95em Consolas,monospace;background:#edf2f6;padding:2px 4px}small{font-size:14px;color:#526b7b}h3{font-size:21px;color:#12677a}@media(max-width:550px){body{padding:14px;font-size:18px}figure{padding:5px}.example,.key{padding:12px 14px}}</style></head><body><main><p>Потребителската сесия е периодът на работа след влизане в акаунта до излизането от него. През това време програмите използват правата на влезлия потребител. При кратко отдалечаване заключването пази екрана, но запазва сесията. Излизането от акаунта прекратява сесията и затваря работещите приложения; преди него трябва да се запазят документите. Затварянето само на прозорец или на монитора не означава непременно излизане.</p><figure><img src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/9_class/information-technology/network-information-security/images/session.svg\" alt=\"Влизане, работа, излизане. Влизане: започва сесия; Заключване: кратка пауза; Излизане: край на сесията\"></figure><div class=\"example\"><strong>Пример:</strong> Анна приключва на споделения компютър. Тя запазва документа и излиза от акаунта си. Борис влиза със своя акаунт, вместо да продължи работа с нейните права. При кратка пауза Анна би заключила екрана.</div><p><small><a href=\"https://support.microsoft.com/en-gb/windows/security/identity-signin/manage-user-accounts-in-windows\">Microsoft: потребителски акаунти и права</a></small></p></main></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "allow_ai_hint": false,
+          "ai_feedback": false
+        }
+      },
+      {
+        "id": "session-check",
+        "step_content": {
+          "type": "multiple_choice",
+          "title": "Проверка: Потребителска сесия",
+          "instruction": "<p>Кои твърдения за <strong>Потребителска сесия</strong> са верни? Отбележи всички верни отговори.</p>",
+          "instruction_format": "html",
+          "options": [
+            {
+              "id": "a3",
+              "text": "Изключването само на монитора винаги прекратява сесията."
+            },
+            {
+              "id": "a4",
+              "text": "След приключване оставяме чужд човек да работи с нашия акаунт."
+            },
+            {
+              "id": "a5",
+              "text": "Заключването винаги затваря всички приложения."
+            },
+            {
+              "id": "a6",
+              "text": "Затварянето на един документ непременно означава излизане от акаунта."
+            },
+            {
+              "id": "a1",
+              "text": "Заключването запазва сесията, но ограничава достъпа през екрана."
+            },
+            {
+              "id": "a2",
+              "text": "Преди излизане е важно да запазиш работата си."
+            }
+          ],
+          "correct_option_ids": [
+            "a1",
+            "a2"
+          ],
+          "feedback": "Заключване и излизане не са еднакви. Заключването е за кратка пауза; при приключване на работа на общ компютър запазваме файловете и излизаме."
+        },
+        "step_rules": {
+          "allow_ai_hint": false,
+          "ai_feedback": false,
+          "automatic_feedback": true
+        }
+      },
+      {
+        "id": "administrator",
+        "step_content": {
+          "type": "information",
+          "title": "Администратор",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><style>*{box-sizing:border-box}body{margin:0;padding:24px;font:19px/1.7 Arial,sans-serif;color:#20354b;background:#fff}main{max-width:900px;margin:auto}p{margin:16px 0}strong{color:#12677a}figure{margin:22px 0;padding:12px;border:1px solid #d5e7ee;background:#f0f7fa;border-radius:18px}img{display:block;width:100%;height:auto;max-width:720px;margin:auto}.example{margin:20px 0;padding:16px 20px;background:#fff3d9;border-left:5px solid #dfa635;border-radius:8px}.key{margin:20px 0;padding:16px 20px;background:#e8f5ed;border-left:5px solid #40916c;border-radius:8px}li{margin:10px 0}a{color:#12698d;overflow-wrap:anywhere}code{font:0.95em Consolas,monospace;background:#edf2f6;padding:2px 4px}small{font-size:14px;color:#526b7b}h3{font-size:21px;color:#12677a}@media(max-width:550px){body{padding:14px;font-size:18px}figure{padding:5px}.example,.key{padding:12px 14px}}</style></head><body><main><p>Администраторът има разширени права за управление на компютъра. Той може да управлява потребители, да задава разрешения и да извършва системни промени, за които обикновеният акаунт няма достатъчно права. Дори администраторска задача може да изисква допълнително потвърждение. По-големите права означават и по-голяма отговорност: грешна промяна може да засегне всички. Администраторският акаунт не е необходим за всяко обичайно действие като четене на документ.</p><figure><img src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/9_class/information-technology/network-information-security/images/administrator.svg\" alt=\"Разширени права, по-голяма отговорност. Потребители: управление; Настройки: системни промени; Ресурси: разрешения\"></figure><div class=\"example\"><strong>Пример:</strong> За училищния компютър е необходима промяна в системните настройки. Администраторът проверява какво се иска и я извършва с подходящите права. Учениците продължават ежедневната си работа с обикновени акаунти.</div><p><small><a href=\"https://support.microsoft.com/en-gb/windows/security/identity-signin/manage-user-accounts-in-windows\">Microsoft: потребителски акаунти и права</a></small></p></main></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "allow_ai_hint": false,
+          "ai_feedback": false
+        }
+      },
+      {
+        "id": "administrator-check",
+        "step_content": {
+          "type": "multiple_choice",
+          "title": "Проверка: Администратор",
+          "instruction": "<p>Кои твърдения за <strong>Администратор</strong> са верни? Отбележи всички верни отговори.</p>",
+          "instruction_format": "html",
+          "options": [
+            {
+              "id": "a5",
+              "text": "Администраторът задължително знае тайните пароли на всички."
+            },
+            {
+              "id": "a6",
+              "text": "Няма значение какви настройки променя администраторът."
+            },
+            {
+              "id": "a1",
+              "text": "Администраторът може да управлява потребителски права."
+            },
+            {
+              "id": "a2",
+              "text": "Системна промяна с разширени права може да засегне други потребители."
+            },
+            {
+              "id": "a3",
+              "text": "Администраторът е необходим за прочитането на всеки текст."
+            },
+            {
+              "id": "a4",
+              "text": "Разширените права премахват всички рискове."
+            }
+          ],
+          "correct_option_ids": [
+            "a1",
+            "a2"
+          ],
+          "feedback": "Администраторските права служат за управление и системни промени. Те не са защита от грешки и не са причина всички да работят постоянно с такива права."
+        },
+        "step_rules": {
+          "allow_ai_hint": false,
+          "ai_feedback": false,
+          "automatic_feedback": true
+        }
+      },
+      {
+        "id": "standard",
+        "step_content": {
+          "type": "information",
+          "title": "Стандартен потребител",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><style>*{box-sizing:border-box}body{margin:0;padding:24px;font:19px/1.7 Arial,sans-serif;color:#20354b;background:#fff}main{max-width:900px;margin:auto}p{margin:16px 0}strong{color:#12677a}figure{margin:22px 0;padding:12px;border:1px solid #d5e7ee;background:#f0f7fa;border-radius:18px}img{display:block;width:100%;height:auto;max-width:720px;margin:auto}.example{margin:20px 0;padding:16px 20px;background:#fff3d9;border-left:5px solid #dfa635;border-radius:8px}.key{margin:20px 0;padding:16px 20px;background:#e8f5ed;border-left:5px solid #40916c;border-radius:8px}li{margin:10px 0}a{color:#12698d;overflow-wrap:anywhere}code{font:0.95em Consolas,monospace;background:#edf2f6;padding:2px 4px}small{font-size:14px;color:#526b7b}h3{font-size:21px;color:#12677a}@media(max-width:550px){body{padding:14px;font-size:18px}figure{padding:5px}.example,.key{padding:12px 14px}}</style></head><body><main><p>Стандартният потребител може да използва разрешените програми и да работи със своите файлове. Той може да променя част от личните си настройки, но няма автоматично право да променя защитени системни настройки или чужди акаунти. Достъпът до споделени ресурси зависи от получените разрешения. Ограниченията намаляват последствията от случайни грешки и нежелани действия. За задача, изискваща повече права, се търси съдействие от администратора.</p><figure><img src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/9_class/information-technology/network-information-security/images/standard.svg\" alt=\"Права за ежедневна работа. Документи: собствени файлове; Програми: разрешена работа; Системни промени: нужно одобрение\"></figure><div class=\"example\"><strong>Пример:</strong> Борис пише документ, запазва го в своята папка и чете разрешена споделена папка. Ако системата поиска администраторско одобрение за промяна, той не заобикаля ограничението, а пита отговорния възрастен.</div><p><small><a href=\"https://support.microsoft.com/en-gb/windows/security/identity-signin/manage-user-accounts-in-windows\">Microsoft: потребителски акаунти и права</a></small></p></main></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "allow_ai_hint": false,
+          "ai_feedback": false
+        }
+      },
+      {
+        "id": "standard-check",
+        "step_content": {
+          "type": "multiple_choice",
+          "title": "Проверка: Стандартен потребител",
+          "instruction": "<p>Кои твърдения за <strong>Стандартен потребител</strong> са верни? Отбележи всички верни отговори.</p>",
+          "instruction_format": "html",
+          "options": [
+            {
+              "id": "a1",
+              "text": "Стандартен акаунт може да е подходящ за ежедневна работа."
+            },
+            {
+              "id": "a2",
+              "text": "Достъпът му до споделена папка зависи от разрешенията."
+            },
+            {
+              "id": "a3",
+              "text": "Стандартният потребител автоматично управлява всички чужди акаунти."
+            },
+            {
+              "id": "a4",
+              "text": "Ограниченият акаунт не може да пише документи."
+            },
+            {
+              "id": "a5",
+              "text": "Всяко ограничение трябва да бъде заобиколено."
+            },
+            {
+              "id": "a6",
+              "text": "Стандартният акаунт непременно има пълен контрол над защитата."
+            }
+          ],
+          "correct_option_ids": [
+            "a1",
+            "a2"
+          ],
+          "feedback": "Стандартен не означава „безполезен“. Акаунтът позволява ежедневната работа, а системните промени остават ограничени според правилата на компютъра."
+        },
+        "step_rules": {
+          "allow_ai_hint": false,
+          "ai_feedback": false,
+          "automatic_feedback": true
+        }
+      },
+      {
+        "id": "guest",
+        "step_content": {
+          "type": "information",
+          "title": "Гост и ограничен достъп",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><style>*{box-sizing:border-box}body{margin:0;padding:24px;font:19px/1.7 Arial,sans-serif;color:#20354b;background:#fff}main{max-width:900px;margin:auto}p{margin:16px 0}strong{color:#12677a}figure{margin:22px 0;padding:12px;border:1px solid #d5e7ee;background:#f0f7fa;border-radius:18px}img{display:block;width:100%;height:auto;max-width:720px;margin:auto}.example{margin:20px 0;padding:16px 20px;background:#fff3d9;border-left:5px solid #dfa635;border-radius:8px}.key{margin:20px 0;padding:16px 20px;background:#e8f5ed;border-left:5px solid #40916c;border-radius:8px}li{margin:10px 0}a{color:#12698d;overflow-wrap:anywhere}code{font:0.95em Consolas,monospace;background:#edf2f6;padding:2px 4px}small{font-size:14px;color:#526b7b}h3{font-size:21px;color:#12677a}@media(max-width:550px){body{padding:14px;font-size:18px}figure{padding:5px}.example,.key{padding:12px 14px}}</style></head><body><main><p>Акаунтът за гост илюстрира идеята за ограничено временно използване на компютър. Посетителят получава само необходимите разрешения, вместо да използва чужд личен профил. Вграденият Guest акаунт в съвременния Windows е изключен по подразбиране; не бива да очакваш винаги да има готов бутон „Гост“. В училище начинът за временен достъп се определя от администратора. Ограничен достъп не означава разрешение за всички споделени файлове.</p><figure><img src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/9_class/information-technology/network-information-security/images/guest.svg\" alt=\"Посетителят получава само необходимото. Посетител: конкретна нужда; Ограничен достъп: разрешени ресурси; Лични акаунти: не се споделят\"></figure><div class=\"example\"><strong>Пример:</strong> Посетител трябва да види подготвена презентация. Администраторът осигурява подходящ ограничен достъп. Не му се предоставят личният акаунт на Анна или права за управление на останалите потребители.</div><p><small><a href=\"https://learn.microsoft.com/en-us/windows/security/identity-protection/access-control/local-accounts\">Microsoft: локални акаунти, включително Guest</a></small></p></main></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "allow_ai_hint": false,
+          "ai_feedback": false
+        }
+      },
+      {
+        "id": "guest-check",
+        "step_content": {
+          "type": "multiple_choice",
+          "title": "Проверка: Гост и ограничен достъп",
+          "instruction": "<p>Кои твърдения за <strong>Гост и ограничен достъп</strong> са верни? Отбележи всички верни отговори.</p>",
+          "instruction_format": "html",
+          "options": [
+            {
+              "id": "a3",
+              "text": "Всеки Windows задължително предлага активен бутон „Гост“."
+            },
+            {
+              "id": "a4",
+              "text": "Посетителят трябва да получи чужда лична парола."
+            },
+            {
+              "id": "a5",
+              "text": "Акаунт за гост означава пълни администраторски права."
+            },
+            {
+              "id": "a6",
+              "text": "Временният достъп разрешава автоматично всички файлове."
+            },
+            {
+              "id": "a1",
+              "text": "Временният достъп трябва да бъде ограничен според нуждата."
+            },
+            {
+              "id": "a2",
+              "text": "Вграденият Guest акаунт в съвременния Windows е изключен по подразбиране."
+            }
+          ],
+          "correct_option_ids": [
+            "a1",
+            "a2"
+          ],
+          "feedback": "Гостът е пример за ограничен достъп, а не обещание за наличен активен акаунт на всяка машина. Временната работа се организира от администратора."
+        },
+        "step_rules": {
+          "allow_ai_hint": false,
+          "ai_feedback": false,
+          "automatic_feedback": true
+        }
+      },
+      {
+        "id": "permissions",
+        "step_content": {
+          "type": "information",
+          "title": "Права за достъп до мрежови ресурси",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><style>*{box-sizing:border-box}body{margin:0;padding:24px;font:19px/1.7 Arial,sans-serif;color:#20354b;background:#fff}main{max-width:900px;margin:auto}p{margin:16px 0}strong{color:#12677a}figure{margin:22px 0;padding:12px;border:1px solid #d5e7ee;background:#f0f7fa;border-radius:18px}img{display:block;width:100%;height:auto;max-width:720px;margin:auto}.example{margin:20px 0;padding:16px 20px;background:#fff3d9;border-left:5px solid #dfa635;border-radius:8px}.key{margin:20px 0;padding:16px 20px;background:#e8f5ed;border-left:5px solid #40916c;border-radius:8px}li{margin:10px 0}a{color:#12698d;overflow-wrap:anywhere}code{font:0.95em Consolas,monospace;background:#edf2f6;padding:2px 4px}small{font-size:14px;color:#526b7b}h3{font-size:21px;color:#12677a}@media(max-width:550px){body{padding:14px;font-size:18px}figure{padding:5px}.example,.key{padding:12px 14px}}</style></head><body><main><p>Правата за достъп определят кой може да използва ресурс и какви действия може да извършва. Ресурс може да бъде споделена папка, файл или принтер. Разрешението за четене позволява преглед на съдържанието; разрешението за промяна може да позволява редактиране или добавяне на файлове. Точният набор действия зависи от настройките. Фактът, че виждаш дадена папка в мрежата, не означава, че можеш да я променяш или изтриваш.</p><figure><img src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/9_class/information-technology/network-information-security/images/permissions.svg\" alt=\"Един ресурс, различни разрешения. Ученици: четене; Споделена папка: Материали; Учител: промяна\"></figure><div class=\"example\"><strong>Пример:</strong> Папката „Материали“ дава на учениците само четене. Анна може да отвори условието и да направи разрешено копие, но не може да промени оригинала. Учителят има право да обновява файловете в папката.</div><p><small><a href=\"https://support.microsoft.com/en-gb/windows/security/identity-signin/manage-user-accounts-in-windows\">Microsoft: потребителски акаунти и права</a></small></p></main></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "allow_ai_hint": false,
+          "ai_feedback": false
+        }
+      },
+      {
+        "id": "permissions-check",
+        "step_content": {
+          "type": "multiple_choice",
+          "title": "Проверка: Права за достъп до мрежови ресурси",
+          "instruction": "<p>Кои твърдения за <strong>Права за достъп до мрежови ресурси</strong> са верни? Отбележи всички верни отговори.</p>",
+          "instruction_format": "html",
+          "options": [
+            {
+              "id": "a5",
+              "text": "Права за достъп са нужни само за снимки."
+            },
+            {
+              "id": "a6",
+              "text": "Споделена папка задължително е достъпна за всички без ограничения."
+            },
+            {
+              "id": "a1",
+              "text": "Разрешенията могат да позволяват четене, но да забраняват редактиране."
+            },
+            {
+              "id": "a2",
+              "text": "Различни потребители могат да имат различни права за един ресурс."
+            },
+            {
+              "id": "a3",
+              "text": "Щом папката се вижда, всеки може да я изтрие."
+            },
+            {
+              "id": "a4",
+              "text": "Четене и промяна винаги са едно разрешение."
+            }
+          ],
+          "correct_option_ids": [
+            "a1",
+            "a2"
+          ],
+          "feedback": "Видимостта и разрешените действия са различни. В примера учениците четат, а учителят редактира; това защитава оригиналните материали."
+        },
+        "step_rules": {
+          "allow_ai_hint": false,
+          "ai_feedback": false,
+          "automatic_feedback": true
+        }
+      },
+      {
+        "id": "firewall",
+        "step_content": {
+          "type": "information",
+          "title": "Защитна стена — Firewall",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><style>*{box-sizing:border-box}body{margin:0;padding:24px;font:19px/1.7 Arial,sans-serif;color:#20354b;background:#fff}main{max-width:900px;margin:auto}p{margin:16px 0}strong{color:#12677a}figure{margin:22px 0;padding:12px;border:1px solid #d5e7ee;background:#f0f7fa;border-radius:18px}img{display:block;width:100%;height:auto;max-width:720px;margin:auto}.example{margin:20px 0;padding:16px 20px;background:#fff3d9;border-left:5px solid #dfa635;border-radius:8px}.key{margin:20px 0;padding:16px 20px;background:#e8f5ed;border-left:5px solid #40916c;border-radius:8px}li{margin:10px 0}a{color:#12698d;overflow-wrap:anywhere}code{font:0.95em Consolas,monospace;background:#edf2f6;padding:2px 4px}small{font-size:14px;color:#526b7b}h3{font-size:21px;color:#12677a}@media(max-width:550px){body{padding:14px;font-size:18px}figure{padding:5px}.example,.key{padding:12px 14px}}</style></head><body><main><p>Защитната стена контролира мрежовите връзки според зададени правила. Тя може да разрешава или блокира входящ и изходящ трафик. Защитна стена може да работи на самия компютър или на мрежово устройство. Тя намалява нежелания достъп, но не заменя антивирусната защита и не доказва, че всеки получен файл е безопасен. В Windows има вградена защитна стена. Промени по училищните правила се правят от администратора, а не чрез произволно изключване.</p><figure><img src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/9_class/information-technology/network-information-security/images/firewall.svg\" alt=\"Пропуска или спира според правилата. Разрешена връзка: преминава; Защитна стена: проверява правилата; Нежелана връзка: блокира се\"></figure><div class=\"example\"><strong>Пример:</strong> Правило разрешава на браузъра връзка към уеб услуга, а блокира нежелано входящо свързване. Ако необходима програма е блокирана, търси се причината и подходящо правило, вместо да се изключва цялата защита.</div><p><small><a href=\"https://support.microsoft.com/en-us/windows/security/windows-security/firewall-and-network-protection-in-the-windows-security-app\">Microsoft: защитната стена и мрежовата защита</a></small></p></main></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "allow_ai_hint": false,
+          "ai_feedback": false
+        }
+      },
+      {
+        "id": "firewall-check",
+        "step_content": {
+          "type": "multiple_choice",
+          "title": "Проверка: Защитна стена — Firewall",
+          "instruction": "<p>Кои твърдения за <strong>Защитна стена — Firewall</strong> са верни? Отбележи всички верни отговори.</p>",
+          "instruction_format": "html",
+          "options": [
+            {
+              "id": "a1",
+              "text": "Защитната стена може да блокира нежелани мрежови връзки."
+            },
+            {
+              "id": "a2",
+              "text": "Правилата могат да управляват и входящ, и изходящ трафик."
+            },
+            {
+              "id": "a3",
+              "text": "Защитната стена доказва, че всеки файл е безопасен."
+            },
+            {
+              "id": "a4",
+              "text": "Тя заменя всички останали мерки за защита."
+            },
+            {
+              "id": "a5",
+              "text": "При затруднение винаги трябва да се изключи напълно."
+            },
+            {
+              "id": "a6",
+              "text": "Защитна стена съществува само като физическа тухлена стена."
+            }
+          ],
+          "correct_option_ids": [
+            "a1",
+            "a2"
+          ],
+          "feedback": "Защитната стена прилага правила за връзки. Тя не е проверка на цялото съдържание за вируси; при проблем се проверяват правилата с помощта на администратора."
+        },
+        "step_rules": {
+          "allow_ai_hint": false,
+          "ai_feedback": false,
+          "automatic_feedback": true
+        }
+      },
+      {
+        "id": "updates",
+        "step_content": {
+          "type": "information",
+          "title": "Обновяване на операционната система",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><style>*{box-sizing:border-box}body{margin:0;padding:24px;font:19px/1.7 Arial,sans-serif;color:#20354b;background:#fff}main{max-width:900px;margin:auto}p{margin:16px 0}strong{color:#12677a}figure{margin:22px 0;padding:12px;border:1px solid #d5e7ee;background:#f0f7fa;border-radius:18px}img{display:block;width:100%;height:auto;max-width:720px;margin:auto}.example{margin:20px 0;padding:16px 20px;background:#fff3d9;border-left:5px solid #dfa635;border-radius:8px}.key{margin:20px 0;padding:16px 20px;background:#e8f5ed;border-left:5px solid #40916c;border-radius:8px}li{margin:10px 0}a{color:#12698d;overflow-wrap:anywhere}code{font:0.95em Consolas,monospace;background:#edf2f6;padding:2px 4px}small{font-size:14px;color:#526b7b}h3{font-size:21px;color:#12677a}@media(max-width:550px){body{padding:14px;font-size:18px}figure{padding:5px}.example,.key{padding:12px 14px}}</style></head><body><main><p>Актуализациите поправят грешки, подобряват надеждността и могат да затварят уязвимости — слабости, които нападател би използвал. Windows Update предоставя обновления за поддържаните версии на Windows. Част от тях се изтеглят автоматично, а някои изискват рестартиране. Само изтеглено обновление не означава непременно завършена инсталация. Преди планиран рестарт запази работата си. Актуализациите не заменят правилата за достъп и останалите средства за защита.</p><figure><img src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/9_class/information-technology/network-information-security/images/updates.svg\" alt=\"Поправката трябва да бъде приложена. Обновление: поправя слабост; Инсталиране: прилага промяната; При нужда рестарт: първо запази работата\"></figure><div class=\"example\"><strong>Пример:</strong> Компютърът показва, че е нужен рестарт за завършване на обновление. Анна запазва документа си и следва указанията на учителя за подходящ момент, вместо да загуби незаписаната работа.</div><p><small><a href=\"https://support.microsoft.com/en-us/windows/deployment/updates-lifecycle/windows-update-faq\">Microsoft: актуализации на Windows</a></small></p></main></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "allow_ai_hint": false,
+          "ai_feedback": false
+        }
+      },
+      {
+        "id": "updates-check",
+        "step_content": {
+          "type": "multiple_choice",
+          "title": "Проверка: Обновяване на операционната система",
+          "instruction": "<p>Кои твърдения за <strong>Обновяване на операционната система</strong> са верни? Отбележи всички верни отговори.</p>",
+          "instruction_format": "html",
+          "options": [
+            {
+              "id": "a3",
+              "text": "Актуализациите са само промяна на фона на екрана."
+            },
+            {
+              "id": "a4",
+              "text": "Изтеглянето винаги означава завършена инсталация."
+            },
+            {
+              "id": "a5",
+              "text": "Обновленията правят паролите ненужни."
+            },
+            {
+              "id": "a6",
+              "text": "Незаписаната работа е гарантирано запазена при всеки рестарт."
+            },
+            {
+              "id": "a1",
+              "text": "Обновленията могат да поправят уязвимости в системата."
+            },
+            {
+              "id": "a2",
+              "text": "Някои обновления изискват рестартиране, за да приключат."
+            }
+          ],
+          "correct_option_ids": [
+            "a1",
+            "a2"
+          ],
+          "feedback": "Защитата се подобрява, когато поправката действително е инсталирана. Рестартът понякога е част от процеса, затова документите трябва предварително да се запазят."
+        },
+        "step_rules": {
+          "allow_ai_hint": false,
+          "ai_feedback": false,
+          "automatic_feedback": true
+        }
+      },
+      {
+        "id": "spyware",
+        "step_content": {
+          "type": "information",
+          "title": "Шпионски софтуер",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><style>*{box-sizing:border-box}body{margin:0;padding:24px;font:19px/1.7 Arial,sans-serif;color:#20354b;background:#fff}main{max-width:900px;margin:auto}p{margin:16px 0}strong{color:#12677a}figure{margin:22px 0;padding:12px;border:1px solid #d5e7ee;background:#f0f7fa;border-radius:18px}img{display:block;width:100%;height:auto;max-width:720px;margin:auto}.example{margin:20px 0;padding:16px 20px;background:#fff3d9;border-left:5px solid #dfa635;border-radius:8px}.key{margin:20px 0;padding:16px 20px;background:#e8f5ed;border-left:5px solid #40916c;border-radius:8px}li{margin:10px 0}a{color:#12698d;overflow-wrap:anywhere}code{font:0.95em Consolas,monospace;background:#edf2f6;padding:2px 4px}small{font-size:14px;color:#526b7b}h3{font-size:21px;color:#12677a}@media(max-width:550px){body{padding:14px;font-size:18px}figure{padding:5px}.example,.key{padding:12px 14px}}</style></head><body><main><p>Шпионският софтуер е зловреден софтуер, който може скрито да наблюдава действия и да събира информация за потребителя. Той може да записва въведени данни или да следи използването на приложения. Нежелана лента, реклами или променена начална страница могат да са повод за проверка, но сами по себе си не доказват заразяване. Възможно е вредната програма да не показва видими признаци. Не инсталирай случайна „почистваща“ програма от изскачаща реклама.</p><figure><img src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/9_class/information-technology/network-information-security/images/spyware.svg\" alt=\"Наблюдението може да остане скрито. Действия на човека: въвеждане и работа; Шпионски софтуер: скрито събиране; Лична информация: възможна злоупотреба\"></figure><div class=\"example\"><strong>Пример:</strong> Борис забелязва непозната лента в браузъра. Той съобщава на учителя и се извършва проверка с наличната защита. Не се заключава автоматично, че всяка реклама е шпионска програма.</div><p><small><a href=\"https://learn.microsoft.com/en-us/windows-hardware/customize/desktop/unattend/security-malware-windows-defender-disableantispyware\">Microsoft: защита срещу зловреден и шпионски софтуер</a></small></p></main></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "allow_ai_hint": false,
+          "ai_feedback": false
+        }
+      },
+      {
+        "id": "spyware-check",
+        "step_content": {
+          "type": "multiple_choice",
+          "title": "Проверка: Шпионски софтуер",
+          "instruction": "<p>Кои твърдения за <strong>Шпионски софтуер</strong> са верни? Отбележи всички верни отговори.</p>",
+          "instruction_format": "html",
+          "options": [
+            {
+              "id": "a5",
+              "text": "Най-добре е да инсталираш първата предложена от реклама програма."
+            },
+            {
+              "id": "a6",
+              "text": "Шпионският софтуер служи единствено за отпечатване на документи."
+            },
+            {
+              "id": "a1",
+              "text": "Шпионски софтуер може да събира информация без ясно видими признаци."
+            },
+            {
+              "id": "a2",
+              "text": "Непозната лента може да е повод за проверка, но не е сигурно доказателство."
+            },
+            {
+              "id": "a3",
+              "text": "Всяка реклама доказва шпионски софтуер."
+            },
+            {
+              "id": "a4",
+              "text": "Без видими признаци никога няма опасност."
+            }
+          ],
+          "correct_option_ids": [
+            "a1",
+            "a2"
+          ],
+          "feedback": "Външните признаци са повод за проверка, не окончателна диагноза. Някои заплахи остават незабелязани; случайна реклама не е надежден източник на защитен софтуер."
+        },
+        "step_rules": {
+          "allow_ai_hint": false,
+          "ai_feedback": false,
+          "automatic_feedback": true
+        }
+      },
+      {
+        "id": "antispyware",
+        "step_content": {
+          "type": "information",
+          "title": "Защита срещу шпионски софтуер",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><style>*{box-sizing:border-box}body{margin:0;padding:24px;font:19px/1.7 Arial,sans-serif;color:#20354b;background:#fff}main{max-width:900px;margin:auto}p{margin:16px 0}strong{color:#12677a}figure{margin:22px 0;padding:12px;border:1px solid #d5e7ee;background:#f0f7fa;border-radius:18px}img{display:block;width:100%;height:auto;max-width:720px;margin:auto}.example{margin:20px 0;padding:16px 20px;background:#fff3d9;border-left:5px solid #dfa635;border-radius:8px}.key{margin:20px 0;padding:16px 20px;background:#e8f5ed;border-left:5px solid #40916c;border-radius:8px}li{margin:10px 0}a{color:#12698d;overflow-wrap:anywhere}code{font:0.95em Consolas,monospace;background:#edf2f6;padding:2px 4px}small{font-size:14px;color:#526b7b}h3{font-size:21px;color:#12677a}@media(max-width:550px){body{padding:14px;font-size:18px}figure{padding:5px}.example,.key{padding:12px 14px}}</style></head><body><main><p>Защитният софтуер може да открива, блокира и премахва шпионски и други зловредни програми. Защитата в реално време наблюдава действията по време на работа, а сканирането проверява избрани файлове или системата. В съвременния Windows Microsoft Defender Antivirus включва и защита срещу шпионски софтуер. Не е задължително да се инсталира отделна програма за всяка заплаха. Важно е използваната защита да бъде включена и актуална; никое средство не гарантира откриване на всичко.</p><figure><img src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/9_class/information-technology/network-information-security/images/antispyware.svg\" alt=\"Защита по време на работа. Файл или действие: проверка; Защитна програма: откриване; При заплаха: блокиране\"></figure><div class=\"example\"><strong>Пример:</strong> При отваряне на файл вградената защита го разпознава като подозрителен и блокира действието. Така защитата в реално време може да реагира преди потребителят да стартира отделно сканиране.</div><p><small><a href=\"https://support.microsoft.com/en-us/defender/antivirus-and-antimalware-software-faq\">Microsoft: антивирусна защита и защита в реално време</a></small></p></main></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "allow_ai_hint": false,
+          "ai_feedback": false
+        }
+      },
+      {
+        "id": "antispyware-check",
+        "step_content": {
+          "type": "multiple_choice",
+          "title": "Проверка: Защита срещу шпионски софтуер",
+          "instruction": "<p>Кои твърдения за <strong>Защита срещу шпионски софтуер</strong> са верни? Отбележи всички верни отговори.</p>",
+          "instruction_format": "html",
+          "options": [
+            {
+              "id": "a1",
+              "text": "Microsoft Defender Antivirus може да защитава и от шпионски софтуер."
+            },
+            {
+              "id": "a2",
+              "text": "Защитата в реално време работи по време на използването на компютъра."
+            },
+            {
+              "id": "a3",
+              "text": "За всяка заплаха непременно се купува различна програма."
+            },
+            {
+              "id": "a4",
+              "text": "Всички защитни програми откриват всичко без изключение."
+            },
+            {
+              "id": "a5",
+              "text": "Актуалността на защитата няма значение."
+            },
+            {
+              "id": "a6",
+              "text": "Реално време означава проверка само след края на учебната година."
+            }
+          ],
+          "correct_option_ids": [
+            "a1",
+            "a2"
+          ],
+          "feedback": "Съвременната защита обединява повече функции. Защитата в реално време и сканирането се допълват; наличието на програма не е достатъчно, ако тя е изключена или остаряла."
+        },
+        "step_rules": {
+          "allow_ai_hint": false,
+          "ai_feedback": false,
+          "automatic_feedback": true
+        }
+      },
+      {
+        "id": "antivirus",
+        "step_content": {
+          "type": "information",
+          "title": "Антивирусна защита",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><style>*{box-sizing:border-box}body{margin:0;padding:24px;font:19px/1.7 Arial,sans-serif;color:#20354b;background:#fff}main{max-width:900px;margin:auto}p{margin:16px 0}strong{color:#12677a}figure{margin:22px 0;padding:12px;border:1px solid #d5e7ee;background:#f0f7fa;border-radius:18px}img{display:block;width:100%;height:auto;max-width:720px;margin:auto}.example{margin:20px 0;padding:16px 20px;background:#fff3d9;border-left:5px solid #dfa635;border-radius:8px}.key{margin:20px 0;padding:16px 20px;background:#e8f5ed;border-left:5px solid #40916c;border-radius:8px}li{margin:10px 0}a{color:#12698d;overflow-wrap:anywhere}code{font:0.95em Consolas,monospace;background:#edf2f6;padding:2px 4px}small{font-size:14px;color:#526b7b}h3{font-size:21px;color:#12677a}@media(max-width:550px){body{padding:14px;font-size:18px}figure{padding:5px}.example,.key{padding:12px 14px}}</style></head><body><main><p>Антивирусната програма проверява за зловреден софтуер и може да блокира изпълнение, да постави файл под карантина или да премахне заплаха. Днешните антивирусни средства обикновено защитават от повече видове зловреден софтуер, не само от вируси. Те използват обновявана информация за заплахи и други методи за откриване. Карантината изолира подозрителен файл, за да не се използва нормално. Не възстановявай блокиран файл само защото ти е необходим за дадена задача.</p><figure><img src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/9_class/information-technology/network-information-security/images/antivirus.svg\" alt=\"Откриване и безопасно изолиране. Подозрителен файл: проверка; Антивирусна защита: откриване; Карантина: изолиран файл\"></figure><div class=\"example\"><strong>Пример:</strong> Файл, получен като прикачен документ, е блокиран от антивирусната програма. Потребителят не го отваря повторно чрез изключване на защитата, а търси безопасно копие и помощ от отговорния за компютъра.</div><p><small><a href=\"https://support.microsoft.com/en-us/windows/security/threat-malware-protection/virus-and-threat-protection-in-the-windows-security-app\">Microsoft: сканиране и действия при открити заплахи</a></small></p></main></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "allow_ai_hint": false,
+          "ai_feedback": false
+        }
+      },
+      {
+        "id": "antivirus-check",
+        "step_content": {
+          "type": "multiple_choice",
+          "title": "Проверка: Антивирусна защита",
+          "instruction": "<p>Кои твърдения за <strong>Антивирусна защита</strong> са верни? Отбележи всички верни отговори.</p>",
+          "instruction_format": "html",
+          "options": [
+            {
+              "id": "a3",
+              "text": "Карантина означава автоматично изпращане на файла на всички."
+            },
+            {
+              "id": "a4",
+              "text": "Всеки блокиран файл трябва веднага да се възстанови."
+            },
+            {
+              "id": "a5",
+              "text": "Антивирусната защита прави всички действия на потребителя безопасни."
+            },
+            {
+              "id": "a6",
+              "text": "Изключването на защитата е правилният начин да отворим блокиран файл."
+            },
+            {
+              "id": "a1",
+              "text": "Карантината изолира подозрителен файл."
+            },
+            {
+              "id": "a2",
+              "text": "Съвременна антивирусна програма може да открива различни видове зловреден софтуер."
+            }
+          ],
+          "correct_option_ids": [
+            "a1",
+            "a2"
+          ],
+          "feedback": "Карантината ограничава използването на файла. При предупреждение не заобикаляме защитата; търсим помощ и безопасен източник. Антивирусната програма не отменя внимателната работа."
+        },
+        "step_rules": {
+          "allow_ai_hint": false,
+          "ai_feedback": false,
+          "automatic_feedback": true
+        }
+      },
+      {
+        "id": "scan",
+        "step_content": {
+          "type": "information",
+          "title": "Сканиране и реакция при предупреждение",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><style>*{box-sizing:border-box}body{margin:0;padding:24px;font:19px/1.7 Arial,sans-serif;color:#20354b;background:#fff}main{max-width:900px;margin:auto}p{margin:16px 0}strong{color:#12677a}figure{margin:22px 0;padding:12px;border:1px solid #d5e7ee;background:#f0f7fa;border-radius:18px}img{display:block;width:100%;height:auto;max-width:720px;margin:auto}.example{margin:20px 0;padding:16px 20px;background:#fff3d9;border-left:5px solid #dfa635;border-radius:8px}.key{margin:20px 0;padding:16px 20px;background:#e8f5ed;border-left:5px solid #40916c;border-radius:8px}li{margin:10px 0}a{color:#12698d;overflow-wrap:anywhere}code{font:0.95em Consolas,monospace;background:#edf2f6;padding:2px 4px}small{font-size:14px;color:#526b7b}h3{font-size:21px;color:#12677a}@media(max-width:550px){body{padding:14px;font-size:18px}figure{padding:5px}.example,.key{padding:12px 14px}}</style></head><body><main><p>Сканирането е проверка на файлове и части от системата за известни или подозрителни заплахи. Бързото сканиране проверява важни области, а пълното обхваща по-широко системата и обикновено отнема повече време. Прочети резултата и предложеното действие. На училищен компютър при открита заплаха не отваряй подозрителния файл, не изключвай защитата и не отменяй карантината. Уведоми учителя или администратора. Резултат „няма открити заплахи“ не е абсолютна гаранция за безопасност.</p><figure><img src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/9_class/information-technology/network-information-security/images/scan.svg\" alt=\"Предупреждението изисква внимание. Прочети резултата: какво е открито; Запази защитата: не заобикаляй блокирането; Потърси помощ: учител или администратор\"></figure><div class=\"example\"><strong>Пример:</strong> Проверка открива подозрителен файл в папката за изтегляния. Защитата го изолира. Анна оставя файла под карантина, съобщава предупреждението на учителя и изчаква проверка на случая.</div><p><small><a href=\"https://support.microsoft.com/en-us/windows/security/threat-malware-protection/virus-and-threat-protection-in-the-windows-security-app\">Microsoft: сканиране и действия при открити заплахи</a></small></p></main></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "allow_ai_hint": false,
+          "ai_feedback": false
+        }
+      },
+      {
+        "id": "scan-answer",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Как ще реагираш на предупреждението?",
+          "instruction": "<p>Антивирусната програма на училищния компютър показва, че файл в папката за изтегляния е поставен под карантина.</p><p><strong>Как ще постъпиш в тази ситуация?</strong> Опиши със свои думи в 3–5 изречения безопасната си реакция. Обясни защо избраните действия са подходящи. Не изпълнявай действия върху истински файлове.</p>",
+          "instruction_format": "html",
+          "reference_answer": "Примерен отговор: Няма да отварям файла или да го възстановявам от карантината. Ще оставя защитата включена и ще съобщя предупреждението на учителя или администратора. Ще изчакам проверка и указания, защото файлът може да е опасен.\n\nСамопроверка: Посочени ли са запазване на карантината, включена защита и търсене на помощ? Обяснена ли е причината? Типичен пропуск е да се предложи повторно отваряне или изключване на защитата. Възможни са различни формулировки; не е нужно да копираш примера."
+        },
+        "step_rules": {
+          "allow_ai_hint": false,
+          "ai_feedback": false,
+          "automatic_feedback": true
+        }
+      },
+      {
+        "id": "summary",
+        "step_content": {
+          "type": "information",
+          "title": "Какво да запомниш?",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><style>*{box-sizing:border-box}body{margin:0;padding:24px;font:19px/1.7 Arial,sans-serif;color:#20354b;background:#fff}main{max-width:900px;margin:auto}p{margin:16px 0}strong{color:#12677a}figure{margin:22px 0;padding:12px;border:1px solid #d5e7ee;background:#f0f7fa;border-radius:18px}img{display:block;width:100%;height:auto;max-width:720px;margin:auto}.example{margin:20px 0;padding:16px 20px;background:#fff3d9;border-left:5px solid #dfa635;border-radius:8px}.key{margin:20px 0;padding:16px 20px;background:#e8f5ed;border-left:5px solid #40916c;border-radius:8px}li{margin:10px 0}a{color:#12698d;overflow-wrap:anywhere}code{font:0.95em Consolas,monospace;background:#edf2f6;padding:2px 4px}small{font-size:14px;color:#526b7b}h3{font-size:21px;color:#12677a}@media(max-width:550px){body{padding:14px;font-size:18px}figure{padding:5px}.example,.key{padding:12px 14px}}</style></head><body><main><ul><li>Отделният акаунт и тайната парола помагат да работиш със своите права; при приключване запази работата и излез.</li><li>Използвай само необходимите права. Видима споделена папка не означава разрешение за промяна.</li><li>Защитната стена прилага правила за мрежовите връзки.</li><li>Обновленията поправят слабости, а актуалната антивирусна защита открива и изолира заплахи.</li><li>При предупреждение не заобикаляй защитата; запази карантината и потърси помощ от учител или администратор.</li></ul><figure><img src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/9_class/information-technology/network-information-security/images/summary.svg\" alt=\"Защитата е съвместна работа. Личен акаунт: пазиш достъпа; Правилни права: пазиш ресурсите; Актуална защита: реагираш разумно\"></figure><div class=\"example\"><strong>Пример:</strong> Защитната стена не заменя антивирусната програма, а антивирусната програма не заменя правилните разрешения. Мерките се допълват.</div></main></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "allow_ai_hint": false,
+          "ai_feedback": false
+        }
+      }
+    ]
+  },
+  "mission_rules": {}
+}

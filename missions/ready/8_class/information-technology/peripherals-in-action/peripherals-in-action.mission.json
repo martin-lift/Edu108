@@ -1,0 +1,686 @@
+{
+  "mission_version": 4,
+  "mission_id": "31798245-208b-4c62-891f-893caf19e05c",
+  "next_mission_id": null,
+  "mission_content": {
+    "title": "Периферните устройства в действие",
+    "class_name": "8. клас",
+    "subject": "Информационни технологии",
+    "category": "Допълваща учебна мисия",
+    "lesson": "Периферните устройства в действие",
+    "description": "Самостоятелен преразказ и допълнение към мисията за използване и инсталиране на периферни устройства. Нови изображения, конкретни ситуации и повече обяснения; без реално инсталиране или промяна на настройки.",
+    "content_format": "html",
+    "steps": [
+      {
+        "id": "intro",
+        "step_content": {
+          "type": "information",
+          "title": "За какво е този урок?",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><style>body{font:19px/1.65 Arial,\"Segoe UI\",sans-serif;color:#20354c;background:#fff;margin:0;padding:24px;max-width:960px;box-sizing:border-box}p{margin:16px 0}h3{font-size:24px;color:#126a80;margin:24px 0 10px}strong{color:#145b72}li{margin:9px 0}figure{margin:20px 0;padding:14px;background:#f1f7fa;border:1px solid #dce7ee;border-radius:14px;text-align:center}figure img{display:block;max-width:100%;width:auto;height:auto;max-height:360px;margin:auto;object-fit:contain}figcaption{font-size:13px;line-height:1.5;color:#52687d;margin-top:10px}.gallery{display:flex;flex-wrap:wrap;gap:14px}.gallery figure{flex:1 1 260px;min-width:0;margin:0}.gallery img{max-height:280px}.diagram img{width:100%;max-height:none}.key,.example{padding:16px 20px;border-radius:9px;margin:20px 0}.key{background:#e7f5ef;border-left:5px solid #269378}.example{background:#fff3db;border-left:5px solid #e4ad3b}table{width:100%;border-collapse:collapse;font-size:17px}td,th{border:1px solid #c9dce5;padding:11px;text-align:left;vertical-align:top}th{background:#e6f0f6}a{color:#126797;overflow-wrap:anywhere}@media(max-width:550px){body{padding:14px}td,th{font-size:15px;padding:7px}}</style></head><body><figure class=\"diagram\"><img src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/8_class/information-technology/peripherals-in-action/assets/roles.svg\" alt=\"Четири роли на периферните устройства — с примери от ежедневната работа.\"><figcaption>Четири роли на периферните устройства — с примери от ежедневната работа.</figcaption></figure><p>Ще разгледаме <strong>периферните устройства в действие</strong>: откъде идва информацията, как стига до компютъра и как получаваме резултата.</p><p>Чрез нови примери ще разбереш защо едно устройство може да има няколко роли, как се различават кабел, порт и драйвер и как да разсъждаваме, когато нещо не работи. Ще разгледаме и полезни допълнения: USB хъб, четец на карти, безжичен приемник и различни средства за управление.</p><div class=\"key\">Всички ситуации са описани с готови данни. Не е необходимо да свързваш устройства, да инсталираш програми или да променяш настройки.</div></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {}
+      },
+      {
+        "id": "roles",
+        "step_content": {
+          "type": "information",
+          "title": "Следваме информацията, а не формата на устройството",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><style>body{font:19px/1.65 Arial,\"Segoe UI\",sans-serif;color:#20354c;background:#fff;margin:0;padding:24px;max-width:960px;box-sizing:border-box}p{margin:16px 0}h3{font-size:24px;color:#126a80;margin:24px 0 10px}strong{color:#145b72}li{margin:9px 0}figure{margin:20px 0;padding:14px;background:#f1f7fa;border:1px solid #dce7ee;border-radius:14px;text-align:center}figure img{display:block;max-width:100%;width:auto;height:auto;max-height:360px;margin:auto;object-fit:contain}figcaption{font-size:13px;line-height:1.5;color:#52687d;margin-top:10px}.gallery{display:flex;flex-wrap:wrap;gap:14px}.gallery figure{flex:1 1 260px;min-width:0;margin:0}.gallery img{max-height:280px}.diagram img{width:100%;max-height:none}.key,.example{padding:16px 20px;border-radius:9px;margin:20px 0}.key{background:#e7f5ef;border-left:5px solid #269378}.example{background:#fff3db;border-left:5px solid #e4ad3b}table{width:100%;border-collapse:collapse;font-size:17px}td,th{border:1px solid #c9dce5;padding:11px;text-align:left;vertical-align:top}th{background:#e6f0f6}a{color:#126797;overflow-wrap:anywhere}@media(max-width:550px){body{padding:14px}td,th{font-size:15px;padding:7px}}</style></head><body><figure><img src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Wacom_graphics_tablet_and_pen.png/960px-Wacom_graphics_tablet_and_pen.png\" alt=\"Графичен таблет с писалка: движенията на ръката се превръщат в данни за рисунката.\"><figcaption>Графичен таблет с писалка: движенията на ръката се превръщат в данни за рисунката. · Tobias Rütten (Metoc), Woookie, Keraunoscopia · <a href=\"https://commons.wikimedia.org/wiki/File:Wacom_graphics_tablet_and_pen.png\">източник</a> · <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a></figcaption></figure><p>Мила подготвя рисунка за училищна изложба. Тя движи писалка върху графичен таблет, а на екрана се появява линия. Таблетът подава информация за движенията към компютъра. Той е <strong>входно устройство</strong>.</p><p>После рисунката се вижда на монитор и се отпечатва. Мониторът и принтерът <strong>извеждат</strong> резултата. Записаният файл остава върху SSD или друго устройство за <strong>съхранение</strong>. За изпращане към друг компютър по мрежата участват <strong>комуникационни устройства</strong>.</p><p>Това са четири основни роли на периферията — устройствата, чрез които компютърът получава, извежда, пази и обменя информация. Клавиатурата, камерата и микрофонът също въвеждат данни; слушалките и проекторът извеждат.</p><div class=\"example\"><strong>Как да разпознаеш ролята?</strong> Попитай „В каква посока се движи информацията?“. При писалката данните влизат в компютъра. При отпечатването резултатът излиза от него. Външният вид на устройството не е достатъчен за отговора.</div></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {}
+      },
+      {
+        "id": "roles-check",
+        "step_content": {
+          "type": "multiple_choice",
+          "title": "Провери разбирането си",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><style>body{font:19px/1.65 Arial,\"Segoe UI\",sans-serif;color:#20354c;background:#fff;margin:0;padding:24px;max-width:960px;box-sizing:border-box}p{margin:16px 0}h3{font-size:24px;color:#126a80;margin:24px 0 10px}strong{color:#145b72}li{margin:9px 0}figure{margin:20px 0;padding:14px;background:#f1f7fa;border:1px solid #dce7ee;border-radius:14px;text-align:center}figure img{display:block;max-width:100%;width:auto;height:auto;max-height:360px;margin:auto;object-fit:contain}figcaption{font-size:13px;line-height:1.5;color:#52687d;margin-top:10px}.gallery{display:flex;flex-wrap:wrap;gap:14px}.gallery figure{flex:1 1 260px;min-width:0;margin:0}.gallery img{max-height:280px}.diagram img{width:100%;max-height:none}.key,.example{padding:16px 20px;border-radius:9px;margin:20px 0}.key{background:#e7f5ef;border-left:5px solid #269378}.example{background:#fff3db;border-left:5px solid #e4ad3b}table{width:100%;border-collapse:collapse;font-size:17px}td,th{border:1px solid #c9dce5;padding:11px;text-align:left;vertical-align:top}th{background:#e6f0f6}a{color:#126797;overflow-wrap:anywhere}@media(max-width:550px){body{padding:14px}td,th{font-size:15px;padding:7px}}</style></head><body><p>Кои примери са описани правилно?</p><p><strong>Избери всички верни отговори.</strong></p></body></html>",
+          "instruction_format": "html",
+          "options": [
+            {
+              "id": "1",
+              "text": "Мрежовото оборудване участва в обмена между компютри."
+            },
+            {
+              "id": "2",
+              "text": "Таблетът с писалка подава данни за рисуването."
+            },
+            {
+              "id": "3",
+              "text": "Ролята се определя единствено по цвета на корпуса."
+            },
+            {
+              "id": "4",
+              "text": "Мониторът извежда изображение."
+            },
+            {
+              "id": "5",
+              "text": "Принтерът въвежда движенията на писалката."
+            },
+            {
+              "id": "6",
+              "text": "Камерата само съхранява файлове и никога не въвежда картина."
+            }
+          ],
+          "correct_option_ids": [
+            "1",
+            "2",
+            "4"
+          ],
+          "feedback": "Проследяваме посоката и задачата: таблетът въвежда, мониторът извежда, а мрежовото оборудване пренася данни. Принтерът извежда върху хартия; камерата подава картина. Цветът не определя ролята."
+        },
+        "step_rules": {
+          "automatic_feedback": true,
+          "send_progress": true,
+          "ai_feedback": false
+        }
+      },
+      {
+        "id": "combined",
+        "step_content": {
+          "type": "information",
+          "title": "Един корпус може да съчетава няколко роли",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><style>body{font:19px/1.65 Arial,\"Segoe UI\",sans-serif;color:#20354c;background:#fff;margin:0;padding:24px;max-width:960px;box-sizing:border-box}p{margin:16px 0}h3{font-size:24px;color:#126a80;margin:24px 0 10px}strong{color:#145b72}li{margin:9px 0}figure{margin:20px 0;padding:14px;background:#f1f7fa;border:1px solid #dce7ee;border-radius:14px;text-align:center}figure img{display:block;max-width:100%;width:auto;height:auto;max-height:360px;margin:auto;object-fit:contain}figcaption{font-size:13px;line-height:1.5;color:#52687d;margin-top:10px}.gallery{display:flex;flex-wrap:wrap;gap:14px}.gallery figure{flex:1 1 260px;min-width:0;margin:0}.gallery img{max-height:280px}.diagram img{width:100%;max-height:none}.key,.example{padding:16px 20px;border-radius:9px;margin:20px 0}.key{background:#e7f5ef;border-left:5px solid #269378}.example{background:#fff3db;border-left:5px solid #e4ad3b}table{width:100%;border-collapse:collapse;font-size:17px}td,th{border:1px solid #c9dce5;padding:11px;text-align:left;vertical-align:top}th{background:#e6f0f6}a{color:#126797;overflow-wrap:anywhere}@media(max-width:550px){body{padding:14px}td,th{font-size:15px;padding:7px}}</style></head><body><div class=\"gallery\"><figure><img src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Dual_touch_screen_laptop.jpg/960px-Dual_touch_screen_laptop.jpg\" alt=\"Илюстрация на компютър със сензорни екрани: показване на изображение и приемане на докосване.\"><figcaption>Илюстрация на компютър със сензорни екрани: показване на изображение и приемане на докосване.</figcaption></figure><figure><img src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Canon_PIXMA_TS_3480_Multifunction_ink-jet_Printer_%282%29.jpg/960px-Canon_PIXMA_TS_3480_Multifunction_ink-jet_Printer_%282%29.jpg\" alt=\"Многофункционално устройство: сканирането въвежда информация, а печатът я извежда.\"><figcaption>Многофункционално устройство: сканирането въвежда информация, а печатът я извежда. · Dinkun Chen · <a href=\"https://commons.wikimedia.org/wiki/File:Canon_PIXMA_TS_3480_Multifunction_ink-jet_Printer_(2).jpg\">източник</a> · <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a></figcaption></figure><figure><img src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Headset.jpg/960px-Headset.jpg\" alt=\"Слушалки с микрофон: слушалките извеждат звук, а микрофонът го въвежда.\"><figcaption>Слушалки с микрофон: слушалките извеждат звук, а микрофонът го въвежда. · Michiel1972 · <a href=\"https://commons.wikimedia.org/wiki/File:Headset.jpg\">източник</a> · <a href=\"http://creativecommons.org/licenses/by-sa/3.0/\">CC BY-SA 3.0</a></figcaption></figure></div><p>Докосваш бутон върху сензорен екран. Той едновременно ти <strong>показва</strong> изображение и приема данни за <strong>докосването</strong>. Затова тук има и изходна, и входна функция. Не е противоречие едно изделие да изпълнява повече от една задача.</p><p>При многофункционалното устройство принтерът извежда изображение върху лист. Скенерът под капака прави обратното: превръща съдържанието на листа в данни за компютъра. Когато назоваваме функцията, уточняваме кое действие разглеждаме.</p><p>Комплектът слушалки с микрофон също съчетава две посоки. Чуваш разговора през слушалките, а микрофонът подава твоя глас към компютъра. В един разговор едната част може да работи правилно, а другата да е изключена или неправилно избрана.</p><div class=\"example\"><strong>Пример:</strong> Виктор чува съучениците си, но те не го чуват. Това не доказва повреда на целия комплект. Слушалките извеждат звук, а отделно трябва да работи входът от микрофона.</div></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {}
+      },
+      {
+        "id": "combined-check",
+        "step_content": {
+          "type": "multiple_choice",
+          "title": "Провери разбирането си",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><style>body{font:19px/1.65 Arial,\"Segoe UI\",sans-serif;color:#20354c;background:#fff;margin:0;padding:24px;max-width:960px;box-sizing:border-box}p{margin:16px 0}h3{font-size:24px;color:#126a80;margin:24px 0 10px}strong{color:#145b72}li{margin:9px 0}figure{margin:20px 0;padding:14px;background:#f1f7fa;border:1px solid #dce7ee;border-radius:14px;text-align:center}figure img{display:block;max-width:100%;width:auto;height:auto;max-height:360px;margin:auto;object-fit:contain}figcaption{font-size:13px;line-height:1.5;color:#52687d;margin-top:10px}.gallery{display:flex;flex-wrap:wrap;gap:14px}.gallery figure{flex:1 1 260px;min-width:0;margin:0}.gallery img{max-height:280px}.diagram img{width:100%;max-height:none}.key,.example{padding:16px 20px;border-radius:9px;margin:20px 0}.key{background:#e7f5ef;border-left:5px solid #269378}.example{background:#fff3db;border-left:5px solid #e4ad3b}table{width:100%;border-collapse:collapse;font-size:17px}td,th{border:1px solid #c9dce5;padding:11px;text-align:left;vertical-align:top}th{background:#e6f0f6}a{color:#126797;overflow-wrap:anywhere}@media(max-width:550px){body{padding:14px}td,th{font-size:15px;padding:7px}}</style></head><body><p>Кои твърдения са верни?</p><p><strong>Избери всички верни отговори.</strong></p></body></html>",
+          "instruction_format": "html",
+          "options": [
+            {
+              "id": "1",
+              "text": "При печат принтерът подава нашия глас към компютъра."
+            },
+            {
+              "id": "2",
+              "text": "Сензорният екран показва изображение и приема докосване."
+            },
+            {
+              "id": "3",
+              "text": "Скенерът въвежда изображение от лист."
+            },
+            {
+              "id": "4",
+              "text": "Щом чуваме звук, със сигурност микрофонът ни работи."
+            },
+            {
+              "id": "5",
+              "text": "Всяко изделие може да има само една информационна роля."
+            },
+            {
+              "id": "6",
+              "text": "Слушалки с микрофон съчетават изход и вход."
+            }
+          ],
+          "correct_option_ids": [
+            "2",
+            "3",
+            "6"
+          ],
+          "feedback": "Един корпус може да съчетава различни функции. Показване и докосване, слушане и говорене са различни посоки; работата на едната не доказва работата на другата."
+        },
+        "step_rules": {
+          "automatic_feedback": true,
+          "send_progress": true,
+          "ai_feedback": false
+        }
+      },
+      {
+        "id": "storage",
+        "step_content": {
+          "type": "information",
+          "title": "„Виждам файла“ и „записах файла“ са различни неща",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><style>body{font:19px/1.65 Arial,\"Segoe UI\",sans-serif;color:#20354c;background:#fff;margin:0;padding:24px;max-width:960px;box-sizing:border-box}p{margin:16px 0}h3{font-size:24px;color:#126a80;margin:24px 0 10px}strong{color:#145b72}li{margin:9px 0}figure{margin:20px 0;padding:14px;background:#f1f7fa;border:1px solid #dce7ee;border-radius:14px;text-align:center}figure img{display:block;max-width:100%;width:auto;height:auto;max-height:360px;margin:auto;object-fit:contain}figcaption{font-size:13px;line-height:1.5;color:#52687d;margin-top:10px}.gallery{display:flex;flex-wrap:wrap;gap:14px}.gallery figure{flex:1 1 260px;min-width:0;margin:0}.gallery img{max-height:280px}.diagram img{width:100%;max-height:none}.key,.example{padding:16px 20px;border-radius:9px;margin:20px 0}.key{background:#e7f5ef;border-left:5px solid #269378}.example{background:#fff3db;border-left:5px solid #e4ad3b}table{width:100%;border-collapse:collapse;font-size:17px}td,th{border:1px solid #c9dce5;padding:11px;text-align:left;vertical-align:top}th{background:#e6f0f6}a{color:#126797;overflow-wrap:anywhere}@media(max-width:550px){body{padding:14px}td,th{font-size:15px;padding:7px}}</style></head><body><div class=\"gallery\"><figure><img src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Kingston_FCR-HS219-1_20110523.jpg/960px-Kingston_FCR-HS219-1_20110523.jpg\" alt=\"Четец на карти памет: чрез него компютърът чете или записва данни върху съвместима карта.\"><figcaption>Четец на карти памет: чрез него компютърът чете или записва данни върху съвместима карта. · King of Hearts · <a href=\"https://commons.wikimedia.org/wiki/File:Kingston_FCR-HS219-1_20110523.jpg\">източник</a> · <a href=\"https://creativecommons.org/licenses/by-sa/3.0\">CC BY-SA 3.0</a></figcaption></figure><figure><img src=\"https://upload.wikimedia.org/wikipedia/commons/6/67/USB_flash_drive.jpg\" alt=\"USB флашпамет: върху нея може да се запази копие на готовия файл.\"><figcaption>USB флашпамет: върху нея може да се запази копие на готовия файл.</figcaption></figure></div><p>Рисунката се вижда в отворена програма. Това не означава, че последните промени вече са запазени. При работа компютърът използва <strong>оперативната памет — RAM</strong>. За да остане готовата работа след изключване, е нужен запис върху <strong>постоянно съхранение</strong>, например SSD.</p><p>Флашпаметта позволява да направим отделно копие. <strong>Четецът на карти</strong> е устройство, чрез което компютърът използва съвместима карта памет. Картата пази файловете, а четецът осигурява връзката с нея. Самият празен четец не означава, че вътре има нашите снимки.</p><p>В готовия пример „Рисунка.png“ първо е записана на компютъра, после е копирана на флашпамет. Копието е отворено за проверка. След приключване на записа е използвано <strong>Изваждане — Eject</strong> и е изчакано съобщението, че устройството може да се премахне.</p><div class=\"example\"><strong>Очакван резултат:</strong> има проверен файл на две места. Името на файла в прозореца не е достатъчно — важно е къде е записан и дали копието се отваря. Не изваждаме носителя по време на запис.</div></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {}
+      },
+      {
+        "id": "storage-check",
+        "step_content": {
+          "type": "multiple_choice",
+          "title": "Провери разбирането си",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><style>body{font:19px/1.65 Arial,\"Segoe UI\",sans-serif;color:#20354c;background:#fff;margin:0;padding:24px;max-width:960px;box-sizing:border-box}p{margin:16px 0}h3{font-size:24px;color:#126a80;margin:24px 0 10px}strong{color:#145b72}li{margin:9px 0}figure{margin:20px 0;padding:14px;background:#f1f7fa;border:1px solid #dce7ee;border-radius:14px;text-align:center}figure img{display:block;max-width:100%;width:auto;height:auto;max-height:360px;margin:auto;object-fit:contain}figcaption{font-size:13px;line-height:1.5;color:#52687d;margin-top:10px}.gallery{display:flex;flex-wrap:wrap;gap:14px}.gallery figure{flex:1 1 260px;min-width:0;margin:0}.gallery img{max-height:280px}.diagram img{width:100%;max-height:none}.key,.example{padding:16px 20px;border-radius:9px;margin:20px 0}.key{background:#e7f5ef;border-left:5px solid #269378}.example{background:#fff3db;border-left:5px solid #e4ad3b}table{width:100%;border-collapse:collapse;font-size:17px}td,th{border:1px solid #c9dce5;padding:11px;text-align:left;vertical-align:top}th{background:#e6f0f6}a{color:#126797;overflow-wrap:anywhere}@media(max-width:550px){body{padding:14px}td,th{font-size:15px;padding:7px}}</style></head><body><p>Кои изводи са правилни за показания пример?</p><p><strong>Избери всички верни отговори.</strong></p></body></html>",
+          "instruction_format": "html",
+          "options": [
+            {
+              "id": "1",
+              "text": "Копието е добре да се отвори за проверка."
+            },
+            {
+              "id": "2",
+              "text": "Четецът осигурява връзка с подходяща карта памет."
+            },
+            {
+              "id": "3",
+              "text": "Празният четец непременно съдържа всички снимки на ученика."
+            },
+            {
+              "id": "4",
+              "text": "Файлът може да бъде запазен отделно на SSD и на флашпамет."
+            },
+            {
+              "id": "5",
+              "text": "Носителят се изважда, докато още се записва, за да приключи по-бързо."
+            },
+            {
+              "id": "6",
+              "text": "Последните промени трябва да бъдат записани, за да останат след изключване."
+            }
+          ],
+          "correct_option_ids": [
+            "1",
+            "2",
+            "4",
+            "6"
+          ],
+          "feedback": "Различаваме текущата работа от записания файл и носителя от четеца. В примера има проверено копие на друго място, а носителят се премахва след приключил запис и безопасно изваждане."
+        },
+        "step_rules": {
+          "automatic_feedback": true,
+          "send_progress": true,
+          "ai_feedback": false
+        }
+      },
+      {
+        "id": "network",
+        "step_content": {
+          "type": "information",
+          "title": "Локалната мрежа е път между устройствата",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><style>body{font:19px/1.65 Arial,\"Segoe UI\",sans-serif;color:#20354c;background:#fff;margin:0;padding:24px;max-width:960px;box-sizing:border-box}p{margin:16px 0}h3{font-size:24px;color:#126a80;margin:24px 0 10px}strong{color:#145b72}li{margin:9px 0}figure{margin:20px 0;padding:14px;background:#f1f7fa;border:1px solid #dce7ee;border-radius:14px;text-align:center}figure img{display:block;max-width:100%;width:auto;height:auto;max-height:360px;margin:auto;object-fit:contain}figcaption{font-size:13px;line-height:1.5;color:#52687d;margin-top:10px}.gallery{display:flex;flex-wrap:wrap;gap:14px}.gallery figure{flex:1 1 260px;min-width:0;margin:0}.gallery img{max-height:280px}.diagram img{width:100%;max-height:none}.key,.example{padding:16px 20px;border-radius:9px;margin:20px 0}.key{background:#e7f5ef;border-left:5px solid #269378}.example{background:#fff3db;border-left:5px solid #e4ad3b}table{width:100%;border-collapse:collapse;font-size:17px}td,th{border:1px solid #c9dce5;padding:11px;text-align:left;vertical-align:top}th{background:#e6f0f6}a{color:#126797;overflow-wrap:anywhere}@media(max-width:550px){body{padding:14px}td,th{font-size:15px;padding:7px}}</style></head><body><figure><img src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/EthernetSwitch2.jpg/960px-EthernetSwitch2.jpg\" alt=\"Мрежов суич с кабели: свързва устройства в локална мрежа.\"><figcaption>Мрежов суич с кабели: свързва устройства в локална мрежа.</figcaption></figure><p>В залата няколко компютъра използват общ мрежов принтер. Всеки трябва да има път за обмен на данни до него. <strong>Локална мрежа</strong> е връзка между устройства в ограничен район, например в училището.</p><p><strong>Суичът</strong> свързва устройствата чрез мрежови кабели и насочва данните към нужната връзка. <strong>Рутерът</strong> насочва обмена между мрежи, а домашният Wi-Fi рутер обикновено съчетава и средство за безжично включване.</p><p>Когато принтерът и компютърът са в подходящо настроена локална мрежа, документът може да стигне до принтера и без интернет. Интернет е път към външни мрежи; той не е същото като връзката между близките устройства.</p><div class=\"example\"><strong>Готов пример:</strong> учебният сайт в интернет временно не се отваря, но печатът към местния принтер продължава. Местната връзка работи. Това не означава, че всяка онлайн услуга или всеки отдалечен принтер ще работи без интернет.</div></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {}
+      },
+      {
+        "id": "network-check",
+        "step_content": {
+          "type": "multiple_choice",
+          "title": "Провери разбирането си",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><style>body{font:19px/1.65 Arial,\"Segoe UI\",sans-serif;color:#20354c;background:#fff;margin:0;padding:24px;max-width:960px;box-sizing:border-box}p{margin:16px 0}h3{font-size:24px;color:#126a80;margin:24px 0 10px}strong{color:#145b72}li{margin:9px 0}figure{margin:20px 0;padding:14px;background:#f1f7fa;border:1px solid #dce7ee;border-radius:14px;text-align:center}figure img{display:block;max-width:100%;width:auto;height:auto;max-height:360px;margin:auto;object-fit:contain}figcaption{font-size:13px;line-height:1.5;color:#52687d;margin-top:10px}.gallery{display:flex;flex-wrap:wrap;gap:14px}.gallery figure{flex:1 1 260px;min-width:0;margin:0}.gallery img{max-height:280px}.diagram img{width:100%;max-height:none}.key,.example{padding:16px 20px;border-radius:9px;margin:20px 0}.key{background:#e7f5ef;border-left:5px solid #269378}.example{background:#fff3db;border-left:5px solid #e4ad3b}table{width:100%;border-collapse:collapse;font-size:17px}td,th{border:1px solid #c9dce5;padding:11px;text-align:left;vertical-align:top}th{background:#e6f0f6}a{color:#126797;overflow-wrap:anywhere}@media(max-width:550px){body{padding:14px}td,th{font-size:15px;padding:7px}}</style></head><body><p>Кои твърдения следват от обяснението?</p><p><strong>Избери всички верни отговори.</strong></p></body></html>",
+          "instruction_format": "html",
+          "options": [
+            {
+              "id": "1",
+              "text": "Щом един сайт не се отваря, всеки местен принтер задължително е повреден."
+            },
+            {
+              "id": "2",
+              "text": "Локална мрежа и интернет винаги са напълно едно и също."
+            },
+            {
+              "id": "3",
+              "text": "Суичът участва в обмена по локалната мрежа."
+            },
+            {
+              "id": "4",
+              "text": "Подходящо настроен местен мрежов принтер може да работи без достъп до интернет."
+            },
+            {
+              "id": "5",
+              "text": "Всички отдалечени онлайн услуги продължават да работят без интернет."
+            },
+            {
+              "id": "6",
+              "text": "Локалната мрежа свързва устройства например в училищна зала."
+            }
+          ],
+          "correct_option_ids": [
+            "3",
+            "4",
+            "6"
+          ],
+          "feedback": "В примера местният път до принтера остава достъпен, въпреки прекъсването на външната връзка. Това не е гаранция за отдалечени услуги. Локалният обмен и интернет достъпът са различни неща."
+        },
+        "step_rules": {
+          "automatic_feedback": true,
+          "send_progress": true,
+          "ai_feedback": false
+        }
+      },
+      {
+        "id": "port",
+        "step_content": {
+          "type": "information",
+          "title": "Накрайник, порт и общ начин за работа",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><style>body{font:19px/1.65 Arial,\"Segoe UI\",sans-serif;color:#20354c;background:#fff;margin:0;padding:24px;max-width:960px;box-sizing:border-box}p{margin:16px 0}h3{font-size:24px;color:#126a80;margin:24px 0 10px}strong{color:#145b72}li{margin:9px 0}figure{margin:20px 0;padding:14px;background:#f1f7fa;border:1px solid #dce7ee;border-radius:14px;text-align:center}figure img{display:block;max-width:100%;width:auto;height:auto;max-height:360px;margin:auto;object-fit:contain}figcaption{font-size:13px;line-height:1.5;color:#52687d;margin-top:10px}.gallery{display:flex;flex-wrap:wrap;gap:14px}.gallery figure{flex:1 1 260px;min-width:0;margin:0}.gallery img{max-height:280px}.diagram img{width:100%;max-height:none}.key,.example{padding:16px 20px;border-radius:9px;margin:20px 0}.key{background:#e7f5ef;border-left:5px solid #269378}.example{background:#fff3db;border-left:5px solid #e4ad3b}table{width:100%;border-collapse:collapse;font-size:17px}td,th{border:1px solid #c9dce5;padding:11px;text-align:left;vertical-align:top}th{background:#e6f0f6}a{color:#126797;overflow-wrap:anywhere}@media(max-width:550px){body{padding:14px}td,th{font-size:15px;padding:7px}}</style></head><body><figure><img src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/USB-C_connector_and_receptacle.webp/960px-USB-C_connector_and_receptacle.webp\" alt=\"USB-C накрайник и порт: сравни частта на кабела с мястото за включването ѝ.\"><figcaption>USB-C накрайник и порт: сравни частта на кабела с мястото за включването ѝ.</figcaption></figure><p>На снимката виждаш две различни части: <strong>накрайника</strong> на кабела и <strong>порта</strong>, в който той се включва. Портът е мястото за физическо свързване. Формата помага да различаваме връзките, но не разказва всичко за тях.</p><p><strong>Интерфейс</strong> е начинът, по който устройствата взаимодействат и обменят информация. Общият стандарт позволява съвместими изделия от различни производители да работят заедно. USB е пример за такъв стандарт.</p><p>В друг случай кабелът може да е предназначен за HDMI, DisplayPort или кабелна мрежа. Това са различни видове връзки с различни задачи. По-старите компютри имат и други портове; не е нужно всички да са налични на всяка машина.</p><div class=\"example\"><strong>Пример:</strong> Мила вижда HDMI до един порт и LAN до друг. Първият е подходящ за съвместима връзка за изображение и звук; вторият — за кабелна мрежа. Проверява се предназначението, вместо кабелът да се притиска към неподходящ отвор.</div></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {}
+      },
+      {
+        "id": "port-check",
+        "step_content": {
+          "type": "multiple_choice",
+          "title": "Провери разбирането си",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><style>body{font:19px/1.65 Arial,\"Segoe UI\",sans-serif;color:#20354c;background:#fff;margin:0;padding:24px;max-width:960px;box-sizing:border-box}p{margin:16px 0}h3{font-size:24px;color:#126a80;margin:24px 0 10px}strong{color:#145b72}li{margin:9px 0}figure{margin:20px 0;padding:14px;background:#f1f7fa;border:1px solid #dce7ee;border-radius:14px;text-align:center}figure img{display:block;max-width:100%;width:auto;height:auto;max-height:360px;margin:auto;object-fit:contain}figcaption{font-size:13px;line-height:1.5;color:#52687d;margin-top:10px}.gallery{display:flex;flex-wrap:wrap;gap:14px}.gallery figure{flex:1 1 260px;min-width:0;margin:0}.gallery img{max-height:280px}.diagram img{width:100%;max-height:none}.key,.example{padding:16px 20px;border-radius:9px;margin:20px 0}.key{background:#e7f5ef;border-left:5px solid #269378}.example{background:#fff3db;border-left:5px solid #e4ad3b}table{width:100%;border-collapse:collapse;font-size:17px}td,th{border:1px solid #c9dce5;padding:11px;text-align:left;vertical-align:top}th{background:#e6f0f6}a{color:#126797;overflow-wrap:anywhere}@media(max-width:550px){body{padding:14px}td,th{font-size:15px;padding:7px}}</style></head><body><p>Кои обяснения са верни?</p><p><strong>Избери всички верни отговори.</strong></p></body></html>",
+          "instruction_format": "html",
+          "options": [
+            {
+              "id": "1",
+              "text": "На всеки компютър трябва да има всички портове от всички поколения."
+            },
+            {
+              "id": "2",
+              "text": "Интерфейсът определя начина на взаимодействие и обмен."
+            },
+            {
+              "id": "3",
+              "text": "LAN може да се използва за кабелна мрежова връзка."
+            },
+            {
+              "id": "4",
+              "text": "Портът е винаги същото като програмата за печат."
+            },
+            {
+              "id": "5",
+              "text": "Предназначението и съвместимостта имат значение."
+            },
+            {
+              "id": "6",
+              "text": "Накрайникът е частта на кабела, която влиза в подходящ порт."
+            }
+          ],
+          "correct_option_ids": [
+            "2",
+            "3",
+            "5",
+            "6"
+          ],
+          "feedback": "Различаваме физическото място и накрайника от общия начин на работа. Машините имат различни набори от портове, а правилната връзка се избира според предназначението."
+        },
+        "step_rules": {
+          "automatic_feedback": true,
+          "send_progress": true,
+          "ai_feedback": false
+        }
+      },
+      {
+        "id": "usb-capabilities",
+        "step_content": {
+          "type": "information",
+          "title": "Еднаква форма не означава еднакви възможности",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><style>body{font:19px/1.65 Arial,\"Segoe UI\",sans-serif;color:#20354c;background:#fff;margin:0;padding:24px;max-width:960px;box-sizing:border-box}p{margin:16px 0}h3{font-size:24px;color:#126a80;margin:24px 0 10px}strong{color:#145b72}li{margin:9px 0}figure{margin:20px 0;padding:14px;background:#f1f7fa;border:1px solid #dce7ee;border-radius:14px;text-align:center}figure img{display:block;max-width:100%;width:auto;height:auto;max-height:360px;margin:auto;object-fit:contain}figcaption{font-size:13px;line-height:1.5;color:#52687d;margin-top:10px}.gallery{display:flex;flex-wrap:wrap;gap:14px}.gallery figure{flex:1 1 260px;min-width:0;margin:0}.gallery img{max-height:280px}.diagram img{width:100%;max-height:none}.key,.example{padding:16px 20px;border-radius:9px;margin:20px 0}.key{background:#e7f5ef;border-left:5px solid #269378}.example{background:#fff3db;border-left:5px solid #e4ad3b}table{width:100%;border-collapse:collapse;font-size:17px}td,th{border:1px solid #c9dce5;padding:11px;text-align:left;vertical-align:top}th{background:#e6f0f6}a{color:#126797;overflow-wrap:anywhere}@media(max-width:550px){body{padding:14px}td,th{font-size:15px;padding:7px}}</style></head><body><div class=\"gallery\"><figure><img src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Two_USB-C_connectors_being_held.jpg/960px-Two_USB-C_connectors_being_held.jpg\" alt=\"Два USB-C накрайника: формата не показва всички функции на кабела.\"><figcaption>Два USB-C накрайника: формата не показва всички функции на кабела. · Logant547 · <a href=\"https://commons.wikimedia.org/wiki/File:Two_USB-C_connectors_being_held.jpg\">източник</a> · <a href=\"https://creativecommons.org/licenses/by/4.0\">CC BY 4.0</a></figcaption></figure><figure><img src=\"https://upload.wikimedia.org/wikipedia/commons/4/46/USB_hub.jpg\" alt=\"USB хъб: позволява към една връзка да се свържат няколко USB устройства.\"><figcaption>USB хъб: позволява към една връзка да се свържат няколко USB устройства. · Ds13, Marcan, Asim18 · <a href=\"https://commons.wikimedia.org/wiki/File:USB_hub.jpg\">източник</a> · <a href=\"https://creativecommons.org/licenses/by-sa/2.5\">CC BY-SA 2.5</a></figcaption></figure></div><p>Двата накрайника на снимката имат формата USB-C. Само от това не можем да заключим, че кабелите поддържат еднаква скорост, захранване или връзка с монитор. Важни са <strong>кабелът, портът и двете устройства</strong>.</p><p>Една USB връзка може да се използва за данни и за захранване. Има и кабели или изделия, предназначени само за определени функции. Възможността устройство да получава ток не доказва, че може да изпраща изображение през същата връзка.</p><p><strong>USB хъбът</strong> добавя места за включване на няколко USB устройства. Това е различно от мрежов суич: едното разширява USB връзката, другото свързва устройства в локална мрежа. Устройствата през хъба споделят възможностите на неговата връзка; броят отвори не създава неограничена скорост и захранване.</p><div class=\"example\"><strong>Готов пример:</strong> към съвместим хъб са включени клавиатура и мишка. И двете работят. За допълнителен външен диск обаче се проверява дали хъбът осигурява необходимите връзка и захранване.</div></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {}
+      },
+      {
+        "id": "usb-capabilities-check",
+        "step_content": {
+          "type": "multiple_choice",
+          "title": "Провери разбирането си",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><style>body{font:19px/1.65 Arial,\"Segoe UI\",sans-serif;color:#20354c;background:#fff;margin:0;padding:24px;max-width:960px;box-sizing:border-box}p{margin:16px 0}h3{font-size:24px;color:#126a80;margin:24px 0 10px}strong{color:#145b72}li{margin:9px 0}figure{margin:20px 0;padding:14px;background:#f1f7fa;border:1px solid #dce7ee;border-radius:14px;text-align:center}figure img{display:block;max-width:100%;width:auto;height:auto;max-height:360px;margin:auto;object-fit:contain}figcaption{font-size:13px;line-height:1.5;color:#52687d;margin-top:10px}.gallery{display:flex;flex-wrap:wrap;gap:14px}.gallery figure{flex:1 1 260px;min-width:0;margin:0}.gallery img{max-height:280px}.diagram img{width:100%;max-height:none}.key,.example{padding:16px 20px;border-radius:9px;margin:20px 0}.key{background:#e7f5ef;border-left:5px solid #269378}.example{background:#fff3db;border-left:5px solid #e4ad3b}table{width:100%;border-collapse:collapse;font-size:17px}td,th{border:1px solid #c9dce5;padding:11px;text-align:left;vertical-align:top}th{background:#e6f0f6}a{color:#126797;overflow-wrap:anywhere}@media(max-width:550px){body{padding:14px}td,th{font-size:15px;padding:7px}}</style></head><body><p>Кои изводи са правилни?</p><p><strong>Избери всички верни отговори.</strong></p></body></html>",
+          "instruction_format": "html",
+          "options": [
+            {
+              "id": "1",
+              "text": "USB-C описва форма, но сама по себе си не гарантира всички функции."
+            },
+            {
+              "id": "2",
+              "text": "USB хъбът позволява свързване на няколко съвместими USB устройства."
+            },
+            {
+              "id": "3",
+              "text": "USB хъб и мрежов суич имат различно предназначение."
+            },
+            {
+              "id": "4",
+              "text": "Всички USB-C кабели задължително пренасят картина към всеки монитор."
+            },
+            {
+              "id": "5",
+              "text": "Възможностите зависят и от кабела, и от устройствата."
+            },
+            {
+              "id": "6",
+              "text": "Повече отвори на хъба означават неограничено захранване."
+            }
+          ],
+          "correct_option_ids": [
+            "1",
+            "2",
+            "3",
+            "5"
+          ],
+          "feedback": "Формата не е пълна спецификация. Хъбът разширява USB свързването, но има ограничения на връзката и захранването и не е същото като суич за локална мрежа."
+        },
+        "step_rules": {
+          "automatic_feedback": true,
+          "send_progress": true,
+          "ai_feedback": false
+        }
+      },
+      {
+        "id": "driver",
+        "step_content": {
+          "type": "information",
+          "title": "Защо са нужни и електроника, и програма?",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><style>body{font:19px/1.65 Arial,\"Segoe UI\",sans-serif;color:#20354c;background:#fff;margin:0;padding:24px;max-width:960px;box-sizing:border-box}p{margin:16px 0}h3{font-size:24px;color:#126a80;margin:24px 0 10px}strong{color:#145b72}li{margin:9px 0}figure{margin:20px 0;padding:14px;background:#f1f7fa;border:1px solid #dce7ee;border-radius:14px;text-align:center}figure img{display:block;max-width:100%;width:auto;height:auto;max-height:360px;margin:auto;object-fit:contain}figcaption{font-size:13px;line-height:1.5;color:#52687d;margin-top:10px}.gallery{display:flex;flex-wrap:wrap;gap:14px}.gallery figure{flex:1 1 260px;min-width:0;margin:0}.gallery img{max-height:280px}.diagram img{width:100%;max-height:none}.key,.example{padding:16px 20px;border-radius:9px;margin:20px 0}.key{background:#e7f5ef;border-left:5px solid #269378}.example{background:#fff3db;border-left:5px solid #e4ad3b}table{width:100%;border-collapse:collapse;font-size:17px}td,th{border:1px solid #c9dce5;padding:11px;text-align:left;vertical-align:top}th{background:#e6f0f6}a{color:#126797;overflow-wrap:anywhere}@media(max-width:550px){body{padding:14px}td,th{font-size:15px;padding:7px}}</style></head><body><figure class=\"diagram\"><img src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/8_class/information-technology/peripherals-in-action/assets/driver-path.svg\" alt=\"Пътят на движението на писалката: различните части имат различни роли.\"><figcaption>Пътят на движението на писалката: различните части имат различни роли.</figcaption></figure><p>Писалката се движи, но приложението трябва да разбере каква линия да нарисува. Кабелът пренася сигнали; той сам не е цялото решение. В обмена участват хардуер и софтуер.</p><p><strong>Контролерът</strong> е електронна част, която управлява обмена с устройство. Той може да е вграден в компютъра или в отделна карта. <strong>Драйверът</strong> е програма, чрез която операционната система работи със съответния хардуер. В случая данните от таблета достигат до Windows и приложението за рисуване.</p><p>Драйверът трябва да е подходящ за устройството и системата. Понякога Windows има необходимия вграден драйвер, а за специални функции производителят предлага допълнителен софтуер. Това не означава, че случайна програма за друг модел ще свърши същата работа.</p><div class=\"example\"><strong>Разграничение:</strong> таблетът, кабелът и контролерът са физически части. Драйверът е софтуер. Приложението за рисуване използва получените данни за нашата конкретна задача. Работата на всички тези части образува общия резултат.</div></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {}
+      },
+      {
+        "id": "driver-check",
+        "step_content": {
+          "type": "multiple_choice",
+          "title": "Провери разбирането си",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><style>body{font:19px/1.65 Arial,\"Segoe UI\",sans-serif;color:#20354c;background:#fff;margin:0;padding:24px;max-width:960px;box-sizing:border-box}p{margin:16px 0}h3{font-size:24px;color:#126a80;margin:24px 0 10px}strong{color:#145b72}li{margin:9px 0}figure{margin:20px 0;padding:14px;background:#f1f7fa;border:1px solid #dce7ee;border-radius:14px;text-align:center}figure img{display:block;max-width:100%;width:auto;height:auto;max-height:360px;margin:auto;object-fit:contain}figcaption{font-size:13px;line-height:1.5;color:#52687d;margin-top:10px}.gallery{display:flex;flex-wrap:wrap;gap:14px}.gallery figure{flex:1 1 260px;min-width:0;margin:0}.gallery img{max-height:280px}.diagram img{width:100%;max-height:none}.key,.example{padding:16px 20px;border-radius:9px;margin:20px 0}.key{background:#e7f5ef;border-left:5px solid #269378}.example{background:#fff3db;border-left:5px solid #e4ad3b}table{width:100%;border-collapse:collapse;font-size:17px}td,th{border:1px solid #c9dce5;padding:11px;text-align:left;vertical-align:top}th{background:#e6f0f6}a{color:#126797;overflow-wrap:anywhere}@media(max-width:550px){body{padding:14px}td,th{font-size:15px;padding:7px}}</style></head><body><p>Кои твърдения различават правилно частите?</p><p><strong>Избери всички верни отговори.</strong></p></body></html>",
+          "instruction_format": "html",
+          "options": [
+            {
+              "id": "1",
+              "text": "Драйверът е програма за работа на операционната система с хардуера."
+            },
+            {
+              "id": "2",
+              "text": "Контролерът може да бъде вграден."
+            },
+            {
+              "id": "3",
+              "text": "Приложението за рисуване е физическият накрайник на писалката."
+            },
+            {
+              "id": "4",
+              "text": "Произволен драйвер за друг модел винаги е подходящ."
+            },
+            {
+              "id": "5",
+              "text": "Драйверът е името на всеки USB кабел."
+            },
+            {
+              "id": "6",
+              "text": "Контролерът е електроника."
+            }
+          ],
+          "correct_option_ids": [
+            "1",
+            "2",
+            "6"
+          ],
+          "feedback": "Електрониката, драйверът и приложението изпълняват различни роли. Съвместимостта е важна, а наличието на кабел не заменя софтуера."
+        },
+        "step_rules": {
+          "automatic_feedback": true,
+          "send_progress": true,
+          "ai_feedback": false
+        }
+      },
+      {
+        "id": "recognition",
+        "step_content": {
+          "type": "information",
+          "title": "Разпознаването е начало, проверката е следващата част",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><style>body{font:19px/1.65 Arial,\"Segoe UI\",sans-serif;color:#20354c;background:#fff;margin:0;padding:24px;max-width:960px;box-sizing:border-box}p{margin:16px 0}h3{font-size:24px;color:#126a80;margin:24px 0 10px}strong{color:#145b72}li{margin:9px 0}figure{margin:20px 0;padding:14px;background:#f1f7fa;border:1px solid #dce7ee;border-radius:14px;text-align:center}figure img{display:block;max-width:100%;width:auto;height:auto;max-height:360px;margin:auto;object-fit:contain}figcaption{font-size:13px;line-height:1.5;color:#52687d;margin-top:10px}.gallery{display:flex;flex-wrap:wrap;gap:14px}.gallery figure{flex:1 1 260px;min-width:0;margin:0}.gallery img{max-height:280px}.diagram img{width:100%;max-height:none}.key,.example{padding:16px 20px;border-radius:9px;margin:20px 0}.key{background:#e7f5ef;border-left:5px solid #269378}.example{background:#fff3db;border-left:5px solid #e4ad3b}table{width:100%;border-collapse:collapse;font-size:17px}td,th{border:1px solid #c9dce5;padding:11px;text-align:left;vertical-align:top}th{background:#e6f0f6}a{color:#126797;overflow-wrap:anywhere}@media(max-width:550px){body{padding:14px}td,th{font-size:15px;padding:7px}}</style></head><body><figure class=\"diagram\"><img src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/8_class/information-technology/peripherals-in-action/assets/recognized.svg\" alt=\"Опростен готов пример за ново устройство и информацията за него в Windows.\"><figcaption>Опростен готов пример за ново устройство и информацията за него в Windows.</figcaption></figure><p>При включване на съвместимо устройство Windows може да го разпознае и подготви с малко намеса от човека. Това е идеята на <strong>Plug-and-Play</strong>. Използва се подходящ драйвер, дори човекът да не го избира ръчно.</p><p>Ако необходимият драйвер липсва, се проверяват поддръжката на производителя и точният модел. Тук не инсталираме нищо. Разглеждаме готов случай с вече разпозната мишка.</p><p>В <strong>Диспечер на устройства — Device Manager</strong> е отворена групата за мишки, избрана е учебната мишка и са отворени <strong>Properties — Свойства</strong>. В Driver се виждат данни за драйвера, а Driver Details показва неговите файлове.</p><div class=\"example\"><strong>Какво доказва статусът?</strong> Съобщението „Това устройство работи нормално“ е информация за състоянието му в системата. То не доказва, че във всяко приложение е избрана правилната команда. След разпознаване се проверява и реалната задача — например движи ли се показалецът.</div></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {}
+      },
+      {
+        "id": "recognition-check",
+        "step_content": {
+          "type": "multiple_choice",
+          "title": "Провери разбирането си",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><style>body{font:19px/1.65 Arial,\"Segoe UI\",sans-serif;color:#20354c;background:#fff;margin:0;padding:24px;max-width:960px;box-sizing:border-box}p{margin:16px 0}h3{font-size:24px;color:#126a80;margin:24px 0 10px}strong{color:#145b72}li{margin:9px 0}figure{margin:20px 0;padding:14px;background:#f1f7fa;border:1px solid #dce7ee;border-radius:14px;text-align:center}figure img{display:block;max-width:100%;width:auto;height:auto;max-height:360px;margin:auto;object-fit:contain}figcaption{font-size:13px;line-height:1.5;color:#52687d;margin-top:10px}.gallery{display:flex;flex-wrap:wrap;gap:14px}.gallery figure{flex:1 1 260px;min-width:0;margin:0}.gallery img{max-height:280px}.diagram img{width:100%;max-height:none}.key,.example{padding:16px 20px;border-radius:9px;margin:20px 0}.key{background:#e7f5ef;border-left:5px solid #269378}.example{background:#fff3db;border-left:5px solid #e4ad3b}table{width:100%;border-collapse:collapse;font-size:17px}td,th{border:1px solid #c9dce5;padding:11px;text-align:left;vertical-align:top}th{background:#e6f0f6}a{color:#126797;overflow-wrap:anywhere}@media(max-width:550px){body{padding:14px}td,th{font-size:15px;padding:7px}}</style></head><body><p>Кои изводи са обосновани?</p><p><strong>Избери всички верни отговори.</strong></p></body></html>",
+          "instruction_format": "html",
+          "options": [
+            {
+              "id": "1",
+              "text": "Device Manager показва данни за устройствата."
+            },
+            {
+              "id": "2",
+              "text": "След разпознаването проверяваме и конкретната работа."
+            },
+            {
+              "id": "3",
+              "text": "Driver Details показва личните снимки на ученика вместо файловете на драйвера."
+            },
+            {
+              "id": "4",
+              "text": "Plug-and-Play може да подготви съвместимо устройство автоматично."
+            },
+            {
+              "id": "5",
+              "text": "Статусът на едно устройство гарантира, че всяка задача във всяко приложение е настроена правилно."
+            },
+            {
+              "id": "6",
+              "text": "При автоматично разпознаване драйвер никога не се използва."
+            }
+          ],
+          "correct_option_ids": [
+            "1",
+            "2",
+            "4"
+          ],
+          "feedback": "Автоматичната подготовка използва драйвери. Диспечерът дава информация за хардуера и драйвера, но реалната задача и настройките на приложението също имат значение."
+        },
+        "step_rules": {
+          "automatic_feedback": true,
+          "send_progress": true,
+          "ai_feedback": false
+        }
+      },
+      {
+        "id": "wireless",
+        "step_content": {
+          "type": "information",
+          "title": "Без кабел до мишката, но с връзка до компютъра",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><style>body{font:19px/1.65 Arial,\"Segoe UI\",sans-serif;color:#20354c;background:#fff;margin:0;padding:24px;max-width:960px;box-sizing:border-box}p{margin:16px 0}h3{font-size:24px;color:#126a80;margin:24px 0 10px}strong{color:#145b72}li{margin:9px 0}figure{margin:20px 0;padding:14px;background:#f1f7fa;border:1px solid #dce7ee;border-radius:14px;text-align:center}figure img{display:block;max-width:100%;width:auto;height:auto;max-height:360px;margin:auto;object-fit:contain}figcaption{font-size:13px;line-height:1.5;color:#52687d;margin-top:10px}.gallery{display:flex;flex-wrap:wrap;gap:14px}.gallery figure{flex:1 1 260px;min-width:0;margin:0}.gallery img{max-height:280px}.diagram img{width:100%;max-height:none}.key,.example{padding:16px 20px;border-radius:9px;margin:20px 0}.key{background:#e7f5ef;border-left:5px solid #269378}.example{background:#fff3db;border-left:5px solid #e4ad3b}table{width:100%;border-collapse:collapse;font-size:17px}td,th{border:1px solid #c9dce5;padding:11px;text-align:left;vertical-align:top}th{background:#e6f0f6}a{color:#126797;overflow-wrap:anywhere}@media(max-width:550px){body{padding:14px}td,th{font-size:15px;padding:7px}}</style></head><body><figure><img src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Logitech_Unifying_receiver_trio_HS3.jpg/960px-Logitech_Unifying_receiver_trio_HS3.jpg\" alt=\"USB приемници за съвместими безжични устройства: връзката до мишката е по радиопът.\"><figcaption>USB приемници за съвместими безжични устройства: връзката до мишката е по радиопът. · Hayden Schiff · <a href=\"https://commons.wikimedia.org/wiki/File:Logitech_Unifying_receiver_trio_HS3.jpg\">източник</a> · <a href=\"https://creativecommons.org/licenses/by/4.0\">CC BY 4.0</a></figcaption></figure><p>Безжичната мишка също трябва да изпрати данни за движенията и бутоните. Вместо през дълъг кабел до нея, тези данни могат да се предават по радиопът. За да бъдат получени, е нужна съвместима връзка.</p><p>При някои модели малък <strong>USB приемник</strong> се включва в компютъра. Снимката показва такива приемници за съвместими устройства. Това не означава, че всеки малък USB приемник работи с всяка безжична мишка.</p><p>Други устройства използват <strong>Bluetooth</strong>. При тях компютърът трябва да поддържа Bluetooth, а устройствата да са свързани чрез сдвояване — взаимно разпознаване и установяване на връзка. Приемник за определена система и Bluetooth не са едно и също нещо.</p><div class=\"example\"><strong>Пример:</strong> мишка А работи със своя съвместим USB приемник. Мишка Б се свързва чрез Bluetooth. За проблем с А се проверява нейният приемник; само включването на Bluetooth не гарантира решение. Батерията на самата мишка също трябва да осигурява захранване.</div></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {}
+      },
+      {
+        "id": "wireless-check",
+        "step_content": {
+          "type": "multiple_choice",
+          "title": "Провери разбирането си",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><style>body{font:19px/1.65 Arial,\"Segoe UI\",sans-serif;color:#20354c;background:#fff;margin:0;padding:24px;max-width:960px;box-sizing:border-box}p{margin:16px 0}h3{font-size:24px;color:#126a80;margin:24px 0 10px}strong{color:#145b72}li{margin:9px 0}figure{margin:20px 0;padding:14px;background:#f1f7fa;border:1px solid #dce7ee;border-radius:14px;text-align:center}figure img{display:block;max-width:100%;width:auto;height:auto;max-height:360px;margin:auto;object-fit:contain}figcaption{font-size:13px;line-height:1.5;color:#52687d;margin-top:10px}.gallery{display:flex;flex-wrap:wrap;gap:14px}.gallery figure{flex:1 1 260px;min-width:0;margin:0}.gallery img{max-height:280px}.diagram img{width:100%;max-height:none}.key,.example{padding:16px 20px;border-radius:9px;margin:20px 0}.key{background:#e7f5ef;border-left:5px solid #269378}.example{background:#fff3db;border-left:5px solid #e4ad3b}table{width:100%;border-collapse:collapse;font-size:17px}td,th{border:1px solid #c9dce5;padding:11px;text-align:left;vertical-align:top}th{background:#e6f0f6}a{color:#126797;overflow-wrap:anywhere}@media(max-width:550px){body{padding:14px}td,th{font-size:15px;padding:7px}}</style></head><body><p>Кои твърдения са верни?</p><p><strong>Избери всички верни отговори.</strong></p></body></html>",
+          "instruction_format": "html",
+          "options": [
+            {
+              "id": "1",
+              "text": "Захранването на безжичното устройство също има значение."
+            },
+            {
+              "id": "2",
+              "text": "USB приемникът трябва да е съвместим с устройството."
+            },
+            {
+              "id": "3",
+              "text": "Всеки приемник работи с всички мишки от всички марки."
+            },
+            {
+              "id": "4",
+              "text": "Включването на Bluetooth поправя всяка мишка с отделен приемник."
+            },
+            {
+              "id": "5",
+              "text": "Bluetooth може да е друг начин за връзка."
+            },
+            {
+              "id": "6",
+              "text": "Безжичното устройство пак обменя данни с компютъра."
+            }
+          ],
+          "correct_option_ids": [
+            "1",
+            "2",
+            "5",
+            "6"
+          ],
+          "feedback": "Безжично не означава без връзка или без захранване. Проверяват се правилната технология, съвместимият приемник или сдвояването и батерията."
+        },
+        "step_rules": {
+          "automatic_feedback": true,
+          "send_progress": true,
+          "ai_feedback": false
+        }
+      },
+      {
+        "id": "display",
+        "step_content": {
+          "type": "information",
+          "title": "Мониторът има нужда от правилния входен сигнал",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><style>body{font:19px/1.65 Arial,\"Segoe UI\",sans-serif;color:#20354c;background:#fff;margin:0;padding:24px;max-width:960px;box-sizing:border-box}p{margin:16px 0}h3{font-size:24px;color:#126a80;margin:24px 0 10px}strong{color:#145b72}li{margin:9px 0}figure{margin:20px 0;padding:14px;background:#f1f7fa;border:1px solid #dce7ee;border-radius:14px;text-align:center}figure img{display:block;max-width:100%;width:auto;height:auto;max-height:360px;margin:auto;object-fit:contain}figcaption{font-size:13px;line-height:1.5;color:#52687d;margin-top:10px}.gallery{display:flex;flex-wrap:wrap;gap:14px}.gallery figure{flex:1 1 260px;min-width:0;margin:0}.gallery img{max-height:280px}.diagram img{width:100%;max-height:none}.key,.example{padding:16px 20px;border-radius:9px;margin:20px 0}.key{background:#e7f5ef;border-left:5px solid #269378}.example{background:#fff3db;border-left:5px solid #e4ad3b}table{width:100%;border-collapse:collapse;font-size:17px}td,th{border:1px solid #c9dce5;padding:11px;text-align:left;vertical-align:top}th{background:#e6f0f6}a{color:#126797;overflow-wrap:anywhere}@media(max-width:550px){body{padding:14px}td,th{font-size:15px;padding:7px}}</style></head><body><figure class=\"diagram\"><img src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/8_class/information-technology/peripherals-in-action/assets/display.svg\" alt=\"Готов случай: кабелът е в HDMI 2, а дисплеят първоначално очаква сигнал от HDMI 1.\"><figcaption>Готов случай: кабелът е в HDMI 2, а дисплеят първоначално очаква сигнал от HDMI 1.</figcaption></figure><p>Мониторът и проекторът са изходни устройства за компютъра. Но на самия дисплей може да има няколко <strong>входа за сигнал</strong> — например HDMI 1, HDMI 2 или DisplayPort. Това са две различни гледни точки: компютърът изпраща, дисплеят получава.</p><p>В готовия пример компютърът е свързан с HDMI кабел към <strong>HDMI 2</strong> на дисплея. Дисплеят е включен, но в неговото меню е избрано HDMI 1. Затова той очаква сигнал от друго място и показва „Няма сигнал“.</p><p>След избор на HDMI 2 изображението се появява. Не е било необходимо веднага да се инсталира нов драйвер. Проверено е съответствието между кабела и избрания вход. HDMI и DisplayPort могат да пренасят и звук, но чуваемият резултат зависи и от говорителите и настройките.</p><div class=\"example\"><strong>Извод:</strong> „Екранът е включен“ не означава „избран е правилният сигнал“. Наблюдението ни насочва към конкретна проверка, вместо към случайни промени.</div></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {}
+      },
+      {
+        "id": "display-check",
+        "step_content": {
+          "type": "multiple_choice",
+          "title": "Провери разбирането си",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><style>body{font:19px/1.65 Arial,\"Segoe UI\",sans-serif;color:#20354c;background:#fff;margin:0;padding:24px;max-width:960px;box-sizing:border-box}p{margin:16px 0}h3{font-size:24px;color:#126a80;margin:24px 0 10px}strong{color:#145b72}li{margin:9px 0}figure{margin:20px 0;padding:14px;background:#f1f7fa;border:1px solid #dce7ee;border-radius:14px;text-align:center}figure img{display:block;max-width:100%;width:auto;height:auto;max-height:360px;margin:auto;object-fit:contain}figcaption{font-size:13px;line-height:1.5;color:#52687d;margin-top:10px}.gallery{display:flex;flex-wrap:wrap;gap:14px}.gallery figure{flex:1 1 260px;min-width:0;margin:0}.gallery img{max-height:280px}.diagram img{width:100%;max-height:none}.key,.example{padding:16px 20px;border-radius:9px;margin:20px 0}.key{background:#e7f5ef;border-left:5px solid #269378}.example{background:#fff3db;border-left:5px solid #e4ad3b}table{width:100%;border-collapse:collapse;font-size:17px}td,th{border:1px solid #c9dce5;padding:11px;text-align:left;vertical-align:top}th{background:#e6f0f6}a{color:#126797;overflow-wrap:anywhere}@media(max-width:550px){body{padding:14px}td,th{font-size:15px;padding:7px}}</style></head><body><p>Кои изводи са верни за този случай?</p><p><strong>Избери всички верни отговори.</strong></p></body></html>",
+          "instruction_format": "html",
+          "options": [
+            {
+              "id": "1",
+              "text": "Няма сигнал винаги означава, че трябва да изтрием драйвера."
+            },
+            {
+              "id": "2",
+              "text": "Дисплеят първоначално очаква сигнал от HDMI 1."
+            },
+            {
+              "id": "3",
+              "text": "Кабелът е включен в HDMI 2."
+            },
+            {
+              "id": "4",
+              "text": "Правилният избор на вход решава показания проблем."
+            },
+            {
+              "id": "5",
+              "text": "Всеки дисплей задължително възпроизвежда звук, дори без говорители или аудиоизход."
+            },
+            {
+              "id": "6",
+              "text": "Случаят задължително доказва повреда на процесора."
+            }
+          ],
+          "correct_option_ids": [
+            "2",
+            "3",
+            "4"
+          ],
+          "feedback": "Дадените факти сочат несъответствие на входа. Проблемът се решава с правилния избор в примера, без да се прави недоказан извод за повреден компютър."
+        },
+        "step_rules": {
+          "automatic_feedback": true,
+          "send_progress": true,
+          "ai_feedback": false
+        }
+      },
+      {
+        "id": "accessibility",
+        "step_content": {
+          "type": "information",
+          "title": "Различни начини за една и съща команда",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><style>body{font:19px/1.65 Arial,\"Segoe UI\",sans-serif;color:#20354c;background:#fff;margin:0;padding:24px;max-width:960px;box-sizing:border-box}p{margin:16px 0}h3{font-size:24px;color:#126a80;margin:24px 0 10px}strong{color:#145b72}li{margin:9px 0}figure{margin:20px 0;padding:14px;background:#f1f7fa;border:1px solid #dce7ee;border-radius:14px;text-align:center}figure img{display:block;max-width:100%;width:auto;height:auto;max-height:360px;margin:auto;object-fit:contain}figcaption{font-size:13px;line-height:1.5;color:#52687d;margin-top:10px}.gallery{display:flex;flex-wrap:wrap;gap:14px}.gallery figure{flex:1 1 260px;min-width:0;margin:0}.gallery img{max-height:280px}.diagram img{width:100%;max-height:none}.key,.example{padding:16px 20px;border-radius:9px;margin:20px 0}.key{background:#e7f5ef;border-left:5px solid #269378}.example{background:#fff3db;border-left:5px solid #e4ad3b}table{width:100%;border-collapse:collapse;font-size:17px}td,th{border:1px solid #c9dce5;padding:11px;text-align:left;vertical-align:top}th{background:#e6f0f6}a{color:#126797;overflow-wrap:anywhere}@media(max-width:550px){body{padding:14px}td,th{font-size:15px;padding:7px}}</style></head><body><div class=\"gallery\"><figure><img src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Kensington_Expert_Mouse_Wired_Trackball_64325.jpg/960px-Kensington_Expert_Mouse_Wired_Trackball_64325.jpg\" alt=\"Трекбол: топчето се движи с пръсти, а основата може да остане на място.\"><figcaption>Трекбол: топчето се движи с пръсти, а основата може да остане на място. · Bobulous · <a href=\"https://commons.wikimedia.org/wiki/File:Kensington_Expert_Mouse_Wired_Trackball_64325.jpg\">източник</a> · <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a></figcaption></figure><figure><img src=\"https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/Assistive_keyboard_and_Joystick.jpg/960px-Assistive_keyboard_and_Joystick.jpg\" alt=\"Алтернативни средства за управление: формата и разположението могат да улеснят различни потребители.\"><figcaption>Алтернативни средства за управление: формата и разположението могат да улеснят различни потребители. · Humanblocks · <a href=\"https://commons.wikimedia.org/wiki/File:Assistive_keyboard_and_Joystick.jpg\">източник</a> · <a href=\"https://creativecommons.org/licenses/by-sa/4.0\">CC BY-SA 4.0</a></figcaption></figure></div><p>За да избереш бутон на екрана, не е задължително да движиш обикновена мишка по бюрото. При <strong>трекбол</strong> въртиш топче с пръсти, а основата може да стои на място. Компютърът пак получава информация за посоката и избора.</p><p>Други устройства имат по-едри клавиши, различни цветове или управление с лостче. Те могат да бъдат удобни според задачата, мястото и нуждите на човека. Не е правилно да приемаме, че един модел е най-подходящ за всички.</p><p>Графичният таблет е удобен за рисуване, тъчпадът — за много преносими компютри, а клавишни команди могат да допълват работата с посочващо устройство. Важна е възможността човекът да изпълни желаното действие удобно и точно.</p><div class=\"example\"><strong>Пример:</strong> на малко работно място няма достатъчно място за плъзгане на мишка. Трекболът позволява управление, докато корпусът остава неподвижен. Това променя начина на въвеждане, а не превръща устройството в принтер.</div></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {}
+      },
+      {
+        "id": "accessibility-check",
+        "step_content": {
+          "type": "multiple_choice",
+          "title": "Провери разбирането си",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><style>body{font:19px/1.65 Arial,\"Segoe UI\",sans-serif;color:#20354c;background:#fff;margin:0;padding:24px;max-width:960px;box-sizing:border-box}p{margin:16px 0}h3{font-size:24px;color:#126a80;margin:24px 0 10px}strong{color:#145b72}li{margin:9px 0}figure{margin:20px 0;padding:14px;background:#f1f7fa;border:1px solid #dce7ee;border-radius:14px;text-align:center}figure img{display:block;max-width:100%;width:auto;height:auto;max-height:360px;margin:auto;object-fit:contain}figcaption{font-size:13px;line-height:1.5;color:#52687d;margin-top:10px}.gallery{display:flex;flex-wrap:wrap;gap:14px}.gallery figure{flex:1 1 260px;min-width:0;margin:0}.gallery img{max-height:280px}.diagram img{width:100%;max-height:none}.key,.example{padding:16px 20px;border-radius:9px;margin:20px 0}.key{background:#e7f5ef;border-left:5px solid #269378}.example{background:#fff3db;border-left:5px solid #e4ad3b}table{width:100%;border-collapse:collapse;font-size:17px}td,th{border:1px solid #c9dce5;padding:11px;text-align:left;vertical-align:top}th{background:#e6f0f6}a{color:#126797;overflow-wrap:anywhere}@media(max-width:550px){body{padding:14px}td,th{font-size:15px;padding:7px}}</style></head><body><p>Кои твърдения са верни?</p><p><strong>Избери всички верни отговори.</strong></p></body></html>",
+          "instruction_format": "html",
+          "options": [
+            {
+              "id": "1",
+              "text": "При трекбол може да се движи топчето, без да местим основата."
+            },
+            {
+              "id": "2",
+              "text": "Различни входни устройства могат да изпълняват сходна задача."
+            },
+            {
+              "id": "3",
+              "text": "По-едри клавиши могат да са удобни за някои потребители."
+            },
+            {
+              "id": "4",
+              "text": "Друго управление автоматично означава, че компютърът не получава данни."
+            },
+            {
+              "id": "5",
+              "text": "Всички хора трябва задължително да използват един и същ модел мишка."
+            },
+            {
+              "id": "6",
+              "text": "Изборът зависи и от човека, задачата и работното място."
+            }
+          ],
+          "correct_option_ids": [
+            "1",
+            "2",
+            "3",
+            "6"
+          ],
+          "feedback": "Формата на управлението може да е различна, а информационната роля да остане входна. Подходящото средство се избира според конкретните нужди."
+        },
+        "step_rules": {
+          "automatic_feedback": true,
+          "send_progress": true,
+          "ai_feedback": false
+        }
+      },
+      {
+        "id": "diagnosis",
+        "step_content": {
+          "type": "information",
+          "title": "Първо фактите, после решението",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><style>body{font:19px/1.65 Arial,\"Segoe UI\",sans-serif;color:#20354c;background:#fff;margin:0;padding:24px;max-width:960px;box-sizing:border-box}p{margin:16px 0}h3{font-size:24px;color:#126a80;margin:24px 0 10px}strong{color:#145b72}li{margin:9px 0}figure{margin:20px 0;padding:14px;background:#f1f7fa;border:1px solid #dce7ee;border-radius:14px;text-align:center}figure img{display:block;max-width:100%;width:auto;height:auto;max-height:360px;margin:auto;object-fit:contain}figcaption{font-size:13px;line-height:1.5;color:#52687d;margin-top:10px}.gallery{display:flex;flex-wrap:wrap;gap:14px}.gallery figure{flex:1 1 260px;min-width:0;margin:0}.gallery img{max-height:280px}.diagram img{width:100%;max-height:none}.key,.example{padding:16px 20px;border-radius:9px;margin:20px 0}.key{background:#e7f5ef;border-left:5px solid #269378}.example{background:#fff3db;border-left:5px solid #e4ad3b}table{width:100%;border-collapse:collapse;font-size:17px}td,th{border:1px solid #c9dce5;padding:11px;text-align:left;vertical-align:top}th{background:#e6f0f6}a{color:#126797;overflow-wrap:anywhere}@media(max-width:550px){body{padding:14px}td,th{font-size:15px;padding:7px}}</style></head><body><figure class=\"diagram\"><img src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/8_class/information-technology/peripherals-in-action/assets/diagnosis.svg\" alt=\"Три наблюдения, които насочват към конкретни проверки, без случайно инсталиране.\"><figcaption>Три наблюдения, които насочват към конкретни проверки, без случайно инсталиране.</figcaption></figure><p>Виктор иска да отпечата афиша, но от принтера до него не излиза лист. Преди да обяви устройството за повредено, разглежда готовите данни:</p><table><tr><th>Наблюдение</th><th>Какво означава в примера?</th></tr><tr><td>В прозореца за печат е избран „Принтер А — библиотека“.</td><td>Заявката е насочена към друг принтер.</td></tr><tr><td>До Виктор е „Принтер Б — кабинет“.</td><td>Това е желаното устройство за тази задача.</td></tr><tr><td>Принтер Б е включен, свързан и има хартия.</td><td>Тези основни условия са изпълнени.</td></tr></table><p>В дадената ситуация първо трябва да се избере <strong>Принтер Б</strong> в приложението. Заявката към А не доказва, че Б не работи. При друг случай причината може да е липса на хартия, прекъсната връзка или спрян печат.</p><div class=\"example\"><strong>Очакван резултат:</strong> след правилния избор новата пробна страница излиза от Б. За вече изпратената задача към А се проверява опашката — списъкът на чакащите задачи, вместо да се приема, че тя сама се е преместила.</div><p>Добрата проверка свързва наблюдение с обяснение. Тя не започва с изтриване на всички устройства или с инсталиране на случайни драйвери.</p></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {}
+      },
+      {
+        "id": "diagnosis-answer",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Обясни решението със свои думи",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><style>body{font:19px/1.65 Arial,\"Segoe UI\",sans-serif;color:#20354c;background:#fff;margin:0;padding:24px;max-width:960px;box-sizing:border-box}p{margin:16px 0}h3{font-size:24px;color:#126a80;margin:24px 0 10px}strong{color:#145b72}li{margin:9px 0}figure{margin:20px 0;padding:14px;background:#f1f7fa;border:1px solid #dce7ee;border-radius:14px;text-align:center}figure img{display:block;max-width:100%;width:auto;height:auto;max-height:360px;margin:auto;object-fit:contain}figcaption{font-size:13px;line-height:1.5;color:#52687d;margin-top:10px}.gallery{display:flex;flex-wrap:wrap;gap:14px}.gallery figure{flex:1 1 260px;min-width:0;margin:0}.gallery img{max-height:280px}.diagram img{width:100%;max-height:none}.key,.example{padding:16px 20px;border-radius:9px;margin:20px 0}.key{background:#e7f5ef;border-left:5px solid #269378}.example{background:#fff3db;border-left:5px solid #e4ad3b}table{width:100%;border-collapse:collapse;font-size:17px}td,th{border:1px solid #c9dce5;padding:11px;text-align:left;vertical-align:top}th{background:#e6f0f6}a{color:#126797;overflow-wrap:anywhere}@media(max-width:550px){body{padding:14px}td,th{font-size:15px;padding:7px}}</style></head><body><p>Как би обяснил защо в показания случай е нужно да се избере Принтер Б, вместо веднага да се инсталира нов драйвер?</p><p>Отговори в 3–5 изречения със свои думи. Използвай конкретните наблюдения за Принтер А и Принтер Б като пример.</p></body></html>",
+          "instruction_format": "html",
+          "reference_answer": "В приложението е избран Принтер А в библиотеката, а Виктор очаква лист от Принтер Б в кабинета. Принтер Б е включен, свързан и има хартия, затова дадените факти първо сочат грешен избор на получател. Избираме Принтер Б и проверяваме новата пробна страница. Вече изпратената задача към А не се премества автоматично и трябва да се провери отделно. За самопроверка: използвай имената и наблюденията от случая; не обявявай повреден драйвер без данни за такава причина. Възможни са различни формулировки със същата логика."
+        },
+        "step_rules": {
+          "automatic_feedback": true,
+          "send_progress": true,
+          "ai_feedback": false
+        }
+      },
+      {
+        "id": "summary",
+        "step_content": {
+          "type": "information",
+          "title": "Най-важното от урока",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><style>body{font:19px/1.65 Arial,\"Segoe UI\",sans-serif;color:#20354c;background:#fff;margin:0;padding:24px;max-width:960px;box-sizing:border-box}p{margin:16px 0}h3{font-size:24px;color:#126a80;margin:24px 0 10px}strong{color:#145b72}li{margin:9px 0}figure{margin:20px 0;padding:14px;background:#f1f7fa;border:1px solid #dce7ee;border-radius:14px;text-align:center}figure img{display:block;max-width:100%;width:auto;height:auto;max-height:360px;margin:auto;object-fit:contain}figcaption{font-size:13px;line-height:1.5;color:#52687d;margin-top:10px}.gallery{display:flex;flex-wrap:wrap;gap:14px}.gallery figure{flex:1 1 260px;min-width:0;margin:0}.gallery img{max-height:280px}.diagram img{width:100%;max-height:none}.key,.example{padding:16px 20px;border-radius:9px;margin:20px 0}.key{background:#e7f5ef;border-left:5px solid #269378}.example{background:#fff3db;border-left:5px solid #e4ad3b}table{width:100%;border-collapse:collapse;font-size:17px}td,th{border:1px solid #c9dce5;padding:11px;text-align:left;vertical-align:top}th{background:#e6f0f6}a{color:#126797;overflow-wrap:anywhere}@media(max-width:550px){body{padding:14px}td,th{font-size:15px;padding:7px}}</style></head><body><figure class=\"diagram\"><img src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/8_class/information-technology/peripherals-in-action/assets/roles.svg\" alt=\"Припомни си четирите роли и проследи посоката на информацията.\"><figcaption>Припомни си четирите роли и проследи посоката на информацията.</figcaption></figure><ul><li><strong>Определяме ролята по движението на информацията.</strong> Един корпус може да съчетава вход, изход и други функции.</li><li><strong>Порт, кабел и интерфейс са свързани, но различни понятия.</strong> Еднакъв накрайник не гарантира всички възможности.</li><li><strong>Контролерът е електроника, драйверът — програма.</strong> Автоматичното разпознаване също използва съвместим софтуер.</li><li><strong>Записването, свързването и правилният избор в приложението са отделни условия.</strong> Проверяваме конкретния резултат.</li><li><strong>Решението следва фактите.</strong> Избираме подходящо устройство и търсим причината стъпка по стъпка.</li></ul></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {}
+      }
+    ]
+  },
+  "mission_rules": {
+    "allow_back_navigation": true,
+    "show_progress_panel": true
+  }
+}

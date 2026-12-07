@@ -1,0 +1,153 @@
+{
+  "mission_version": 4,
+  "mission_id": "71e576ee-fe1f-4811-b1e0-9aec5d704b2c",
+  "mission_content": {
+    "title": "Компютърни архитектури - Процесор: устройство и инструкции",
+    "class_name": "11 а",
+    "subject": "Компютърни архитектури и операционни системи",
+    "lesson": "Компютърни архитектури - Процесор: устройство и инструкции",
+    "content_format": "html",
+    "steps": [
+      {
+        "id": "intro",
+        "step_content": {
+          "type": "information",
+          "title": "За какво е този урок?",
+          "instruction": "<p>Ще разгледаш темата „Процесор: устройство и инструкции“ и ще приложиш наученото в кратък практически случай.</p>\n<figure style=\"margin:16px 0\"><img src=\"https://upload.wikimedia.org/wikipedia/commons/thumb/0/0a/Intel_i9-14900KF_CPU.jpg/960px-Intel_i9-14900KF_CPU.jpg\" alt=\"Корпус на процесор. Вътрешните функционални блокове не се виждат отвън.\" decoding=\"async\" style=\"display:block;max-width:100%;height:auto\"><figcaption>Корпус на процесор. Вътрешните функционални блокове не се виждат отвън. <a href=\"https://commons.wikimedia.org/wiki/File:Intel_i9-14900KF_CPU.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">Източник, автор и лиценз: Wikimedia Commons</a>.</figcaption></figure>"
+        },
+        "step_rules": {
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "topic-1",
+        "step_content": {
+          "type": "information",
+          "title": "Какво прави процесорът и Аритметично-логическо устройство",
+          "instruction": "<h3>Какво прави процесорът</h3>\n<p>CPU изпълнява машинните инструкции на програмите. Високо ниво като електронна таблица се превръща в много прости операции: преместване, събиране, сравнение и преход. Една видима команда не е една машинна инструкция.</p>\n<h3>Аритметично-логическо устройство</h3>\n<p>ALU извършва аритметични и логически операции. Примери са събиране, сравняване и операции върху битове. Резултатът може да е число или признак, използван при вземане на решение.</p><figure><img src=\"https://upload.wikimedia.org/wikipedia/commons/thumb/0/0a/Intel_i9-14900KF_CPU.jpg/960px-Intel_i9-14900KF_CPU.jpg\" alt=\"Корпус на процесор. Вътрешните функционални блокове не се виждат отвън.\" loading=\"lazy\" decoding=\"async\"><figcaption>Корпус на процесор. Вътрешните функционални блокове не се виждат отвън. <a href=\"https://commons.wikimedia.org/wiki/File:Intel_i9-14900KF_CPU.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">Източник, автор и лиценз: Wikimedia Commons</a>.</figcaption></figure>"
+        },
+        "step_rules": {
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "topic-3",
+        "step_content": {
+          "type": "information",
+          "title": "Управляващо устройство и Регистри",
+          "instruction": "<h3>Управляващо устройство</h3>\n<p>Управляващото устройство разпознава инструкцията и координира действията. То определя кои данни са необходими и кои части на процесора трябва да работят. ALU извършва операцията, а управлението организира изпълнението.</p>\n<h3>Регистри</h3>\n<p>Регистрите са малки и много бързи места за съхранение вътре в процесора. Те пазят текущи стойности, адреси и междинни резултати. Не са същото като RAM и не могат да заместят целия ѝ капацитет.</p>\n<figure style=\"margin:16px 0\"><img src=\"https://upload.wikimedia.org/wikipedia/commons/thumb/0/0a/Intel_i9-14900KF_CPU.jpg/960px-Intel_i9-14900KF_CPU.jpg\" alt=\"Корпус на процесор. Вътрешните функционални блокове не се виждат отвън.\" decoding=\"async\" style=\"display:block;max-width:100%;height:auto\"><figcaption>Корпус на процесор. Вътрешните функционални блокове не се виждат отвън. <a href=\"https://commons.wikimedia.org/wiki/File:Intel_i9-14900KF_CPU.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">Източник, автор и лиценз: Wikimedia Commons</a>.</figcaption></figure>"
+        },
+        "step_rules": {
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "topic-5",
+        "step_content": {
+          "type": "information",
+          "title": "Програмен брояч и Цикъл на инструкцията",
+          "instruction": "<h3>Програмен брояч</h3>\n<p>Програмният брояч пази информация за адреса на следващата инструкция според архитектурата. Обикновено изпълнението продължава последователно. Инструкция за преход може да го насочи към друго място, например при условие или цикъл.</p><figure><img src=\"https://upload.wikimedia.org/wikipedia/commons/thumb/3/3a/ABasicComputer.svg/960px-ABasicComputer.svg.png\" alt=\"Учебна блокова схема на процесор и памет.\" loading=\"lazy\" decoding=\"async\"><figcaption>Учебна блокова схема на процесор и памет. <a href=\"https://commons.wikimedia.org/wiki/File:ABasicComputer.svg\" target=\"_blank\" rel=\"noopener noreferrer\">Източник, автор и лиценз: Wikimedia Commons</a>.</figcaption></figure>\n<h3>Цикъл на инструкцията</h3>\n<p>Учебният модел е: извличане, декодиране, изпълнение и запис на резултата. Извличането получава инструкцията от паметта; декодирането определя смисъла ѝ. Съвременните процесори могат да припокриват етапи, но моделът помага да разберем логиката.</p>"
+        },
+        "step_rules": {
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "check",
+        "step_content": {
+          "type": "multiple_choice",
+          "title": "Провери разбирането си",
+          "instruction": "<p>Кои действия участват в цикъла на инструкцията? Избери всички верни отговори.</p>\n<figure style=\"margin:16px 0\"><img src=\"https://upload.wikimedia.org/wikipedia/commons/thumb/f/fb/ALU_block.svg/960px-ALU_block.svg.png\" alt=\"АЛУ получава операнди и управляващи сигнали и връща резултат.\" decoding=\"async\" style=\"display:block;max-width:100%;height:auto\"><figcaption>АЛУ получава операнди и управляващи сигнали и връща резултат. <a href=\"https://commons.wikimedia.org/wiki/File:ALU_block.svg\" target=\"_blank\" rel=\"noopener noreferrer\">Източник, автор и лиценз: Wikimedia Commons</a>.</figcaption></figure>",
+          "options": [
+            {
+              "id": "opt-5",
+              "text": "Записване на целия диск като част от всяка инструкция."
+            },
+            {
+              "id": "opt-3",
+              "text": "Изпълнение на операцията."
+            },
+            {
+              "id": "opt-6",
+              "text": "Изпълнение на операцията без да е разбрана инструкцията."
+            },
+            {
+              "id": "opt-1",
+              "text": "Извличане на инструкция."
+            },
+            {
+              "id": "opt-4",
+              "text": "Декодиране преди извличането на самата инструкция."
+            },
+            {
+              "id": "opt-2",
+              "text": "Декодиране на операцията."
+            }
+          ],
+          "correct_option_ids": [
+            "opt-3",
+            "opt-1",
+            "opt-2"
+          ],
+          "feedback": "Инструкцията първо се извлича, след това се разчита и се изпълнява. Записът на резултат зависи от конкретната операция."
+        },
+        "step_rules": {
+          "allow_ai_hint": false,
+          "automatic_feedback": true
+        }
+      },
+      {
+        "id": "topic-7",
+        "step_content": {
+          "type": "information",
+          "title": "Пример: 7 + 5 и Сравнение и преход",
+          "instruction": "<h3>Пример: 7 + 5</h3>\n<p>Условна програма зарежда 7 в регистър, зарежда 5 в друг, събира стойностите и записва 12. Това е обяснителен пример, а не реален код за конкретен процесор. Важен е пътят от данните към операцията и резултата.</p><figure><img src=\"https://upload.wikimedia.org/wikipedia/commons/thumb/f/fb/ALU_block.svg/960px-ALU_block.svg.png\" alt=\"АЛУ получава операнди и управляващи сигнали и връща резултат.\" loading=\"lazy\" decoding=\"async\"><figcaption>АЛУ получава операнди и управляващи сигнали и връща резултат. <a href=\"https://commons.wikimedia.org/wiki/File:ALU_block.svg\" target=\"_blank\" rel=\"noopener noreferrer\">Източник, автор и лиценз: Wikimedia Commons</a>.</figcaption></figure>\n<h3>Сравнение и преход</h3>\n<p>При условие „ако сумата е над 100“ процесорът първо сравнява стойностите. Следващата инструкция зависи от резултата. Така елементарни операции изграждат решенията, които виждаме в програмите.</p>"
+        },
+        "step_rules": {
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "work-context",
+        "step_content": {
+          "type": "information",
+          "title": "Приложи наученото",
+          "instruction": "<p>Подреди четири карти: получаване на инструкция, разпознаване, пресмятане и запис. Посочи кои компоненти участват. После обясни какво се променя, ако вместо събиране има сравнение. Не е необходимо програмиране на асемблер.</p>\n<figure style=\"margin:16px 0\"><img src=\"https://upload.wikimedia.org/wikipedia/commons/thumb/f/fb/ALU_block.svg/960px-ALU_block.svg.png\" alt=\"АЛУ получава операнди и управляващи сигнали и връща резултат.\" decoding=\"async\" style=\"display:block;max-width:100%;height:auto\"><figcaption>АЛУ получава операнди и управляващи сигнали и връща резултат. <a href=\"https://commons.wikimedia.org/wiki/File:ALU_block.svg\" target=\"_blank\" rel=\"noopener noreferrer\">Източник, автор и лиценз: Wikimedia Commons</a>.</figcaption></figure>"
+        },
+        "step_rules": {
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "practice",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Практическа задача",
+          "instruction": "<p>Проследи събирането на 7 и 5. Посочи в кой момент се определя операцията и кой блок изчислява 12. Запиши кратко обяснение в полето за отговор.</p>\n<figure style=\"margin:16px 0\"><img src=\"https://upload.wikimedia.org/wikipedia/commons/thumb/f/fb/ALU_block.svg/960px-ALU_block.svg.png\" alt=\"АЛУ получава операнди и управляващи сигнали и връща резултат.\" decoding=\"async\" style=\"display:block;max-width:100%;height:auto\"><figcaption>АЛУ получава операнди и управляващи сигнали и връща резултат. <a href=\"https://commons.wikimedia.org/wiki/File:ALU_block.svg\" target=\"_blank\" rel=\"noopener noreferrer\">Източник, автор и лиценз: Wikimedia Commons</a>.</figcaption></figure>",
+          "reference_answer": "Примерен отговор: След извличането управляващото устройство декодира събирането. Стойностите могат да са в регистри, а АЛУ изчислява 12."
+        },
+        "step_rules": {
+          "allow_ai_hint": false,
+          "automatic_feedback": true,
+          "ai_feedback": false
+        }
+      },
+      {
+        "id": "summary",
+        "step_content": {
+          "type": "information",
+          "title": "Най-важното от урока",
+          "instruction": "<p>Инструкцията първо се извлича, след това се разчита и се изпълнява. Записът на резултат зависи от конкретната операция.</p>\n<figure style=\"margin:16px 0\"><img src=\"https://upload.wikimedia.org/wikipedia/commons/thumb/0/0a/Intel_i9-14900KF_CPU.jpg/960px-Intel_i9-14900KF_CPU.jpg\" alt=\"Корпус на процесор. Вътрешните функционални блокове не се виждат отвън.\" decoding=\"async\" style=\"display:block;max-width:100%;height:auto\"><figcaption>Корпус на процесор. Вътрешните функционални блокове не се виждат отвън. <a href=\"https://commons.wikimedia.org/wiki/File:Intel_i9-14900KF_CPU.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">Източник, автор и лиценз: Wikimedia Commons</a>.</figcaption></figure>"
+        },
+        "step_rules": {
+          "allow_ai_hint": false
+        }
+      }
+    ]
+  },
+  "mission_rules": {
+    "allow_back_navigation": true,
+    "show_progress_panel": true
+  },
+  "next_mission_id": "f5b61cc6-913b-40fb-8ffb-65f764f4ecaa"
+}

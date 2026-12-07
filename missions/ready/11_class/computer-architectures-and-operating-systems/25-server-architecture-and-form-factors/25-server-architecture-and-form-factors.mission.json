@@ -1,0 +1,164 @@
+{
+  "mission_version": 4,
+  "mission_id": "fdf233e0-9f21-497c-9195-89caf0810e00",
+  "mission_content": {
+    "title": "Сървъри - Архитектура и форм-фактори",
+    "class_name": "11 а",
+    "subject": "Компютърни архитектури и операционни системи",
+    "lesson": "Сървъри - Архитектура и форм-фактори",
+    "content_format": "html",
+    "steps": [
+      {
+        "id": "intro",
+        "step_content": {
+          "type": "information",
+          "title": "За какво е този урок?",
+          "instruction": "<p>Ще разгледаш темата „Архитектура и форм-фактори“ и ще приложиш наученото в кратък практически случай.</p>\n<figure style=\"margin:16px 0\"><img src=\"https://upload.wikimedia.org/wikipedia/commons/thumb/6/69/Wikimedia_Foundation_Servers-8055_35.jpg/960px-Wikimedia_Foundation_Servers-8055_35.jpg\" alt=\"Rack оборудване: няколко системи са подредени вертикално в сървърни шкафове.\" decoding=\"async\" style=\"display:block;max-width:100%;height:auto\"><figcaption>Rack оборудване: няколко системи са подредени вертикално в сървърни шкафове. <a href=\"https://commons.wikimedia.org/wiki/File:Wikimedia_Foundation_Servers-8055_35.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">Източник, автор и лиценз: Wikimedia Commons</a>.</figcaption></figure>"
+        },
+        "step_rules": {
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "topic-1",
+        "step_content": {
+          "type": "information",
+          "title": "Какво е форм-фактор? и Tower — самостоятелна кутия",
+          "instruction": "<h3>Какво е форм-фактор?</h3>\n<p><strong>Форм-факторът</strong> описва физическата форма, размерите и начина на монтаж на устройството. При сървърите често се срещат tower, rack и blade. Формата не определя сама по себе си скоростта. Един tower може да обслужва повече работа от конкретен rack модел, ако конфигурацията и задачата го позволяват.</p>\n<h3>Tower — самостоятелна кутия</h3>\n<p><strong>Tower</strong> означава сървър в самостоятелна кутия, която прилича на настолен компютър. Подходящ е, когато са нужни една или няколко машини и няма сървърен шкаф. Проверяват се мястото, охлаждането, шумът и достъпът за обслужване. Сървърната роля идва от услугите; външната прилика с офисен компютър не показва всички вътрешни възможности.</p><figure><img src=\"https://upload.wikimedia.org/wikipedia/commons/thumb/6/69/Wikimedia_Foundation_Servers-8055_35.jpg/960px-Wikimedia_Foundation_Servers-8055_35.jpg\" alt=\"Rack оборудване: няколко системи са подредени вертикално в сървърни шкафове.\" loading=\"lazy\" decoding=\"async\"><figcaption>Rack оборудване: няколко системи са подредени вертикално в сървърни шкафове. <a href=\"https://commons.wikimedia.org/wiki/File:Wikimedia_Foundation_Servers-8055_35.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">Източник, автор и лиценз: Wikimedia Commons</a>.</figcaption></figure>"
+        },
+        "step_rules": {
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "topic-3",
+        "step_content": {
+          "type": "information",
+          "title": "Rack — монтаж в шкаф и Blade — модул в общ корпус",
+          "instruction": "<h3>Rack — монтаж в шкаф</h3>\n<p><strong>Rack сървърът</strong> се монтира хоризонтално в стандартизиран шкаф за оборудване. Височината се описва в единици <strong>U</strong>; 1U е 44,45 mm. Например 2U заема два такива модула по височина. Това не е мярка за мощност. В един шкаф могат да има сървъри, мрежово оборудване и резервно захранване.</p>\n<h3>Blade — модул в общ корпус</h3>\n<p><strong>Blade</strong> е сървърен модул, който се поставя в общ корпус, наричан <strong>шаси</strong>. Модулите използват обща инфраструктура за захранване, охлаждане и връзки според системата. Това позволява голяма плътност на оборудването. Самият модул обикновено не е предназначен да работи самостоятелно върху бюрото. Общото шаси също трябва да се включи в оценката на разходите и надеждността.</p>\n<figure style=\"margin:16px 0\"><img src=\"https://upload.wikimedia.org/wikipedia/commons/thumb/6/69/Wikimedia_Foundation_Servers-8055_35.jpg/960px-Wikimedia_Foundation_Servers-8055_35.jpg\" alt=\"Rack оборудване: няколко системи са подредени вертикално в сървърни шкафове.\" decoding=\"async\" style=\"display:block;max-width:100%;height:auto\"><figcaption>Rack оборудване: няколко системи са подредени вертикално в сървърни шкафове. <a href=\"https://commons.wikimedia.org/wiki/File:Wikimedia_Foundation_Servers-8055_35.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">Източник, автор и лиценз: Wikimedia Commons</a>.</figcaption></figure>"
+        },
+        "step_rules": {
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "check",
+        "step_content": {
+          "type": "multiple_choice",
+          "title": "Провери разбирането си",
+          "instruction": "<p>Кои особености описват blade сървърите? Избери всички верни отговори.</p>\n<figure style=\"margin:16px 0\"><img src=\"https://upload.wikimedia.org/wikipedia/commons/thumb/6/69/Wikimedia_Foundation_Servers-8055_35.jpg/960px-Wikimedia_Foundation_Servers-8055_35.jpg\" alt=\"Rack оборудване: няколко системи са подредени вертикално в сървърни шкафове.\" decoding=\"async\" style=\"display:block;max-width:100%;height:auto\"><figcaption>Rack оборудване: няколко системи са подредени вертикално в сървърни шкафове. <a href=\"https://commons.wikimedia.org/wiki/File:Wikimedia_Foundation_Servers-8055_35.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">Източник, автор и лиценз: Wikimedia Commons</a>.</figcaption></figure>",
+          "options": [
+            {
+              "id": "opt-4",
+              "text": "Всеки модул се поставя самостоятелно под бюро."
+            },
+            {
+              "id": "opt-2",
+              "text": "Общият корпус може да осигурява захранване и охлаждане."
+            },
+            {
+              "id": "opt-5",
+              "text": "Blade означава обикновен външен диск."
+            },
+            {
+              "id": "opt-3",
+              "text": "Поддръжката зависи от подходящ корпус и съвместими модули."
+            },
+            {
+              "id": "opt-6",
+              "text": "Всякакви модули могат да се комбинират във всеки корпус."
+            },
+            {
+              "id": "opt-1",
+              "text": "Отделните модули се поставят в общ корпус."
+            }
+          ],
+          "correct_option_ids": [
+            "opt-2",
+            "opt-3",
+            "opt-1"
+          ],
+          "feedback": "Blade модулът разчита на обща инфраструктура. Плътността е предимство, а съвместимостта с корпуса е важна при поддръжката."
+        },
+        "step_rules": {
+          "allow_ai_hint": false,
+          "automatic_feedback": true
+        }
+      },
+      {
+        "id": "topic-5",
+        "step_content": {
+          "type": "information",
+          "title": "Процесори и оперативна памет и Дискови отсеци и контролери",
+          "instruction": "<h3>Процесори и оперативна памет</h3>\n<p>Сървърът също има <strong>CPU</strong> — централен процесор — и <strong>RAM</strong>, оперативна памет за текущата работа. Някои модели поддържат няколко процесорни гнезда (сокети) и много модули RAM, други са с един процесор. При много едновременни заявки са важни общият капацитет и характерът на задачите. Не е задължително всеки сървър да има два процесора.</p><figure><img src=\"https://upload.wikimedia.org/wikipedia/commons/7/70/Enclosure_proliant.jpg\" alt=\"Blade корпус с модули: наблюдавай отделните позиции и общото шаси.\" loading=\"lazy\" decoding=\"async\"><figcaption>Blade корпус с модули: наблюдавай отделните позиции и общото шаси. <a href=\"https://commons.wikimedia.org/wiki/File:Enclosure_proliant.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">Източник, автор и лиценз: Wikimedia Commons</a>.</figcaption></figure>\n<h3>Дискови отсеци и контролери</h3>\n<p><strong>Дисковият отсек</strong> е място за носител, а контролерът управлява връзката с устройствата. Повече отсеци дават възможност за повече капацитет и различни организации на съхранението. Проверяват се форматът и интерфейсът на носителите. Наличието на много дискове не означава автоматично резервно копие или защита от изтриване.</p>"
+        },
+        "step_rules": {
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "topic-7",
+        "step_content": {
+          "type": "information",
+          "title": "Мрежови интерфейси и Постоянна работа и обслужване",
+          "instruction": "<h3>Мрежови интерфейси</h3>\n<p><strong>Мрежовият интерфейс</strong> свързва сървъра с мрежата; често е част от мрежова карта. Сървър може да има няколко порта за различни задачи или резервираност. Допълнителен порт не удвоява автоматично скоростта: нужни са подходяща конфигурация и мрежово оборудване. При избор се проверяват едновременно скоростта, видът на връзката и поддръжката.</p>\n<h3>Постоянна работа и обслужване</h3>\n<p>При сървър за фирма прекъсването може да спре работата на много хора. Затова имат значение охлаждането, наблюдението на състоянието и лесната смяна на поддържани компоненти. Някои модели позволяват дистанционно управление дори когато ОС не работи. Това са конкретни възможности на модела, които трябва да се проверят, а не свойства на всяка сървърна кутия.</p><figure><img src=\"https://upload.wikimedia.org/wikipedia/commons/thumb/3/38/Inside_and_Rear_of_Webserver.jpg/960px-Inside_and_Rear_of_Webserver.jpg\" alt=\"Вътрешност на сървър: виж местата за компоненти, охлаждането и външните връзки.\" loading=\"lazy\" decoding=\"async\"><figcaption>Вътрешност на сървър: виж местата за компоненти, охлаждането и външните връзки. <a href=\"https://commons.wikimedia.org/wiki/File:Inside_and_Rear_of_Webserver.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">Източник, автор и лиценз: Wikimedia Commons</a>.</figcaption></figure>"
+        },
+        "step_rules": {
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "topic-9",
+        "step_content": {
+          "type": "information",
+          "title": "Как избираме форма?",
+          "instruction": "<p>За малък офис с една машина tower може да е удобен. При няколко системи rack помага за подредбата и общото обслужване. Blade има смисъл, когато са подходящи общото шаси и по-голямата плътност. Сравняват се общата цена, бъдещото разширение и условията в помещението. По-компактната система може да изисква по-сериозно охлаждане.</p>\n<figure style=\"margin:16px 0\"><img src=\"https://upload.wikimedia.org/wikipedia/commons/thumb/3/38/Inside_and_Rear_of_Webserver.jpg/960px-Inside_and_Rear_of_Webserver.jpg\" alt=\"Вътрешност на сървър: виж местата за компоненти, охлаждането и външните връзки.\" decoding=\"async\" style=\"display:block;max-width:100%;height:auto\"><figcaption>Вътрешност на сървър: виж местата за компоненти, охлаждането и външните връзки. <a href=\"https://commons.wikimedia.org/wiki/File:Inside_and_Rear_of_Webserver.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">Източник, автор и лиценз: Wikimedia Commons</a>.</figcaption></figure>"
+        },
+        "step_rules": {
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "work-context",
+        "step_content": {
+          "type": "information",
+          "title": "Приложи наученото",
+          "instruction": "<p>За фирма с един сървър и за център с двадесет машини предложи подходящ форм-фактор и аргументирай избора. Направи таблица с форма, монтаж, обща инфраструктура, разширение и обслужване. Използвай снимките и техническо описание, дадено в учебната среда. Отдели видимите по снимката характеристики от тези, за които е нужна документация.</p>\n<figure style=\"margin:16px 0\"><img src=\"https://upload.wikimedia.org/wikipedia/commons/thumb/3/38/Inside_and_Rear_of_Webserver.jpg/960px-Inside_and_Rear_of_Webserver.jpg\" alt=\"Вътрешност на сървър: виж местата за компоненти, охлаждането и външните връзки.\" decoding=\"async\" style=\"display:block;max-width:100%;height:auto\"><figcaption>Вътрешност на сървър: виж местата за компоненти, охлаждането и външните връзки. <a href=\"https://commons.wikimedia.org/wiki/File:Inside_and_Rear_of_Webserver.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">Източник, автор и лиценз: Wikimedia Commons</a>.</figcaption></figure>"
+        },
+        "step_rules": {
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "practice",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Практическа задача",
+          "instruction": "<p>Имаш малък офис без сървърен шкаф и център с много машини. Сравни подходящите форм-фактори. Запиши кратко обяснение в полето за отговор.</p>\n<figure style=\"margin:16px 0\"><img src=\"https://upload.wikimedia.org/wikipedia/commons/thumb/3/38/Inside_and_Rear_of_Webserver.jpg/960px-Inside_and_Rear_of_Webserver.jpg\" alt=\"Вътрешност на сървър: виж местата за компоненти, охлаждането и външните връзки.\" decoding=\"async\" style=\"display:block;max-width:100%;height:auto\"><figcaption>Вътрешност на сървър: виж местата за компоненти, охлаждането и външните връзки. <a href=\"https://commons.wikimedia.org/wiki/File:Inside_and_Rear_of_Webserver.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">Източник, автор и лиценз: Wikimedia Commons</a>.</figcaption></figure>",
+          "reference_answer": "Примерен отговор: За офиса tower може да е удобен, ако има подходящо място и охлаждане. Rack улеснява подреждането на много сървъри в шкаф. Blade е вариант при нужда от висока плътност и съвместимо шаси."
+        },
+        "step_rules": {
+          "allow_ai_hint": false,
+          "automatic_feedback": true,
+          "ai_feedback": false
+        }
+      },
+      {
+        "id": "summary",
+        "step_content": {
+          "type": "information",
+          "title": "Най-важното от урока",
+          "instruction": "<p>Blade модулът разчита на обща инфраструктура. Плътността е предимство, а съвместимостта с корпуса е важна при поддръжката.</p>\n<figure style=\"margin:16px 0\"><img src=\"https://upload.wikimedia.org/wikipedia/commons/thumb/6/69/Wikimedia_Foundation_Servers-8055_35.jpg/960px-Wikimedia_Foundation_Servers-8055_35.jpg\" alt=\"Rack оборудване: няколко системи са подредени вертикално в сървърни шкафове.\" decoding=\"async\" style=\"display:block;max-width:100%;height:auto\"><figcaption>Rack оборудване: няколко системи са подредени вертикално в сървърни шкафове. <a href=\"https://commons.wikimedia.org/wiki/File:Wikimedia_Foundation_Servers-8055_35.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">Източник, автор и лиценз: Wikimedia Commons</a>.</figcaption></figure>"
+        },
+        "step_rules": {
+          "allow_ai_hint": false
+        }
+      }
+    ]
+  },
+  "mission_rules": {
+    "allow_back_navigation": true,
+    "show_progress_panel": true
+  },
+  "next_mission_id": "522399c8-295a-45cc-a718-02e0808aa693"
+}

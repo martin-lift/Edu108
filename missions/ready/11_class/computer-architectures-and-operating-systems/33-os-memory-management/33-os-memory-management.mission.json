@@ -1,0 +1,164 @@
+{
+  "mission_version": 4,
+  "mission_id": "f300b56a-3663-4c56-a878-5bdb46e30bde",
+  "mission_content": {
+    "title": "ОС - Управление на паметта",
+    "class_name": "11 а",
+    "subject": "Компютърни архитектури и операционни системи",
+    "lesson": "ОС - Управление на паметта",
+    "content_format": "html",
+    "steps": [
+      {
+        "id": "intro",
+        "step_content": {
+          "type": "information",
+          "title": "За какво е този урок?",
+          "instruction": "<p>Ще разгледаш темата „Управление на паметта“ и ще приложиш наученото в кратък практически случай.</p>\n<figure style=\"margin:16px 0\"><img src=\"https://upload.wikimedia.org/wikipedia/commons/thumb/d/db/Swissbit_2GB_PC2-5300U-555.jpg/960px-Swissbit_2GB_PC2-5300U-555.jpg\" alt=\"RAM модул: физическата памет е ограничен хардуерен ресурс, споделян от системата и приложенията.\" decoding=\"async\" style=\"display:block;max-width:100%;height:auto\"><figcaption>RAM модул: физическата памет е ограничен хардуерен ресурс, споделян от системата и приложенията. <a href=\"https://commons.wikimedia.org/wiki/File:Swissbit_2GB_PC2-5300U-555.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">Източник, автор и лиценз: Wikimedia Commons</a>.</figcaption></figure>"
+        },
+        "step_rules": {
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "topic-1",
+        "step_content": {
+          "type": "information",
+          "title": "Защо паметта се управлява? и Адрес и адресно пространство",
+          "instruction": "<h3>Защо паметта се управлява?</h3>\n<p><strong>RAM</strong> е оперативната памет, в която се намира част от текущо използваната информация. Няколко приложения и самата ОС я използват едновременно. Системата организира разпределянето, проследява заетите области и при приключване на процеса освобождава неговите ресурси. Програмите също трябва правилно да заявяват и освобождават паметта, с която работят.</p>\n<h3>Адрес и адресно пространство</h3>\n<p><strong>Адресът</strong> посочва място, а <strong>адресното пространство</strong> е наборът от адреси, които процесът може да използва. Съвременната ОС обикновено предоставя на всеки процес собствено <strong>виртуално адресно пространство</strong>. Виртуалният адрес се преобразува чрез хардуера и системните таблици към съответната физическа памет. Той не е пряко описание на мястото върху RAM модула.</p><figure><img src=\"https://upload.wikimedia.org/wikipedia/commons/thumb/d/db/Swissbit_2GB_PC2-5300U-555.jpg/960px-Swissbit_2GB_PC2-5300U-555.jpg\" alt=\"RAM модул: физическата памет е ограничен хардуерен ресурс, споделян от системата и приложенията.\" loading=\"lazy\" decoding=\"async\"><figcaption>RAM модул: физическата памет е ограничен хардуерен ресурс, споделян от системата и приложенията. <a href=\"https://commons.wikimedia.org/wiki/File:Swissbit_2GB_PC2-5300U-555.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">Източник, автор и лиценз: Wikimedia Commons</a>.</figcaption></figure>"
+        },
+        "step_rules": {
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "topic-3",
+        "step_content": {
+          "type": "information",
+          "title": "Изолация между процесите",
+          "instruction": "<p><strong>Изолацията</strong> ограничава достъпа на един процес до паметта на друг и до защитените части на системата. Два процеса могат да използват еднакъв числов виртуален адрес, който да сочи различни физически области. Това помага грешка в едно приложение да не презапише свободно данните на друго. Контролирано споделяне е възможно чрез предвидени механизми.</p>\n<figure style=\"margin:16px 0\"><img src=\"https://upload.wikimedia.org/wikipedia/commons/thumb/d/db/Swissbit_2GB_PC2-5300U-555.jpg/960px-Swissbit_2GB_PC2-5300U-555.jpg\" alt=\"RAM модул: физическата памет е ограничен хардуерен ресурс, споделян от системата и приложенията.\" decoding=\"async\" style=\"display:block;max-width:100%;height:auto\"><figcaption>RAM модул: физическата памет е ограничен хардуерен ресурс, споделян от системата и приложенията. <a href=\"https://commons.wikimedia.org/wiki/File:Swissbit_2GB_PC2-5300U-555.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">Източник, автор и лиценз: Wikimedia Commons</a>.</figcaption></figure>"
+        },
+        "step_rules": {
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "check",
+        "step_content": {
+          "type": "multiple_choice",
+          "title": "Провери разбирането си",
+          "instruction": "<p>Какво постига изолацията между процесите? Избери всички верни отговори.</p>\n<figure style=\"margin:16px 0\"><img src=\"https://upload.wikimedia.org/wikipedia/commons/thumb/6/6e/Virtual_memory.svg/960px-Virtual_memory.svg.png\" alt=\"Виртуални адреси на процеса се свързват с физическа памет, а част от съдържанието може да бъде върху диск. Друг процес може да има отделни съответствия.\" decoding=\"async\" style=\"display:block;max-width:100%;height:auto\"><figcaption>Виртуални адреси на процеса се свързват с физическа памет, а част от съдържанието може да бъде върху диск. Друг процес може да има отделни съответствия. <a href=\"https://commons.wikimedia.org/wiki/File:Virtual_memory.svg\" target=\"_blank\" rel=\"noopener noreferrer\">Източник, автор и лиценз: Wikimedia Commons</a>.</figcaption></figure>",
+          "options": [
+            {
+              "id": "opt-5",
+              "text": "Един и същ виртуален адрес винаги означава една и съща физическа клетка за всички процеси."
+            },
+            {
+              "id": "opt-3",
+              "text": "ОС и хардуерът подпомагат контрола върху достъпа."
+            },
+            {
+              "id": "opt-6",
+              "text": "Изолирането изисква отделен физически компютър за всеки процес."
+            },
+            {
+              "id": "opt-1",
+              "text": "Процесите имат отделни адресни пространства."
+            },
+            {
+              "id": "opt-4",
+              "text": "Процесите свободно презаписват паметта си."
+            },
+            {
+              "id": "opt-2",
+              "text": "Един процес по правило няма пряк достъп до чуждата памет."
+            }
+          ],
+          "correct_option_ids": [
+            "opt-3",
+            "opt-1",
+            "opt-2"
+          ],
+          "feedback": "Еднакви виртуални адреси в различни процеси могат да сочат към различни физически места. Ограниченията на достъпа предпазват програмите една от друга."
+        },
+        "step_rules": {
+          "allow_ai_hint": false,
+          "automatic_feedback": true
+        }
+      },
+      {
+        "id": "topic-4",
+        "step_content": {
+          "type": "information",
+          "title": "Страници на паметта и Виртуална памет и дисково пространство",
+          "instruction": "<h3>Страници на паметта</h3>\n<p>ОС и хардуерът могат да организират паметта на блокове, наречени <strong>страници</strong>. Съответствията между виртуални и физически страници се пазят в системни таблици. Не е нужно цялата виртуална памет на процеса да заема непрекъсната област във физическата RAM. Схемата в урока показва принципа, а не задължителни размери за всяка система.</p>\n<h3>Виртуална памет и дисково пространство</h3>\n<p><strong>Виртуалната памет</strong> е механизъм за организиране на адресите, защитата и използването на паметта. Тя не е просто „диск вместо RAM“. Част от съдържанието може да се съхранява върху носител и да се зарежда в RAM при нужда. Адресното пространство, физическата RAM и дисковото място са различни понятия.</p><figure><img src=\"https://upload.wikimedia.org/wikipedia/commons/thumb/6/6e/Virtual_memory.svg/960px-Virtual_memory.svg.png\" alt=\"Виртуални адреси на процеса се свързват с физическа памет, а част от съдържанието може да бъде върху диск. Друг процес може да има отделни съответствия.\" loading=\"lazy\" decoding=\"async\"><figcaption>Виртуални адреси на процеса се свързват с физическа памет, а част от съдържанието може да бъде върху диск. Друг процес може да има отделни съответствия. <a href=\"https://commons.wikimedia.org/wiki/File:Virtual_memory.svg\" target=\"_blank\" rel=\"noopener noreferrer\">Източник, автор и лиценз: Wikimedia Commons</a>.</figcaption></figure>"
+        },
+        "step_rules": {
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "topic-6",
+        "step_content": {
+          "type": "information",
+          "title": "Файл за страници и Как недостигът на RAM забавя работата",
+          "instruction": "<h3>Файл за страници</h3>\n<p>В Windows <strong>файлът за страници</strong>, често наричан <em>page file</em>, е системен файл, който може да пази определени данни от паметта и позволява на системата да осигури съхранение за повече данни, отколкото се побират едновременно в RAM. Не всяка страница се записва в него; някои данни могат да се прочетат от първоначалния им файл. Размерът и използването му се управляват от системата или администратора. В упражнението не променяме тези настройки.</p>\n<h3>Как недостигът на RAM забавя работата</h3>\n<p>Когато активната работа изисква повече RAM от наличната, системата може често да прехвърля нужни страници между носителя и паметта. Това е по-бавно от работа с данни, които вече са в RAM. Дори SSD не осигурява същата бързина като оперативната памет. По-голям файл за страници не превръща малкия RAM капацитет в равностойно по-голям физически модул.</p>\n<figure style=\"margin:16px 0\"><img src=\"https://upload.wikimedia.org/wikipedia/commons/thumb/6/6e/Virtual_memory.svg/960px-Virtual_memory.svg.png\" alt=\"Виртуални адреси на процеса се свързват с физическа памет, а част от съдържанието може да бъде върху диск. Друг процес може да има отделни съответствия.\" decoding=\"async\" style=\"display:block;max-width:100%;height:auto\"><figcaption>Виртуални адреси на процеса се свързват с физическа памет, а част от съдържанието може да бъде върху диск. Друг процес може да има отделни съответствия. <a href=\"https://commons.wikimedia.org/wiki/File:Virtual_memory.svg\" target=\"_blank\" rel=\"noopener noreferrer\">Източник, автор и лиценз: Wikimedia Commons</a>.</figcaption></figure>"
+        },
+        "step_rules": {
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "topic-8",
+        "step_content": {
+          "type": "information",
+          "title": "Използвана, налична и кеширана памет и Освобождаване и ненужно задържане",
+          "instruction": "<h3>Използвана, налична и кеширана памет</h3>\n<p><strong>Използваната памет</strong> обслужва текущата работа, а <strong>наличната</strong> може да се предостави за нови нужди. Част от RAM може да пази кеширани данни — бързо достъпни копия на информация. Някои от тях могат да бъдат освободени при нужда. Затова малкото напълно празна RAM не доказва само по себе си проблем. Гледаме наличната памет и поведението при реално натоварване.</p><figure><img src=\"https://upload.wikimedia.org/wikipedia/commons/thumb/2/28/Samsung_870_QVO_8TB_SATA_2%2C5_Zoll_Internes_Solid_State_Drive_%28SSD%29_%28MZ-77Q8T0BW%29_20211008_SSD023_corr.png/960px-Samsung_870_QVO_8TB_SATA_2%2C5_Zoll_Internes_Solid_State_Drive_%28SSD%29_%28MZ-77Q8T0BW%29_20211008_SSD023_corr.png\" alt=\"SSD е носител за трайно съхранение. Използването му за системен файл не го прави равностоен на RAM.\" loading=\"lazy\" decoding=\"async\"><figcaption>SSD е носител за трайно съхранение. Използването му за системен файл не го прави равностоен на RAM. <a href=\"https://commons.wikimedia.org/wiki/File:Samsung_870_QVO_8TB_SATA_2%2C5_Zoll_Internes_Solid_State_Drive_%28SSD%29_%28MZ-77Q8T0BW%29_20211008_SSD023_corr.png\" target=\"_blank\" rel=\"noopener noreferrer\">Източник, автор и лиценз: Wikimedia Commons</a>.</figcaption></figure>\n<h3>Освобождаване и ненужно задържане</h3>\n<p>След затваряне на приложение ресурсите на приключилия процес се освобождават, но част от данните може да останат като полезен системен кеш. <strong>Изтичане на памет</strong> се нарича проблем, при който програма не освобождава ненужни за работата ѝ заделени области. Постепенното нарастване е повод за наблюдение, но една моментна стойност не доказва изтичане. Сравняваме една и съща задача във времето.</p>"
+        },
+        "step_rules": {
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "work-context",
+        "step_content": {
+          "type": "information",
+          "title": "Приложи наученото",
+          "instruction": "<p>В Task Manager → Performance → Memory запиши общия капацитет, използваната и наличната памет. Отвори две обичайни приложения и направи второ наблюдение. Затвори собствените тестови приложения и запиши трето. Сравни резултатите и обясни защо стойностите може да не се върнат точно към началните. Не отваряй умишлено много тежки програми, за да запълниш RAM. Не инсталирай програми за „почистване на паметта“. Предай кратка таблица и извод по наблюденията.</p>\n<figure style=\"margin:16px 0\"><img src=\"https://upload.wikimedia.org/wikipedia/commons/thumb/2/28/Samsung_870_QVO_8TB_SATA_2%2C5_Zoll_Internes_Solid_State_Drive_%28SSD%29_%28MZ-77Q8T0BW%29_20211008_SSD023_corr.png/960px-Samsung_870_QVO_8TB_SATA_2%2C5_Zoll_Internes_Solid_State_Drive_%28SSD%29_%28MZ-77Q8T0BW%29_20211008_SSD023_corr.png\" alt=\"SSD е носител за трайно съхранение. Използването му за системен файл не го прави равностоен на RAM.\" decoding=\"async\" style=\"display:block;max-width:100%;height:auto\"><figcaption>SSD е носител за трайно съхранение. Използването му за системен файл не го прави равностоен на RAM. <a href=\"https://commons.wikimedia.org/wiki/File:Samsung_870_QVO_8TB_SATA_2%2C5_Zoll_Internes_Solid_State_Drive_%28SSD%29_%28MZ-77Q8T0BW%29_20211008_SSD023_corr.png\" target=\"_blank\" rel=\"noopener noreferrer\">Източник, автор и лиценз: Wikimedia Commons</a>.</figcaption></figure>"
+        },
+        "step_rules": {
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "practice",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Практическа задача",
+          "instruction": "<p>ОС показва малко налична RAM и силно натоварен диск при работа с много прозорци. Каква хипотеза ще провериш? Запиши кратко обяснение в полето за отговор.</p>\n<figure style=\"margin:16px 0\"><img src=\"https://upload.wikimedia.org/wikipedia/commons/thumb/2/28/Samsung_870_QVO_8TB_SATA_2%2C5_Zoll_Internes_Solid_State_Drive_%28SSD%29_%28MZ-77Q8T0BW%29_20211008_SSD023_corr.png/960px-Samsung_870_QVO_8TB_SATA_2%2C5_Zoll_Internes_Solid_State_Drive_%28SSD%29_%28MZ-77Q8T0BW%29_20211008_SSD023_corr.png\" alt=\"SSD е носител за трайно съхранение. Използването му за системен файл не го прави равностоен на RAM.\" decoding=\"async\" style=\"display:block;max-width:100%;height:auto\"><figcaption>SSD е носител за трайно съхранение. Използването му за системен файл не го прави равностоен на RAM. <a href=\"https://commons.wikimedia.org/wiki/File:Samsung_870_QVO_8TB_SATA_2%2C5_Zoll_Internes_Solid_State_Drive_%28SSD%29_%28MZ-77Q8T0BW%29_20211008_SSD023_corr.png\" target=\"_blank\" rel=\"noopener noreferrer\">Източник, автор и лиценз: Wikimedia Commons</a>.</figcaption></figure>",
+          "reference_answer": "Примерен отговор: Възможно е системата често да мести страници между RAM и диска. Сравнявам наличната памет и активността на диска при същата задача с по-малко отворени приложения."
+        },
+        "step_rules": {
+          "allow_ai_hint": false,
+          "automatic_feedback": true,
+          "ai_feedback": false
+        }
+      },
+      {
+        "id": "summary",
+        "step_content": {
+          "type": "information",
+          "title": "Най-важното от урока",
+          "instruction": "<p>Еднакви виртуални адреси в различни процеси могат да сочат към различни физически места. Ограниченията на достъпа предпазват програмите една от друга.</p>\n<figure style=\"margin:16px 0\"><img src=\"https://upload.wikimedia.org/wikipedia/commons/thumb/d/db/Swissbit_2GB_PC2-5300U-555.jpg/960px-Swissbit_2GB_PC2-5300U-555.jpg\" alt=\"RAM модул: физическата памет е ограничен хардуерен ресурс, споделян от системата и приложенията.\" decoding=\"async\" style=\"display:block;max-width:100%;height:auto\"><figcaption>RAM модул: физическата памет е ограничен хардуерен ресурс, споделян от системата и приложенията. <a href=\"https://commons.wikimedia.org/wiki/File:Swissbit_2GB_PC2-5300U-555.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">Източник, автор и лиценз: Wikimedia Commons</a>.</figcaption></figure>"
+        },
+        "step_rules": {
+          "allow_ai_hint": false
+        }
+      }
+    ]
+  },
+  "mission_rules": {
+    "allow_back_navigation": true,
+    "show_progress_panel": true
+  },
+  "next_mission_id": "a07bc064-8112-4331-9a68-21f89bcc46fc"
+}

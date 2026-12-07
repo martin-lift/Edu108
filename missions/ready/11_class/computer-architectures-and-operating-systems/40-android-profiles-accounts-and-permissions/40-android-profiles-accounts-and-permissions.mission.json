@@ -1,0 +1,164 @@
+{
+  "mission_version": 4,
+  "mission_id": "588cfd7d-c554-4668-a017-34488900f9a4",
+  "mission_content": {
+    "title": "ОС - Android: профили, акаунти и разрешения",
+    "class_name": "11 а",
+    "subject": "Компютърни архитектури и операционни системи",
+    "lesson": "ОС - Android: профили, акаунти и разрешения",
+    "content_format": "html",
+    "steps": [
+      {
+        "id": "intro",
+        "step_content": {
+          "type": "information",
+          "title": "За какво е този урок?",
+          "instruction": "<p>Ще разгледаш темата „Android: профили, акаунти и разрешения“ и ще приложиш наученото в кратък практически случай.</p>\n<figure style=\"margin:16px 0\"><img src=\"https://www.gstatic.com/marketing-cms/assets/images/96/11/a823933445869661c474fda7cddb/help-prevent-data-breaches-and-improve-employee-privacy.webp=n-w543-h724-fcrop64=1,0000202effffe00f-rw\" alt=\"Примерни Android настройки за сигурност и заключване. Външният вид и наличните възможности зависят от устройството.\" decoding=\"async\" style=\"display:block;max-width:100%;height:auto\"><figcaption>Примерни Android настройки за сигурност и заключване. Външният вид и наличните възможности зависят от устройството. <a href=\"https://www.android.com/enterprise/work-profile/\" target=\"_blank\" rel=\"noopener noreferrer\">Източник: Android Enterprise</a>.</figcaption></figure>"
+        },
+        "step_rules": {
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "topic-1",
+        "step_content": {
+          "type": "information",
+          "title": "Три различни понятия и Акаунт и локални данни",
+          "instruction": "<h3>Три различни понятия</h3>\n<p>В Android различаваме <strong>акаунт за услуга</strong>, <strong>потребителски профил на устройството</strong> и <strong>служебен профил</strong>. Google акаунтът предоставя достъп до определени Google услуги. Потребителският профил отделя среда на устройството, когато то поддържа няколко потребители. Служебният профил отделя служебни приложения и данни. Добавянето на втори акаунт не е същото като създаването на втори потребител.</p>\n<h3>Акаунт и локални данни</h3>\n<p>Акаунтът може да синхронизира поща, контакти или други данни според настройките. <strong>Синхронизацията</strong> поддържа съответствие между информацията на устройството и услуга, но не е автоматично независимо резервно копие. Част от данните може да е само на телефона. Един профил може да съдържа повече акаунти. Преди промяна трябва да е ясно кои данни се пазят къде.</p>\n<figure style=\"margin:16px 0\"><img src=\"https://www.gstatic.com/marketing-cms/assets/images/96/11/a823933445869661c474fda7cddb/help-prevent-data-breaches-and-improve-employee-privacy.webp=n-w543-h724-fcrop64=1,0000202effffe00f-rw\" alt=\"Примерни Android настройки за сигурност и заключване. Външният вид и наличните възможности зависят от устройството.\" decoding=\"async\" style=\"display:block;max-width:100%;height:auto\"><figcaption>Примерни Android настройки за сигурност и заключване. Външният вид и наличните възможности зависят от устройството. <a href=\"https://www.android.com/enterprise/work-profile/\" target=\"_blank\" rel=\"noopener noreferrer\">Източник: Android Enterprise</a>.</figcaption></figure>"
+        },
+        "step_rules": {
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "topic-3",
+        "step_content": {
+          "type": "information",
+          "title": "Заключване на устройството и Изолация на приложенията",
+          "instruction": "<h3>Заключване на устройството</h3>\n<p>PIN, парола или графичен шаблон могат да защитават входа до устройството. <strong>Биометрията</strong> използва характеристика като пръстов отпечатък или лице, ако е поддържана. В определени случаи системата изисква основния PIN или парола. Това удостоверява потребителя пред устройството; входът в онлайн акаунт може да изисква отделна проверка. Настройките зависят от модела, версията и организационните правила.</p><figure><img src=\"https://www.gstatic.com/marketing-cms/assets/images/96/11/a823933445869661c474fda7cddb/help-prevent-data-breaches-and-improve-employee-privacy.webp=n-w543-h724-fcrop64=1,0000202effffe00f-rw\" alt=\"Примерни Android настройки за сигурност и заключване. Външният вид и наличните възможности зависят от устройството.\" loading=\"lazy\" decoding=\"async\"><figcaption>Примерни Android настройки за сигурност и заключване. Външният вид и наличните възможности зависят от устройството. <a href=\"https://www.android.com/enterprise/work-profile/\" target=\"_blank\" rel=\"noopener noreferrer\">Източник: Android Enterprise</a>.</figcaption></figure>\n<h3>Изолация на приложенията</h3>\n<p>Приложенията обикновено работят в отделена среда с ограничен достъп до чужди данни. Тази <strong>изолация</strong> е основа на сигурността, но приложението може да получи разрешен достъп до камера, местоположение и други ресурси. Изолирано приложение не означава непременно безопасно приложение: значение имат неговото поведение, източникът и предоставените права.</p>"
+        },
+        "step_rules": {
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "topic-5",
+        "step_content": {
+          "type": "information",
+          "title": "Разрешения за ресурси и Еднократен и ограничен достъп",
+          "instruction": "<h3>Разрешения за ресурси</h3>\n<p><strong>Разрешението</strong> определя достъпа на приложение до защитена възможност или информация. Например камерата е нужна за заснемане, а микрофонът — за звук. В съвременни версии може да има различни варианти за достъп до местоположение или снимки. Избираме според конкретната функция, която използваме, вместо да даваме всички права без преценка.</p>\n<h3>Еднократен и ограничен достъп</h3>\n<p>Според версията и вида на разрешението Android може да предлага „само този път“, „при използване“ или други ограничения. На някои устройства може да се избира приблизително вместо точно местоположение. Отказът може да ограничи конкретна функция, без да прави цялото приложение неизползваемо. За файлове изборът на конкретен документ чрез системния прозорец може да е по-ограничен достъп от достъп до цялото съхранение.</p><figure><img src=\"https://developer.android.com/static/images/training/permissions/one-time-prompt.svg\" alt=\"Пример за избор при достъп до местоположение: при използване, само този път или отказ. Това са разрешения на приложение, а не нов потребителски акаунт.\" loading=\"lazy\" decoding=\"async\"><figcaption>Пример за избор при достъп до местоположение: при използване, само този път или отказ. Това са разрешения на приложение, а не нов потребителски акаунт. <a href=\"https://developer.android.com/training/permissions/requesting\" target=\"_blank\" rel=\"noopener noreferrer\">Източник: Android Developers</a>.</figcaption></figure>"
+        },
+        "step_rules": {
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "check",
+        "step_content": {
+          "type": "multiple_choice",
+          "title": "Провери разбирането си",
+          "instruction": "<p>Кои твърдения са верни за разрешенията на приложенията? Избери всички верни отговори.</p>\n<figure style=\"margin:16px 0\"><img src=\"https://www.gstatic.com/marketing-cms/assets/images/96/11/a823933445869661c474fda7cddb/help-prevent-data-breaches-and-improve-employee-privacy.webp=n-w543-h724-fcrop64=1,0000202effffe00f-rw\" alt=\"Примерни Android настройки за сигурност и заключване. Външният вид и наличните възможности зависят от устройството.\" decoding=\"async\" style=\"display:block;max-width:100%;height:auto\"><figcaption>Примерни Android настройки за сигурност и заключване. Външният вид и наличните възможности зависят от устройството. <a href=\"https://www.android.com/enterprise/work-profile/\" target=\"_blank\" rel=\"noopener noreferrer\">Източник: Android Enterprise</a>.</figcaption></figure>",
+          "options": [
+            {
+              "id": "opt-3",
+              "text": "Може да се преглеждат дадените права."
+            },
+            {
+              "id": "opt-6",
+              "text": "Ако приложението е познато, всяко разрешение е необходимо."
+            },
+            {
+              "id": "opt-1",
+              "text": "Разрешението може да се отнася до камера или микрофон."
+            },
+            {
+              "id": "opt-4",
+              "text": "Инсталиране на приложение дава автоматично достъп до всички ресурси."
+            },
+            {
+              "id": "opt-2",
+              "text": "Достъпът зависи от нужната функция на приложението."
+            },
+            {
+              "id": "opt-5",
+              "text": "Промяна на разрешение сменя акаунта за вход."
+            }
+          ],
+          "correct_option_ids": [
+            "opt-3",
+            "opt-1",
+            "opt-2"
+          ],
+          "feedback": "Разрешението отваря достъп до конкретен ресурс. Преценявай дали той е нужен за функцията, която използваш."
+        },
+        "step_rules": {
+          "allow_ai_hint": false,
+          "automatic_feedback": true
+        }
+      },
+      {
+        "id": "topic-7",
+        "step_content": {
+          "type": "information",
+          "title": "Преглед на вече дадени права и Служебен профил",
+          "instruction": "<h3>Преглед на вече дадени права</h3>\n<p>В настройките на приложението или в мениджъра на разрешенията може да се види достъпът до камера, микрофон, местоположение и други категории. Имената и пътищата до тези менюта се различават между устройствата. Проверяваме кое приложение има нужда от коя функция. Не правим извод само по името на разрешението; разглеждаме и предназначението и поведението.</p>\n<h3>Служебен профил</h3>\n<p><strong>Служебният профил</strong> позволява отделяне на работни приложения и данни под управление на организация. Служебните приложения често имат значка с куфарче. В тях може да действат различни правила за инсталиране, споделяне и заключване. Възможността за пауза на профила и конкретното управление зависят от настройката. Служебният профил не е просто папка с работни файлове.</p><figure><img src=\"https://learn.microsoft.com/en-us/intune/user-help/enrollment/media/work-profile-android/google-pixel-4-app-drawer-android.png\" alt=\"Раздел Work на Android устройство. Значките с куфарче помагат да се различат служебните приложения от личните.\" loading=\"lazy\" decoding=\"async\"><figcaption>Раздел Work на Android устройство. Значките с куфарче помагат да се различат служебните приложения от личните. <a href=\"https://learn.microsoft.com/en-us/intune/user-help/enrollment/work-profile-android\" target=\"_blank\" rel=\"noopener noreferrer\">Източник: Microsoft Learn</a>.</figcaption></figure>"
+        },
+        "step_rules": {
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "topic-9",
+        "step_content": {
+          "type": "information",
+          "title": "Сравнение с Windows и Linux",
+          "instruction": "<p>Правата на приложенията в Android не съвпадат с класическите потребителски групи и файлови разрешения в Windows или Linux. Съществуват вътрешни системни механизми за самоличности, но потребителят обичайно избира достъп до функции през диалози и настройки. Google акаунтът и служебният профил не са равнозначни на класически вход в Windows AD DS домейн. Винаги уточняваме какъв вид акаунт или профил имаме предвид.</p>\n<figure style=\"margin:16px 0\"><img src=\"https://learn.microsoft.com/en-us/intune/user-help/enrollment/media/work-profile-android/google-pixel-4-app-drawer-android.png\" alt=\"Раздел Work на Android устройство. Значките с куфарче помагат да се различат служебните приложения от личните.\" decoding=\"async\" style=\"display:block;max-width:100%;height:auto\"><figcaption>Раздел Work на Android устройство. Значките с куфарче помагат да се различат служебните приложения от личните. <a href=\"https://learn.microsoft.com/en-us/intune/user-help/enrollment/work-profile-android\" target=\"_blank\" rel=\"noopener noreferrer\">Източник: Microsoft Learn</a>.</figcaption></figure>"
+        },
+        "step_rules": {
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "work-context",
+        "step_content": {
+          "type": "information",
+          "title": "Приложи наученото",
+          "instruction": "<p>Разгледай показаните екрани. За приложение за снимане, приложение за маршрут и обикновен калкулатор предложи разумни разрешения и обясни избора. Посочи разликата между Google акаунт, потребител на устройството и служебен профил. Разгледай примерния екран с разрешения. Не е нужно да добавяш акаунти, служебни профили или да променяш личния си телефон.</p>\n<figure style=\"margin:16px 0\"><img src=\"https://learn.microsoft.com/en-us/intune/user-help/enrollment/media/work-profile-android/google-pixel-4-app-drawer-android.png\" alt=\"Раздел Work на Android устройство. Значките с куфарче помагат да се различат служебните приложения от личните.\" decoding=\"async\" style=\"display:block;max-width:100%;height:auto\"><figcaption>Раздел Work на Android устройство. Значките с куфарче помагат да се различат служебните приложения от личните. <a href=\"https://learn.microsoft.com/en-us/intune/user-help/enrollment/work-profile-android\" target=\"_blank\" rel=\"noopener noreferrer\">Източник: Microsoft Learn</a>.</figcaption></figure>"
+        },
+        "step_rules": {
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "practice",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Практическа задача",
+          "instruction": "<p>Приложение за фенерче иска контакти и местоположение. Какво решение вземаш и защо? Запиши кратко обяснение в полето за отговор.</p>\n<figure style=\"margin:16px 0\"><img src=\"https://learn.microsoft.com/en-us/intune/user-help/enrollment/media/work-profile-android/google-pixel-4-app-drawer-android.png\" alt=\"Раздел Work на Android устройство. Значките с куфарче помагат да се различат служебните приложения от личните.\" decoding=\"async\" style=\"display:block;max-width:100%;height:auto\"><figcaption>Раздел Work на Android устройство. Значките с куфарче помагат да се различат служебните приложения от личните. <a href=\"https://learn.microsoft.com/en-us/intune/user-help/enrollment/work-profile-android\" target=\"_blank\" rel=\"noopener noreferrer\">Източник: Microsoft Learn</a>.</figcaption></figure>",
+          "reference_answer": "Примерен отговор: Отказвам разрешенията, защото функцията на фенерчето не изисква тези данни. Ако приложението настоява, избирам друго."
+        },
+        "step_rules": {
+          "allow_ai_hint": false,
+          "automatic_feedback": true,
+          "ai_feedback": false
+        }
+      },
+      {
+        "id": "summary",
+        "step_content": {
+          "type": "information",
+          "title": "Най-важното от урока",
+          "instruction": "<p>Разрешението отваря достъп до конкретен ресурс. Преценявай дали той е нужен за функцията, която използваш.</p>\n<figure style=\"margin:16px 0\"><img src=\"https://www.gstatic.com/marketing-cms/assets/images/96/11/a823933445869661c474fda7cddb/help-prevent-data-breaches-and-improve-employee-privacy.webp=n-w543-h724-fcrop64=1,0000202effffe00f-rw\" alt=\"Примерни Android настройки за сигурност и заключване. Външният вид и наличните възможности зависят от устройството.\" decoding=\"async\" style=\"display:block;max-width:100%;height:auto\"><figcaption>Примерни Android настройки за сигурност и заключване. Външният вид и наличните възможности зависят от устройството. <a href=\"https://www.android.com/enterprise/work-profile/\" target=\"_blank\" rel=\"noopener noreferrer\">Източник: Android Enterprise</a>.</figcaption></figure>"
+        },
+        "step_rules": {
+          "allow_ai_hint": false
+        }
+      }
+    ]
+  },
+  "mission_rules": {
+    "allow_back_navigation": true,
+    "show_progress_panel": true
+  },
+  "next_mission_id": "920a4e08-43fb-4ab8-8470-f78c25138e28"
+}

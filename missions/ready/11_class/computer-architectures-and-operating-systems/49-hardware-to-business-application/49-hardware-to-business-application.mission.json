@@ -1,0 +1,142 @@
+{
+  "mission_version": 4,
+  "mission_id": "cb60a0eb-ebd2-4825-a93c-3cf0fad1faed",
+  "mission_content": {
+    "title": "Преговор и обобщение - От хардуера до бизнес приложението",
+    "class_name": "11 а",
+    "subject": "Компютърни архитектури и операционни системи",
+    "lesson": "Преговор и обобщение - От хардуера до бизнес приложението",
+    "content_format": "html",
+    "steps": [
+      {
+        "id": "intro",
+        "step_content": {
+          "type": "information",
+          "title": "За какво е този урок?",
+          "instruction": "<p>Ще свържем наученото в една работеща система: физически компютър, операционна система, виртуална среда, услуга и бизнес приложение.</p>\n<figure style=\"margin:16px 0\"><img src=\"https://upload.wikimedia.org/wikipedia/commons/thumb/e/e1/Operating_system_placement.svg/960px-Operating_system_placement.svg.png\" alt=\"ОС между приложенията и хардуера: общата основа на работещата среда.\" decoding=\"async\" style=\"display:block;max-width:100%;height:auto\"><figcaption>ОС между приложенията и хардуера: общата основа на работещата среда. <a href=\"https://commons.wikimedia.org/wiki/File:Operating_system_placement.svg\" target=\"_blank\" rel=\"noopener noreferrer\">Wikimedia Commons — автор и лиценз</a></figcaption></figure>"
+        },
+        "step_rules": {
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "topic-1",
+        "step_content": {
+          "type": "information",
+          "title": "Физическите ресурси поставят граници и ОС управлява хардуера и достъпа",
+          "instruction": "<h3>Физическите ресурси поставят граници</h3>\n<p>Процесорът изпълнява инструкции, RAM пази работните данни, а дискът — файловете и инсталираните програми. Мрежовата карта осигурява обмен с други устройства. Недостатъчната RAM или запълненият диск могат да затруднят едновременно ОС, виртуалната машина и приложението.</p><p>Първо определяме задачата и броя потребители, след това преценяваме ресурсите. Няма една универсална конфигурация за всяко бизнес приложение.</p>\n<h3>ОС управлява хардуера и достъпа</h3>\n<p>ОС управлява процеси, памет, файлове и устройства и предоставя услуги на приложенията. <strong>Драйвер</strong> е компонентът, чрез който ОС работи с конкретен вид устройство. <strong>Акаунтът</strong> определя самоличността, а правата — разрешените действия.</p><p>Ако приложението не може да запише файл, причината може да е липса на място или недостатъчни права, а не повреден процесор. Проверяваме наблюдаваното действие, вместо да гадаем по общото „не работи“.</p><figure><img src=\"https://upload.wikimedia.org/wikipedia/commons/thumb/e/e1/Operating_system_placement.svg/960px-Operating_system_placement.svg.png\" alt=\"ОС между приложенията и хардуера: общата основа на работещата среда.\" loading=\"lazy\" decoding=\"async\"><figcaption>ОС между приложенията и хардуера: общата основа на работещата среда. <a href=\"https://commons.wikimedia.org/wiki/File:Operating_system_placement.svg\" target=\"_blank\" rel=\"noopener noreferrer\">Wikimedia Commons — автор и лиценз</a></figcaption></figure>"
+        },
+        "step_rules": {
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "topic-3",
+        "step_content": {
+          "type": "information",
+          "title": "Къде се включва виртуализацията и От услуга до потребителски резултат",
+          "instruction": "<h3>Къде се включва виртуализацията</h3>\n<p>Хипервайзорът предоставя виртуални ресурси на гостуваща ОС. Така отделяме среда за тест или услуга, но не създаваме неограничен хардуер. Две гости и Windows върху един хост споделят физическите възможности.</p><p>Snapshot може да помогне преди пробна настройка. Независимото резервно копие е нужно и при загуба на хоста. Изолацията също не отменя обновяването и правилното управление на достъпа.</p>\n<h3>От услуга до потребителски резултат</h3>\n<p>Уеб сървърът приема заявки, приложението изпълнява бизнес правилата, а базата данни пази свързаните записи. Браузърът на работното място е клиент. При SaaS част от инфраструктурата се управлява от доставчика, но организацията продължава да управлява своите потребители и данни според модела на услугата.</p><p>Работещ уеб сървър не е доказателство за работеща поръчка. Проверяваме целия път: вход, отваряне на модул, тестов запис, повторно прочитане и разрешен достъп.</p><figure><img src=\"https://upload.wikimedia.org/wikipedia/commons/thumb/0/08/Hardware_Virtualization_%28copy%29.svg/960px-Hardware_Virtualization_%28copy%29.svg.png\" alt=\"Хардуер, слой за виртуализация и отделни гостуващи системи.\" loading=\"lazy\" decoding=\"async\"><figcaption>Хардуер, слой за виртуализация и отделни гостуващи системи. <a href=\"https://commons.wikimedia.org/wiki/File:Hardware_Virtualization_%28copy%29.svg\" target=\"_blank\" rel=\"noopener noreferrer\">Wikimedia Commons — автор и лиценз</a></figcaption></figure>"
+        },
+        "step_rules": {
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "topic-5",
+        "step_content": {
+          "type": "information",
+          "title": "Подреждаме внедряването и Търсим проблем последователно",
+          "instruction": "<h3>Подреждаме внедряването</h3>\n<ol><li>Описваме потребители, задачи и нужни данни.</li><li>Избираме ресурси и съвместима ОС.</li><li>Подготвяме виртуална среда, ако е необходима.</li><li>Настройваме услуга, приложение, акаунти и разрешения.</li><li>Проверяваме с измислени данни от подходящ клиент.</li><li>Осигуряваме обновяване, копия и отговорник.</li></ol><p>Тези стъпки са зависими: не проверяваме уеб приложението от външен компютър, преди да е подготвена разрешената мрежова връзка.</p>\n<h3>Търсим проблем последователно</h3>\n<p>Ако локалната страница работи, но клиентът не я достига, сравняваме адреса, порта и мрежовия път. Ако входът е успешен, но записът е отказан, разглеждаме ролята и разрешенията. Ако всичко е бавно, наблюдаваме натоварването, свободната памет и диска.</p><p>Променяме по една обоснована настройка, записваме резултата и повтаряме първоначалната проверка. Отчетът свързва симптома с доказателствата и решението.</p><figure><img src=\"https://upload.wikimedia.org/wikipedia/commons/thumb/c/c9/Client-server-model.svg/960px-Client-server-model.svg.png\" alt=\"Клиенти изпращат заявки към общ сървър и получават отговори.\" loading=\"lazy\" decoding=\"async\"><figcaption>Клиенти изпращат заявки към общ сървър и получават отговори. <a href=\"https://commons.wikimedia.org/wiki/File:Client-server-model.svg\" target=\"_blank\" rel=\"noopener noreferrer\">Wikimedia Commons — автор и лиценз</a></figcaption></figure>"
+        },
+        "step_rules": {
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "check",
+        "step_content": {
+          "type": "multiple_choice",
+          "title": "Провери разбирането си",
+          "instruction": "<p>Кои проверки помагат да откриеш къде спира една услуга? Избери всички верни отговори.</p>\n<figure style=\"margin:16px 0\"><img src=\"https://upload.wikimedia.org/wikipedia/commons/thumb/0/08/Hardware_Virtualization_%28copy%29.svg/960px-Hardware_Virtualization_%28copy%29.svg.png\" alt=\"Хардуер, слой за виртуализация и отделни гостуващи системи.\" decoding=\"async\" style=\"display:block;max-width:100%;height:auto\"><figcaption>Хардуер, слой за виртуализация и отделни гостуващи системи. <a href=\"https://commons.wikimedia.org/wiki/File:Hardware_Virtualization_%28copy%29.svg\" target=\"_blank\" rel=\"noopener noreferrer\">Wikimedia Commons — автор и лиценз</a></figcaption></figure>",
+          "options": [
+            {
+              "id": "opt-4",
+              "text": "Смяна на хардуера преди наблюдение."
+            },
+            {
+              "id": "opt-2",
+              "text": "Проверка дали работят ОС и услугата."
+            },
+            {
+              "id": "opt-5",
+              "text": "При работещ браузър се приема, че сървърът няма проблем."
+            },
+            {
+              "id": "opt-3",
+              "text": "Проверка на достъпа от клиента с конкретна задача."
+            },
+            {
+              "id": "opt-6",
+              "text": "Отказ на един акаунт доказва дефект на диска."
+            },
+            {
+              "id": "opt-1",
+              "text": "Проверка дали работи физическият или виртуалният компютър."
+            }
+          ],
+          "correct_option_ids": [
+            "opt-2",
+            "opt-3",
+            "opt-1"
+          ],
+          "feedback": "Проследи веригата от ресурси и ОС, през услугата, до клиентската заявка и правата. Така ограничаваш възможните причини."
+        },
+        "step_rules": {
+          "allow_ai_hint": false,
+          "automatic_feedback": true
+        }
+      },
+      {
+        "id": "work-context",
+        "step_content": {
+          "type": "information",
+          "title": "Приложи наученото",
+          "instruction": "<p>Начертайте в тетрадката пътя „служител → браузър → уеб услуга → приложение → данни“ и отбележете къде участват ОС и хардуерът. За два примерни проблема посочете първа проверка и очаквано доказателство, без да променяте училищната система.</p>\n<figure style=\"margin:16px 0\"><img src=\"https://upload.wikimedia.org/wikipedia/commons/thumb/c/c9/Client-server-model.svg/960px-Client-server-model.svg.png\" alt=\"Клиенти изпращат заявки към общ сървър и получават отговори.\" decoding=\"async\" style=\"display:block;max-width:100%;height:auto\"><figcaption>Клиенти изпращат заявки към общ сървър и получават отговори. <a href=\"https://commons.wikimedia.org/wiki/File:Client-server-model.svg\" target=\"_blank\" rel=\"noopener noreferrer\">Wikimedia Commons — автор и лиценз</a></figcaption></figure>"
+        },
+        "step_rules": {
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "practice",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Практическа задача",
+          "instruction": "<p>Бизнес приложението се отваря, но служител не може да запише поръчка. Какво ще провериш и как ще потвърдиш решението? Запиши кратко обяснение в полето за отговор.</p>\n<figure style=\"margin:16px 0\"><img src=\"https://upload.wikimedia.org/wikipedia/commons/thumb/c/c9/Client-server-model.svg/960px-Client-server-model.svg.png\" alt=\"Клиенти изпращат заявки към общ сървър и получават отговори.\" decoding=\"async\" style=\"display:block;max-width:100%;height:auto\"><figcaption>Клиенти изпращат заявки към общ сървър и получават отговори. <a href=\"https://commons.wikimedia.org/wiki/File:Client-server-model.svg\" target=\"_blank\" rel=\"noopener noreferrer\">Wikimedia Commons — автор и лиценз</a></figcaption></figure>",
+          "reference_answer": "Примерен отговор: Опитвам с тестова поръчка. Сравнявам правата на пробен потребител и реакцията на приложението. След разрешена корекция повтарям същата операция и проверявам записа."
+        },
+        "step_rules": {
+          "allow_ai_hint": false,
+          "automatic_feedback": true,
+          "ai_feedback": false
+        }
+      },
+      {
+        "id": "summary",
+        "step_content": {
+          "type": "information",
+          "title": "Най-важното от урока",
+          "instruction": "<p>Проследи веригата от ресурси и ОС, през услугата, до клиентската заявка и правата. Така ограничаваш възможните причини.</p>\n<figure style=\"margin:16px 0\"><img src=\"https://upload.wikimedia.org/wikipedia/commons/thumb/e/e1/Operating_system_placement.svg/960px-Operating_system_placement.svg.png\" alt=\"ОС между приложенията и хардуера: общата основа на работещата среда.\" decoding=\"async\" style=\"display:block;max-width:100%;height:auto\"><figcaption>ОС между приложенията и хардуера: общата основа на работещата среда. <a href=\"https://commons.wikimedia.org/wiki/File:Operating_system_placement.svg\" target=\"_blank\" rel=\"noopener noreferrer\">Wikimedia Commons — автор и лиценз</a></figcaption></figure>"
+        },
+        "step_rules": {
+          "allow_ai_hint": false
+        }
+      }
+    ]
+  },
+  "mission_rules": {
+    "allow_back_navigation": true,
+    "show_progress_panel": true
+  },
+  "next_mission_id": "af58193b-9d08-4c81-8556-cd26a5ee6096"
+}

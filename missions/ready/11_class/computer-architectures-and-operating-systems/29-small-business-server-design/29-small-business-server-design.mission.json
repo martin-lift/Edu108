@@ -1,0 +1,164 @@
+{
+  "mission_version": 4,
+  "mission_id": "64c9facb-a51c-4763-8f30-fdb521fc7777",
+  "mission_content": {
+    "title": "Сървъри - Проектиране за малка фирма",
+    "class_name": "11 а",
+    "subject": "Компютърни архитектури и операционни системи",
+    "lesson": "Сървъри - Проектиране за малка фирма",
+    "content_format": "html",
+    "steps": [
+      {
+        "id": "intro",
+        "step_content": {
+          "type": "information",
+          "title": "За какво е този урок?",
+          "instruction": "<p>Ще разгледаш темата „Проектиране за малка фирма“ и ще приложиш наученото в кратък практически случай.</p>\n<figure style=\"margin:16px 0\"><img src=\"https://upload.wikimedia.org/wikipedia/commons/thumb/c/c9/Client-server-model.svg/960px-Client-server-model.svg.png\" alt=\"Схема клиент–сървър: при проектирането отбелязваме потребителите, заявките и услугите.\" decoding=\"async\" style=\"display:block;max-width:100%;height:auto\"><figcaption>Схема клиент–сървър: при проектирането отбелязваме потребителите, заявките и услугите. <a href=\"https://commons.wikimedia.org/wiki/File:Client-server-model.svg\" target=\"_blank\" rel=\"noopener noreferrer\">Източник, автор и лиценз: Wikimedia Commons</a>.</figcaption></figure>"
+        },
+        "step_rules": {
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "topic-1",
+        "step_content": {
+          "type": "information",
+          "title": "Първо задачите на фирмата и Събери изискванията",
+          "instruction": "<h3>Първо задачите на фирмата</h3>\n<p>Проектирането започва с въпроса <strong>„Каква работа трябва да може да се върши?“</strong>. Малка фирма може да има нужда от общи документи, счетоводна програма, поръчки и електронна поща. Списъкът с услуги се прави преди избора на кутия, процесор или доставчик. Понякога готова онлайн услуга покрива потребността без собствен сървър в офиса.</p>\n<h3>Събери изискванията</h3>\n<p><strong>Изискването</strong> описва необходимото поведение или ограничение: колко хора работят едновременно, какви приложения използват, колко данни пазят и откъде влизат. „Имаме 15 служители“ не означава непременно 15 едновременно активни потребители. Важни са и часовете на работа и колко дълго фирмата може да остане без услугата. Това определя нужните ресурси и защити.</p><figure><img src=\"https://upload.wikimedia.org/wikipedia/commons/thumb/c/c9/Client-server-model.svg/960px-Client-server-model.svg.png\" alt=\"Схема клиент–сървър: при проектирането отбелязваме потребителите, заявките и услугите.\" loading=\"lazy\" decoding=\"async\"><figcaption>Схема клиент–сървър: при проектирането отбелязваме потребителите, заявките и услугите. <a href=\"https://commons.wikimedia.org/wiki/File:Client-server-model.svg\" target=\"_blank\" rel=\"noopener noreferrer\">Източник, автор и лиценз: Wikimedia Commons</a>.</figcaption></figure>"
+        },
+        "step_rules": {
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "topic-3",
+        "step_content": {
+          "type": "information",
+          "title": "Определи сървърните роли и Планирай CPU и RAM",
+          "instruction": "<h3>Определи сървърните роли</h3>\n<p><strong>Ролята</strong> е конкретното предназначение на сървърния софтуер. Файловата услуга предоставя общи папки, приложната обработва бизнес операции, а базата данни пази организирани записи. Една машина може да изпълнява повече роли, но тогава те споделят ресурси и общ риск при отказ. За всяка роля посочи потребителите и информацията, до която трябва да имат достъп.</p>\n<h3>Планирай CPU и RAM</h3>\n<p><strong>CPU</strong> е централният процесор, а <strong>RAM</strong> — оперативната памет за текущата работа. Проверяваме изискванията на конкретното приложение и добавяме разумен запас за растеж. Броят потребители сам по себе си не определя точно нужната RAM: важни са обработката и обемът на активните данни. Използвай измервания или пробна среда, когато задачата го позволява.</p>\n<figure style=\"margin:16px 0\"><img src=\"https://upload.wikimedia.org/wikipedia/commons/thumb/c/c9/Client-server-model.svg/960px-Client-server-model.svg.png\" alt=\"Схема клиент–сървър: при проектирането отбелязваме потребителите, заявките и услугите.\" decoding=\"async\" style=\"display:block;max-width:100%;height:auto\"><figcaption>Схема клиент–сървър: при проектирането отбелязваме потребителите, заявките и услугите. <a href=\"https://commons.wikimedia.org/wiki/File:Client-server-model.svg\" target=\"_blank\" rel=\"noopener noreferrer\">Източник, автор и лиценз: Wikimedia Commons</a>.</figcaption></figure>"
+        },
+        "step_rules": {
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "topic-5",
+        "step_content": {
+          "type": "information",
+          "title": "Планирай съхранение и мрежа и Локално решение",
+          "instruction": "<h3>Планирай съхранение и мрежа</h3>\n<p>При съхранението разглеждаме капацитет, скорост и очаквано нарастване на данните. Например 80 GB работни файлове и прогноза за още 40 GB през следващата година означават поне 120 GB само за тези файлове; отделно са нужни място за системата и свободен запас. <strong>Мрежовият капацитет</strong> показва колко данни могат да се пренасят за време. Големи изображения и видео натоварват връзката различно от кратки текстови записи.</p><figure><img src=\"https://upload.wikimedia.org/wikipedia/commons/thumb/6/69/Wikimedia_Foundation_Servers-8055_35.jpg/960px-Wikimedia_Foundation_Servers-8055_35.jpg\" alt=\"Сървърни шкафове: собствената инфраструктура изисква място, охлаждане и обслужване.\" loading=\"lazy\" decoding=\"async\"><figcaption>Сървърни шкафове: собствената инфраструктура изисква място, охлаждане и обслужване. <a href=\"https://commons.wikimedia.org/wiki/File:Wikimedia_Foundation_Servers-8055_35.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">Източник, автор и лиценз: Wikimedia Commons</a>.</figcaption></figure>\n<h3>Локално решение</h3>\n<p>При <strong>локално решение</strong> сървърът е в офиса или под прякото управление на фирмата. Вътрешните услуги могат да работят в локалната мрежа и при липса на интернет, ако всички необходими зависимости са налични там. Фирмата трябва да организира помещението, захранването, охлаждането, обновяванията и обслужването. При достъп отвън са нужни допълнително планиране и защитена връзка.</p>"
+        },
+        "step_rules": {
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "topic-7",
+        "step_content": {
+          "type": "information",
+          "title": "Облачна услуга и Копия и резервираност",
+          "instruction": "<h3>Облачна услуга</h3>\n<p><strong>Облакът</strong> предоставя изчислителни ресурси или готови приложения през мрежа от инфраструктура на доставчик. Може да наемем виртуален сървър или да използваме готова услуга за документи. Това са различни степени на поета от доставчика поддръжка. Проверяват се интернет връзката, условията за достъп и възстановяване, възможността да изнесем данните и повтарящите се разходи. Паролите и правата на потребителите остават важни.</p>\n<h3>Копия и резервираност</h3>\n<p><strong>Резервното копие</strong> е отделна запазена версия, от която могат да се възстановят данни. <strong>Резервираността</strong> използва допълнителен компонент или път, за да намали прекъсването при отказ. Например UPS — непрекъсваемо захранване с батерия — дава време при отпадане на тока, но не връща изтрит файл. Определи кой прави копията, къде се пазят и как се проверява възстановяването.</p><figure><img src=\"https://upload.wikimedia.org/wikipedia/commons/thumb/f/f4/UPSFrontView.jpg/960px-UPSFrontView.jpg\" alt=\"UPS осигурява време при отпадане на тока. Планът включва и копия, и действия при продължително прекъсване.\" loading=\"lazy\" decoding=\"async\"><figcaption>UPS осигурява време при отпадане на тока. Планът включва и копия, и действия при продължително прекъсване. <a href=\"https://commons.wikimedia.org/wiki/File:UPSFrontView.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">Източник, автор и лиценз: Wikimedia Commons</a>.</figcaption></figure>"
+        },
+        "step_rules": {
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "check",
+        "step_content": {
+          "type": "multiple_choice",
+          "title": "Провери разбирането си",
+          "instruction": "<p>Кои задачи решават копията и резервираността? Избери всички верни отговори.</p>\n<figure style=\"margin:16px 0\"><img src=\"https://upload.wikimedia.org/wikipedia/commons/thumb/6/69/Wikimedia_Foundation_Servers-8055_35.jpg/960px-Wikimedia_Foundation_Servers-8055_35.jpg\" alt=\"Сървърни шкафове: собствената инфраструктура изисква място, охлаждане и обслужване.\" decoding=\"async\" style=\"display:block;max-width:100%;height:auto\"><figcaption>Сървърни шкафове: собствената инфраструктура изисква място, охлаждане и обслужване. <a href=\"https://commons.wikimedia.org/wiki/File:Wikimedia_Foundation_Servers-8055_35.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">Източник, автор и лиценз: Wikimedia Commons</a>.</figcaption></figure>",
+          "options": [
+            {
+              "id": "opt-6",
+              "text": "Една мярка е достатъчна независимо от вида на инцидента."
+            },
+            {
+              "id": "opt-1",
+              "text": "Копие помага да възстановиш предишно състояние."
+            },
+            {
+              "id": "opt-4",
+              "text": "Резервираният компонент винаги връща изтрит файл."
+            },
+            {
+              "id": "opt-2",
+              "text": "Резервиран компонент може да позволи работа след отказ."
+            },
+            {
+              "id": "opt-5",
+              "text": "Наличието на копие гарантира моментно възстановяване."
+            },
+            {
+              "id": "opt-3",
+              "text": "И двете мерки се планират спрямо приемливото прекъсване."
+            }
+          ],
+          "correct_option_ids": [
+            "opt-1",
+            "opt-2",
+            "opt-3"
+          ],
+          "feedback": "Копието пази данни за възстановяване. Резервираността подпомага непрекъснатата работа. Срокът за връщане на услугата и допустимата загуба на данни са различни изисквания."
+        },
+        "step_rules": {
+          "allow_ai_hint": false,
+          "automatic_feedback": true
+        }
+      },
+      {
+        "id": "topic-9",
+        "step_content": {
+          "type": "information",
+          "title": "Обща цена и отговорности",
+          "instruction": "<p>Освен покупната цена включи лицензи, абонаменти, електричество, интернет, копия, гаранция и време за поддръжка. Сравнявай решенията за един и същ период, например три години, с оферти или условни стойности в учебната среда. Запиши кой реагира при проблем и как се прехвърлят услугите при смяна на решение. Евтиният старт може да води до по-голям разход при престой.</p>\n<figure style=\"margin:16px 0\"><img src=\"https://upload.wikimedia.org/wikipedia/commons/thumb/f/f4/UPSFrontView.jpg/960px-UPSFrontView.jpg\" alt=\"UPS осигурява време при отпадане на тока. Планът включва и копия, и действия при продължително прекъсване.\" decoding=\"async\" style=\"display:block;max-width:100%;height:auto\"><figcaption>UPS осигурява време при отпадане на тока. Планът включва и копия, и действия при продължително прекъсване. <a href=\"https://commons.wikimedia.org/wiki/File:UPSFrontView.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">Източник, автор и лиценз: Wikimedia Commons</a>.</figcaption></figure>"
+        },
+        "step_rules": {
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "work-context",
+        "step_content": {
+          "type": "information",
+          "title": "Приложи наученото",
+          "instruction": "<p>Фирма има 12 служители, от които до 8 работят едновременно, общи документи и приложение за поръчки. Част от хората работят от дома. Направи схема с клиенти, услуги, данни и копия. Сравни локален сървър и облачна услуга по пет критерия от урока. Посочи необходимите допълнителни данни, преди да предложиш точна конфигурация, и опиши действията при отпадане на интернет. Предай кратка обосновка в документ; не е нужна инсталация.</p>\n<figure style=\"margin:16px 0\"><img src=\"https://upload.wikimedia.org/wikipedia/commons/thumb/f/f4/UPSFrontView.jpg/960px-UPSFrontView.jpg\" alt=\"UPS осигурява време при отпадане на тока. Планът включва и копия, и действия при продължително прекъсване.\" decoding=\"async\" style=\"display:block;max-width:100%;height:auto\"><figcaption>UPS осигурява време при отпадане на тока. Планът включва и копия, и действия при продължително прекъсване. <a href=\"https://commons.wikimedia.org/wiki/File:UPSFrontView.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">Източник, автор и лиценз: Wikimedia Commons</a>.</figcaption></figure>"
+        },
+        "step_rules": {
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "practice",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Практическа задача",
+          "instruction": "<p>Предложи план за малък офис с общи документи и кратки допустими прекъсвания. Запиши кратко обяснение в полето за отговор.</p>\n<figure style=\"margin:16px 0\"><img src=\"https://upload.wikimedia.org/wikipedia/commons/thumb/f/f4/UPSFrontView.jpg/960px-UPSFrontView.jpg\" alt=\"UPS осигурява време при отпадане на тока. Планът включва и копия, и действия при продължително прекъсване.\" decoding=\"async\" style=\"display:block;max-width:100%;height:auto\"><figcaption>UPS осигурява време при отпадане на тока. Планът включва и копия, и действия при продължително прекъсване. <a href=\"https://commons.wikimedia.org/wiki/File:UPSFrontView.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">Източник, автор и лиценз: Wikimedia Commons</a>.</figcaption></figure>",
+          "reference_answer": "Примерен отговор: Описвам общата файлова услуга, мрежата и желаното време за възстановяване. Планирам отделни копия и пробно възстановяване. Подбирам UPS и резервираност според допустимото прекъсване."
+        },
+        "step_rules": {
+          "allow_ai_hint": false,
+          "automatic_feedback": true,
+          "ai_feedback": false
+        }
+      },
+      {
+        "id": "summary",
+        "step_content": {
+          "type": "information",
+          "title": "Най-важното от урока",
+          "instruction": "<p>Копието пази данни за възстановяване. Резервираността подпомага непрекъснатата работа. Срокът за връщане на услугата и допустимата загуба на данни са различни изисквания.</p>\n<figure style=\"margin:16px 0\"><img src=\"https://upload.wikimedia.org/wikipedia/commons/thumb/c/c9/Client-server-model.svg/960px-Client-server-model.svg.png\" alt=\"Схема клиент–сървър: при проектирането отбелязваме потребителите, заявките и услугите.\" decoding=\"async\" style=\"display:block;max-width:100%;height:auto\"><figcaption>Схема клиент–сървър: при проектирането отбелязваме потребителите, заявките и услугите. <a href=\"https://commons.wikimedia.org/wiki/File:Client-server-model.svg\" target=\"_blank\" rel=\"noopener noreferrer\">Източник, автор и лиценз: Wikimedia Commons</a>.</figcaption></figure>"
+        },
+        "step_rules": {
+          "allow_ai_hint": false
+        }
+      }
+    ]
+  },
+  "mission_rules": {
+    "allow_back_navigation": true,
+    "show_progress_panel": true
+  },
+  "next_mission_id": "0183b1ca-13f7-417b-a435-71546deacf08"
+}

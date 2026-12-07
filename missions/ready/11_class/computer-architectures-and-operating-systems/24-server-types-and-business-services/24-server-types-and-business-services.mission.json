@@ -1,0 +1,164 @@
+{
+  "mission_version": 4,
+  "mission_id": "3bf5b114-308a-4b41-8bed-89ba6ab55215",
+  "mission_content": {
+    "title": "Сървъри - Видове и бизнес услуги",
+    "class_name": "11 а",
+    "subject": "Компютърни архитектури и операционни системи",
+    "lesson": "Сървъри - Видове и бизнес услуги",
+    "content_format": "html",
+    "steps": [
+      {
+        "id": "intro",
+        "step_content": {
+          "type": "information",
+          "title": "За какво е този урок?",
+          "instruction": "<p>Ще разгледаш темата „Видове и бизнес услуги“ и ще приложиш наученото в кратък практически случай.</p>\n<figure style=\"margin:16px 0\"><img src=\"https://upload.wikimedia.org/wikipedia/commons/thumb/c/c9/Client-server-model.svg/960px-Client-server-model.svg.png\" alt=\"Клиентски устройства изпращат заявки към сървър. Схемата показва роли, а не задължително отделна машина за всяка услуга.\" decoding=\"async\" style=\"display:block;max-width:100%;height:auto\"><figcaption>Клиентски устройства изпращат заявки към сървър. Схемата показва роли, а не задължително отделна машина за всяка услуга. <a href=\"https://commons.wikimedia.org/wiki/File:Client-server-model.svg\" target=\"_blank\" rel=\"noopener noreferrer\">Източник, автор и лиценз: Wikimedia Commons</a>.</figcaption></figure>"
+        },
+        "step_rules": {
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "topic-1",
+        "step_content": {
+          "type": "information",
+          "title": "Какво наричаме сървър? и Клиент, заявка и отговор",
+          "instruction": "<h3>Какво наричаме сървър?</h3>\n<p><strong>Сървърът предоставя услуга на други програми или устройства.</strong> Думата има две близки значения: сървърна програма, която приема заявки, и компютърът, върху който тя работи. Например уеб сървърът е софтуер, а машината в сървърния шкаф е хардуер. Обикновен компютър също може да предоставя услуга, ако има подходящ софтуер и връзка.</p>\n<h3>Клиент, заявка и отговор</h3>\n<p><strong>Клиент</strong> е програмата, която използва услугата. Браузърът е клиент на уеб сървъра: изпраща заявка за страница и получава отговор. Един сървър може да обслужва много клиенти. Един компютър може едновременно да бъде клиент на една услуга и сървър за друга. Когато споделяш файл, твоята машина предоставя ресурс; когато отваряш чужд сайт, използваш ресурс.</p><figure><img src=\"https://upload.wikimedia.org/wikipedia/commons/thumb/c/c9/Client-server-model.svg/960px-Client-server-model.svg.png\" alt=\"Клиентски устройства изпращат заявки към сървър. Схемата показва роли, а не задължително отделна машина за всяка услуга.\" loading=\"lazy\" decoding=\"async\"><figcaption>Клиентски устройства изпращат заявки към сървър. Схемата показва роли, а не задължително отделна машина за всяка услуга. <a href=\"https://commons.wikimedia.org/wiki/File:Client-server-model.svg\" target=\"_blank\" rel=\"noopener noreferrer\">Източник, автор и лиценз: Wikimedia Commons</a>.</figcaption></figure>"
+        },
+        "step_rules": {
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "check",
+        "step_content": {
+          "type": "multiple_choice",
+          "title": "Провери разбирането си",
+          "instruction": "<p>Кои твърдения описват клиента и сървъра? Избери всички верни отговори.</p>\n<figure style=\"margin:16px 0\"><img src=\"https://upload.wikimedia.org/wikipedia/commons/thumb/f/fb/Server-based-network.svg/960px-Server-based-network.svg.png\" alt=\"Една сървърна система може да обслужва няколко клиентски компютъра в мрежата.\" decoding=\"async\" style=\"display:block;max-width:100%;height:auto\"><figcaption>Една сървърна система може да обслужва няколко клиентски компютъра в мрежата. <a href=\"https://commons.wikimedia.org/wiki/File:Server-based-network.svg\" target=\"_blank\" rel=\"noopener noreferrer\">Източник, автор и лиценз: Wikimedia Commons</a>.</figcaption></figure>",
+          "options": [
+            {
+              "id": "opt-1",
+              "text": "Клиентът използва услуга."
+            },
+            {
+              "id": "opt-4",
+              "text": "Клиентът трябва винаги да е физически сървър."
+            },
+            {
+              "id": "opt-2",
+              "text": "Уеб клиентът изпраща заявка и получава отговор."
+            },
+            {
+              "id": "opt-5",
+              "text": "Една машина има само една възможна роля."
+            },
+            {
+              "id": "opt-3",
+              "text": "Един сървър може да обслужва много клиенти."
+            },
+            {
+              "id": "opt-6",
+              "text": "Уеб браузърът е файловият сървър, защото показва получените данни."
+            }
+          ],
+          "correct_option_ids": [
+            "opt-1",
+            "opt-2",
+            "opt-3"
+          ],
+          "feedback": "Клиент и сървър са роли. Една машина може да използва една услуга и да предоставя друга."
+        },
+        "step_rules": {
+          "allow_ai_hint": false,
+          "automatic_feedback": true
+        }
+      },
+      {
+        "id": "topic-3",
+        "step_content": {
+          "type": "information",
+          "title": "Уеб сървър и Файлов сървър",
+          "instruction": "<h3>Уеб сървър</h3>\n<p>Уеб сървърът приема заявки за страници, изображения и други уеб ресурси. <strong>HTTP</strong> е наборът от правила за този обмен, а <strong>HTTPS</strong> добавя защитен канал, при който данните се преобразуват, за да не се четат свободно от подслушващ връзката. Apache и Nginx са примери за уеб сървърен софтуер. Получената страница се изобразява от браузъра на клиента; сървърът не изпраща своя екран.</p>\n<h3>Файлов сървър</h3>\n<p>Файловият сървър предоставя общо място за документи, проекти и други файлове. Различни потребители могат да имат различни <strong>права на достъп</strong> — например само четене или и промяна. За фирма това улеснява споделянето на договори между служители. Общата папка обаче не е автоматично резервно копие: изтритият оригинал може да изчезне за всички.</p>\n<figure style=\"margin:16px 0\"><img src=\"https://upload.wikimedia.org/wikipedia/commons/thumb/c/c9/Client-server-model.svg/960px-Client-server-model.svg.png\" alt=\"Клиентски устройства изпращат заявки към сървър. Схемата показва роли, а не задължително отделна машина за всяка услуга.\" decoding=\"async\" style=\"display:block;max-width:100%;height:auto\"><figcaption>Клиентски устройства изпращат заявки към сървър. Схемата показва роли, а не задължително отделна машина за всяка услуга. <a href=\"https://commons.wikimedia.org/wiki/File:Client-server-model.svg\" target=\"_blank\" rel=\"noopener noreferrer\">Източник, автор и лиценз: Wikimedia Commons</a>.</figcaption></figure>"
+        },
+        "step_rules": {
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "topic-5",
+        "step_content": {
+          "type": "information",
+          "title": "Пощенски сървър и Приложен сървър и база данни",
+          "instruction": "<h3>Пощенски сървър</h3>\n<p>Пощенската услуга приема, съхранява и изпраща електронни писма. Потребителят работи с пощенско приложение или уеб страница, а сървърите обменят съобщенията. Фирмата може да използва услугата на външен доставчик, без собствен пощенски компютър в офиса. Адресът на електронната поща не показва къде физически е съхранена пощенската кутия.</p><figure><img src=\"https://upload.wikimedia.org/wikipedia/commons/thumb/f/fb/Server-based-network.svg/960px-Server-based-network.svg.png\" alt=\"Една сървърна система може да обслужва няколко клиентски компютъра в мрежата.\" loading=\"lazy\" decoding=\"async\"><figcaption>Една сървърна система може да обслужва няколко клиентски компютъра в мрежата. <a href=\"https://commons.wikimedia.org/wiki/File:Server-based-network.svg\" target=\"_blank\" rel=\"noopener noreferrer\">Източник, автор и лиценз: Wikimedia Commons</a>.</figcaption></figure>\n<h3>Приложен сървър и база данни</h3>\n<p><strong>Приложният сървър</strong> изпълнява правилата на бизнес приложение: например проверява поръчка и изчислява сума. <strong>Базата данни</strong> е организирано хранилище на записи, а сървърът за бази данни управлява достъпа до тях. При онлайн магазин браузърът изпраща поръчката, приложението я обработва, а записите се пазят например чрез MySQL или PostgreSQL. Клиентът обикновено не получава пряк достъп до цялата база.</p>"
+        },
+        "step_rules": {
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "topic-7",
+        "step_content": {
+          "type": "information",
+          "title": "Една машина, няколко роли и Локална и отдалечена услуга",
+          "instruction": "<h3>Една машина, няколко роли</h3>\n<p>Малка фирма може да използва един физически компютър за уеб приложение, база данни и файлове. Ролите остават различни, въпреки че споделят хардуер. При повече натоварване или различни изисквания услугите могат да се разпределят на отделни машини. Събирането им на едно място улеснява началото, но обща повреда може да засегне всичките наведнъж.</p>\n<h3>Локална и отдалечена услуга</h3>\n<p><strong>Локалната мрежа</strong> свързва устройства в ограничена среда, например училище или офис. Сървърът може да е в тази мрежа или в център за данни, достъпен през интернет. Това променя организацията на връзката и поддръжката, но моделът клиент–сървър остава същият. Достъпът до служебни файлове трябва да е разрешен за конкретните потребители.</p><figure><img src=\"https://upload.wikimedia.org/wikipedia/commons/thumb/6/69/Wikimedia_Foundation_Servers-8055_35.jpg/960px-Wikimedia_Foundation_Servers-8055_35.jpg\" alt=\"Физически сървъри в шкафове. Услугите се предоставят от софтуера, който работи върху тях.\" loading=\"lazy\" decoding=\"async\"><figcaption>Физически сървъри в шкафове. Услугите се предоставят от софтуера, който работи върху тях. <a href=\"https://commons.wikimedia.org/wiki/File:Wikimedia_Foundation_Servers-8055_35.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">Източник, автор и лиценз: Wikimedia Commons</a>.</figcaption></figure>"
+        },
+        "step_rules": {
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "topic-9",
+        "step_content": {
+          "type": "information",
+          "title": "Пример: малка търговска фирма",
+          "instruction": "<p>Служител отваря приложението за поръчки през браузър. Приложният сървър проверява наличностите чрез база данни. Договорът се пази във файлова папка, а потвърждението се изпраща по електронна поща. Това са няколко услуги, свързани с една бизнес задача. Всяка има различна роля и може да се предоставя от различен доставчик.</p>\n<figure style=\"margin:16px 0\"><img src=\"https://upload.wikimedia.org/wikipedia/commons/thumb/6/69/Wikimedia_Foundation_Servers-8055_35.jpg/960px-Wikimedia_Foundation_Servers-8055_35.jpg\" alt=\"Физически сървъри в шкафове. Услугите се предоставят от софтуера, който работи върху тях.\" decoding=\"async\" style=\"display:block;max-width:100%;height:auto\"><figcaption>Физически сървъри в шкафове. Услугите се предоставят от софтуера, който работи върху тях. <a href=\"https://commons.wikimedia.org/wiki/File:Wikimedia_Foundation_Servers-8055_35.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">Източник, автор и лиценз: Wikimedia Commons</a>.</figcaption></figure>"
+        },
+        "step_rules": {
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "work-context",
+        "step_content": {
+          "type": "information",
+          "title": "Приложи наученото",
+          "instruction": "<p>В текстов редактор или на лист нарисувай три служителски компютъра и сървър. Добави роли „файлове“, „приложение“ и „база данни“ и обозначи заявките със стрелки. Посочи коя програма е клиент и какъв резултат получава. После опиши какво ще се промени, ако пощата е при външен доставчик. Упражнението не изисква инсталиране на сървър.</p>\n<figure style=\"margin:16px 0\"><img src=\"https://upload.wikimedia.org/wikipedia/commons/thumb/6/69/Wikimedia_Foundation_Servers-8055_35.jpg/960px-Wikimedia_Foundation_Servers-8055_35.jpg\" alt=\"Физически сървъри в шкафове. Услугите се предоставят от софтуера, който работи върху тях.\" decoding=\"async\" style=\"display:block;max-width:100%;height:auto\"><figcaption>Физически сървъри в шкафове. Услугите се предоставят от софтуера, който работи върху тях. <a href=\"https://commons.wikimedia.org/wiki/File:Wikimedia_Foundation_Servers-8055_35.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">Източник, автор и лиценз: Wikimedia Commons</a>.</figcaption></figure>"
+        },
+        "step_rules": {
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "practice",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Практическа задача",
+          "instruction": "<p>При онлайн поръчка опиши как уеб, приложна и файловa услуга могат да участват. Запиши кратко обяснение в полето за отговор.</p>\n<figure style=\"margin:16px 0\"><img src=\"https://upload.wikimedia.org/wikipedia/commons/thumb/6/69/Wikimedia_Foundation_Servers-8055_35.jpg/960px-Wikimedia_Foundation_Servers-8055_35.jpg\" alt=\"Физически сървъри в шкафове. Услугите се предоставят от софтуера, който работи върху тях.\" decoding=\"async\" style=\"display:block;max-width:100%;height:auto\"><figcaption>Физически сървъри в шкафове. Услугите се предоставят от софтуера, който работи върху тях. <a href=\"https://commons.wikimedia.org/wiki/File:Wikimedia_Foundation_Servers-8055_35.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">Източник, автор и лиценз: Wikimedia Commons</a>.</figcaption></figure>",
+          "reference_answer": "Примерен отговор: Уеб услугата приема заявката от браузъра. Приложението проверява наличността и записва поръчката чрез база данни. Файловата услуга може да пази свързания документ."
+        },
+        "step_rules": {
+          "allow_ai_hint": false,
+          "automatic_feedback": true,
+          "ai_feedback": false
+        }
+      },
+      {
+        "id": "summary",
+        "step_content": {
+          "type": "information",
+          "title": "Най-важното от урока",
+          "instruction": "<p>Клиент и сървър са роли. Една машина може да използва една услуга и да предоставя друга.</p>\n<figure style=\"margin:16px 0\"><img src=\"https://upload.wikimedia.org/wikipedia/commons/thumb/c/c9/Client-server-model.svg/960px-Client-server-model.svg.png\" alt=\"Клиентски устройства изпращат заявки към сървър. Схемата показва роли, а не задължително отделна машина за всяка услуга.\" decoding=\"async\" style=\"display:block;max-width:100%;height:auto\"><figcaption>Клиентски устройства изпращат заявки към сървър. Схемата показва роли, а не задължително отделна машина за всяка услуга. <a href=\"https://commons.wikimedia.org/wiki/File:Client-server-model.svg\" target=\"_blank\" rel=\"noopener noreferrer\">Източник, автор и лиценз: Wikimedia Commons</a>.</figcaption></figure>"
+        },
+        "step_rules": {
+          "allow_ai_hint": false
+        }
+      }
+    ]
+  },
+  "mission_rules": {
+    "allow_back_navigation": true,
+    "show_progress_panel": true
+  },
+  "next_mission_id": "fdf233e0-9f21-497c-9195-89caf0810e00"
+}

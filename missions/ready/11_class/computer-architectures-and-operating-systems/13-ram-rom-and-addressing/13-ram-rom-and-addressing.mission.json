@@ -1,0 +1,153 @@
+{
+  "mission_version": 4,
+  "mission_id": "fbb626a2-4ce8-47ff-9463-c1b8d123ff86",
+  "mission_content": {
+    "title": "Компютърни архитектури - RAM, ROM и адресиране",
+    "class_name": "11 а",
+    "subject": "Компютърни архитектури и операционни системи",
+    "lesson": "Компютърни архитектури - RAM, ROM и адресиране",
+    "content_format": "html",
+    "steps": [
+      {
+        "id": "intro",
+        "step_content": {
+          "type": "information",
+          "title": "За какво е този урок?",
+          "instruction": "<p>Ще разгледаш темата „RAM, ROM и адресиране“ и ще приложиш наученото в кратък практически случай.</p>\n<figure style=\"margin:16px 0\"><img src=\"https://upload.wikimedia.org/wikipedia/commons/thumb/d/db/Swissbit_2GB_PC2-5300U-555.jpg/960px-Swissbit_2GB_PC2-5300U-555.jpg\" alt=\"RAM модул: чиповете са върху платка с контакти.\" decoding=\"async\" style=\"display:block;max-width:100%;height:auto\"><figcaption>RAM модул: чиповете са върху платка с контакти. <a href=\"https://commons.wikimedia.org/wiki/File:Swissbit_2GB_PC2-5300U-555.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">Източник, автор и лиценз: Wikimedia Commons</a>.</figcaption></figure>"
+        },
+        "step_rules": {
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "topic-1",
+        "step_content": {
+          "type": "information",
+          "title": "Бит, байт и капацитет и GB и GiB",
+          "instruction": "<h3>Бит, байт и капацитет</h3>\n<p>Битът приема стойност 0 или 1. Един байт съдържа 8 бита. Капацитетът описва колко информация може да се съхрани; скоростта описва колко бързо се предава или използва. Това са различни величини.</p>\n<h3>GB и GiB</h3>\n<p>GB означава един милиард байта, а GiB — 2 на степен 30 байта. Затова един и същ капацитет може да се показва с различно число според използваната единица. По-малко показано число не доказва, че част от устройството е изчезнала.</p><figure><img src=\"https://upload.wikimedia.org/wikipedia/commons/thumb/d/db/Swissbit_2GB_PC2-5300U-555.jpg/960px-Swissbit_2GB_PC2-5300U-555.jpg\" alt=\"RAM модул: чиповете са върху платка с контакти.\" loading=\"lazy\" decoding=\"async\"><figcaption>RAM модул: чиповете са върху платка с контакти. <a href=\"https://commons.wikimedia.org/wiki/File:Swissbit_2GB_PC2-5300U-555.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">Източник, автор и лиценз: Wikimedia Commons</a>.</figcaption></figure>"
+        },
+        "step_rules": {
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "topic-3",
+        "step_content": {
+          "type": "information",
+          "title": "RAM и ROM и флаш памет",
+          "instruction": "<h3>RAM</h3>\n<p>Оперативната памет съдържа работещите програми и данните им. Обикновената RAM губи съдържанието си при спиране на захранването. Запазването на документ записва информацията на траен носител, а не само в RAM.</p>\n<h3>ROM и флаш памет</h3>\n<p>ROM традиционно означава памет само за четене. Съвременният фърмуер често се съхранява в препрограмируема флаш памет. BIOS/UEFI подпомага началното стартиране; обновяването му е отделна административна задача, която не изпълняваме в това упражнение.</p>\n<figure style=\"margin:16px 0\"><img src=\"https://upload.wikimedia.org/wikipedia/commons/thumb/d/db/Swissbit_2GB_PC2-5300U-555.jpg/960px-Swissbit_2GB_PC2-5300U-555.jpg\" alt=\"RAM модул: чиповете са върху платка с контакти.\" decoding=\"async\" style=\"display:block;max-width:100%;height:auto\"><figcaption>RAM модул: чиповете са върху платка с контакти. <a href=\"https://commons.wikimedia.org/wiki/File:Swissbit_2GB_PC2-5300U-555.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">Източник, автор и лиценз: Wikimedia Commons</a>.</figcaption></figure>"
+        },
+        "step_rules": {
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "topic-5",
+        "step_content": {
+          "type": "information",
+          "title": "Йерархия на паметта и Адресиране",
+          "instruction": "<h3>Йерархия на паметта</h3>\n<p>Регистрите са най-близо до изпълнението, следват кешът, RAM и трайното съхранение. Обичайно по-бързите нива са с по-малък капацитет. Йерархията съчетава бърз достъп с възможност да се пазят повече данни.</p><figure><img src=\"https://upload.wikimedia.org/wikipedia/commons/thumb/b/b8/Random_Access_Memory_HyperX.jpg/960px-Random_Access_Memory_HyperX.jpg\" alt=\"Памет с радиатори. Външният вид не е достатъчен за проверка на съвместимост.\" loading=\"lazy\" decoding=\"async\"><figcaption>Памет с радиатори. Външният вид не е достатъчен за проверка на съвместимост. <a href=\"https://commons.wikimedia.org/wiki/File:Random_Access_Memory_HyperX.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">Източник, автор и лиценз: Wikimedia Commons</a>.</figcaption></figure>\n<h3>Адресиране</h3>\n<p>Адресът определя място в паметта. Можем да го сравним с номер на шкафче, но съдържанието на шкафчето е отделно от номера му. При байтово адресиране всеки адрес сочи байт; реалната организация зависи от системата.</p>"
+        },
+        "step_rules": {
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "check",
+        "step_content": {
+          "type": "multiple_choice",
+          "title": "Провери разбирането си",
+          "instruction": "<p>Кои твърдения са верни за адресирането? Избери всички верни отговори.</p>\n<figure style=\"margin:16px 0\"><img src=\"https://upload.wikimedia.org/wikipedia/commons/thumb/8/8f/Register.svg/960px-Register.svg.png\" alt=\"Схематично представяне на регистър. Това е логическа схема, не снимка на RAM.\" decoding=\"async\" style=\"display:block;max-width:100%;height:auto\"><figcaption>Схематично представяне на регистър. Това е логическа схема, не снимка на RAM. <a href=\"https://commons.wikimedia.org/wiki/File:Register.svg\" target=\"_blank\" rel=\"noopener noreferrer\">Източник, автор и лиценз: Wikimedia Commons</a>.</figcaption></figure>",
+          "options": [
+            {
+              "id": "opt-4",
+              "text": "Адресът винаги е числото, записано в клетката."
+            },
+            {
+              "id": "opt-2",
+              "text": "Данните са съдържанието на избраното място."
+            },
+            {
+              "id": "opt-5",
+              "text": "Един адрес обозначава всички клетки едновременно."
+            },
+            {
+              "id": "opt-3",
+              "text": "В байтово адресируема памет всеки адрес сочи към един байт."
+            },
+            {
+              "id": "opt-6",
+              "text": "Удвояването на адресите удвоява размера на всяка клетка."
+            },
+            {
+              "id": "opt-1",
+              "text": "Адресът посочва място в паметта."
+            }
+          ],
+          "correct_option_ids": [
+            "opt-2",
+            "opt-3",
+            "opt-1"
+          ],
+          "feedback": "Разграничавай номера на мястото и стойността в него. Адресните битове определят броя различими адреси, а организацията на паметта определя какво се адресира."
+        },
+        "step_rules": {
+          "allow_ai_hint": false,
+          "automatic_feedback": true
+        }
+      },
+      {
+        "id": "topic-7",
+        "step_content": {
+          "type": "information",
+          "title": "Виртуална памет и Модули и съвместимост",
+          "instruction": "<h3>Виртуална памет</h3>\n<p>ОС организира виртуално адресно пространство за процесите. Част от информацията може да се премества между RAM и диска. Дискът обаче е значително по-бавен от RAM и това не е равностойна замяна на достатъчно оперативна памет.</p><figure><img src=\"https://upload.wikimedia.org/wikipedia/commons/thumb/8/8f/Register.svg/960px-Register.svg.png\" alt=\"Схематично представяне на регистър. Това е логическа схема, не снимка на RAM.\" loading=\"lazy\" decoding=\"async\"><figcaption>Схематично представяне на регистър. Това е логическа схема, не снимка на RAM. <a href=\"https://commons.wikimedia.org/wiki/File:Register.svg\" target=\"_blank\" rel=\"noopener noreferrer\">Източник, автор и лиценз: Wikimedia Commons</a>.</figcaption></figure>\n<h3>Модули и съвместимост</h3>\n<p>DDR поколенията, размерът на модула и поддръжката на платката трябва да съвпадат. Настолни DIMM и лаптопни SO-DIMM не се заменят произволно. Някои устройства имат запоена памет и ограничени възможности за разширение.</p>"
+        },
+        "step_rules": {
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "work-context",
+        "step_content": {
+          "type": "information",
+          "title": "Приложи наученото",
+          "instruction": "<p>В Task Manager → Performance → Memory разгледай общия капацитет и използваната памет. Отвори няколко обичайни прозореца и сравни стойностите. Обясни защо свободната RAM се променя, без да е добавен нов модул.</p>\n<figure style=\"margin:16px 0\"><img src=\"https://upload.wikimedia.org/wikipedia/commons/thumb/8/8f/Register.svg/960px-Register.svg.png\" alt=\"Схематично представяне на регистър. Това е логическа схема, не снимка на RAM.\" decoding=\"async\" style=\"display:block;max-width:100%;height:auto\"><figcaption>Схематично представяне на регистър. Това е логическа схема, не снимка на RAM. <a href=\"https://commons.wikimedia.org/wiki/File:Register.svg\" target=\"_blank\" rel=\"noopener noreferrer\">Източник, автор и лиценз: Wikimedia Commons</a>.</figcaption></figure>"
+        },
+        "step_rules": {
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "practice",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Практическа задача",
+          "instruction": "<p>Числото 9 се пази на адрес 120. Обясни кое трябва да се промени, ако на същото място запишеш 17. Запиши кратко обяснение в полето за отговор.</p>\n<figure style=\"margin:16px 0\"><img src=\"https://upload.wikimedia.org/wikipedia/commons/thumb/8/8f/Register.svg/960px-Register.svg.png\" alt=\"Схематично представяне на регистър. Това е логическа схема, не снимка на RAM.\" decoding=\"async\" style=\"display:block;max-width:100%;height:auto\"><figcaption>Схематично представяне на регистър. Това е логическа схема, не снимка на RAM. <a href=\"https://commons.wikimedia.org/wiki/File:Register.svg\" target=\"_blank\" rel=\"noopener noreferrer\">Източник, автор и лиценз: Wikimedia Commons</a>.</figcaption></figure>",
+          "reference_answer": "Примерен отговор: Променя се съдържанието на адрес 120 от 9 на 17. Адресът остава 120."
+        },
+        "step_rules": {
+          "allow_ai_hint": false,
+          "automatic_feedback": true,
+          "ai_feedback": false
+        }
+      },
+      {
+        "id": "summary",
+        "step_content": {
+          "type": "information",
+          "title": "Най-важното от урока",
+          "instruction": "<p>Разграничавай номера на мястото и стойността в него. Адресните битове определят броя различими адреси, а организацията на паметта определя какво се адресира.</p>\n<figure style=\"margin:16px 0\"><img src=\"https://upload.wikimedia.org/wikipedia/commons/thumb/d/db/Swissbit_2GB_PC2-5300U-555.jpg/960px-Swissbit_2GB_PC2-5300U-555.jpg\" alt=\"RAM модул: чиповете са върху платка с контакти.\" decoding=\"async\" style=\"display:block;max-width:100%;height:auto\"><figcaption>RAM модул: чиповете са върху платка с контакти. <a href=\"https://commons.wikimedia.org/wiki/File:Swissbit_2GB_PC2-5300U-555.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">Източник, автор и лиценз: Wikimedia Commons</a>.</figcaption></figure>"
+        },
+        "step_rules": {
+          "allow_ai_hint": false
+        }
+      }
+    ]
+  },
+  "mission_rules": {
+    "allow_back_navigation": true,
+    "show_progress_panel": true
+  },
+  "next_mission_id": "83b2429f-67b6-41e2-a74f-448451b86aaa"
+}

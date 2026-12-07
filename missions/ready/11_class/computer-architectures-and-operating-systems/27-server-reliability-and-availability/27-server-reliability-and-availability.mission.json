@@ -1,0 +1,164 @@
+{
+  "mission_version": 4,
+  "mission_id": "522399c8-295a-45cc-a718-02e0808aa693",
+  "mission_content": {
+    "title": "Сървъри - Надеждност и наличност",
+    "class_name": "11 а",
+    "subject": "Компютърни архитектури и операционни системи",
+    "lesson": "Сървъри - Надеждност и наличност",
+    "content_format": "html",
+    "steps": [
+      {
+        "id": "intro",
+        "step_content": {
+          "type": "information",
+          "title": "За какво е този урок?",
+          "instruction": "<p>Ще разгледаш темата „Надеждност и наличност“ и ще приложиш наученото в кратък практически случай.</p>\n<figure style=\"margin:16px 0\"><img src=\"https://upload.wikimedia.org/wikipedia/commons/thumb/a/a2/Micron_PC2700_DDR_ECC_REG.JPG/960px-Micron_PC2700_DDR_ECC_REG.JPG\" alt=\"Пример за ECC модули. Това са по-стари модели; съвместимостта се проверява по документация.\" decoding=\"async\" style=\"display:block;max-width:100%;height:auto\"><figcaption>Пример за ECC модули. Това са по-стари модели; съвместимостта се проверява по документация. <a href=\"https://commons.wikimedia.org/wiki/File:Micron_PC2700_DDR_ECC_REG.JPG\" target=\"_blank\" rel=\"noopener noreferrer\">Източник, автор и лиценз: Wikimedia Commons</a>.</figcaption></figure>"
+        },
+        "step_rules": {
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "topic-1",
+        "step_content": {
+          "type": "information",
+          "title": "Надеждност и наличност и Единична точка на отказ",
+          "instruction": "<h3>Надеждност и наличност</h3>\n<p><strong>Надеждността</strong> се отнася до работата без отказ за дадено време и условия. <strong>Наличността</strong> показва дали услугата е достъпна, когато е нужна. Машината може да работи, но приложението да е спряло. При планиране на фирмена услуга проверяваме цялата верига: захранване, хардуер, мрежа, операционна система и сървърна програма.</p>\n<h3>Единична точка на отказ</h3>\n<p><strong>Единична точка на отказ</strong> е компонент, чиято повреда може сама да прекъсне услугата. Пример е единственият комутатор — устройство, което свързва компютрите в локалната мрежа. Два сървъра не помагат, ако и двата зависят от същия повреден комутатор. Търсенето на такива общи зависимости е по-полезно от простото броене на резервни части.</p><figure><img src=\"https://upload.wikimedia.org/wikipedia/commons/thumb/a/a2/Micron_PC2700_DDR_ECC_REG.JPG/960px-Micron_PC2700_DDR_ECC_REG.JPG\" alt=\"Пример за ECC модули. Това са по-стари модели; съвместимостта се проверява по документация.\" loading=\"lazy\" decoding=\"async\"><figcaption>Пример за ECC модули. Това са по-стари модели; съвместимостта се проверява по документация. <a href=\"https://commons.wikimedia.org/wiki/File:Micron_PC2700_DDR_ECC_REG.JPG\" target=\"_blank\" rel=\"noopener noreferrer\">Източник, автор и лиценз: Wikimedia Commons</a>.</figcaption></figure>"
+        },
+        "step_rules": {
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "topic-3",
+        "step_content": {
+          "type": "information",
+          "title": "ECC памет и Резервирани компоненти",
+          "instruction": "<h3>ECC памет</h3>\n<p><strong>ECC</strong> означава код за корекция на грешки. При ECC оперативна памет се използва допълнителна информация за откриване и корекция на определени грешки в битовете. Възможностите зависят от реализацията; не всички грешки могат да се поправят. Нужна е съвместима памет и поддръжка от платформата. ECC не възстановява изтрит документ и не предпазва от грешна команда.</p>\n<h3>Резервирани компоненти</h3>\n<p><strong>Резервираност</strong> означава допълнителен компонент или път, който може да поеме работата при отказ. Например подходящ сървър може да има два захранващи модула и да продължи с единия при повреда на другия. Това трябва да е поддържано и правилно конфигурирано. Две захранвания, включени в един прекъснал разклонител, не осигуряват независими източници на електричество.</p>\n<figure style=\"margin:16px 0\"><img src=\"https://upload.wikimedia.org/wikipedia/commons/thumb/a/a2/Micron_PC2700_DDR_ECC_REG.JPG/960px-Micron_PC2700_DDR_ECC_REG.JPG\" alt=\"Пример за ECC модули. Това са по-стари модели; съвместимостта се проверява по документация.\" decoding=\"async\" style=\"display:block;max-width:100%;height:auto\"><figcaption>Пример за ECC модули. Това са по-стари модели; съвместимостта се проверява по документация. <a href=\"https://commons.wikimedia.org/wiki/File:Micron_PC2700_DDR_ECC_REG.JPG\" target=\"_blank\" rel=\"noopener noreferrer\">Източник, автор и лиценз: Wikimedia Commons</a>.</figcaption></figure>"
+        },
+        "step_rules": {
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "topic-5",
+        "step_content": {
+          "type": "information",
+          "title": "Hot-swap и UPS — време при отпадане на тока",
+          "instruction": "<h3>Hot-swap</h3>\n<p><strong>Hot-swap</strong> е възможност за смяна на определен компонент, докато системата работи. Среща се при поддържани дискови отсеци, захранвания и други модули. Не всяка част може да се изважда под напрежение. Дали услугата ще продължи зависи и от останалите компоненти и организацията на данните. В упражнението разглеждаме снимки и описание; не изваждаме части.</p><figure><img src=\"https://upload.wikimedia.org/wikipedia/commons/thumb/5/53/DL380sREAR.jpg/960px-DL380sREAR.jpg\" alt=\"Задна страна на сървъри: кабелите и общите връзки също участват в оценката на точките на отказ.\" loading=\"lazy\" decoding=\"async\"><figcaption>Задна страна на сървъри: кабелите и общите връзки също участват в оценката на точките на отказ. <a href=\"https://commons.wikimedia.org/wiki/File:DL380sREAR.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">Източник, автор и лиценз: Wikimedia Commons</a>.</figcaption></figure>\n<h3>UPS — време при отпадане на тока</h3>\n<p><strong>UPS</strong> е непрекъсваемо захранване с батерия. То може временно да подава енергия при проблем с електрическата мрежа. Продължителността зависи от товара и състоянието и капацитета на батерията. Номиналната мощност описва какъв товар може да се захрани, а не колко минути ще издържи. UPS не произвежда неограничено електричество.</p>"
+        },
+        "step_rules": {
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "check",
+        "step_content": {
+          "type": "multiple_choice",
+          "title": "Провери разбирането си",
+          "instruction": "<p>Кои изводи за UPS са верни? Избери всички верни отговори.</p>\n<figure style=\"margin:16px 0\"><img src=\"https://upload.wikimedia.org/wikipedia/commons/thumb/f/f4/UPSFrontView.jpg/960px-UPSFrontView.jpg\" alt=\"UPS с батерия: осигурява временно захранване, а продължителността зависи от товара и батерията.\" decoding=\"async\" style=\"display:block;max-width:100%;height:auto\"><figcaption>UPS с батерия: осигурява временно захранване, а продължителността зависи от товара и батерията. <a href=\"https://commons.wikimedia.org/wiki/File:UPSFrontView.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">Източник, автор и лиценз: Wikimedia Commons</a>.</figcaption></figure>",
+          "options": [
+            {
+              "id": "opt-5",
+              "text": "Възстановява изтрити файлове."
+            },
+            {
+              "id": "opt-3",
+              "text": "Продължителността зависи от натоварването и батерията."
+            },
+            {
+              "id": "opt-6",
+              "text": "Няма нужда да се проверява под товар."
+            },
+            {
+              "id": "opt-1",
+              "text": "Осигурява захранване за ограничено време."
+            },
+            {
+              "id": "opt-4",
+              "text": "Поддържа работата неограничено без електрическата мрежа."
+            },
+            {
+              "id": "opt-2",
+              "text": "Може да даде време за плавно изключване."
+            }
+          ],
+          "correct_option_ids": [
+            "opt-3",
+            "opt-1",
+            "opt-2"
+          ],
+          "feedback": "UPS печели време, а батерията има ограничен запас. Плавното изключване пази текущата работа, а възстановяването на файлове изисква копие."
+        },
+        "step_rules": {
+          "allow_ai_hint": false,
+          "automatic_feedback": true
+        }
+      },
+      {
+        "id": "topic-7",
+        "step_content": {
+          "type": "information",
+          "title": "Плавно изключване и Копията решават друг проблем",
+          "instruction": "<h3>Плавно изключване</h3>\n<p>Ако прекъсването продължи, системата трябва да получи време да завърши записите и да се изключи правилно. Някои UPS устройства съобщават състоянието си през USB или мрежа и подходящ софтуер задейства изключване. Ако сървърът остане включен, но мрежовото оборудване е без ток, потребителите пак може да нямат достъп. Затова оценяваме кои устройства трябва да се поддържат.</p>\n<h3>Копията решават друг проблем</h3>\n<p>Резервното копие пази отделна възстановима версия на данните. Резервираният компонент помага услугата да продължи, а копието помага да върнем данни след загуба. <strong>RAID</strong> е организация на няколко диска; някои нейни варианти понасят отказ на диск, други не. Дори устойчив вариант на RAID не е резервно копие и не защитава сам по себе си от изтриване или шифроване на файловете.</p><figure><img src=\"https://upload.wikimedia.org/wikipedia/commons/thumb/f/f4/UPSFrontView.jpg/960px-UPSFrontView.jpg\" alt=\"UPS с батерия: осигурява временно захранване, а продължителността зависи от товара и батерията.\" loading=\"lazy\" decoding=\"async\"><figcaption>UPS с батерия: осигурява временно захранване, а продължителността зависи от товара и батерията. <a href=\"https://commons.wikimedia.org/wiki/File:UPSFrontView.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">Източник, автор и лиценз: Wikimedia Commons</a>.</figcaption></figure>"
+        },
+        "step_rules": {
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "topic-9",
+        "step_content": {
+          "type": "information",
+          "title": "Наблюдение и проверка",
+          "instruction": "<p>Нужни са сигнали за отказ, състояние на батерията, грешки в паметта и проблеми с носителите. <strong>Журналът</strong> е запис на събитията, който помага да разберем какво е станало. Предупреждение за повреден резервен модул изисква реакция: машината може още да работи, но вече да няма предвидения резерв. Проверява се и дали копията могат действително да се възстановят.</p>\n<figure style=\"margin:16px 0\"><img src=\"https://upload.wikimedia.org/wikipedia/commons/thumb/f/f4/UPSFrontView.jpg/960px-UPSFrontView.jpg\" alt=\"UPS с батерия: осигурява временно захранване, а продължителността зависи от товара и батерията.\" decoding=\"async\" style=\"display:block;max-width:100%;height:auto\"><figcaption>UPS с батерия: осигурява временно захранване, а продължителността зависи от товара и батерията. <a href=\"https://commons.wikimedia.org/wiki/File:UPSFrontView.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">Източник, автор и лиценз: Wikimedia Commons</a>.</figcaption></figure>"
+        },
+        "step_rules": {
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "work-context",
+        "step_content": {
+          "type": "information",
+          "title": "Приложи наученото",
+          "instruction": "<p>Фирма има сървър с ECC памет, два захранващи модула в един разклонител и UPS само за сървъра. Комутаторът няма резервно захранване. В таблица запиши какво се случва при грешка в RAM, отказ на един модул, отпадане на тока и изтриване на файл. За всеки случай предложи подходяща мярка и обясни нейното ограничение. Не изключваме оборудване за проверката.</p>\n<figure style=\"margin:16px 0\"><img src=\"https://upload.wikimedia.org/wikipedia/commons/thumb/f/f4/UPSFrontView.jpg/960px-UPSFrontView.jpg\" alt=\"UPS с батерия: осигурява временно захранване, а продължителността зависи от товара и батерията.\" decoding=\"async\" style=\"display:block;max-width:100%;height:auto\"><figcaption>UPS с батерия: осигурява временно захранване, а продължителността зависи от товара и батерията. <a href=\"https://commons.wikimedia.org/wiki/File:UPSFrontView.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">Източник, автор и лиценз: Wikimedia Commons</a>.</figcaption></figure>"
+        },
+        "step_rules": {
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "practice",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Практическа задача",
+          "instruction": "<p>Фирмен сървър има UPS, но няма резервни копия. Обясни какво остава изложено на риск. Запиши кратко обяснение в полето за отговор.</p>\n<figure style=\"margin:16px 0\"><img src=\"https://upload.wikimedia.org/wikipedia/commons/thumb/f/f4/UPSFrontView.jpg/960px-UPSFrontView.jpg\" alt=\"UPS с батерия: осигурява временно захранване, а продължителността зависи от товара и батерията.\" decoding=\"async\" style=\"display:block;max-width:100%;height:auto\"><figcaption>UPS с батерия: осигурява временно захранване, а продължителността зависи от товара и батерията. <a href=\"https://commons.wikimedia.org/wiki/File:UPSFrontView.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">Източник, автор и лиценз: Wikimedia Commons</a>.</figcaption></figure>",
+          "reference_answer": "Примерен отговор: UPS помага при прекъсване на тока. Изтриване, повреда на диск и повредени данни остават риск, затова е нужно отделно копие и проверка на възстановяването."
+        },
+        "step_rules": {
+          "allow_ai_hint": false,
+          "automatic_feedback": true,
+          "ai_feedback": false
+        }
+      },
+      {
+        "id": "summary",
+        "step_content": {
+          "type": "information",
+          "title": "Най-важното от урока",
+          "instruction": "<p>UPS печели време, а батерията има ограничен запас. Плавното изключване пази текущата работа, а възстановяването на файлове изисква копие.</p>\n<figure style=\"margin:16px 0\"><img src=\"https://upload.wikimedia.org/wikipedia/commons/thumb/a/a2/Micron_PC2700_DDR_ECC_REG.JPG/960px-Micron_PC2700_DDR_ECC_REG.JPG\" alt=\"Пример за ECC модули. Това са по-стари модели; съвместимостта се проверява по документация.\" decoding=\"async\" style=\"display:block;max-width:100%;height:auto\"><figcaption>Пример за ECC модули. Това са по-стари модели; съвместимостта се проверява по документация. <a href=\"https://commons.wikimedia.org/wiki/File:Micron_PC2700_DDR_ECC_REG.JPG\" target=\"_blank\" rel=\"noopener noreferrer\">Източник, автор и лиценз: Wikimedia Commons</a>.</figcaption></figure>"
+        },
+        "step_rules": {
+          "allow_ai_hint": false
+        }
+      }
+    ]
+  },
+  "mission_rules": {
+    "allow_back_navigation": true,
+    "show_progress_panel": true
+  },
+  "next_mission_id": "dfdd02a3-671e-4eeb-af12-c25d9ff62c86"
+}

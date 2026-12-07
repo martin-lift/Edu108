@@ -1,0 +1,164 @@
+{
+  "mission_version": 4,
+  "mission_id": "bf8e937c-90a3-408a-a9f7-a68800e51982",
+  "mission_content": {
+    "title": "ОС - Linux: потребители, групи и права",
+    "class_name": "11 а",
+    "subject": "Компютърни архитектури и операционни системи",
+    "lesson": "ОС - Linux: потребители, групи и права",
+    "content_format": "html",
+    "steps": [
+      {
+        "id": "intro",
+        "step_content": {
+          "type": "information",
+          "title": "За какво е този урок?",
+          "instruction": "<p>Ще разгледаш темата „Linux: потребители, групи и права“ и ще приложиш наученото в кратък практически случай.</p>\n<figure style=\"margin:16px 0\"><img src=\"https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/System-users-3.svg/960px-System-users-3.svg.png\" alt=\"Потребители и групи: достъпът се организира според самоличност и членство в група.\" decoding=\"async\" style=\"display:block;max-width:100%;height:auto\"><figcaption>Потребители и групи: достъпът се организира според самоличност и членство в група. <a href=\"https://commons.wikimedia.org/wiki/File:System-users-3.svg\" target=\"_blank\" rel=\"noopener noreferrer\">Източник, автор и лиценз: Wikimedia Commons</a>.</figcaption></figure>"
+        },
+        "step_rules": {
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "topic-1",
+        "step_content": {
+          "type": "information",
+          "title": "Потребители и самоличност и Групи",
+          "instruction": "<h3>Потребители и самоличност</h3>\n<p>Linux различава <strong>потребителски акаунти</strong>, чрез които се определят собственост и достъп. Работещите програми също се изпълняват с определена самоличност. Видимото име е удобно за човека, а системата използва и числов идентификатор. Влизането с акаунт не означава свободен достъп до всички файлове. Както във Windows, отделяме проверката кой си от разрешението какво можеш да правиш.</p>\n<h3>Групи</h3>\n<p><strong>Групата</strong> позволява общо задаване на достъп за няколко потребители. Например членовете на група <code>team</code> могат да получат определени права върху файловете на проект. Един потребител може да принадлежи към повече от една група. В основния модел всеки файл има собственик и една зададена група; съществуват и допълнителни механизми за по-подробни разрешения.</p><figure><img src=\"https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/System-users-3.svg/960px-System-users-3.svg.png\" alt=\"Потребители и групи: достъпът се организира според самоличност и членство в група.\" loading=\"lazy\" decoding=\"async\"><figcaption>Потребители и групи: достъпът се организира според самоличност и членство в група. <a href=\"https://commons.wikimedia.org/wiki/File:System-users-3.svg\" target=\"_blank\" rel=\"noopener noreferrer\">Източник, автор и лиценз: Wikimedia Commons</a>.</figcaption></figure>"
+        },
+        "step_rules": {
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "topic-3",
+        "step_content": {
+          "type": "information",
+          "title": "Домашна директория и Root и sudo",
+          "instruction": "<h3>Домашна директория</h3>\n<p><strong>Домашната директория</strong> е мястото за лични файлове и настройки на акаунта. Често пътят е като <code>/home/ivan</code>, но организацията може да го променя. Знакът <code>~</code> в командна обвивка обикновено обозначава домашната директория на съответния потребител. Linux използва наклонена черта <code>/</code> за разделяне на части от пътя; регистърът на буквите обичайно има значение.</p><figure><img src=\"https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/File_Hierarchy.png/960px-File_Hierarchy.png\" alt=\"Примерна Unix йерархия: home е обичайното място за домашни директории. Конкретните пътища зависят от системата.\" loading=\"lazy\" decoding=\"async\"><figcaption>Примерна Unix йерархия: home е обичайното място за домашни директории. Конкретните пътища зависят от системата. <a href=\"https://commons.wikimedia.org/wiki/File:File_Hierarchy.png\" target=\"_blank\" rel=\"noopener noreferrer\">Източник, автор и лиценз: Wikimedia Commons</a>.</figcaption></figure>\n<h3>Root и sudo</h3>\n<p><strong>root</strong> е привилегирован системен акаунт с широки административни възможности. <strong>sudo</strong> изпълнява позволена команда с друга самоличност, често root, според зададени правила. Не всеки потребител има това право и само знаенето на собствената парола не е достатъчно. Обичайната работа се извършва с нормален акаунт, а административните действия се отделят. В нашето упражнение не използваме sudo.</p>"
+        },
+        "step_rules": {
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "topic-5",
+        "step_content": {
+          "type": "information",
+          "title": "Собственик, група и останали и Какво означават r, w и x?",
+          "instruction": "<h3>Собственик, група и останали</h3>\n<p>Основните разрешения се разглеждат в три части: за <strong>собственика</strong>, за зададената <strong>група</strong> и за <strong>останалите потребители</strong>. За всяка част има три позиции: <code>r</code>, <code>w</code> и <code>x</code>. Тире показва липса на съответното разрешение. Това е основен модел; допълнителни политики, списъци за достъп и настройки също могат да влияят на реалния резултат.</p>\n<h3>Какво означават r, w и x?</h3>\n<p>За обикновен файл <code>r</code> означава четене, <code>w</code> — запис, а <code>x</code> — изпълнение, ако съдържанието е подходяща програма или скрипт. За директория смисълът е различен: четене на списъка с имена, промени в записите и преминаване през директорията. Възможността за изтриване на файл е свързана и с правата върху родителската директория, а не само с разрешението за запис в самия файл.</p>\n<figure style=\"margin:16px 0\"><img src=\"https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/File_Hierarchy.png/960px-File_Hierarchy.png\" alt=\"Примерна Unix йерархия: home е обичайното място за домашни директории. Конкретните пътища зависят от системата.\" decoding=\"async\" style=\"display:block;max-width:100%;height:auto\"><figcaption>Примерна Unix йерархия: home е обичайното място за домашни директории. Конкретните пътища зависят от системата. <a href=\"https://commons.wikimedia.org/wiki/File:File_Hierarchy.png\" target=\"_blank\" rel=\"noopener noreferrer\">Източник, автор и лиценз: Wikimedia Commons</a>.</figcaption></figure>"
+        },
+        "step_rules": {
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "check",
+        "step_content": {
+          "type": "multiple_choice",
+          "title": "Провери разбирането си",
+          "instruction": "<p>Кои роли имат r, w и x при файловете? Избери всички верни отговори.</p>\n<figure style=\"margin:16px 0\"><img src=\"https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/File_Hierarchy.png/960px-File_Hierarchy.png\" alt=\"Примерна Unix йерархия: home е обичайното място за домашни директории. Конкретните пътища зависят от системата.\" decoding=\"async\" style=\"display:block;max-width:100%;height:auto\"><figcaption>Примерна Unix йерархия: home е обичайното място за домашни директории. Конкретните пътища зависят от системата. <a href=\"https://commons.wikimedia.org/wiki/File:File_Hierarchy.png\" target=\"_blank\" rel=\"noopener noreferrer\">Източник, автор и лиценз: Wikimedia Commons</a>.</figcaption></figure>",
+          "options": [
+            {
+              "id": "opt-5",
+              "text": "w показва собственика на файла."
+            },
+            {
+              "id": "opt-3",
+              "text": "x позволява изпълнение."
+            },
+            {
+              "id": "opt-6",
+              "text": "x разрешава четене вместо r."
+            },
+            {
+              "id": "opt-1",
+              "text": "r позволява четене."
+            },
+            {
+              "id": "opt-4",
+              "text": "r позволява изпълнение."
+            },
+            {
+              "id": "opt-2",
+              "text": "w позволява запис."
+            }
+          ],
+          "correct_option_ids": [
+            "opt-3",
+            "opt-1",
+            "opt-2"
+          ],
+          "feedback": "При файл буквите означават четене, запис и изпълнение. В израза за права всяка тройка се отнася до отделна група потребители."
+        },
+        "step_rules": {
+          "allow_ai_hint": false,
+          "automatic_feedback": true
+        }
+      },
+      {
+        "id": "topic-7",
+        "step_content": {
+          "type": "information",
+          "title": "Прочитане на ls -l и Промяна с chmod",
+          "instruction": "<h3>Прочитане на ls -l</h3>\n<p><code>ls -l</code> показва подробен списък. В примерния ред <code>-rw-r----- 1 ivan team 42 Nov 4 10:00 notes.txt</code> първото тире обозначава обикновен файл. Следват <code>rw-</code> за собственика, <code>r--</code> за групата и <code>---</code> за останалите. Така ivan може да чете и пише, групата team — да чете, а останалите нямат разрешения по тези три основни части. Името и датата тук са условни.</p><figure><img src=\"https://upload.wikimedia.org/wikipedia/commons/thumb/0/0c/Ls_--color%3Dauto_-ls_linux.png/960px-Ls_--color%3Dauto_-ls_linux.png\" alt=\"Подробен списък с ls: лявата част показва тип и разрешения, следват собственик, група и други сведения. Снимката е пример; имената и цветовете могат да се различават.\" loading=\"lazy\" decoding=\"async\"><figcaption>Подробен списък с ls: лявата част показва тип и разрешения, следват собственик, група и други сведения. Снимката е пример; имената и цветовете могат да се различават. <a href=\"https://commons.wikimedia.org/wiki/File:Ls_--color%3Dauto_-ls_linux.png\" target=\"_blank\" rel=\"noopener noreferrer\">Източник, автор и лиценз: Wikimedia Commons</a>.</figcaption></figure>\n<h3>Промяна с chmod</h3>\n<p><code>chmod</code> променя основните разрешения, когато потребителят има право за това. Например <code>chmod u+x script.sh</code> добавя изпълнение за собственика, а <code>chmod 640 notes.txt</code> задава четене и запис за собственика, четене за групата и никакви права за останалите. В числовия запис r има стойност 4, w — 2 и x — 1; сборът определя всяка цифра. Прилагаме демонстрацията само към подготвен собствен тестов файл.</p>"
+        },
+        "step_rules": {
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "topic-9",
+        "step_content": {
+          "type": "information",
+          "title": "Централизирани акаунти и сравнение",
+          "instruction": "<p>Linux може да бъде включен в организационна среда с централизирано удостоверяване, включително с Active Directory, при подходяща настройка. Това не се случва автоматично само защото машините са в една мрежа. В Windows и Linux има потребители и групи, но имената на командите и моделите на разрешенията се различават. root и Windows администраторът имат сходна административна роля, но механизмите им не са еднакви.</p>\n<figure style=\"margin:16px 0\"><img src=\"https://upload.wikimedia.org/wikipedia/commons/thumb/0/0c/Ls_--color%3Dauto_-ls_linux.png/960px-Ls_--color%3Dauto_-ls_linux.png\" alt=\"Подробен списък с ls: лявата част показва тип и разрешения, следват собственик, група и други сведения. Снимката е пример; имената и цветовете могат да се различават.\" decoding=\"async\" style=\"display:block;max-width:100%;height:auto\"><figcaption>Подробен списък с ls: лявата част показва тип и разрешения, следват собственик, група и други сведения. Снимката е пример; имената и цветовете могат да се различават. <a href=\"https://commons.wikimedia.org/wiki/File:Ls_--color%3Dauto_-ls_linux.png\" target=\"_blank\" rel=\"noopener noreferrer\">Източник, автор и лиценз: Wikimedia Commons</a>.</figcaption></figure>"
+        },
+        "step_rules": {
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "work-context",
+        "step_content": {
+          "type": "information",
+          "title": "Приложи наученото",
+          "instruction": "<p>В документ направи таблица за собственика, групата и останалите при <code>rw-r-----</code>. После сравни с <code>rwxr-x---</code> и обясни кои действия са добавени. По показан Linux пример намери домашната директория, текущия акаунт и групата на тестов файл. В учебната среда можеш да наблюдаваш ls -l и chmod 640 в предварително подготвена Linux среда. Учениците работят с текста и снимките от Windows; не е нужна инсталация на Linux.</p>\n<figure style=\"margin:16px 0\"><img src=\"https://upload.wikimedia.org/wikipedia/commons/thumb/0/0c/Ls_--color%3Dauto_-ls_linux.png/960px-Ls_--color%3Dauto_-ls_linux.png\" alt=\"Подробен списък с ls: лявата част показва тип и разрешения, следват собственик, група и други сведения. Снимката е пример; имената и цветовете могат да се различават.\" decoding=\"async\" style=\"display:block;max-width:100%;height:auto\"><figcaption>Подробен списък с ls: лявата част показва тип и разрешения, следват собственик, група и други сведения. Снимката е пример; имената и цветовете могат да се различават. <a href=\"https://commons.wikimedia.org/wiki/File:Ls_--color%3Dauto_-ls_linux.png\" target=\"_blank\" rel=\"noopener noreferrer\">Източник, автор и лиценз: Wikimedia Commons</a>.</figcaption></figure>"
+        },
+        "step_rules": {
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "practice",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Практическа задача",
+          "instruction": "<p>Разчети -rw-r----- за учебен файл. Кой може да го промени и кой само да го чете? Запиши кратко обяснение в полето за отговор.</p>\n<figure style=\"margin:16px 0\"><img src=\"https://upload.wikimedia.org/wikipedia/commons/thumb/0/0c/Ls_--color%3Dauto_-ls_linux.png/960px-Ls_--color%3Dauto_-ls_linux.png\" alt=\"Подробен списък с ls: лявата част показва тип и разрешения, следват собственик, група и други сведения. Снимката е пример; имената и цветовете могат да се различават.\" decoding=\"async\" style=\"display:block;max-width:100%;height:auto\"><figcaption>Подробен списък с ls: лявата част показва тип и разрешения, следват собственик, група и други сведения. Снимката е пример; имената и цветовете могат да се различават. <a href=\"https://commons.wikimedia.org/wiki/File:Ls_--color%3Dauto_-ls_linux.png\" target=\"_blank\" rel=\"noopener noreferrer\">Източник, автор и лиценз: Wikimedia Commons</a>.</figcaption></figure>",
+          "reference_answer": "Примерен отговор: Собственикът има rw- и може да чете и пише. Групата има r-- и може само да чете. За останалите няма право."
+        },
+        "step_rules": {
+          "allow_ai_hint": false,
+          "automatic_feedback": true,
+          "ai_feedback": false
+        }
+      },
+      {
+        "id": "summary",
+        "step_content": {
+          "type": "information",
+          "title": "Най-важното от урока",
+          "instruction": "<p>При файл буквите означават четене, запис и изпълнение. В израза за права всяка тройка се отнася до отделна група потребители.</p>\n<figure style=\"margin:16px 0\"><img src=\"https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/System-users-3.svg/960px-System-users-3.svg.png\" alt=\"Потребители и групи: достъпът се организира според самоличност и членство в група.\" decoding=\"async\" style=\"display:block;max-width:100%;height:auto\"><figcaption>Потребители и групи: достъпът се организира според самоличност и членство в група. <a href=\"https://commons.wikimedia.org/wiki/File:System-users-3.svg\" target=\"_blank\" rel=\"noopener noreferrer\">Източник, автор и лиценз: Wikimedia Commons</a>.</figcaption></figure>"
+        },
+        "step_rules": {
+          "allow_ai_hint": false
+        }
+      }
+    ]
+  },
+  "mission_rules": {
+    "allow_back_navigation": true,
+    "show_progress_panel": true
+  },
+  "next_mission_id": "588cfd7d-c554-4668-a017-34488900f9a4"
+}

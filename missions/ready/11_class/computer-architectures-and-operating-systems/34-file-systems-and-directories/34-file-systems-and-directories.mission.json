@@ -1,0 +1,164 @@
+{
+  "mission_version": 4,
+  "mission_id": "a07bc064-8112-4331-9a68-21f89bcc46fc",
+  "mission_content": {
+    "title": "ОС - Файлови системи и директории",
+    "class_name": "11 а",
+    "subject": "Компютърни архитектури и операционни системи",
+    "lesson": "ОС - Файлови системи и директории",
+    "content_format": "html",
+    "steps": [
+      {
+        "id": "intro",
+        "step_content": {
+          "type": "information",
+          "title": "За какво е този урок?",
+          "instruction": "<p>Ще разгледаш темата „Файлови системи и директории“ и ще приложиш наученото в кратък практически случай.</p>\n<figure style=\"margin:16px 0\"><img src=\"https://upload.wikimedia.org/wikipedia/commons/thumb/d/db/Files11_directory_hierarchy.svg/960px-Files11_directory_hierarchy.svg.png\" alt=\"Примерна йерархия: MFD е главната директория, Dir означава директория, а File — файл.\" decoding=\"async\" style=\"display:block;max-width:100%;height:auto\"><figcaption>Примерна йерархия: MFD е главната директория, Dir означава директория, а File — файл. <a href=\"https://commons.wikimedia.org/wiki/File:Files11_directory_hierarchy.svg\" target=\"_blank\" rel=\"noopener noreferrer\">Източник, автор и лиценз: Wikimedia Commons</a>.</figcaption></figure>"
+        },
+        "step_rules": {
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "topic-1",
+        "step_content": {
+          "type": "information",
+          "title": "Файл и директория и Път до файл",
+          "instruction": "<h3>Файл и директория</h3>\n<p><strong>Файлът</strong> съхранява данни под име: текст, изображение, програма или друг вид съдържание. <strong>Директорията</strong>, наричана и папка, организира имената на файлове и други директории. Папката може да съдържа подпапки. Тази йерархия помага да намираме информацията и да разделяме проектите, вместо да държим всичко на едно място.</p>\n<h3>Път до файл</h3>\n<p><strong>Пътят</strong> описва къде се намира даден файл или папка. В Windows <code>C:\\Projects\\Report\\plan.txt</code> е пример за абсолютен път — започва от конкретен корен на устройство. <strong>Относителният път</strong> се тълкува спрямо текущата папка; например <code>Report\\plan.txt</code>. Един и същ относителен път може да сочи различни места според началната позиция.</p><figure><img src=\"https://upload.wikimedia.org/wikipedia/commons/thumb/d/db/Files11_directory_hierarchy.svg/960px-Files11_directory_hierarchy.svg.png\" alt=\"Примерна йерархия: MFD е главната директория, Dir означава директория, а File — файл.\" loading=\"lazy\" decoding=\"async\"><figcaption>Примерна йерархия: MFD е главната директория, Dir означава директория, а File — файл. <a href=\"https://commons.wikimedia.org/wiki/File:Files11_directory_hierarchy.svg\" target=\"_blank\" rel=\"noopener noreferrer\">Източник, автор и лиценз: Wikimedia Commons</a>.</figcaption></figure>"
+        },
+        "step_rules": {
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "topic-3",
+        "step_content": {
+          "type": "information",
+          "title": "Име и разширение и Диск, дял и том",
+          "instruction": "<h3>Име и разширение</h3>\n<p>В <code>plan.txt</code> разширението е <code>.txt</code>. То помага на системата и приложенията да разпознават предназначението на файла, но не е гаранция за действителния формат. Преименуването на <code>photo.jpg</code> в <code>photo.pdf</code> не преобразува изображението в PDF. В File Explorer показването на разширенията помага да виждаме цялото име и да избягваме объркване.</p>\n<h3>Диск, дял и том</h3>\n<p>Физическият носител може да бъде разделен на <strong>дялове</strong> — отделени области. Windows използва и понятието <strong>том</strong> за логическа единица за съхранение. При обикновена конфигурация томът често съответства на един дял и получава буква като C: или D:. Две букви не доказват наличието на два физически диска. В по-сложни системи връзката между томове и носители може да е различна.</p>\n<figure style=\"margin:16px 0\"><img src=\"https://upload.wikimedia.org/wikipedia/commons/thumb/d/db/Files11_directory_hierarchy.svg/960px-Files11_directory_hierarchy.svg.png\" alt=\"Примерна йерархия: MFD е главната директория, Dir означава директория, а File — файл.\" decoding=\"async\" style=\"display:block;max-width:100%;height:auto\"><figcaption>Примерна йерархия: MFD е главната директория, Dir означава директория, а File — файл. <a href=\"https://commons.wikimedia.org/wiki/File:Files11_directory_hierarchy.svg\" target=\"_blank\" rel=\"noopener noreferrer\">Източник, автор и лиценз: Wikimedia Commons</a>.</figcaption></figure>"
+        },
+        "step_rules": {
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "topic-5",
+        "step_content": {
+          "type": "information",
+          "title": "Какво е файлова система? и NTFS",
+          "instruction": "<h3>Какво е файлова система?</h3>\n<p><strong>Файловата система</strong> задава как се организират файловете, директориите, заетото пространство и сведенията за тях върху тома. Тя пази например имена, размери и връзки към местата с данни. Някои файлови системи поддържат допълнително права и журнал. <strong>Журналът</strong> записва определени промени, за да подпомогне възстановяването на съгласуваното състояние след прекъсване; не е резервно копие.</p><figure><img src=\"https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/File_Hierarchy.png/960px-File_Hierarchy.png\" alt=\"Коренът и подпапките образуват дърво. Имената в тази примерна Unix структура се различават от тези във Windows.\" loading=\"lazy\" decoding=\"async\"><figcaption>Коренът и подпапките образуват дърво. Имената в тази примерна Unix структура се различават от тези във Windows. <a href=\"https://commons.wikimedia.org/wiki/File:File_Hierarchy.png\" target=\"_blank\" rel=\"noopener noreferrer\">Източник, автор и лиценз: Wikimedia Commons</a>.</figcaption></figure>\n<h3>NTFS</h3>\n<p><strong>NTFS</strong> е файлова система, широко използвана за Windows системни томове. Поддържа подробни разрешения за файлове и папки и други системни възможности. Например група служители може да има право да чете дадена папка, а друга — и да я променя. Достъпът от друга ОС или устройство трябва да се проверява според конкретната поддръжка.</p>"
+        },
+        "step_rules": {
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "topic-7",
+        "step_content": {
+          "type": "information",
+          "title": "exFAT и ext4",
+          "instruction": "<p><strong>exFAT</strong> се използва често за преносими носители и големи файлове при обмен между поддържащи го системи. Тя не предоставя същия модел на NTFS разрешения. <strong>ext4</strong> е разпространена Linux файлова система. Стандартният File Explorer във Windows не предоставя директно същия достъп до ext4 като до NTFS; допълнителните възможности зависят от средата. Изборът трябва да отчита всички устройства, на които ще се използва носителят.</p>\n<figure style=\"margin:16px 0\"><img src=\"https://upload.wikimedia.org/wikipedia/commons/thumb/8/86/ST3320620AS.jpg/960px-ST3320620AS.jpg\" alt=\"Носителят е хардуер, а файловата система организира данните върху тома. На един физически носител може да има няколко дяла.\" decoding=\"async\" style=\"display:block;max-width:100%;height:auto\"><figcaption>Носителят е хардуер, а файловата система организира данните върху тома. На един физически носител може да има няколко дяла. <a href=\"https://commons.wikimedia.org/wiki/File:ST3320620AS.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">Източник, автор и лиценз: Wikimedia Commons</a>.</figcaption></figure>"
+        },
+        "step_rules": {
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "check",
+        "step_content": {
+          "type": "multiple_choice",
+          "title": "Провери разбирането си",
+          "instruction": "<p>Кои твърдения са верни за exFAT и ext4? Избери всички верни отговори.</p>\n<figure style=\"margin:16px 0\"><img src=\"https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/File_Hierarchy.png/960px-File_Hierarchy.png\" alt=\"Коренът и подпапките образуват дърво. Имената в тази примерна Unix структура се различават от тези във Windows.\" decoding=\"async\" style=\"display:block;max-width:100%;height:auto\"><figcaption>Коренът и подпапките образуват дърво. Имената в тази примерна Unix структура се различават от тези във Windows. <a href=\"https://commons.wikimedia.org/wiki/File:File_Hierarchy.png\" target=\"_blank\" rel=\"noopener noreferrer\">Източник, автор и лиценз: Wikimedia Commons</a>.</figcaption></figure>",
+          "options": [
+            {
+              "id": "opt-3",
+              "text": "Преди избор проверяваш дали устройствата поддържат файловата система."
+            },
+            {
+              "id": "opt-6",
+              "text": "Видът USB конектор определя еднозначно файловата система."
+            },
+            {
+              "id": "opt-1",
+              "text": "exFAT е удобна за обмен между различни системи."
+            },
+            {
+              "id": "opt-4",
+              "text": "Всеки телевизор чете ext4 без допълнителна проверка."
+            },
+            {
+              "id": "opt-2",
+              "text": "ext4 е често използвана в Linux."
+            },
+            {
+              "id": "opt-5",
+              "text": "exFAT и ext4 са файлови разширения."
+            }
+          ],
+          "correct_option_ids": [
+            "opt-3",
+            "opt-1",
+            "opt-2"
+          ],
+          "feedback": "Файловата система определя организацията на данните, а поддръжката зависи от системата и устройството. exFAT често се използва за преносими носители, ext4 — в Linux."
+        },
+        "step_rules": {
+          "allow_ai_hint": false,
+          "automatic_feedback": true
+        }
+      },
+      {
+        "id": "topic-8",
+        "step_content": {
+          "type": "information",
+          "title": "Форматиране и избор и Организиране, копиране и търсене",
+          "instruction": "<h3>Форматиране и избор</h3>\n<p><strong>Форматирането</strong> подготвя тома с определена файлова система. То може да доведе до загуба на достъп до старото съдържание, затова първо се проверяват носителят и копията. Избираме според съвместимост, размер на файловете, нужда от права и предназначение. В този урок само разглеждаме свойствата; не форматираме дискове, флашки или карти.</p><figure><img src=\"https://upload.wikimedia.org/wikipedia/commons/thumb/8/86/ST3320620AS.jpg/960px-ST3320620AS.jpg\" alt=\"Носителят е хардуер, а файловата система организира данните върху тома. На един физически носител може да има няколко дяла.\" loading=\"lazy\" decoding=\"async\"><figcaption>Носителят е хардуер, а файловата система организира данните върху тома. На един физически носител може да има няколко дяла. <a href=\"https://commons.wikimedia.org/wiki/File:ST3320620AS.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">Източник, автор и лиценз: Wikimedia Commons</a>.</figcaption></figure>\n<h3>Организиране, копиране и търсене</h3>\n<p>Дай ясни имена на папките и раздели изходните файлове от готовите резултати. <strong>Копирането</strong> създава допълнителен екземпляр, а <strong>преместването</strong> променя местоположението му. Провери изходната и крайната папка, вместо да разчиташ само на еднаквите имена. Търсенето по име, тип или дата помага при повече файлове. Копие в същия физически диск не защитава от повредата му.</p>"
+        },
+        "step_rules": {
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "work-context",
+        "step_content": {
+          "type": "information",
+          "title": "Приложи наученото",
+          "instruction": "<p>В своята потребителска папка създай нова тестова папка с уникално име, например <code>CAOS34_Practice</code>. В нея направи подпапки <code>Sources</code> и <code>Results</code>. Създай кратък текстов файл в Sources, копирай го в Results и намери копието чрез търсене. Запиши абсолютния път и разширението. От This PC → Properties на даден том разгледай файловата система. Работи само със собствените тестови файлове.</p>\n<figure style=\"margin:16px 0\"><img src=\"https://upload.wikimedia.org/wikipedia/commons/thumb/8/86/ST3320620AS.jpg/960px-ST3320620AS.jpg\" alt=\"Носителят е хардуер, а файловата система организира данните върху тома. На един физически носител може да има няколко дяла.\" decoding=\"async\" style=\"display:block;max-width:100%;height:auto\"><figcaption>Носителят е хардуер, а файловата система организира данните върху тома. На един физически носител може да има няколко дяла. <a href=\"https://commons.wikimedia.org/wiki/File:ST3320620AS.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">Източник, автор и лиценз: Wikimedia Commons</a>.</figcaption></figure>"
+        },
+        "step_rules": {
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "practice",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Практическа задача",
+          "instruction": "<p>Искаш да пренасяш големи файлове между Windows и друго устройство. Какво проверяваш преди избор на формат? Запиши кратко обяснение в полето за отговор.</p>\n<figure style=\"margin:16px 0\"><img src=\"https://upload.wikimedia.org/wikipedia/commons/thumb/8/86/ST3320620AS.jpg/960px-ST3320620AS.jpg\" alt=\"Носителят е хардуер, а файловата система организира данните върху тома. На един физически носител може да има няколко дяла.\" decoding=\"async\" style=\"display:block;max-width:100%;height:auto\"><figcaption>Носителят е хардуер, а файловата система организира данните върху тома. На един физически носител може да има няколко дяла. <a href=\"https://commons.wikimedia.org/wiki/File:ST3320620AS.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">Източник, автор и лиценз: Wikimedia Commons</a>.</figcaption></figure>",
+          "reference_answer": "Примерен отговор: Проверявам какво четат и записват и двете устройства и дали форматът поддържа размера на файловете. exFAT е кандидат, ако поддръжката е потвърдена."
+        },
+        "step_rules": {
+          "allow_ai_hint": false,
+          "automatic_feedback": true,
+          "ai_feedback": false
+        }
+      },
+      {
+        "id": "summary",
+        "step_content": {
+          "type": "information",
+          "title": "Най-важното от урока",
+          "instruction": "<p>Файловата система определя организацията на данните, а поддръжката зависи от системата и устройството. exFAT често се използва за преносими носители, ext4 — в Linux.</p>\n<figure style=\"margin:16px 0\"><img src=\"https://upload.wikimedia.org/wikipedia/commons/thumb/d/db/Files11_directory_hierarchy.svg/960px-Files11_directory_hierarchy.svg.png\" alt=\"Примерна йерархия: MFD е главната директория, Dir означава директория, а File — файл.\" decoding=\"async\" style=\"display:block;max-width:100%;height:auto\"><figcaption>Примерна йерархия: MFD е главната директория, Dir означава директория, а File — файл. <a href=\"https://commons.wikimedia.org/wiki/File:Files11_directory_hierarchy.svg\" target=\"_blank\" rel=\"noopener noreferrer\">Източник, автор и лиценз: Wikimedia Commons</a>.</figcaption></figure>"
+        },
+        "step_rules": {
+          "allow_ai_hint": false
+        }
+      }
+    ]
+  },
+  "mission_rules": {
+    "allow_back_navigation": true,
+    "show_progress_panel": true
+  },
+  "next_mission_id": "125f017f-d403-436d-870e-e9409cc5f1aa"
+}

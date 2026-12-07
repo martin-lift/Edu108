@@ -1,0 +1,153 @@
+{
+  "mission_version": 4,
+  "mission_id": "d7e21a2d-7e8f-4b51-b71a-d0e68be26892",
+  "mission_content": {
+    "title": "Компютърни архитектури - Процесори: характеристики и производителност",
+    "class_name": "11 а",
+    "subject": "Компютърни архитектури и операционни системи",
+    "lesson": "Компютърни архитектури - Процесори: характеристики и производителност",
+    "content_format": "html",
+    "steps": [
+      {
+        "id": "intro",
+        "step_content": {
+          "type": "information",
+          "title": "За какво е този урок?",
+          "instruction": "<p>Ще разгледаш темата „Процесори: характеристики и производителност“ и ще приложиш наученото в кратък практически случай.</p>\n<figure style=\"margin:16px 0\"><img src=\"https://upload.wikimedia.org/wikipedia/commons/thumb/0/0a/Intel_i9-14900KF_CPU.jpg/960px-Intel_i9-14900KF_CPU.jpg\" alt=\"Надписът върху процесора помага да намерим точния модел и неговата спецификация.\" decoding=\"async\" style=\"display:block;max-width:100%;height:auto\"><figcaption>Надписът върху процесора помага да намерим точния модел и неговата спецификация. <a href=\"https://commons.wikimedia.org/wiki/File:Intel_i9-14900KF_CPU.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">Източник, автор и лиценз: Wikimedia Commons</a>.</figcaption></figure>"
+        },
+        "step_rules": {
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "topic-1",
+        "step_content": {
+          "type": "information",
+          "title": "Производителност според задачата и Тактова честота",
+          "instruction": "<h3>Производителност според задачата</h3>\n<p>Производителността е колко работа се извършва за дадено време. Отваряне на документ, компресиране на архив и обработка на видео натоварват системата различно. Най-добрият процесор за една задача не е задължително най-добрият за всяка друга.</p>\n<h3>Тактова честота</h3>\n<p>Честотата показва броя тактове за секунда. 1 GHz означава един милиард такта за секунда, а не един милиард изпълнени инструкции. Колко полезна работа се извършва за такт зависи от архитектурата и програмата.</p><figure><img src=\"https://upload.wikimedia.org/wikipedia/commons/thumb/0/0a/Intel_i9-14900KF_CPU.jpg/960px-Intel_i9-14900KF_CPU.jpg\" alt=\"Надписът върху процесора помага да намерим точния модел и неговата спецификация.\" loading=\"lazy\" decoding=\"async\"><figcaption>Надписът върху процесора помага да намерим точния модел и неговата спецификация. <a href=\"https://commons.wikimedia.org/wiki/File:Intel_i9-14900KF_CPU.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">Източник, автор и лиценз: Wikimedia Commons</a>.</figcaption></figure>"
+        },
+        "step_rules": {
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "topic-3",
+        "step_content": {
+          "type": "information",
+          "title": "Ядра и Логически процесори и нишки",
+          "instruction": "<h3>Ядра</h3>\n<p>Ядрото е изпълняваща част на процесора. Повече ядра помагат, когато задачата може да бъде разделена или работят много приложения. Последователна задача не се ускорява автоматично пропорционално на броя ядра.</p>\n<h3>Логически процесори и нишки</h3>\n<p>Нишката е последователност от работа на софтуера. Някои ядра поддържат повече от една хардуерна нишка, показвана като логически процесор. Две логически нишки на едно ядро не са равни на две независими физически ядра.</p>\n<figure style=\"margin:16px 0\"><img src=\"https://upload.wikimedia.org/wikipedia/commons/thumb/0/0a/Intel_i9-14900KF_CPU.jpg/960px-Intel_i9-14900KF_CPU.jpg\" alt=\"Надписът върху процесора помага да намерим точния модел и неговата спецификация.\" decoding=\"async\" style=\"display:block;max-width:100%;height:auto\"><figcaption>Надписът върху процесора помага да намерим точния модел и неговата спецификация. <a href=\"https://commons.wikimedia.org/wiki/File:Intel_i9-14900KF_CPU.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">Източник, автор и лиценз: Wikimedia Commons</a>.</figcaption></figure>"
+        },
+        "step_rules": {
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "topic-5",
+        "step_content": {
+          "type": "information",
+          "title": "Кеш и Енергия и температура",
+          "instruction": "<h3>Кеш</h3>\n<p>Кешът пази близо до процесора данни и инструкции, които вероятно ще потрябват. Нивата L1, L2 и L3 се различават по размер и бързина. По-голям кеш може да помогне, но не е достатъчен самостоятелно за сравнение.</p><figure><img src=\"https://upload.wikimedia.org/wikipedia/commons/thumb/2/21/Fivestagespipeline.png/960px-Fivestagespipeline.png\" alt=\"Илюстрация на конвейер: етапите на различни инструкции се припокриват.\" loading=\"lazy\" decoding=\"async\"><figcaption>Илюстрация на конвейер: етапите на различни инструкции се припокриват. <a href=\"https://commons.wikimedia.org/wiki/File:Fivestagespipeline.png\" target=\"_blank\" rel=\"noopener noreferrer\">Източник, автор и лиценз: Wikimedia Commons</a>.</figcaption></figure>\n<h3>Енергия и температура</h3>\n<p>Под товар процесорът отделя топлина. Честотата може да се променя според температура, захранване и ограничения. TDP е проектен показател за топлинните изисквания при определени условия, а не универсална точна стойност на консумацията във всеки момент.</p>"
+        },
+        "step_rules": {
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "topic-7",
+        "step_content": {
+          "type": "information",
+          "title": "Сравнявай разумно",
+          "instruction": "<p>Сравнявай процесори с тестове за сходна реална задача и при съпоставими условия. RAM, дискът и охлаждането също влияят. Само GHz или само броят ядра не доказват кой компютър ще отвори по-бързо голяма таблица.</p><figure><img src=\"https://upload.wikimedia.org/wikipedia/commons/thumb/2/25/AMD_heatsink_and_fan.jpg/960px-AMD_heatsink_and_fan.jpg\" alt=\"Радиатор и вентилатор: охлаждането е част от условията за устойчива производителност.\" loading=\"lazy\" decoding=\"async\"><figcaption>Радиатор и вентилатор: охлаждането е част от условията за устойчива производителност. <a href=\"https://commons.wikimedia.org/wiki/File:AMD_heatsink_and_fan.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">Източник, автор и лиценз: Wikimedia Commons</a>.</figcaption></figure>"
+        },
+        "step_rules": {
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "check",
+        "step_content": {
+          "type": "multiple_choice",
+          "title": "Провери разбирането си",
+          "instruction": "<p>Кои сравнения са смислени при избор на CPU? Избери всички верни отговори.</p>\n<figure style=\"margin:16px 0\"><img src=\"https://upload.wikimedia.org/wikipedia/commons/thumb/2/21/Fivestagespipeline.png/960px-Fivestagespipeline.png\" alt=\"Илюстрация на конвейер: етапите на различни инструкции се припокриват.\" decoding=\"async\" style=\"display:block;max-width:100%;height:auto\"><figcaption>Илюстрация на конвейер: етапите на различни инструкции се припокриват. <a href=\"https://commons.wikimedia.org/wiki/File:Fivestagespipeline.png\" target=\"_blank\" rel=\"noopener noreferrer\">Източник, автор и лиценз: Wikimedia Commons</a>.</figcaption></figure>",
+          "options": [
+            {
+              "id": "opt-6",
+              "text": "Един резултат определя кой CPU е по-добър за всяка задача."
+            },
+            {
+              "id": "opt-1",
+              "text": "Сравняваш резултати за една и съща задача."
+            },
+            {
+              "id": "opt-4",
+              "text": "Избираш само по максималните GHz."
+            },
+            {
+              "id": "opt-2",
+              "text": "Гледаш повече от една характеристика."
+            },
+            {
+              "id": "opt-5",
+              "text": "Два процесора с еднакъв брой ядра винаги са еднакво бързи."
+            },
+            {
+              "id": "opt-3",
+              "text": "Съобразяваш избора с начина на използване."
+            }
+          ],
+          "correct_option_ids": [
+            "opt-1",
+            "opt-2",
+            "opt-3"
+          ],
+          "feedback": "Производителността зависи от задачата и цялата конфигурация. Сравнявай при сходни условия и съобразявай ядрата, честотата и останалите характеристики с употребата."
+        },
+        "step_rules": {
+          "allow_ai_hint": false,
+          "automatic_feedback": true
+        }
+      },
+      {
+        "id": "work-context",
+        "step_content": {
+          "type": "information",
+          "title": "Приложи наученото",
+          "instruction": "<p>Натисни Ctrl + Shift + Esc и избери Performance → CPU. Виж ядрата, логическите процесори, честотата и натоварването. Наблюдавай промяната при отваряне на обичайно приложение; не стартирай тежки стрес тестове.</p>\n<figure style=\"margin:16px 0\"><img src=\"https://upload.wikimedia.org/wikipedia/commons/thumb/2/25/AMD_heatsink_and_fan.jpg/960px-AMD_heatsink_and_fan.jpg\" alt=\"Радиатор и вентилатор: охлаждането е част от условията за устойчива производителност.\" decoding=\"async\" style=\"display:block;max-width:100%;height:auto\"><figcaption>Радиатор и вентилатор: охлаждането е част от условията за устойчива производителност. <a href=\"https://commons.wikimedia.org/wiki/File:AMD_heatsink_and_fan.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">Източник, автор и лиценз: Wikimedia Commons</a>.</figcaption></figure>"
+        },
+        "step_rules": {
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "practice",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Практическа задача",
+          "instruction": "<p>Компютър с повече ядра е по-бавен при конкретна задача. Посочи какво наблюдение би направил, преди да предложиш смяна на процесора. Запиши кратко обяснение в полето за отговор.</p>\n<figure style=\"margin:16px 0\"><img src=\"https://upload.wikimedia.org/wikipedia/commons/thumb/2/25/AMD_heatsink_and_fan.jpg/960px-AMD_heatsink_and_fan.jpg\" alt=\"Радиатор и вентилатор: охлаждането е част от условията за устойчива производителност.\" decoding=\"async\" style=\"display:block;max-width:100%;height:auto\"><figcaption>Радиатор и вентилатор: охлаждането е част от условията за устойчива производителност. <a href=\"https://commons.wikimedia.org/wiki/File:AMD_heatsink_and_fan.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">Източник, автор и лиценз: Wikimedia Commons</a>.</figcaption></figure>",
+          "reference_answer": "Примерен отговор: Пускам една и съща задача при сходни условия и наблюдавам време, натоварване на ядрата и дали забавянето не идва от RAM или диск."
+        },
+        "step_rules": {
+          "allow_ai_hint": false,
+          "automatic_feedback": true,
+          "ai_feedback": false
+        }
+      },
+      {
+        "id": "summary",
+        "step_content": {
+          "type": "information",
+          "title": "Най-важното от урока",
+          "instruction": "<p>Различавай характеристика от резултат. Запиши две характеристики на своя процесор и обясни една ситуация, в която всяка би имала значение. Изводът трябва да свързва показателя с конкретна работа.</p>\n<p>Производителността зависи от задачата и цялата конфигурация. Сравнявай при сходни условия и съобразявай ядрата, честотата и останалите характеристики с употребата.</p>\n<figure style=\"margin:16px 0\"><img src=\"https://upload.wikimedia.org/wikipedia/commons/thumb/0/0a/Intel_i9-14900KF_CPU.jpg/960px-Intel_i9-14900KF_CPU.jpg\" alt=\"Надписът върху процесора помага да намерим точния модел и неговата спецификация.\" decoding=\"async\" style=\"display:block;max-width:100%;height:auto\"><figcaption>Надписът върху процесора помага да намерим точния модел и неговата спецификация. <a href=\"https://commons.wikimedia.org/wiki/File:Intel_i9-14900KF_CPU.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">Източник, автор и лиценз: Wikimedia Commons</a>.</figcaption></figure>"
+        },
+        "step_rules": {
+          "allow_ai_hint": false
+        }
+      }
+    ]
+  },
+  "mission_rules": {
+    "allow_back_navigation": true,
+    "show_progress_panel": true
+  },
+  "next_mission_id": "fbb626a2-4ce8-47ff-9463-c1b8d123ff86"
+}

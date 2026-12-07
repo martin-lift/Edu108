@@ -1,0 +1,142 @@
+{
+  "mission_version": 4,
+  "mission_id": "ddc50cbb-d46b-4f6f-ac31-1141808965fd",
+  "mission_content": {
+    "title": "Виртуални ОС - Подготовка на виртуална машина",
+    "class_name": "11 а",
+    "subject": "Компютърни архитектури и операционни системи",
+    "lesson": "Виртуални ОС - Подготовка на виртуална машина",
+    "content_format": "html",
+    "steps": [
+      {
+        "id": "intro",
+        "step_content": {
+          "type": "information",
+          "title": "За какво е този урок?",
+          "instruction": "<p>Ще разчетем настройките на виртуална машина и ще преценим дали за нея има достатъчно ресурси. Работим с подготвената среда под Windows 11.</p>\n<figure style=\"margin:16px 0\"><img src=\"https://upload.wikimedia.org/wikipedia/commons/thumb/9/9e/Hyperviseur.svg/960px-Hyperviseur.svg.png\" alt=\"Хипервайзор: слой за управление на виртуалните среди. Схемата сравнява два начина на разполагане.\" decoding=\"async\" style=\"display:block;max-width:100%;height:auto\"><figcaption>Хипервайзор: слой за управление на виртуалните среди. Схемата сравнява два начина на разполагане. <a href=\"https://commons.wikimedia.org/wiki/File:Hyperviseur.svg\" target=\"_blank\" rel=\"noopener noreferrer\">Wikimedia Commons — автор и лиценз</a></figcaption></figure>"
+        },
+        "step_rules": {
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "topic-1",
+        "step_content": {
+          "type": "information",
+          "title": "Хост, гост и виртуален хардуер и Виртуален процесор и оперативна памет",
+          "instruction": "<h3>Хост, гост и виртуален хардуер</h3>\n<p><strong>Хост</strong> е физическият компютър и средата, която осигурява виртуализацията. <strong>Гост</strong> е операционната система във виртуалната машина. <strong>Хипервайзорът</strong> управлява достъпа на госта до процесора, паметта и устройствата. Гостът вижда виртуален хардуер, който не е задължително точен модел на физическите устройства.</p><p>Прозорецът с Linux е отделна работеща ОС, а не само програма, която променя вида на Windows. Изключването на госта обичайно оставя хоста включен.</p>\n<h3>Виртуален процесор и оперативна памет</h3>\n<p><strong>vCPU</strong> е виртуален процесор, на който хипервайзорът предоставя време за изпълнение. Две vCPU не означават два нови физически процесора. <strong>RAM</strong> е оперативната памет за работещите програми. Отделената за госта памет намалява наличното за останалата работа на хоста.</p><p>Примерна учебна конфигурация е 2 vCPU и 4 GB RAM, ако избраната Linux система и хостът позволяват това. Това не е универсално изискване. На компютър с 8 GB RAM не можем безразсъдно да зададем 8 GB на госта: Windows и хипервайзорът също се нуждаят от памет.</p><figure><img src=\"https://upload.wikimedia.org/wikipedia/commons/thumb/9/9e/Hyperviseur.svg/960px-Hyperviseur.svg.png\" alt=\"Хипервайзор: слой за управление на виртуалните среди. Схемата сравнява два начина на разполагане.\" loading=\"lazy\" decoding=\"async\"><figcaption>Хипервайзор: слой за управление на виртуалните среди. Схемата сравнява два начина на разполагане. <a href=\"https://commons.wikimedia.org/wiki/File:Hyperviseur.svg\" target=\"_blank\" rel=\"noopener noreferrer\">Wikimedia Commons — автор и лиценз</a></figcaption></figure>"
+        },
+        "step_rules": {
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "check",
+        "step_content": {
+          "type": "multiple_choice",
+          "title": "Провери разбирането си",
+          "instruction": "<p>Кои твърдения за ресурсите на виртуалната машина са верни? Избери всички верни отговори.</p>\n<figure style=\"margin:16px 0\"><img src=\"https://upload.wikimedia.org/wikipedia/commons/thumb/1/1f/Virt-manager_3.2.0_QEMU_KVM_screenshot.png/960px-Virt-manager_3.2.0_QEMU_KVM_screenshot.png\" alt=\"Примерен интерфейс за управление на виртуални машини. на различни системи интерфейсът може да изглежда различно.\" decoding=\"async\" style=\"display:block;max-width:100%;height:auto\"><figcaption>Примерен интерфейс за управление на виртуални машини. на различни системи интерфейсът може да изглежда различно. <a href=\"https://commons.wikimedia.org/wiki/File:Virt-manager_3.2.0_QEMU_KVM_screenshot.png\" target=\"_blank\" rel=\"noopener noreferrer\">Wikimedia Commons — автор и лиценз</a></figcaption></figure>",
+          "options": [
+            {
+              "id": "opt-2",
+              "text": "Паметта за госта влияе на наличната RAM за хоста."
+            },
+            {
+              "id": "opt-5",
+              "text": "Цялата RAM на хоста може да се даде на госта без отражение върху Windows."
+            },
+            {
+              "id": "opt-3",
+              "text": "Размерът на ресурсите се избира според госта и хоста."
+            },
+            {
+              "id": "opt-6",
+              "text": "Една учебна конфигурация е задължителна за всяка Linux система."
+            },
+            {
+              "id": "opt-1",
+              "text": "vCPU получава време от физически процесор."
+            },
+            {
+              "id": "opt-4",
+              "text": "Две vCPU добавят два нови физически процесора."
+            }
+          ],
+          "correct_option_ids": [
+            "opt-2",
+            "opt-3",
+            "opt-1"
+          ],
+          "feedback": "Виртуалните ресурси се предоставят от физическия хост. Оставяй резерв и проверявай какво изисква гостуващата ОС."
+        },
+        "step_rules": {
+          "allow_ai_hint": false,
+          "automatic_feedback": true
+        }
+      },
+      {
+        "id": "topic-3",
+        "step_content": {
+          "type": "information",
+          "title": "Виртуален диск и инсталационен образ и Мрежова връзка",
+          "instruction": "<h3>Виртуален диск и инсталационен образ</h3>\n<p><strong>Виртуалният диск</strong> обикновено се съхранява като файл върху физически диск. В госта той изглежда като отделно устройство. При динамично разрастващ се файл зададеният максимален капацитет не е непременно вече заето място, но файлът може да нарасне до него.</p><p><strong>ISO образ</strong> е файл със съдържание на инсталационен носител. Свързването му към виртуално оптично устройство позволява стартиране на инсталатора. ISO файлът и виртуалният диск имат различни роли: единият доставя инсталатора, другият пази инсталираната система.</p>\n<h3>Мрежова връзка</h3>\n<p>Виртуалната мрежова карта може да бъде свързана по различни начини. При <strong>NAT</strong> гостът обикновено излиза към мрежата чрез хоста; входящият достъп до услуга в госта може да изисква отделно правило. При <strong>мостова връзка</strong> (bridged) гостът се представя в локалната мрежа като отделно устройство. Вътрешна или изолирана мрежа служи за контролирани упражнения.</p><p>Режимите и имената им зависят от продукта. Изборът е в демонстрацията според училищната мрежа. Наличието на интернет в хоста само по себе си не доказва, че гостът има правилна връзка.</p><figure><img src=\"https://upload.wikimedia.org/wikipedia/commons/thumb/1/1f/Virt-manager_3.2.0_QEMU_KVM_screenshot.png/960px-Virt-manager_3.2.0_QEMU_KVM_screenshot.png\" alt=\"Примерен интерфейс за управление на виртуални машини. на различни системи интерфейсът може да изглежда различно.\" loading=\"lazy\" decoding=\"async\"><figcaption>Примерен интерфейс за управление на виртуални машини. на различни системи интерфейсът може да изглежда различно. <a href=\"https://commons.wikimedia.org/wiki/File:Virt-manager_3.2.0_QEMU_KVM_screenshot.png\" target=\"_blank\" rel=\"noopener noreferrer\">Wikimedia Commons — автор и лиценз</a></figcaption></figure>"
+        },
+        "step_rules": {
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "topic-5",
+        "step_content": {
+          "type": "information",
+          "title": "План преди първото включване",
+          "instruction": "<ol><li>Определяме целта: демонстрация на работен плот или на сървър.</li><li>Проверяваме изискванията на госта и свободните ресурси на хоста.</li><li>Записваме име, vCPU, RAM, капацитет на диска и мрежов режим.</li><li>Проверяваме откъде е образът и кой отговаря за поддръжката.</li><li>След стартиране проверяваме входа, файловете и връзката според задачата.</li></ol><p>Подготовката на хипервайзора може да изисква подходящо издание на Windows, хардуерна поддръжка и администраторски права. не променят тези настройки на училищните компютри.</p><figure><img src=\"https://upload.wikimedia.org/wikipedia/commons/thumb/0/08/Hardware_Virtualization_%28copy%29.svg/960px-Hardware_Virtualization_%28copy%29.svg.png\" alt=\"Хардуер, слой за виртуализация и отделни гостуващи системи.\" loading=\"lazy\" decoding=\"async\"><figcaption>Хардуер, слой за виртуализация и отделни гостуващи системи. <a href=\"https://commons.wikimedia.org/wiki/File:Hardware_Virtualization_%28copy%29.svg\" target=\"_blank\" rel=\"noopener noreferrer\">Wikimedia Commons — автор и лиценз</a></figcaption></figure>"
+        },
+        "step_rules": {
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "work-context",
+        "step_content": {
+          "type": "information",
+          "title": "Приложи наученото",
+          "instruction": "<p>По показан екран попълнете таблица: ресурс, зададена стойност, какво означава, възможен проблем при недостиг. Обяснете какво ще проверите, ако гостът стартира, но няма достъп до учебния сайт.</p>\n<figure style=\"margin:16px 0\"><img src=\"https://upload.wikimedia.org/wikipedia/commons/thumb/0/08/Hardware_Virtualization_%28copy%29.svg/960px-Hardware_Virtualization_%28copy%29.svg.png\" alt=\"Хардуер, слой за виртуализация и отделни гостуващи системи.\" decoding=\"async\" style=\"display:block;max-width:100%;height:auto\"><figcaption>Хардуер, слой за виртуализация и отделни гостуващи системи. <a href=\"https://commons.wikimedia.org/wiki/File:Hardware_Virtualization_%28copy%29.svg\" target=\"_blank\" rel=\"noopener noreferrer\">Wikimedia Commons — автор и лиценз</a></figcaption></figure>"
+        },
+        "step_rules": {
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "practice",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Практическа задача",
+          "instruction": "<p>Гостът стартира, но няма достъп до учебния сайт. Какво проверяваш, преди да променяш настройките? Запиши кратко обяснение в полето за отговор.</p>\n<figure style=\"margin:16px 0\"><img src=\"https://upload.wikimedia.org/wikipedia/commons/thumb/0/08/Hardware_Virtualization_%28copy%29.svg/960px-Hardware_Virtualization_%28copy%29.svg.png\" alt=\"Хардуер, слой за виртуализация и отделни гостуващи системи.\" decoding=\"async\" style=\"display:block;max-width:100%;height:auto\"><figcaption>Хардуер, слой за виртуализация и отделни гостуващи системи. <a href=\"https://commons.wikimedia.org/wiki/File:Hardware_Virtualization_%28copy%29.svg\" target=\"_blank\" rel=\"noopener noreferrer\">Wikimedia Commons — автор и лиценз</a></figcaption></figure>",
+          "reference_answer": "Примерен отговор: Сравнявам достъпа от хоста и госта и сверявам учебния адрес. Проверявам избрания режим на виртуалната мрежа и дали гостът е получил адрес."
+        },
+        "step_rules": {
+          "allow_ai_hint": false,
+          "automatic_feedback": true,
+          "ai_feedback": false
+        }
+      },
+      {
+        "id": "summary",
+        "step_content": {
+          "type": "information",
+          "title": "Най-важното от урока",
+          "instruction": "<p>Виртуалните ресурси се предоставят от физическия хост. Оставяй резерв и проверявай какво изисква гостуващата ОС.</p>\n<figure style=\"margin:16px 0\"><img src=\"https://upload.wikimedia.org/wikipedia/commons/thumb/9/9e/Hyperviseur.svg/960px-Hyperviseur.svg.png\" alt=\"Хипервайзор: слой за управление на виртуалните среди. Схемата сравнява два начина на разполагане.\" decoding=\"async\" style=\"display:block;max-width:100%;height:auto\"><figcaption>Хипервайзор: слой за управление на виртуалните среди. Схемата сравнява два начина на разполагане. <a href=\"https://commons.wikimedia.org/wiki/File:Hyperviseur.svg\" target=\"_blank\" rel=\"noopener noreferrer\">Wikimedia Commons — автор и лиценз</a></figcaption></figure>"
+        },
+        "step_rules": {
+          "allow_ai_hint": false
+        }
+      }
+    ]
+  },
+  "mission_rules": {
+    "allow_back_navigation": true,
+    "show_progress_panel": true
+  },
+  "next_mission_id": "75b82ea5-1a0a-4919-a9c9-a2ddabc2122c"
+}

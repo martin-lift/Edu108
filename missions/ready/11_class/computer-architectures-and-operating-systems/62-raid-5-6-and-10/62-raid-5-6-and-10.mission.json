@@ -1,0 +1,142 @@
+{
+  "mission_version": 4,
+  "mission_id": "d0b53102-0c5d-4af0-94a7-2b5dea26fcad",
+  "mission_content": {
+    "title": "Сигурност и безопасност - RAID 5, RAID 6 и RAID 10",
+    "class_name": "11 а",
+    "subject": "Компютърни архитектури и операционни системи",
+    "lesson": "Сигурност и безопасност - RAID 5, RAID 6 и RAID 10",
+    "content_format": "html",
+    "steps": [
+      {
+        "id": "intro",
+        "step_content": {
+          "type": "information",
+          "title": "За какво е този урок?",
+          "instruction": "<p>Ще сравним масиви с паритет и масив от огледални двойки. Важно е не само колко диска отказват, но и къде са те.</p>\n<figure style=\"margin:16px 0\"><img src=\"https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/RAID_5.svg/960px-RAID_5.svg.png\" alt=\"RAID 5: блокове с данни и разпределена паритетна информация.\" decoding=\"async\" style=\"display:block;max-width:100%;height:auto\"><figcaption>RAID 5: блокове с данни и разпределена паритетна информация. <a href=\"https://commons.wikimedia.org/wiki/File:RAID_5.svg\" target=\"_blank\" rel=\"noopener noreferrer\">Wikimedia Commons — автор и лиценз</a></figcaption></figure>"
+        },
+        "step_rules": {
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "topic-1",
+        "step_content": {
+          "type": "information",
+          "title": "Какво е паритет и RAID 5",
+          "instruction": "<h3>Какво е паритет</h3>\n<p><strong>Паритетът</strong> е допълнителна изчислена информация, която помага за възстановяване на липсващи блокове. Той не е пълно второ копие на всеки файл. Данните и паритетът се разпределят между дисковете според нивото.</p><p>Учебните сметки използват N еднакви диска с капацитет S и пренебрегват служебните разходи. Реалната показвана стойност може да е по-малка и заради начина на измерване.</p>\n<h3>RAID 5</h3>\n<p>RAID 5 използва разпределени данни и един набор паритетна информация. Нужни са поне <strong>3 диска</strong>. Полезният капацитет е приблизително <strong>(N − 1) × S</strong>. Масивът понася отказ на един диск.</p><p>Четири диска по 2 TB дават около 6 TB полезен капацитет. При втори отказ преди възстановяване масивът вече не осигурява възстановимост по това ниво. Записът изисква и обновяване на паритета.</p><figure><img src=\"https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/RAID_5.svg/960px-RAID_5.svg.png\" alt=\"RAID 5: блокове с данни и разпределена паритетна информация.\" loading=\"lazy\" decoding=\"async\"><figcaption>RAID 5: блокове с данни и разпределена паритетна информация. <a href=\"https://commons.wikimedia.org/wiki/File:RAID_5.svg\" target=\"_blank\" rel=\"noopener noreferrer\">Wikimedia Commons — автор и лиценз</a></figcaption></figure>"
+        },
+        "step_rules": {
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "topic-3",
+        "step_content": {
+          "type": "information",
+          "title": "RAID 6 и RAID 10",
+          "instruction": "<h3>RAID 6</h3>\n<p>RAID 6 поддържа два независими набора паритетна информация. Нужни са поне <strong>4 диска</strong>. Полезният капацитет е приблизително <strong>(N − 2) × S</strong>. Нивото понася отказ на произволни два диска.</p><p>Четири диска по 2 TB дават около 4 TB. Получаваме повече защита от определени дискови откази срещу използване на повече капацитет и допълнителна работа при запис.</p>\n<h3>RAID 10</h3>\n<p>RAID 10 съчетава огледални двойки и разпределяне на блокове между тях. Приемаме четен брой дискове, поне <strong>4</strong>, с двудискови огледала. Капацитетът е приблизително <strong>(N ÷ 2) × S</strong>.</p><p>Четири диска по 2 TB дават около 4 TB. Един отказ се понася. Два отказа могат да бъдат понесени, ако са в различни двойки; два отказа в една двойка губят нейните данни. Следователно не твърдим просто „RAID 10 понася два отказа“.</p><figure><img src=\"https://upload.wikimedia.org/wikipedia/commons/thumb/7/70/RAID_6.svg/960px-RAID_6.svg.png\" alt=\"RAID 6: данни и два набора паритетна информация.\" loading=\"lazy\" decoding=\"async\"><figcaption>RAID 6: данни и два набора паритетна информация. <a href=\"https://commons.wikimedia.org/wiki/File:RAID_6.svg\" target=\"_blank\" rel=\"noopener noreferrer\">Wikimedia Commons — автор и лиценз</a></figcaption></figure>"
+        },
+        "step_rules": {
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "topic-5",
+        "step_content": {
+          "type": "information",
+          "title": "Избор и ограничения",
+          "instruction": "<p>Сравняваме полезен капацитет, вид натоварване, време за възстановяване и допустим отказ. Няма универсално най-добро ниво. При деградирал масив наблюдението и правилната подмяна са особено важни.</p><p>Нито паритетът, нито огледалото пазят отделна историческа версия на изтрит файл. Планираме независимо резервно копие и проверено възстановяване независимо от избрания RAID.</p><figure><img src=\"https://upload.wikimedia.org/wikipedia/commons/thumb/e/e6/RAID_10_01.svg/960px-RAID_10_01.svg.png\" alt=\"RAID 10: разпределяне на блокове между огледални двойки.\" loading=\"lazy\" decoding=\"async\"><figcaption>RAID 10: разпределяне на блокове между огледални двойки. <a href=\"https://commons.wikimedia.org/wiki/File:RAID_10_01.svg\" target=\"_blank\" rel=\"noopener noreferrer\">Wikimedia Commons — автор и лиценз</a></figcaption></figure>"
+        },
+        "step_rules": {
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "check",
+        "step_content": {
+          "type": "multiple_choice",
+          "title": "Провери разбирането си",
+          "instruction": "<p>Кои проверки са важни при избор на RAID? Избери всички верни отговори.</p>\n<figure style=\"margin:16px 0\"><img src=\"https://upload.wikimedia.org/wikipedia/commons/thumb/e/e6/RAID_10_01.svg/960px-RAID_10_01.svg.png\" alt=\"RAID 10: разпределяне на блокове между огледални двойки.\" decoding=\"async\" style=\"display:block;max-width:100%;height:auto\"><figcaption>RAID 10: разпределяне на блокове между огледални двойки. <a href=\"https://commons.wikimedia.org/wiki/File:RAID_10_01.svg\" target=\"_blank\" rel=\"noopener noreferrer\">Wikimedia Commons — автор и лиценз</a></figcaption></figure>",
+          "options": [
+            {
+              "id": "opt-2",
+              "text": "Какъв полезен капацитет остава."
+            },
+            {
+              "id": "opt-5",
+              "text": "Всички нива имат един и същ полезен капацитет при еднакви дискове."
+            },
+            {
+              "id": "opt-3",
+              "text": "С какви независими копия и възстановяване разполагаш."
+            },
+            {
+              "id": "opt-6",
+              "text": "RAID премахва нуждата от независимо копие."
+            },
+            {
+              "id": "opt-1",
+              "text": "Колко отказа може да понесе избраното ниво."
+            },
+            {
+              "id": "opt-4",
+              "text": "Сравняваш само сумата от етикетите на дисковете."
+            }
+          ],
+          "correct_option_ids": [
+            "opt-2",
+            "opt-3",
+            "opt-1"
+          ],
+          "feedback": "Изборът зависи от капацитет, устойчивост, цена и характер на работата. Независимото копие решава отделни рискове."
+        },
+        "step_rules": {
+          "allow_ai_hint": false,
+          "automatic_feedback": true
+        }
+      },
+      {
+        "id": "work-context",
+        "step_content": {
+          "type": "information",
+          "title": "Приложи наученото",
+          "instruction": "<p>За шест диска по 2 TB пресметнете приблизителния капацитет при RAID 5, 6 и 10. При три огледални двойки означете кои комбинации от два отказа са допустими. Обяснете защо копието извън масива още е необходимо.</p>\n<figure style=\"margin:16px 0\"><img src=\"https://upload.wikimedia.org/wikipedia/commons/thumb/e/e6/RAID_10_01.svg/960px-RAID_10_01.svg.png\" alt=\"RAID 10: разпределяне на блокове между огледални двойки.\" decoding=\"async\" style=\"display:block;max-width:100%;height:auto\"><figcaption>RAID 10: разпределяне на блокове между огледални двойки. <a href=\"https://commons.wikimedia.org/wiki/File:RAID_10_01.svg\" target=\"_blank\" rel=\"noopener noreferrer\">Wikimedia Commons — автор и лиценз</a></figcaption></figure>"
+        },
+        "step_rules": {
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "practice",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Практическа задача",
+          "instruction": "<p>За четири еднакви диска посочи кое ниво би разгледал, ако трябва да се понесат два произволни отказа, и защо. Запиши кратко обяснение в полето за отговор.</p>\n<figure style=\"margin:16px 0\"><img src=\"https://upload.wikimedia.org/wikipedia/commons/thumb/e/e6/RAID_10_01.svg/960px-RAID_10_01.svg.png\" alt=\"RAID 10: разпределяне на блокове между огледални двойки.\" decoding=\"async\" style=\"display:block;max-width:100%;height:auto\"><figcaption>RAID 10: разпределяне на блокове между огледални двойки. <a href=\"https://commons.wikimedia.org/wiki/File:RAID_10_01.svg\" target=\"_blank\" rel=\"noopener noreferrer\">Wikimedia Commons — автор и лиценз</a></figcaption></figure>",
+          "reference_answer": "Примерен отговор: RAID 6 с двоен паритет понася отказ на два диска. RAID 10 може да понесе два само ако са в различни огледални двойки. Проверявам и дали оставащият капацитет е достатъчен."
+        },
+        "step_rules": {
+          "allow_ai_hint": false,
+          "automatic_feedback": true,
+          "ai_feedback": false
+        }
+      },
+      {
+        "id": "summary",
+        "step_content": {
+          "type": "information",
+          "title": "Най-важното от урока",
+          "instruction": "<p>Изборът зависи от капацитет, устойчивост, цена и характер на работата. Независимото копие решава отделни рискове.</p>\n<figure style=\"margin:16px 0\"><img src=\"https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/RAID_5.svg/960px-RAID_5.svg.png\" alt=\"RAID 5: блокове с данни и разпределена паритетна информация.\" decoding=\"async\" style=\"display:block;max-width:100%;height:auto\"><figcaption>RAID 5: блокове с данни и разпределена паритетна информация. <a href=\"https://commons.wikimedia.org/wiki/File:RAID_5.svg\" target=\"_blank\" rel=\"noopener noreferrer\">Wikimedia Commons — автор и лиценз</a></figcaption></figure>"
+        },
+        "step_rules": {
+          "allow_ai_hint": false
+        }
+      }
+    ]
+  },
+  "mission_rules": {
+    "allow_back_navigation": true,
+    "show_progress_panel": true
+  },
+  "next_mission_id": "2f31d23b-ab54-4e65-9700-93befc75b403"
+}

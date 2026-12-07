@@ -1,0 +1,153 @@
+{
+  "mission_version": 4,
+  "mission_id": "1a2ceea3-912e-43a9-85ca-7243c9de348f",
+  "mission_content": {
+    "title": "Компютърни архитектури - Практика: диагностика и избор на хардуер",
+    "class_name": "11 а",
+    "subject": "Компютърни архитектури и операционни системи",
+    "lesson": "Компютърни архитектури - Практика: диагностика и избор на хардуер",
+    "content_format": "html",
+    "steps": [
+      {
+        "id": "intro",
+        "step_content": {
+          "type": "information",
+          "title": "За какво е този урок?",
+          "instruction": "<p>Ще разгледаш темата „Практика: диагностика и избор на хардуер“ и ще приложиш наученото в кратък практически случай.</p>\n<figure style=\"margin:16px 0\"><img src=\"https://upload.wikimedia.org/wikipedia/commons/thumb/d/db/Swissbit_2GB_PC2-5300U-555.jpg/960px-Swissbit_2GB_PC2-5300U-555.jpg\" alt=\"Недостатъчната RAM се установява с наблюдения, не само по възрастта на компютъра.\" decoding=\"async\" style=\"display:block;max-width:100%;height:auto\"><figcaption>Недостатъчната RAM се установява с наблюдения, не само по възрастта на компютъра. <a href=\"https://commons.wikimedia.org/wiki/File:Swissbit_2GB_PC2-5300U-555.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">Източник, автор и лиценз: Wikimedia Commons</a>.</figcaption></figure>"
+        },
+        "step_rules": {
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "topic-1",
+        "step_content": {
+          "type": "information",
+          "title": "Диагностика с план и Раздели симптома от причината",
+          "instruction": "<h3>Диагностика с план</h3>\n<p>Диагностиката търси причината чрез наблюдения и проверки. Първо описваме симптома: какво точно се случва, кога и при каква работа. „Компютърът е лош“ не е полезно описание.</p>\n<h3>Раздели симптома от причината</h3>\n<p>Бавното отваряне на приложение е симптом. Недостатъчната RAM е възможна причина, но не единствена. Нужни са данни, преди да предложим покупка или ремонт. Не променяме много неща едновременно, защото губим следата кое е помогнало.</p><figure><img src=\"https://upload.wikimedia.org/wikipedia/commons/thumb/d/db/Swissbit_2GB_PC2-5300U-555.jpg/960px-Swissbit_2GB_PC2-5300U-555.jpg\" alt=\"Недостатъчната RAM се установява с наблюдения, не само по възрастта на компютъра.\" loading=\"lazy\" decoding=\"async\"><figcaption>Недостатъчната RAM се установява с наблюдения, не само по възрастта на компютъра. <a href=\"https://commons.wikimedia.org/wiki/File:Swissbit_2GB_PC2-5300U-555.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">Източник, автор и лиценз: Wikimedia Commons</a>.</figcaption></figure>"
+        },
+        "step_rules": {
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "check",
+        "step_content": {
+          "type": "multiple_choice",
+          "title": "Провери разбирането си",
+          "instruction": "<p>Кои твърдения описват добър подход към симптома? Избери всички верни отговори.</p>\n<figure style=\"margin:16px 0\"><img src=\"https://upload.wikimedia.org/wikipedia/commons/thumb/8/86/ST3320620AS.jpg/960px-ST3320620AS.jpg\" alt=\"Видът на системния носител може да влияе върху реакцията на приложенията.\" decoding=\"async\" style=\"display:block;max-width:100%;height:auto\"><figcaption>Видът на системния носител може да влияе върху реакцията на приложенията. <a href=\"https://commons.wikimedia.org/wiki/File:ST3320620AS.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">Източник, автор и лиценз: Wikimedia Commons</a>.</figcaption></figure>",
+          "options": [
+            {
+              "id": "opt-6",
+              "text": "При повтарящ се симптом не са нужни наблюдения."
+            },
+            {
+              "id": "opt-1",
+              "text": "Симптомът описва наблюдаваното поведение."
+            },
+            {
+              "id": "opt-4",
+              "text": "„Бавен е“ доказва, че е повреден процесорът."
+            },
+            {
+              "id": "opt-2",
+              "text": "Възможната причина е хипотеза за проверка."
+            },
+            {
+              "id": "opt-5",
+              "text": "Причината трябва да се запише като доказана преди измерване."
+            },
+            {
+              "id": "opt-3",
+              "text": "Един симптом може да има повече от една причина."
+            }
+          ],
+          "correct_option_ids": [
+            "opt-1",
+            "opt-2",
+            "opt-3"
+          ],
+          "feedback": "Симптомът е това, което виждаш. За да установиш причина, посочи условията и събери данни, които разграничават хипотезите."
+        },
+        "step_rules": {
+          "allow_ai_hint": false,
+          "automatic_feedback": true
+        }
+      },
+      {
+        "id": "topic-3",
+        "step_content": {
+          "type": "information",
+          "title": "Натоварен процесор и Недостатъчна RAM",
+          "instruction": "<h3>Натоварен процесор</h3>\n<p>В Task Manager наблюдавай CPU по време на обичайната задача. Високо натоварване може да е нормално при тежка работа. Проверяваме кое приложение работи и дали проблемът е постоянен; не прекратяваме непознати системни процеси.</p>\n<h3>Недостатъчна RAM</h3>\n<p>Сравни използваната памет с общия капацитет и наблюдавай поведението при повече приложения. Честият обмен с диска може да е признак на недостиг. Само една моментна стойност не е достатъчна за окончателен извод.</p>\n<figure style=\"margin:16px 0\"><img src=\"https://upload.wikimedia.org/wikipedia/commons/thumb/d/db/Swissbit_2GB_PC2-5300U-555.jpg/960px-Swissbit_2GB_PC2-5300U-555.jpg\" alt=\"Недостатъчната RAM се установява с наблюдения, не само по възрастта на компютъра.\" decoding=\"async\" style=\"display:block;max-width:100%;height:auto\"><figcaption>Недостатъчната RAM се установява с наблюдения, не само по възрастта на компютъра. <a href=\"https://commons.wikimedia.org/wiki/File:Swissbit_2GB_PC2-5300U-555.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">Източник, автор и лиценз: Wikimedia Commons</a>.</figcaption></figure>"
+        },
+        "step_rules": {
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "topic-5",
+        "step_content": {
+          "type": "information",
+          "title": "Пълен или натоварен диск и Охлаждане",
+          "instruction": "<h3>Пълен или натоварен диск</h3>\n<p>Провери свободното място и активността на диска. Малко свободно място и бавен физически носител са различни проблеми. Не изтривай системни папки; предложи преглед на собствените файлове или проверка от администратор.</p><figure><img src=\"https://upload.wikimedia.org/wikipedia/commons/thumb/8/86/ST3320620AS.jpg/960px-ST3320620AS.jpg\" alt=\"Видът на системния носител може да влияе върху реакцията на приложенията.\" loading=\"lazy\" decoding=\"async\"><figcaption>Видът на системния носител може да влияе върху реакцията на приложенията. <a href=\"https://commons.wikimedia.org/wiki/File:ST3320620AS.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">Източник, автор и лиценз: Wikimedia Commons</a>.</figcaption></figure>\n<h3>Охлаждане</h3>\n<p>Свържи забавянето с натоварването, вентилаторите и свободните отвори. Температурата не се вижда универсално в стандартните Windows инструменти. Ако няма надеждни данни, отбележи съмнение за прегряване, а не доказана причина.</p>"
+        },
+        "step_rules": {
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "topic-7",
+        "step_content": {
+          "type": "information",
+          "title": "Периферия и Предложение за решение",
+          "instruction": "<h3>Периферия</h3>\n<p>При неработещо устройство започни от захранване, кабел, порт и правилен избор в приложението. После провери разпознаването от ОС. Проблем с принтер например не означава, че трябва да се подмени целият компютър.</p><figure><img src=\"https://upload.wikimedia.org/wikipedia/commons/thumb/a/a7/Laptop_dust.jpg/960px-Laptop_dust.jpg\" alt=\"Прахът е възможна причина за проблем с охлаждането, която трябва да бъде проверена.\" loading=\"lazy\" decoding=\"async\"><figcaption>Прахът е възможна причина за проблем с охлаждането, която трябва да бъде проверена. <a href=\"https://commons.wikimedia.org/wiki/File:Laptop_dust.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">Източник, автор и лиценз: Wikimedia Commons</a>.</figcaption></figure>\n<h3>Предложение за решение</h3>\n<p>Свържи всяко предложение с доказателство. Повече RAM помага при установен недостиг, а SSD може да помогне при бавен системен HDD. Не обещавай, че една промяна решава всички проблеми; след намесата се проверява същата задача.</p>"
+        },
+        "step_rules": {
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "work-context",
+        "step_content": {
+          "type": "information",
+          "title": "Приложи наученото",
+          "instruction": "<p>Разгледай: много отворени приложения и почти заета RAM; системен том с много малко свободно място; принтер без реакция. За всеки запиши симптом, две възможни причини, първа безопасна проверка и какви данни липсват. Представи обосновано решение, без да извършваш ремонт.</p>\n<figure style=\"margin:16px 0\"><img src=\"https://upload.wikimedia.org/wikipedia/commons/thumb/a/a7/Laptop_dust.jpg/960px-Laptop_dust.jpg\" alt=\"Прахът е възможна причина за проблем с охлаждането, която трябва да бъде проверена.\" decoding=\"async\" style=\"display:block;max-width:100%;height:auto\"><figcaption>Прахът е възможна причина за проблем с охлаждането, която трябва да бъде проверена. <a href=\"https://commons.wikimedia.org/wiki/File:Laptop_dust.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">Източник, автор и лиценз: Wikimedia Commons</a>.</figcaption></figure>"
+        },
+        "step_rules": {
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "practice",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Практическа задача",
+          "instruction": "<p>Файловете се отварят бавно, когато има много отворени приложения. Дай две възможни причини и по една проверка за всяка. Запиши кратко обяснение в полето за отговор.</p>\n<figure style=\"margin:16px 0\"><img src=\"https://upload.wikimedia.org/wikipedia/commons/thumb/a/a7/Laptop_dust.jpg/960px-Laptop_dust.jpg\" alt=\"Прахът е възможна причина за проблем с охлаждането, която трябва да бъде проверена.\" decoding=\"async\" style=\"display:block;max-width:100%;height:auto\"><figcaption>Прахът е възможна причина за проблем с охлаждането, която трябва да бъде проверена. <a href=\"https://commons.wikimedia.org/wiki/File:Laptop_dust.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">Източник, автор и лиценз: Wikimedia Commons</a>.</figcaption></figure>",
+          "reference_answer": "Примерен отговор: Възможни са недостиг на RAM или натоварен диск. В Task Manager наблюдавам Memory и Disk в момента на забавянето и сравнявам с повторение при по-малко отворени приложения."
+        },
+        "step_rules": {
+          "allow_ai_hint": false,
+          "automatic_feedback": true,
+          "ai_feedback": false
+        }
+      },
+      {
+        "id": "summary",
+        "step_content": {
+          "type": "information",
+          "title": "Най-важното от урока",
+          "instruction": "<p>Симптомът е това, което виждаш. За да установиш причина, посочи условията и събери данни, които разграничават хипотезите.</p>\n<figure style=\"margin:16px 0\"><img src=\"https://upload.wikimedia.org/wikipedia/commons/thumb/d/db/Swissbit_2GB_PC2-5300U-555.jpg/960px-Swissbit_2GB_PC2-5300U-555.jpg\" alt=\"Недостатъчната RAM се установява с наблюдения, не само по възрастта на компютъра.\" decoding=\"async\" style=\"display:block;max-width:100%;height:auto\"><figcaption>Недостатъчната RAM се установява с наблюдения, не само по възрастта на компютъра. <a href=\"https://commons.wikimedia.org/wiki/File:Swissbit_2GB_PC2-5300U-555.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">Източник, автор и лиценз: Wikimedia Commons</a>.</figcaption></figure>"
+        },
+        "step_rules": {
+          "allow_ai_hint": false
+        }
+      }
+    ]
+  },
+  "mission_rules": {
+    "allow_back_navigation": true,
+    "show_progress_panel": true
+  },
+  "next_mission_id": "3bf5b114-308a-4b41-8bed-89ba6ab55215"
+}

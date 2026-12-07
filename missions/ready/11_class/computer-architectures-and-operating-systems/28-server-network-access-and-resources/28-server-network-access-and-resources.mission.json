@@ -1,0 +1,164 @@
+{
+  "mission_version": 4,
+  "mission_id": "dfdd02a3-671e-4eeb-af12-c25d9ff62c86",
+  "mission_content": {
+    "title": "Сървъри - Мрежов достъп и ресурси",
+    "class_name": "11 а",
+    "subject": "Компютърни архитектури и операционни системи",
+    "lesson": "Сървъри - Мрежов достъп и ресурси",
+    "content_format": "html",
+    "steps": [
+      {
+        "id": "intro",
+        "step_content": {
+          "type": "information",
+          "title": "За какво е този урок?",
+          "instruction": "<p>Ще разгледаш темата „Мрежов достъп и ресурси“ и ще приложиш наученото в кратък практически случай.</p>\n<figure style=\"margin:16px 0\"><img src=\"https://upload.wikimedia.org/wikipedia/commons/thumb/c/c9/Client-server-model.svg/960px-Client-server-model.svg.png\" alt=\"Клиентът достига до услуга по мрежа. Нужни са адрес, правилен начин за свързване и работещ сървърен софтуер.\" decoding=\"async\" style=\"display:block;max-width:100%;height:auto\"><figcaption>Клиентът достига до услуга по мрежа. Нужни са адрес, правилен начин за свързване и работещ сървърен софтуер. <a href=\"https://commons.wikimedia.org/wiki/File:Client-server-model.svg\" target=\"_blank\" rel=\"noopener noreferrer\">Източник, автор и лиценз: Wikimedia Commons</a>.</figcaption></figure>"
+        },
+        "step_rules": {
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "topic-1",
+        "step_content": {
+          "type": "information",
+          "title": "Адрес на машина и адрес на услуга и Име и DNS",
+          "instruction": "<h3>Адрес на машина и адрес на услуга</h3>\n<p>За достъп до услуга трябва да знаем къде е устройството и как да се свържем с нужната програма. <strong>IP адресът</strong> е числов адрес на мрежов интерфейс, например 192.0.2.10. Една машина може да има повече от един адрес. Адресът сам по себе си не казва коя услуга работи и дали имаме право да я използваме.</p>\n<h3>Име и DNS</h3>\n<p>Хората запомнят по-лесно имена от числа. <strong>DNS</strong> е система, чрез която се намират записи за имена, включително съответстващи IP адреси. Например браузърът може първо да потърси адреса за дадено име. Ако разрешаването на името не работи, това не доказва, че самата машина е изключена. Съществуват и други механизми за намиране на локални имена.</p><figure><img src=\"https://upload.wikimedia.org/wikipedia/commons/thumb/c/c9/Client-server-model.svg/960px-Client-server-model.svg.png\" alt=\"Клиентът достига до услуга по мрежа. Нужни са адрес, правилен начин за свързване и работещ сървърен софтуер.\" loading=\"lazy\" decoding=\"async\"><figcaption>Клиентът достига до услуга по мрежа. Нужни са адрес, правилен начин за свързване и работещ сървърен софтуер. <a href=\"https://commons.wikimedia.org/wiki/File:Client-server-model.svg\" target=\"_blank\" rel=\"noopener noreferrer\">Източник, автор и лиценз: Wikimedia Commons</a>.</figcaption></figure>"
+        },
+        "step_rules": {
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "topic-3",
+        "step_content": {
+          "type": "information",
+          "title": "Порт и протокол и Как се чете уеб адрес?",
+          "instruction": "<h3>Порт и протокол</h3>\n<p><strong>Мрежовият порт</strong> тук е логически номер за комуникацията на програми, а не физическа букса. <strong>Протоколът</strong> е набор от правила за обмен. Например уеб услуга може да приема TCP връзки на порт 443 за HTTPS. <strong>TCP</strong> организира надеждно предаване на поток от данни. Правилният IP адрес и грешният порт няма да ни отведат до желаната услуга.</p>\n<h3>Как се чете уеб адрес?</h3>\n<p>В адреса <code>http://localhost:8000/lessons</code> <code>http</code> е протоколът, <code>localhost</code> е името, <code>8000</code> е портът, а <code>/lessons</code> е пътят към ресурс. Това е примерна учебна услуга, не обещание, че тя работи на твоя компютър. Когато портът не е изписан, браузърът използва подразбиращия се за схемата, например 80 за HTTP и 443 за HTTPS.</p>\n<figure style=\"margin:16px 0\"><img src=\"https://upload.wikimedia.org/wikipedia/commons/thumb/c/c9/Client-server-model.svg/960px-Client-server-model.svg.png\" alt=\"Клиентът достига до услуга по мрежа. Нужни са адрес, правилен начин за свързване и работещ сървърен софтуер.\" decoding=\"async\" style=\"display:block;max-width:100%;height:auto\"><figcaption>Клиентът достига до услуга по мрежа. Нужни са адрес, правилен начин за свързване и работещ сървърен софтуер. <a href=\"https://commons.wikimedia.org/wiki/File:Client-server-model.svg\" target=\"_blank\" rel=\"noopener noreferrer\">Източник, автор и лиценз: Wikimedia Commons</a>.</figcaption></figure>"
+        },
+        "step_rules": {
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "topic-5",
+        "step_content": {
+          "type": "information",
+          "title": "Localhost означава този компютър и Проверки в правилния ред",
+          "instruction": "<h3>Localhost означава този компютър</h3>\n<p><strong>Localhost</strong> е име за собствената машина; често се използват адресите 127.0.0.1 и ::1. На различни компютри localhost сочи към различна машина. Всеки браузър се свързва със системата, на която работи. За обща учебна услуга се използва мрежов адрес или име, дадено в учебната среда. Услуга, настроена само за локален достъп, може да не приема връзки от други машини.</p><figure><img src=\"https://upload.wikimedia.org/wikipedia/commons/thumb/2/24/An_Intel_82574L_Gigabit_Ethernet_NIC%2C_PCI_Express_x1_card.jpg/960px-An_Intel_82574L_Gigabit_Ethernet_NIC%2C_PCI_Express_x1_card.jpg\" alt=\"Ethernet мрежова карта с физически порт. Различавай тази букса от логическия номер на мрежов порт.\" loading=\"lazy\" decoding=\"async\"><figcaption>Ethernet мрежова карта с физически порт. Различавай тази букса от логическия номер на мрежов порт. <a href=\"https://commons.wikimedia.org/wiki/File:An_Intel_82574L_Gigabit_Ethernet_NIC%2C_PCI_Express_x1_card.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">Източник, автор и лиценз: Wikimedia Commons</a>.</figcaption></figure>\n<h3>Проверки в правилния ред</h3>\n<p>Първо проверяваме връзката с мрежата и дали адресът е правилен. После — дали името се разрешава, дали нужният порт приема връзка и дали приложението връща очаквания резултат. Защитна стена може да допуска или ограничава връзките. Неуспешна проверка не е достатъчна сама по себе си, за да определим причината.</p>"
+        },
+        "step_rules": {
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "topic-7",
+        "step_content": {
+          "type": "information",
+          "title": "Машината отговаря, но услугата не работи",
+          "instruction": "<p>Командата <code>ping</code> проверява отговор на специални мрежови съобщения, а не работата на сайта или базата данни. Отговорът от ping не доказва, че уеб сървърът работи. Липсата на отговор също не доказва, че машината е изключена: такива съобщения може да са ограничени. Успешна TCP връзка до порт пък не доказва, че приложението е правилно настроено или че входът с акаунт ще е успешен.</p>\n<figure style=\"margin:16px 0\"><img src=\"https://upload.wikimedia.org/wikipedia/commons/thumb/f/fb/Server-based-network.svg/960px-Server-based-network.svg.png\" alt=\"Няколко клиенти споделят ресурсите на сървъра; изискванията зависят от едновременната им работа.\" decoding=\"async\" style=\"display:block;max-width:100%;height:auto\"><figcaption>Няколко клиенти споделят ресурсите на сървъра; изискванията зависят от едновременната им работа. <a href=\"https://commons.wikimedia.org/wiki/File:Server-based-network.svg\" target=\"_blank\" rel=\"noopener noreferrer\">Източник, автор и лиценз: Wikimedia Commons</a>.</figcaption></figure>"
+        },
+        "step_rules": {
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "check",
+        "step_content": {
+          "type": "multiple_choice",
+          "title": "Провери разбирането си",
+          "instruction": "<p>Кои твърдения разграничават машината от услугата? Избери всички верни отговори.</p>\n<figure style=\"margin:16px 0\"><img src=\"https://upload.wikimedia.org/wikipedia/commons/thumb/2/24/An_Intel_82574L_Gigabit_Ethernet_NIC%2C_PCI_Express_x1_card.jpg/960px-An_Intel_82574L_Gigabit_Ethernet_NIC%2C_PCI_Express_x1_card.jpg\" alt=\"Ethernet мрежова карта с физически порт. Различавай тази букса от логическия номер на мрежов порт.\" decoding=\"async\" style=\"display:block;max-width:100%;height:auto\"><figcaption>Ethernet мрежова карта с физически порт. Различавай тази букса от логическия номер на мрежов порт. <a href=\"https://commons.wikimedia.org/wiki/File:An_Intel_82574L_Gigabit_Ethernet_NIC%2C_PCI_Express_x1_card.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">Източник, автор и лиценз: Wikimedia Commons</a>.</figcaption></figure>",
+          "options": [
+            {
+              "id": "opt-3",
+              "text": "При проблем могат да участват портът и настройките на услугата."
+            },
+            {
+              "id": "opt-6",
+              "text": "Името на машината е доказателство, че приложението работи."
+            },
+            {
+              "id": "opt-1",
+              "text": "Достъпна машина може да има спряна услуга."
+            },
+            {
+              "id": "opt-4",
+              "text": "Успешна проверка на машината гарантира, че сайтът се отваря."
+            },
+            {
+              "id": "opt-2",
+              "text": "Проверката на уеб услуга изисква заявка до нея."
+            },
+            {
+              "id": "opt-5",
+              "text": "Всеки отговор от машината доказва достъп до всеки порт."
+            }
+          ],
+          "correct_option_ids": [
+            "opt-3",
+            "opt-1",
+            "opt-2"
+          ],
+          "feedback": "Достъпът до хоста и отговорът от конкретно приложение са различни проверки. Сравнявай правилния адрес, порт и резултат от заявката."
+        },
+        "step_rules": {
+          "allow_ai_hint": false,
+          "automatic_feedback": true
+        }
+      },
+      {
+        "id": "topic-8",
+        "step_content": {
+          "type": "information",
+          "title": "Ресурси при едновременни потребители и Ресурсът, който ограничава работата",
+          "instruction": "<h3>Ресурси при едновременни потребители</h3>\n<p><strong>CPU</strong> обработва работата, <strong>RAM</strong> пази текущите данни, носителите осигуряват капацитет и скорост на достъп, а мрежата пренася резултатите. <strong>Мрежовият капацитет</strong> описва възможния обмен за време; често се измерва в битове за секунда. Осем бита образуват един байт, така че 1 Gbit/s не е 1 GB/s. Реалната скорост се влияе и от натоварването и протоколите.</p><figure><img src=\"https://upload.wikimedia.org/wikipedia/commons/thumb/f/fb/Server-based-network.svg/960px-Server-based-network.svg.png\" alt=\"Няколко клиенти споделят ресурсите на сървъра; изискванията зависят от едновременната им работа.\" loading=\"lazy\" decoding=\"async\"><figcaption>Няколко клиенти споделят ресурсите на сървъра; изискванията зависят от едновременната им работа. <a href=\"https://commons.wikimedia.org/wiki/File:Server-based-network.svg\" target=\"_blank\" rel=\"noopener noreferrer\">Източник, автор и лиценз: Wikimedia Commons</a>.</figcaption></figure>\n<h3>Ресурсът, който ограничава работата</h3>\n<p>Сто потребители, които четат кратък текст, и сто потребители, които свалят видео, поставят различни изисквания. При голяма база данни може да е важен бързият достъп до носителите; при обработка на изображения — изчисленията и паметта. Търсим ограничението чрез измерване. Бърза мрежа няма да ускори автоматично задача, при която процесорът е постоянно зает с пресмятане.</p>"
+        },
+        "step_rules": {
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "work-context",
+        "step_content": {
+          "type": "information",
+          "title": "Приложи наученото",
+          "instruction": "<p>Отвори Windows PowerShell и изпълни <code>ipconfig</code>, за да разгледаш собствената мрежова конфигурация. После използвай само адреса и TCP порта на учебната услуга, дадени в учебната среда: <code>Test-NetConnection -ComputerName &lt;адрес&gt; -Port &lt;порт&gt;</code>. Замени означенията в ъглови скоби с действителните стойности, без самите скоби. <code>TcpTestSucceeded: True</code> означава успешна TCP връзка за тази проверка. Отвори и услугата в браузър, ако тя е уеб услуга. Запиши отделно резултата за връзката и резултата от приложението. Ако няма подготвена услуга, разчети показан в учебната среда пример; не са нужни инсталации или промени по мрежовите настройки.</p>\n<figure style=\"margin:16px 0\"><img src=\"https://upload.wikimedia.org/wikipedia/commons/thumb/f/fb/Server-based-network.svg/960px-Server-based-network.svg.png\" alt=\"Няколко клиенти споделят ресурсите на сървъра; изискванията зависят от едновременната им работа.\" decoding=\"async\" style=\"display:block;max-width:100%;height:auto\"><figcaption>Няколко клиенти споделят ресурсите на сървъра; изискванията зависят от едновременната им работа. <a href=\"https://commons.wikimedia.org/wiki/File:Server-based-network.svg\" target=\"_blank\" rel=\"noopener noreferrer\">Източник, автор и лиценз: Wikimedia Commons</a>.</figcaption></figure>"
+        },
+        "step_rules": {
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "practice",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Практическа задача",
+          "instruction": "<p>Адресът на учебния сървър се разрешава, но страницата не се отваря. Какво проверяваш по ред? Запиши кратко обяснение в полето за отговор.</p>\n<figure style=\"margin:16px 0\"><img src=\"https://upload.wikimedia.org/wikipedia/commons/thumb/f/fb/Server-based-network.svg/960px-Server-based-network.svg.png\" alt=\"Няколко клиенти споделят ресурсите на сървъра; изискванията зависят от едновременната им работа.\" decoding=\"async\" style=\"display:block;max-width:100%;height:auto\"><figcaption>Няколко клиенти споделят ресурсите на сървъра; изискванията зависят от едновременната им работа. <a href=\"https://commons.wikimedia.org/wiki/File:Server-based-network.svg\" target=\"_blank\" rel=\"noopener noreferrer\">Източник, автор и лиценз: Wikimedia Commons</a>.</figcaption></figure>",
+          "reference_answer": "Примерен отговор: Сверявам адреса и порта. Изпробвам заявка в браузър и сравнявам с очаквания резултат. При продължаващ проблем съобщавам точния адрес, часа и съобщението за грешка."
+        },
+        "step_rules": {
+          "allow_ai_hint": false,
+          "automatic_feedback": true,
+          "ai_feedback": false
+        }
+      },
+      {
+        "id": "summary",
+        "step_content": {
+          "type": "information",
+          "title": "Най-важното от урока",
+          "instruction": "<p>Достъпът до хоста и отговорът от конкретно приложение са различни проверки. Сравнявай правилния адрес, порт и резултат от заявката.</p>\n<figure style=\"margin:16px 0\"><img src=\"https://upload.wikimedia.org/wikipedia/commons/thumb/c/c9/Client-server-model.svg/960px-Client-server-model.svg.png\" alt=\"Клиентът достига до услуга по мрежа. Нужни са адрес, правилен начин за свързване и работещ сървърен софтуер.\" decoding=\"async\" style=\"display:block;max-width:100%;height:auto\"><figcaption>Клиентът достига до услуга по мрежа. Нужни са адрес, правилен начин за свързване и работещ сървърен софтуер. <a href=\"https://commons.wikimedia.org/wiki/File:Client-server-model.svg\" target=\"_blank\" rel=\"noopener noreferrer\">Източник, автор и лиценз: Wikimedia Commons</a>.</figcaption></figure>"
+        },
+        "step_rules": {
+          "allow_ai_hint": false
+        }
+      }
+    ]
+  },
+  "mission_rules": {
+    "allow_back_navigation": true,
+    "show_progress_panel": true
+  },
+  "next_mission_id": "64c9facb-a51c-4763-8f30-fdb521fc7777"
+}

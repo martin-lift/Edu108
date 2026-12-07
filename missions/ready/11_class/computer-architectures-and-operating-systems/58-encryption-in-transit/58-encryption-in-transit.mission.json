@@ -1,0 +1,142 @@
+{
+  "mission_version": 4,
+  "mission_id": "6427bd70-170f-4894-b439-9fa3540551bb",
+  "mission_content": {
+    "title": "Сигурност и безопасност - Шифроване при пренос",
+    "class_name": "11 а",
+    "subject": "Компютърни архитектури и операционни системи",
+    "lesson": "Сигурност и безопасност - Шифроване при пренос",
+    "content_format": "html",
+    "steps": [
+      {
+        "id": "intro",
+        "step_content": {
+          "type": "information",
+          "title": "За какво е този урок?",
+          "instruction": "<p>Данните пътуват през мрежи, които не управляваме изцяло. Шифроването при пренос пази комуникацията между определени крайни точки.</p>\n<figure style=\"margin:16px 0\"><img src=\"https://upload.wikimedia.org/wikipedia/commons/thumb/0/0d/Let%27s_Encrypt_certificate_example_on_Firefox_133_screenshot.webp/960px-Let%27s_Encrypt_certificate_example_on_Firefox_133_screenshot.webp\" alt=\"Примерна информация за сертификат в браузър. Изгледът зависи от браузъра и версията.\" decoding=\"async\" style=\"display:block;max-width:100%;height:auto\"><figcaption>Примерна информация за сертификат в браузър. Изгледът зависи от браузъра и версията. <a href=\"https://commons.wikimedia.org/wiki/File:Let%27s_Encrypt_certificate_example_on_Firefox_133_screenshot.webp\" target=\"_blank\" rel=\"noopener noreferrer\">Wikimedia Commons — автор и лиценз</a></figcaption></figure>"
+        },
+        "step_rules": {
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "topic-1",
+        "step_content": {
+          "type": "information",
+          "title": "Защо преносът има нужда от защита и HTTP, HTTPS и TLS",
+          "instruction": "<h3>Защо преносът има нужда от защита</h3>\n<p>При вход и изпращане на документ браузърът обменя данни със сървър. Без подходяща защита участник по пътя може да опита да ги прочете или промени. <strong>Поверителност</strong> означава ограничаване на прочита, а <strong>целостта</strong> — защита от незабелязана промяна.</p><p>Шифроването при пренос не е същото като шифроването на диска. След получаване сървърът може да запише данните; тогава са нужни отделни мерки за съхранението им.</p>\n<h3>HTTP, HTTPS и TLS</h3>\n<p><strong>HTTP</strong> определя уеб заявките и отговорите. <strong>HTTPS</strong> е HTTP през защитена връзка с <strong>TLS</strong> — протокол за защита на комуникацията. Той съчетава проверка на сървъра, договаряне на ключове и защита на обмена.</p><p>Старото название SSL още се среща разговорно и в по-стари видеа. Съвременните системи използват TLS; не търсим включване на остарял SSL. Не е необходимо учениците да запомнят математиката на договарянето.</p><figure><img src=\"https://upload.wikimedia.org/wikipedia/commons/thumb/0/0d/Let%27s_Encrypt_certificate_example_on_Firefox_133_screenshot.webp/960px-Let%27s_Encrypt_certificate_example_on_Firefox_133_screenshot.webp\" alt=\"Примерна информация за сертификат в браузър. Изгледът зависи от браузъра и версията.\" loading=\"lazy\" decoding=\"async\"><figcaption>Примерна информация за сертификат в браузър. Изгледът зависи от браузъра и версията. <a href=\"https://commons.wikimedia.org/wiki/File:Let%27s_Encrypt_certificate_example_on_Firefox_133_screenshot.webp\" target=\"_blank\" rel=\"noopener noreferrer\">Wikimedia Commons — автор и лиценз</a></figcaption></figure>"
+        },
+        "step_rules": {
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "topic-3",
+        "step_content": {
+          "type": "information",
+          "title": "За какво служи сертификатът и Какво вижда потребителят",
+          "instruction": "<h3>За какво служи сертификатът</h3>\n<p><strong>Сертификатът</strong> свързва публичен ключ с домейн и се проверява по верига на доверие. Браузърът проверява например дали името съвпада с адреса и дали сертификатът е валиден.</p><p><strong>Публичен ключ</strong> може да се разпространява, а съответният частен ключ се пази от собственика. Използването им при установяване на връзката е различно от споделяне на потребителска парола.</p>\n<h3>Какво вижда потребителят</h3>\n<p>Проверяваме точния адрес и информацията за връзката в браузъра. Изгледът на иконата зависи от браузъра. Не разчитаме само на познато лого или на думата „secure“ в името на сайта.</p><p>При предупреждение за сертификат спираме и съобщаваме. Причината може да е неправилен адрес, часовник или конфигурация, но това трябва да се провери. В учебна работа не заобикаляме предупреждението за реална услуга и не изпращаме пароли през незащитена демонстрация.</p><figure><img src=\"https://upload.wikimedia.org/wikipedia/commons/thumb/d/d3/Full_TLS_1.2_Handshake.svg/960px-Full_TLS_1.2_Handshake.svg.png\" alt=\"Примерно установяване на TLS 1.2 връзка: клиент и сървър договарят защита. Схемата не е универсална за всяка версия на TLS.\" loading=\"lazy\" decoding=\"async\"><figcaption>Примерно установяване на TLS 1.2 връзка: клиент и сървър договарят защита. Схемата не е универсална за всяка версия на TLS. <a href=\"https://commons.wikimedia.org/wiki/File:Full_TLS_1.2_Handshake.svg\" target=\"_blank\" rel=\"noopener noreferrer\">Wikimedia Commons — автор и лиценз</a></figcaption></figure>"
+        },
+        "step_rules": {
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "topic-5",
+        "step_content": {
+          "type": "information",
+          "title": "HTTPS не оценява честността",
+          "instruction": "<p>Измамник също може да има валиден сертификат за свой домейн. HTTPS защитава връзката до този домейн, но не доказва, че офертата е истинска или файлът е безопасен.</p><p>За бизнес данни комбинираме правилен адрес, защитена връзка, подходяща самоличност, разрешения и доверен получател. Препращането на информация към грешен получател остава грешка и при шифрован пренос.</p><figure><img src=\"https://upload.wikimedia.org/wikipedia/commons/thumb/7/70/Public_key_encryption_keys.svg/960px-Public_key_encryption_keys.svg.png\" alt=\"Публичен и частен ключ при асиметрично шифроване. Това е друг метод от симетричния ключ, използван за обемни данни.\" loading=\"lazy\" decoding=\"async\"><figcaption>Публичен и частен ключ при асиметрично шифроване. Това е друг метод от симетричния ключ, използван за обемни данни. <a href=\"https://commons.wikimedia.org/wiki/File:Public_key_encryption_keys.svg\" target=\"_blank\" rel=\"noopener noreferrer\">Wikimedia Commons — автор и лиценз</a></figcaption></figure>"
+        },
+        "step_rules": {
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "check",
+        "step_content": {
+          "type": "multiple_choice",
+          "title": "Провери разбирането си",
+          "instruction": "<p>Кои изводи са верни, когато сайт има HTTPS? Избери всички верни отговори.</p>\n<figure style=\"margin:16px 0\"><img src=\"https://upload.wikimedia.org/wikipedia/commons/thumb/d/d3/Full_TLS_1.2_Handshake.svg/960px-Full_TLS_1.2_Handshake.svg.png\" alt=\"Примерно установяване на TLS 1.2 връзка: клиент и сървър договарят защита. Схемата не е универсална за всяка версия на TLS.\" decoding=\"async\" style=\"display:block;max-width:100%;height:auto\"><figcaption>Примерно установяване на TLS 1.2 връзка: клиент и сървър договарят защита. Схемата не е универсална за всяка версия на TLS. <a href=\"https://commons.wikimedia.org/wiki/File:Full_TLS_1.2_Handshake.svg\" target=\"_blank\" rel=\"noopener noreferrer\">Wikimedia Commons — автор и лиценз</a></figcaption></figure>",
+          "options": [
+            {
+              "id": "opt-3",
+              "text": "Дори сайт с валиден сертификат може да подвежда."
+            },
+            {
+              "id": "opt-6",
+              "text": "Защитената връзка проверява намеренията на автора на сайта."
+            },
+            {
+              "id": "opt-1",
+              "text": "Връзката до адреса е защитена чрез TLS, ако проверката е успешна."
+            },
+            {
+              "id": "opt-4",
+              "text": "HTTPS доказва, че всяко искане за плащане е истинско."
+            },
+            {
+              "id": "opt-2",
+              "text": "Потребителят продължава да сверява името на сайта."
+            },
+            {
+              "id": "opt-5",
+              "text": "Валиден сертификат позволява да пренебрегнеш грешен домейн."
+            }
+          ],
+          "correct_option_ids": [
+            "opt-3",
+            "opt-1",
+            "opt-2"
+          ],
+          "feedback": "TLS защитава връзката. Самоличността на домейна и достоверността на конкретното искане са различни въпроси."
+        },
+        "step_rules": {
+          "allow_ai_hint": false,
+          "automatic_feedback": true
+        }
+      },
+      {
+        "id": "work-context",
+        "step_content": {
+          "type": "information",
+          "title": "Приложи наученото",
+          "instruction": "<p>В браузър отворете известна официална HTTPS страница по посочен в учебната среда адрес и разгледайте информацията за връзката. По изображение на предупреждение предложете безопасна реакция. Не въвеждайте лични данни и не заобикаляйте предупреждения.</p>\n<figure style=\"margin:16px 0\"><img src=\"https://upload.wikimedia.org/wikipedia/commons/thumb/7/70/Public_key_encryption_keys.svg/960px-Public_key_encryption_keys.svg.png\" alt=\"Публичен и частен ключ при асиметрично шифроване. Това е друг метод от симетричния ключ, използван за обемни данни.\" decoding=\"async\" style=\"display:block;max-width:100%;height:auto\"><figcaption>Публичен и частен ключ при асиметрично шифроване. Това е друг метод от симетричния ключ, използван за обемни данни. <a href=\"https://commons.wikimedia.org/wiki/File:Public_key_encryption_keys.svg\" target=\"_blank\" rel=\"noopener noreferrer\">Wikimedia Commons — автор и лиценз</a></figcaption></figure>"
+        },
+        "step_rules": {
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "practice",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Практическа задача",
+          "instruction": "<p>Получаваш HTTPS връзка с домейн, който се различава с една буква от познатия. Как ще подходиш? Запиши кратко обяснение в полето за отговор.</p>\n<figure style=\"margin:16px 0\"><img src=\"https://upload.wikimedia.org/wikipedia/commons/thumb/7/70/Public_key_encryption_keys.svg/960px-Public_key_encryption_keys.svg.png\" alt=\"Публичен и частен ключ при асиметрично шифроване. Това е друг метод от симетричния ключ, използван за обемни данни.\" decoding=\"async\" style=\"display:block;max-width:100%;height:auto\"><figcaption>Публичен и частен ключ при асиметрично шифроване. Това е друг метод от симетричния ключ, използван за обемни данни. <a href=\"https://commons.wikimedia.org/wiki/File:Public_key_encryption_keys.svg\" target=\"_blank\" rel=\"noopener noreferrer\">Wikimedia Commons — автор и лиценз</a></figcaption></figure>",
+          "reference_answer": "Примерен отговор: Не въвеждам данни. Отварям познатия официален адрес по надежден път и при нужда проверявам съобщението чрез независим канал."
+        },
+        "step_rules": {
+          "allow_ai_hint": false,
+          "automatic_feedback": true,
+          "ai_feedback": false
+        }
+      },
+      {
+        "id": "summary",
+        "step_content": {
+          "type": "information",
+          "title": "Най-важното от урока",
+          "instruction": "<p>TLS защитава връзката. Самоличността на домейна и достоверността на конкретното искане са различни въпроси.</p>\n<figure style=\"margin:16px 0\"><img src=\"https://upload.wikimedia.org/wikipedia/commons/thumb/0/0d/Let%27s_Encrypt_certificate_example_on_Firefox_133_screenshot.webp/960px-Let%27s_Encrypt_certificate_example_on_Firefox_133_screenshot.webp\" alt=\"Примерна информация за сертификат в браузър. Изгледът зависи от браузъра и версията.\" decoding=\"async\" style=\"display:block;max-width:100%;height:auto\"><figcaption>Примерна информация за сертификат в браузър. Изгледът зависи от браузъра и версията. <a href=\"https://commons.wikimedia.org/wiki/File:Let%27s_Encrypt_certificate_example_on_Firefox_133_screenshot.webp\" target=\"_blank\" rel=\"noopener noreferrer\">Wikimedia Commons — автор и лиценз</a></figcaption></figure>"
+        },
+        "step_rules": {
+          "allow_ai_hint": false
+        }
+      }
+    ]
+  },
+  "mission_rules": {
+    "allow_back_navigation": true,
+    "show_progress_panel": true
+  },
+  "next_mission_id": "9fcf7440-ba87-4548-bae3-021aae9a7d89"
+}

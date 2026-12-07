@@ -1,0 +1,153 @@
+{
+  "mission_version": 4,
+  "mission_id": "5fbd877e-8a8f-4190-9d20-5158881a88c0",
+  "mission_content": {
+    "title": "Компютърни архитектури - Проучване на конфигурация",
+    "class_name": "11 а",
+    "subject": "Компютърни архитектури и операционни системи",
+    "lesson": "Компютърни архитектури - Проучване на конфигурация",
+    "content_format": "html",
+    "steps": [
+      {
+        "id": "intro",
+        "step_content": {
+          "type": "information",
+          "title": "За какво е този урок?",
+          "instruction": "<p>Ще разгледаш темата „Проучване на конфигурация“ и ще приложиш наученото в кратък практически случай.</p>\n<figure style=\"margin:16px 0\"><img src=\"https://upload.wikimedia.org/wikipedia/commons/thumb/0/0a/Intel_i9-14900KF_CPU.jpg/960px-Intel_i9-14900KF_CPU.jpg\" alt=\"Процесорът се описва с точен модел, не само с честота.\" decoding=\"async\" style=\"display:block;max-width:100%;height:auto\"><figcaption>Процесорът се описва с точен модел, не само с честота. <a href=\"https://commons.wikimedia.org/wiki/File:Intel_i9-14900KF_CPU.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">Източник, автор и лиценз: Wikimedia Commons</a>.</figcaption></figure>"
+        },
+        "step_rules": {
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "topic-1",
+        "step_content": {
+          "type": "information",
+          "title": "Защо описваме конфигурация и Версия на Windows",
+          "instruction": "<h3>Защо описваме конфигурация</h3>\n<p>Преди покупка, поддръжка или сравнение трябва да знаем с какво разполагаме. Описът събира проверими характеристики, а не впечатления като „бърз компютър“. Отделяме установеното от предположението.</p>\n<h3>Версия на Windows</h3>\n<p>Settings → System → About показва издание, версия и основни данни за системата. За описа са достатъчни техническите характеристики. Не записваме име на човек, идентификатори на устройството, продуктов ключ или други лични данни.</p><figure><img src=\"https://upload.wikimedia.org/wikipedia/commons/thumb/0/0a/Intel_i9-14900KF_CPU.jpg/960px-Intel_i9-14900KF_CPU.jpg\" alt=\"Процесорът се описва с точен модел, не само с честота.\" loading=\"lazy\" decoding=\"async\"><figcaption>Процесорът се описва с точен модел, не само с честота. <a href=\"https://commons.wikimedia.org/wiki/File:Intel_i9-14900KF_CPU.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">Източник, автор и лиценз: Wikimedia Commons</a>.</figcaption></figure>"
+        },
+        "step_rules": {
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "topic-3",
+        "step_content": {
+          "type": "information",
+          "title": "Процесор и архитектура и Памет",
+          "instruction": "<h3>Процесор и архитектура</h3>\n<p>Запиши точния модел на CPU и типа на системата. В Task Manager → Performance → CPU можеш да видиш ядра и логически процесори. Те са различни показатели и се записват в отделни полета.</p>\n<h3>Памет</h3>\n<p>В Performance → Memory виж общия капацитет. Използваната памет е моментно състояние и се променя. Данни за слотовете и типа може да липсват или да са непълни; не допълваме липсващото по догадка.</p>\n<figure style=\"margin:16px 0\"><img src=\"https://upload.wikimedia.org/wikipedia/commons/thumb/0/0a/Intel_i9-14900KF_CPU.jpg/960px-Intel_i9-14900KF_CPU.jpg\" alt=\"Процесорът се описва с точен модел, не само с честота.\" decoding=\"async\" style=\"display:block;max-width:100%;height:auto\"><figcaption>Процесорът се описва с точен модел, не само с честота. <a href=\"https://commons.wikimedia.org/wiki/File:Intel_i9-14900KF_CPU.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">Източник, автор и лиценз: Wikimedia Commons</a>.</figcaption></figure>"
+        },
+        "step_rules": {
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "topic-5",
+        "step_content": {
+          "type": "information",
+          "title": "Съхранение и Графика и периферия",
+          "instruction": "<h3>Съхранение</h3>\n<p>В This PC виж общото и свободното пространство на видимите томове. Един физически диск може да има няколко тома. Performance може да покаже модел и тип на устройство, но не всяко свойство е налично на всяка система.</p><figure><img src=\"https://upload.wikimedia.org/wikipedia/commons/thumb/d/db/Swissbit_2GB_PC2-5300U-555.jpg/960px-Swissbit_2GB_PC2-5300U-555.jpg\" alt=\"За RAM записваме капацитет и установен тип.\" loading=\"lazy\" decoding=\"async\"><figcaption>За RAM записваме капацитет и установен тип. <a href=\"https://commons.wikimedia.org/wiki/File:Swissbit_2GB_PC2-5300U-555.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">Източник, автор и лиценз: Wikimedia Commons</a>.</figcaption></figure>\n<h3>Графика и периферия</h3>\n<p>Запиши видимия графичен адаптер и основните устройства: монитор, клавиатура, мишка и други. Външният вид не доказва точния модел. Когато няма четим надпис или достъпна информация, отбележи „неустановено“.</p>"
+        },
+        "step_rules": {
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "topic-7",
+        "step_content": {
+          "type": "information",
+          "title": "System Information и Таблица на описа",
+          "instruction": "<h3>System Information</h3>\n<p>Потърси System Information от Start. Инструментът показва подробни технически сведения, например за системата и платката. Само разглеждай информацията; не експортирай целия отчет, защото той може да съдържа ненужни идентификатори.</p><figure><img src=\"https://upload.wikimedia.org/wikipedia/commons/thumb/7/75/2023_Dysk_SSD_Kingston_NV2_2TB.jpg/960px-2023_Dysk_SSD_Kingston_NV2_2TB.jpg\" alt=\"За носителите различаваме модел, интерфейс, капацитет и свободно място.\" loading=\"lazy\" decoding=\"async\"><figcaption>За носителите различаваме модел, интерфейс, капацитет и свободно място. <a href=\"https://commons.wikimedia.org/wiki/File:2023_Dysk_SSD_Kingston_NV2_2TB.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">Източник, автор и лиценз: Wikimedia Commons</a>.</figcaption></figure>\n<h3>Таблица на описа</h3>\n<p>Създай колони „Компонент“, „Установена характеристика“ и „Източник“. За RAM запиши капацитета и откъде го прочете. За диск различавай общ капацитет от свободно място. Добави дата на наблюдението в собствения работен лист.</p>"
+        },
+        "step_rules": {
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "check",
+        "step_content": {
+          "type": "multiple_choice",
+          "title": "Провери разбирането си",
+          "instruction": "<p>Кои данни правят описа проверим? Избери всички верни отговори.</p>\n<figure style=\"margin:16px 0\"><img src=\"https://upload.wikimedia.org/wikipedia/commons/thumb/d/db/Swissbit_2GB_PC2-5300U-555.jpg/960px-Swissbit_2GB_PC2-5300U-555.jpg\" alt=\"За RAM записваме капацитет и установен тип.\" decoding=\"async\" style=\"display:block;max-width:100%;height:auto\"><figcaption>За RAM записваме капацитет и установен тип. <a href=\"https://commons.wikimedia.org/wiki/File:Swissbit_2GB_PC2-5300U-555.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">Източник, автор и лиценз: Wikimedia Commons</a>.</figcaption></figure>",
+          "options": [
+            {
+              "id": "opt-5",
+              "text": "Стойност без единица, когато единицата е нужна."
+            },
+            {
+              "id": "opt-3",
+              "text": "Дата на наблюдението."
+            },
+            {
+              "id": "opt-6",
+              "text": "Думата „бърз“ вместо измерима характеристика."
+            },
+            {
+              "id": "opt-1",
+              "text": "Конкретна измерена стойност."
+            },
+            {
+              "id": "opt-4",
+              "text": "Предполагаем модел, представен като сигурен."
+            },
+            {
+              "id": "opt-2",
+              "text": "Инструментът или екранът, от който идва стойността."
+            }
+          ],
+          "correct_option_ids": [
+            "opt-3",
+            "opt-1",
+            "opt-2"
+          ],
+          "feedback": "Пази двойката стойност и източник. Отбелязвай липсващото и запазвай единицата, за да може наблюдението да се повтори."
+        },
+        "step_rules": {
+          "allow_ai_hint": false,
+          "automatic_feedback": true
+        }
+      },
+      {
+        "id": "work-context",
+        "step_content": {
+          "type": "information",
+          "title": "Приложи наученото",
+          "instruction": "<p>Направи кратък опис на ученическия компютър с 6–8 реда. Сравни с опис на съседен компютър, без да споделяш лични данни. Посочи една характеристика, която не успя да установиш, и каква документация би помогнала.</p>\n<figure style=\"margin:16px 0\"><img src=\"https://upload.wikimedia.org/wikipedia/commons/thumb/7/75/2023_Dysk_SSD_Kingston_NV2_2TB.jpg/960px-2023_Dysk_SSD_Kingston_NV2_2TB.jpg\" alt=\"За носителите различаваме модел, интерфейс, капацитет и свободно място.\" decoding=\"async\" style=\"display:block;max-width:100%;height:auto\"><figcaption>За носителите различаваме модел, интерфейс, капацитет и свободно място. <a href=\"https://commons.wikimedia.org/wiki/File:2023_Dysk_SSD_Kingston_NV2_2TB.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">Източник, автор и лиценз: Wikimedia Commons</a>.</figcaption></figure>"
+        },
+        "step_rules": {
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "practice",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Практическа задача",
+          "instruction": "<p>Дай три примерни реда от опис на компютър с Windows: характеристика, стойност и място за проверка. Запиши кратко обяснение в полето за отговор.</p>\n<figure style=\"margin:16px 0\"><img src=\"https://upload.wikimedia.org/wikipedia/commons/thumb/7/75/2023_Dysk_SSD_Kingston_NV2_2TB.jpg/960px-2023_Dysk_SSD_Kingston_NV2_2TB.jpg\" alt=\"За носителите различаваме модел, интерфейс, капацитет и свободно място.\" decoding=\"async\" style=\"display:block;max-width:100%;height:auto\"><figcaption>За носителите различаваме модел, интерфейс, капацитет и свободно място. <a href=\"https://commons.wikimedia.org/wiki/File:2023_Dysk_SSD_Kingston_NV2_2TB.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">Източник, автор и лиценз: Wikimedia Commons</a>.</figcaption></figure>",
+          "reference_answer": "Примерен отговор: Процесор — точен модел, Settings → System → About. RAM — 16 GB, Task Manager → Performance → Memory. Свободно място — 80 GB, Settings → System → Storage. Стойностите тук са примерни."
+        },
+        "step_rules": {
+          "allow_ai_hint": false,
+          "automatic_feedback": true,
+          "ai_feedback": false
+        }
+      },
+      {
+        "id": "summary",
+        "step_content": {
+          "type": "information",
+          "title": "Най-важното от урока",
+          "instruction": "<p>Пази двойката стойност и източник. Отбелязвай липсващото и запазвай единицата, за да може наблюдението да се повтори.</p>\n<figure style=\"margin:16px 0\"><img src=\"https://upload.wikimedia.org/wikipedia/commons/thumb/0/0a/Intel_i9-14900KF_CPU.jpg/960px-Intel_i9-14900KF_CPU.jpg\" alt=\"Процесорът се описва с точен модел, не само с честота.\" decoding=\"async\" style=\"display:block;max-width:100%;height:auto\"><figcaption>Процесорът се описва с точен модел, не само с честота. <a href=\"https://commons.wikimedia.org/wiki/File:Intel_i9-14900KF_CPU.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">Източник, автор и лиценз: Wikimedia Commons</a>.</figcaption></figure>"
+        },
+        "step_rules": {
+          "allow_ai_hint": false
+        }
+      }
+    ]
+  },
+  "mission_rules": {
+    "allow_back_navigation": true,
+    "show_progress_panel": true
+  },
+  "next_mission_id": "ba396424-f933-4503-8335-318faf148fe1"
+}

@@ -1,0 +1,142 @@
+{
+  "mission_version": 4,
+  "mission_id": "af58193b-9d08-4c81-8556-cd26a5ee6096",
+  "mission_content": {
+    "title": "Преговор и обобщение - Казус: работно място и сървър",
+    "class_name": "11 а",
+    "subject": "Компютърни архитектури и операционни системи",
+    "lesson": "Преговор и обобщение - Казус: работно място и сървър",
+    "content_format": "html",
+    "steps": [
+      {
+        "id": "intro",
+        "step_content": {
+          "type": "information",
+          "title": "За какво е този урок?",
+          "instruction": "<p>Малка фирма има служители по продажби, склад и счетоводство. Ще предложим работни места и обща услуга, като обосновем решенията си.</p>\n<figure style=\"margin:16px 0\"><img src=\"https://upload.wikimedia.org/wikipedia/commons/thumb/c/c9/Client-server-model.svg/960px-Client-server-model.svg.png\" alt=\"Клиенти изпращат заявки към общ сървър и получават отговори.\" decoding=\"async\" style=\"display:block;max-width:100%;height:auto\"><figcaption>Клиенти изпращат заявки към общ сървър и получават отговори. <a href=\"https://commons.wikimedia.org/wiki/File:Client-server-model.svg\" target=\"_blank\" rel=\"noopener noreferrer\">Wikimedia Commons — автор и лиценз</a></figcaption></figure>"
+        },
+        "step_rules": {
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "topic-1",
+        "step_content": {
+          "type": "information",
+          "title": "Описваме нуждите",
+          "instruction": "<p>Преди избор на техника уточняваме колко души работят едновременно, какви документи използват и кое приложение е необходимо. Отделяме ежедневната работа от администрирането. <strong>Изискване</strong> е условие, по което ще преценим успеха: например служителят вижда наличност и създава тестова поръчка.</p><p>Не започваме с конкретна марка компютър. Първо определяме задачата, нужната съвместимост и какво прекъсване на работата е приемливо.</p>\n<figure style=\"margin:16px 0\"><img src=\"https://upload.wikimedia.org/wikipedia/commons/thumb/c/c9/Client-server-model.svg/960px-Client-server-model.svg.png\" alt=\"Клиенти изпращат заявки към общ сървър и получават отговори.\" decoding=\"async\" style=\"display:block;max-width:100%;height:auto\"><figcaption>Клиенти изпращат заявки към общ сървър и получават отговори. <a href=\"https://commons.wikimedia.org/wiki/File:Client-server-model.svg\" target=\"_blank\" rel=\"noopener noreferrer\">Wikimedia Commons — автор и лиценз</a></figcaption></figure>"
+        },
+        "step_rules": {
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "check",
+        "step_content": {
+          "type": "multiple_choice",
+          "title": "Провери разбирането си",
+          "instruction": "<p>Кои сведения трябват, преди да избираш техника за фирма? Избери всички верни отговори.</p>\n<figure style=\"margin:16px 0\"><img src=\"https://upload.wikimedia.org/wikipedia/commons/thumb/6/69/Wikimedia_Foundation_Servers-8055_35.jpg/960px-Wikimedia_Foundation_Servers-8055_35.jpg\" alt=\"Физическите сървъри също изискват място, захранване и поддръжка.\" decoding=\"async\" style=\"display:block;max-width:100%;height:auto\"><figcaption>Физическите сървъри също изискват място, захранване и поддръжка. <a href=\"https://commons.wikimedia.org/wiki/File:Wikimedia_Foundation_Servers-8055_35.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">Wikimedia Commons — автор и лиценз</a></figcaption></figure>",
+          "options": [
+            {
+              "id": "opt-5",
+              "text": "Най-големият възможен брой ядра, без връзка със задачата."
+            },
+            {
+              "id": "opt-3",
+              "text": "С какъв резултат ще провериш, че решението работи."
+            },
+            {
+              "id": "opt-6",
+              "text": "Данните за задачите могат да се съберат единствено след покупката."
+            },
+            {
+              "id": "opt-1",
+              "text": "Колко души работят едновременно."
+            },
+            {
+              "id": "opt-4",
+              "text": "Само марката на компютрите."
+            },
+            {
+              "id": "opt-2",
+              "text": "Кои задачи, приложения и документи са необходими."
+            }
+          ],
+          "correct_option_ids": [
+            "opt-3",
+            "opt-1",
+            "opt-2"
+          ],
+          "feedback": "Първо опиши нуждите и проверимия резултат. След това свържи техниката и услугите с тези изисквания."
+        },
+        "step_rules": {
+          "allow_ai_hint": false,
+          "automatic_feedback": true
+        }
+      },
+      {
+        "id": "topic-2",
+        "step_content": {
+          "type": "information",
+          "title": "Работно място и сървър и Кой какво има право да прави",
+          "instruction": "<h3>Работно място и сървър</h3>\n<p>Работното място осигурява удобен достъп до браузър, офис пакет и периферия. Сървърът предоставя обща услуга и данни. Те могат да използват различни ОС. Ако сървърът е виртуален, описваме и физическия хост.</p><p>Достатъчно RAM, подходящ диск, надеждна мрежа и поддържана ОС са по-смислени критерии от „най-много ядра“. За обща услуга планираме и захранване, копия и човек, който следи работата.</p><figure><img src=\"https://upload.wikimedia.org/wikipedia/commons/thumb/c/c9/Client-server-model.svg/960px-Client-server-model.svg.png\" alt=\"Клиенти изпращат заявки към общ сървър и получават отговори.\" loading=\"lazy\" decoding=\"async\"><figcaption>Клиенти изпращат заявки към общ сървър и получават отговори. <a href=\"https://commons.wikimedia.org/wiki/File:Client-server-model.svg\" target=\"_blank\" rel=\"noopener noreferrer\">Wikimedia Commons — автор и лиценз</a></figcaption></figure>\n<h3>Кой какво има право да прави</h3>\n<p>Продажбите създават поръчки, складът обработва наличности, счетоводството работи с финансови документи. Точните права се съгласуват с фирмата. Не даваме администраторски акаунт на всеки само защото това улеснява първоначалната настройка.</p><p>Използваме лични служебни акаунти и подходящи групи. Така действията могат да се проследят и достъпът да се промени при смяна на длъжност.</p>"
+        },
+        "step_rules": {
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "topic-4",
+        "step_content": {
+          "type": "information",
+          "title": "Локално или облачно решение и План и доказателства",
+          "instruction": "<h3>Локално или облачно решение</h3>\n<p>Локалната услуга изисква грижа за техника, ОС и приложение. Готовата облачна услуга прехвърля част от тези задачи на доставчика. И в двата случая проверяваме цена, нужда от интернет, местоположение и износ на данните, права и възстановяване.</p><p><strong>Достъпност</strong> означава услугата да може да се използва, когато е нужна. Доброто решение отчита и как фирмата ще работи при временен отказ.</p><figure><img src=\"https://upload.wikimedia.org/wikipedia/commons/thumb/6/69/Wikimedia_Foundation_Servers-8055_35.jpg/960px-Wikimedia_Foundation_Servers-8055_35.jpg\" alt=\"Физическите сървъри също изискват място, захранване и поддръжка.\" loading=\"lazy\" decoding=\"async\"><figcaption>Физическите сървъри също изискват място, захранване и поддръжка. <a href=\"https://commons.wikimedia.org/wiki/File:Wikimedia_Foundation_Servers-8055_35.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">Wikimedia Commons — автор и лиценз</a></figcaption></figure>\n<h3>План и доказателства</h3>\n<p>Подреждаме подготовка, настройка на акаунти, зареждане на примерни данни и пробна работа. За всяко изискване задаваме проверка: кой влиза, какво прави и какъв резултат очакваме. Проверяваме и отказ на действие, което не е разрешено.</p><p>Преди истинско внедряване планираме резервно копие и връщане към предишното работещо решение. Представяме кратка обосновка и отбелязваме неизвестните, вместо да ги приемаме за решени.</p><figure><img src=\"https://upload.wikimedia.org/wikipedia/commons/thumb/b/b5/Cloud_computing.svg/960px-Cloud_computing.svg.png\" alt=\"Достъп на различни устройства до услуги в облачна среда.\" loading=\"lazy\" decoding=\"async\"><figcaption>Достъп на различни устройства до услуги в облачна среда. <a href=\"https://commons.wikimedia.org/wiki/File:Cloud_computing.svg\" target=\"_blank\" rel=\"noopener noreferrer\">Wikimedia Commons — автор и лиценз</a></figcaption></figure>"
+        },
+        "step_rules": {
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "work-context",
+        "step_content": {
+          "type": "information",
+          "title": "Приложи наученото",
+          "instruction": "<p>Подгответе предложение с четири реда: нужда, избрано решение, причина, проверка. Включете работно място, обща услуга, достъп и резервно копие. Работете с измислена фирма и примерни данни.</p>\n<figure style=\"margin:16px 0\"><img src=\"https://upload.wikimedia.org/wikipedia/commons/thumb/b/b5/Cloud_computing.svg/960px-Cloud_computing.svg.png\" alt=\"Достъп на различни устройства до услуги в облачна среда.\" decoding=\"async\" style=\"display:block;max-width:100%;height:auto\"><figcaption>Достъп на различни устройства до услуги в облачна среда. <a href=\"https://commons.wikimedia.org/wiki/File:Cloud_computing.svg\" target=\"_blank\" rel=\"noopener noreferrer\">Wikimedia Commons — автор и лиценз</a></figcaption></figure>"
+        },
+        "step_rules": {
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "practice",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Практическа задача",
+          "instruction": "<p>Предложи план за офис с продажби, склад и счетоводство. Свържи по една нужда с обща услуга, права и проверка. Запиши кратко обяснение в полето за отговор.</p>\n<figure style=\"margin:16px 0\"><img src=\"https://upload.wikimedia.org/wikipedia/commons/thumb/b/b5/Cloud_computing.svg/960px-Cloud_computing.svg.png\" alt=\"Достъп на различни устройства до услуги в облачна среда.\" decoding=\"async\" style=\"display:block;max-width:100%;height:auto\"><figcaption>Достъп на различни устройства до услуги в облачна среда. <a href=\"https://commons.wikimedia.org/wiki/File:Cloud_computing.svg\" target=\"_blank\" rel=\"noopener noreferrer\">Wikimedia Commons — автор и лиценз</a></figcaption></figure>",
+          "reference_answer": "Примерен отговор: Продажбите създават тестова поръчка, складът проверява наличността, счетоводството вижда разрешените документи. Отделни роли ограничават редакцията. Доказвам работата с пробна поръчка и пробно възстановяване на копие."
+        },
+        "step_rules": {
+          "allow_ai_hint": false,
+          "automatic_feedback": true,
+          "ai_feedback": false
+        }
+      },
+      {
+        "id": "summary",
+        "step_content": {
+          "type": "information",
+          "title": "Най-важното от урока",
+          "instruction": "<p>Първо опиши нуждите и проверимия резултат. След това свържи техниката и услугите с тези изисквания.</p>\n<figure style=\"margin:16px 0\"><img src=\"https://upload.wikimedia.org/wikipedia/commons/thumb/c/c9/Client-server-model.svg/960px-Client-server-model.svg.png\" alt=\"Клиенти изпращат заявки към общ сървър и получават отговори.\" decoding=\"async\" style=\"display:block;max-width:100%;height:auto\"><figcaption>Клиенти изпращат заявки към общ сървър и получават отговори. <a href=\"https://commons.wikimedia.org/wiki/File:Client-server-model.svg\" target=\"_blank\" rel=\"noopener noreferrer\">Wikimedia Commons — автор и лиценз</a></figcaption></figure>"
+        },
+        "step_rules": {
+          "allow_ai_hint": false
+        }
+      }
+    ]
+  },
+  "mission_rules": {
+    "allow_back_navigation": true,
+    "show_progress_panel": true
+  },
+  "next_mission_id": "85292b1e-09d7-4691-a6de-5eff45b591cc"
+}

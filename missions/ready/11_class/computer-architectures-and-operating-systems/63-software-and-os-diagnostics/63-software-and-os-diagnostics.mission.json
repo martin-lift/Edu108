@@ -1,0 +1,142 @@
+{
+  "mission_version": 4,
+  "mission_id": "2f31d23b-ab54-4e65-9700-93befc75b403",
+  "mission_content": {
+    "title": "Сигурност и безопасност - Диагностика на софтуер и ОС",
+    "class_name": "11 а",
+    "subject": "Компютърни архитектури и операционни системи",
+    "lesson": "Сигурност и безопасност - Диагностика на софтуер и ОС",
+    "content_format": "html",
+    "steps": [
+      {
+        "id": "intro",
+        "step_content": {
+          "type": "information",
+          "title": "За какво е този урок?",
+          "instruction": "<p>Диагностиката търси причина чрез наблюдение и проверка. Вместо случайни промени ще използваме последователен процес.</p>\n<figure style=\"margin:16px 0\"><img src=\"https://learn.microsoft.com/en-us/troubleshoot/windows-server/performance/media/troubleshoot-performance-problems-in-windows/memory-displayed-in-task-manager.png\" alt=\"Task Manager: примерен екран за наблюдение на паметта. В Windows 11 видът може да се различава.\" decoding=\"async\" style=\"display:block;max-width:100%;height:auto\"><figcaption>Task Manager: примерен екран за наблюдение на паметта. В Windows 11 видът може да се различава. <a href=\"https://learn.microsoft.com/en-us/troubleshoot/windows-server/performance/troubleshoot-performance-problems-in-windows\" target=\"_blank\" rel=\"noopener noreferrer\">Microsoft Learn</a></figcaption></figure>"
+        },
+        "step_rules": {
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "topic-1",
+        "step_content": {
+          "type": "information",
+          "title": "Описваме симптома и Възпроизвеждане и хипотеза",
+          "instruction": "<h3>Описваме симптома</h3>\n<p><strong>Симптом</strong> е наблюдаваното поведение, например „програмата се затваря при отваряне на конкретен файл“. Това е по-полезно от „компютърът е счупен“. Питаме от кога се случва, колко често, при кои потребители и какво е променено.</p><p>Записваме точния текст на грешката, часа и нужните условия. Не искаме паролата на потребителя, за да съберем информация.</p>\n<h3>Възпроизвеждане и хипотеза</h3>\n<p><strong>Възпроизвеждане</strong> е повторение на проблема по описани стъпки, когато това е безопасно. <strong>Хипотеза</strong> е проверимо предположение за причината. Например „няма свободно място за запис“ може да бъде проверено.</p><p>Проверяваме по една причина и записваме резултата. Ако променим едновременно много настройки, трудно разбираме кое е помогнало и кое е създало нов проблем.</p><figure><img src=\"https://learn.microsoft.com/en-us/troubleshoot/windows-server/performance/media/troubleshoot-performance-problems-in-windows/memory-displayed-in-task-manager.png\" alt=\"Task Manager: примерен екран за наблюдение на паметта. В Windows 11 видът може да се различава.\" loading=\"lazy\" decoding=\"async\"><figcaption>Task Manager: примерен екран за наблюдение на паметта. В Windows 11 видът може да се различава. <a href=\"https://learn.microsoft.com/en-us/troubleshoot/windows-server/performance/troubleshoot-performance-problems-in-windows\" target=\"_blank\" rel=\"noopener noreferrer\">Microsoft Learn</a></figcaption></figure>"
+        },
+        "step_rules": {
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "check",
+        "step_content": {
+          "type": "multiple_choice",
+          "title": "Провери разбирането си",
+          "instruction": "<p>Кои действия разграничават хипотеза от установена причина? Избери всички верни отговори.</p>\n<figure style=\"margin:16px 0\"><img src=\"https://upload.wikimedia.org/wikipedia/commons/thumb/d/db/Files11_directory_hierarchy.svg/960px-Files11_directory_hierarchy.svg.png\" alt=\"Дърво на папки и файлове: важно е да определим точния източник и път. Това е обща схема, не конкретен Windows екран.\" decoding=\"async\" style=\"display:block;max-width:100%;height:auto\"><figcaption>Дърво на папки и файлове: важно е да определим точния източник и път. Това е обща схема, не конкретен Windows екран. <a href=\"https://commons.wikimedia.org/wiki/File:Files11_directory_hierarchy.svg\" target=\"_blank\" rel=\"noopener noreferrer\">Wikimedia Commons — автор и лиценз</a></figcaption></figure>",
+          "options": [
+            {
+              "id": "opt-5",
+              "text": "Променяш няколко настройки едновременно, преди да опишеш симптома."
+            },
+            {
+              "id": "opt-3",
+              "text": "Търсиш наблюдение, което може да потвърди или отхвърли хипотезата."
+            },
+            {
+              "id": "opt-6",
+              "text": "Игнорираш съобщението за грешка, ако вече имаш предположение."
+            },
+            {
+              "id": "opt-1",
+              "text": "Записваш условията, при които се появява проблемът."
+            },
+            {
+              "id": "opt-4",
+              "text": "Приемаш първата идея за сигурна причина."
+            },
+            {
+              "id": "opt-2",
+              "text": "Повтаряш същата операция, когато е безопасно."
+            }
+          ],
+          "correct_option_ids": [
+            "opt-3",
+            "opt-1",
+            "opt-2"
+          ],
+          "feedback": "Повторимият тест показва какво реално се случва. Промяна на едно условие наведнъж помага да свържеш причина и резултат."
+        },
+        "step_rules": {
+          "allow_ai_hint": false,
+          "automatic_feedback": true
+        }
+      },
+      {
+        "id": "topic-3",
+        "step_content": {
+          "type": "information",
+          "title": "Вградени наблюдения в Windows 11 и От простото към по-сложното",
+          "instruction": "<h3>Вградени наблюдения в Windows 11</h3>\n<p>Task Manager показва процеси и натоварване на CPU, памет и диск. CPU е процесорът, а RAM е оперативната памет. Кратък пик не е непременно повреда; гледаме връзката между натоварването и симптома.</p><p>File Explorer показва свободното място. <strong>Журналите</strong> в Event Viewer записват системни и приложни събития; важни са времето и контекстът. Едно предупреждение в журнала не доказва, че то е причината. Учениците наблюдават достъпната информация, без да спират чужди процеси.</p>\n<h3>От простото към по-сложното</h3>\n<p>Проверяваме правилния файл и път, наличното място, връзката, правата и дали проблемът е само при един документ. След това разглеждаме приложението, обновяванията и по-дълбоки системни причини.</p><p>Преинсталацията не е първа стъпка. Преди действие, което може да засегне данни или настройки, отговорният специалист осигурява подходящо копие и план за връщане.</p><figure><img src=\"https://upload.wikimedia.org/wikipedia/commons/thumb/d/db/Files11_directory_hierarchy.svg/960px-Files11_directory_hierarchy.svg.png\" alt=\"Дърво на папки и файлове: важно е да определим точния източник и път. Това е обща схема, не конкретен Windows екран.\" loading=\"lazy\" decoding=\"async\"><figcaption>Дърво на папки и файлове: важно е да определим точния източник и път. Това е обща схема, не конкретен Windows екран. <a href=\"https://commons.wikimedia.org/wiki/File:Files11_directory_hierarchy.svg\" target=\"_blank\" rel=\"noopener noreferrer\">Wikimedia Commons — автор и лиценз</a></figcaption></figure>"
+        },
+        "step_rules": {
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "topic-5",
+        "step_content": {
+          "type": "information",
+          "title": "Решение, повторна проверка и отчет",
+          "instruction": "<p>След корекцията повтаряме първоначалната задача и проверяваме дали не е нарушена друга необходима функция. Успешното стартиране не доказва, че вече може да се запази документ.</p><p>Краткият отчет съдържа проблем, обхват, проверки, доказателства, промяна и резултат от повторния тест. Обясняваме на потребителя какво може да прави и какво още остава за проверка.</p><figure><img src=\"https://upload.wikimedia.org/wikipedia/commons/thumb/e/e1/Operating_system_placement.svg/960px-Operating_system_placement.svg.png\" alt=\"ОС между приложенията и хардуера: общата основа на работещата среда.\" loading=\"lazy\" decoding=\"async\"><figcaption>ОС между приложенията и хардуера: общата основа на работещата среда. <a href=\"https://commons.wikimedia.org/wiki/File:Operating_system_placement.svg\" target=\"_blank\" rel=\"noopener noreferrer\">Wikimedia Commons — автор и лиценз</a></figcaption></figure>"
+        },
+        "step_rules": {
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "work-context",
+        "step_content": {
+          "type": "information",
+          "title": "Приложи наученото",
+          "instruction": "<p>В лична учебна папка наблюдавайте безопасен случай „файлът не е на очакваното място“ или използвайте сценарий в учебната среда. Съставете две хипотези и проверки. Разгледайте Task Manager, без да приключвате процеси или да променяте системни настройки.</p>\n<figure style=\"margin:16px 0\"><img src=\"https://upload.wikimedia.org/wikipedia/commons/thumb/e/e1/Operating_system_placement.svg/960px-Operating_system_placement.svg.png\" alt=\"ОС между приложенията и хардуера: общата основа на работещата среда.\" decoding=\"async\" style=\"display:block;max-width:100%;height:auto\"><figcaption>ОС между приложенията и хардуера: общата основа на работещата среда. <a href=\"https://commons.wikimedia.org/wiki/File:Operating_system_placement.svg\" target=\"_blank\" rel=\"noopener noreferrer\">Wikimedia Commons — автор и лиценз</a></figcaption></figure>"
+        },
+        "step_rules": {
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "practice",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Практическа задача",
+          "instruction": "<p>Програма се затваря само при отваряне на един документ. Дай безопасен план за разграничаване на проблем във файла от проблем в приложението. Запиши кратко обяснение в полето за отговор.</p>\n<figure style=\"margin:16px 0\"><img src=\"https://upload.wikimedia.org/wikipedia/commons/thumb/e/e1/Operating_system_placement.svg/960px-Operating_system_placement.svg.png\" alt=\"ОС между приложенията и хардуера: общата основа на работещата среда.\" decoding=\"async\" style=\"display:block;max-width:100%;height:auto\"><figcaption>ОС между приложенията и хардуера: общата основа на работещата среда. <a href=\"https://commons.wikimedia.org/wiki/File:Operating_system_placement.svg\" target=\"_blank\" rel=\"noopener noreferrer\">Wikimedia Commons — автор и лиценз</a></figcaption></figure>",
+          "reference_answer": "Примерен отговор: Записвам точната грешка и отварям отделно копие на проблемния документ и известен работещ документ. Сравнявам резултатите при еднакви условия, без да презаписвам оригинала."
+        },
+        "step_rules": {
+          "allow_ai_hint": false,
+          "automatic_feedback": true,
+          "ai_feedback": false
+        }
+      },
+      {
+        "id": "summary",
+        "step_content": {
+          "type": "information",
+          "title": "Най-важното от урока",
+          "instruction": "<p>Повторимият тест показва какво реално се случва. Промяна на едно условие наведнъж помага да свържеш причина и резултат.</p>\n<figure style=\"margin:16px 0\"><img src=\"https://learn.microsoft.com/en-us/troubleshoot/windows-server/performance/media/troubleshoot-performance-problems-in-windows/memory-displayed-in-task-manager.png\" alt=\"Task Manager: примерен екран за наблюдение на паметта. В Windows 11 видът може да се различава.\" decoding=\"async\" style=\"display:block;max-width:100%;height:auto\"><figcaption>Task Manager: примерен екран за наблюдение на паметта. В Windows 11 видът може да се различава. <a href=\"https://learn.microsoft.com/en-us/troubleshoot/windows-server/performance/troubleshoot-performance-problems-in-windows\" target=\"_blank\" rel=\"noopener noreferrer\">Microsoft Learn</a></figcaption></figure>"
+        },
+        "step_rules": {
+          "allow_ai_hint": false
+        }
+      }
+    ]
+  },
+  "mission_rules": {
+    "allow_back_navigation": true,
+    "show_progress_panel": true
+  },
+  "next_mission_id": "a75844c4-bb2d-4510-aefa-eead8fe324d9"
+}

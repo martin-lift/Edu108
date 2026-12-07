@@ -1,0 +1,153 @@
+{
+  "mission_version": 4,
+  "mission_id": "1f2bb472-90ea-4b60-b1e1-018cb7e3814e",
+  "mission_content": {
+    "title": "Компютърни архитектури - Свързване на периферия и драйвери",
+    "class_name": "11 а",
+    "subject": "Компютърни архитектури и операционни системи",
+    "lesson": "Компютърни архитектури - Свързване на периферия и драйвери",
+    "content_format": "html",
+    "steps": [
+      {
+        "id": "intro",
+        "step_content": {
+          "type": "information",
+          "title": "За какво е този урок?",
+          "instruction": "<p>Ще разгледаш темата „Свързване на периферия и драйвери“ и ще приложиш наученото в кратък практически случай.</p>\n<figure style=\"margin:16px 0\"><img src=\"https://upload.wikimedia.org/wikipedia/commons/thumb/7/77/USB-A_demonstration.jpg/960px-USB-A_demonstration.jpg\" alt=\"USB-A конектор: формата е само част от описанието на връзката.\" decoding=\"async\" style=\"display:block;max-width:100%;height:auto\"><figcaption>USB-A конектор: формата е само част от описанието на връзката. <a href=\"https://commons.wikimedia.org/wiki/File:USB-A_demonstration.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">Източник, автор и лиценз: Wikimedia Commons</a>.</figcaption></figure>"
+        },
+        "step_rules": {
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "topic-1",
+        "step_content": {
+          "type": "information",
+          "title": "Връзката има няколко слоя и Конектор и протокол",
+          "instruction": "<h3>Връзката има няколко слоя</h3>\n<p>За работеща периферия са нужни подходящо устройство, връзка, захранване, драйвер и настройки. Проблемът може да е на всяко от тези места. Диагностиката започва с простите видими проверки.</p>\n<h3>Конектор и протокол</h3>\n<p>Конекторът е физическата форма, а протоколът — правилата за обмен. USB-A и USB-C са форми на конектори. Не всеки кабел с USB-C поддържа еднаква скорост, зареждане или видео; проверяваме обозначенията и документацията.</p><figure><img src=\"https://upload.wikimedia.org/wikipedia/commons/thumb/7/77/USB-A_demonstration.jpg/960px-USB-A_demonstration.jpg\" alt=\"USB-A конектор: формата е само част от описанието на връзката.\" loading=\"lazy\" decoding=\"async\"><figcaption>USB-A конектор: формата е само част от описанието на връзката. <a href=\"https://commons.wikimedia.org/wiki/File:USB-A_demonstration.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">Източник, автор и лиценз: Wikimedia Commons</a>.</figcaption></figure>"
+        },
+        "step_rules": {
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "topic-3",
+        "step_content": {
+          "type": "information",
+          "title": "Видео и мрежа и Какво е драйвер",
+          "instruction": "<h3>Видео и мрежа</h3>\n<p>HDMI и DisplayPort се използват за дисплеи. Ethernet свързва устройства към кабелна мрежа. Преходникът трябва да е подходящ за посоката и режима на преобразуване; външно подходящите букси не гарантират успешна връзка.</p>\n<h3>Какво е драйвер</h3>\n<p>Драйверът е софтуер, чрез който ОС управлява конкретно устройство или клас устройства. Приложението не трябва само да знае всички хардуерни подробности. Правилният драйвер зависи от устройството и версията и архитектурата на ОС.</p>\n<figure style=\"margin:16px 0\"><img src=\"https://upload.wikimedia.org/wikipedia/commons/thumb/7/77/USB-A_demonstration.jpg/960px-USB-A_demonstration.jpg\" alt=\"USB-A конектор: формата е само част от описанието на връзката.\" decoding=\"async\" style=\"display:block;max-width:100%;height:auto\"><figcaption>USB-A конектор: формата е само част от описанието на връзката. <a href=\"https://commons.wikimedia.org/wiki/File:USB-A_demonstration.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">Източник, автор и лиценз: Wikimedia Commons</a>.</figcaption></figure>"
+        },
+        "step_rules": {
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "topic-5",
+        "step_content": {
+          "type": "information",
+          "title": "Автоматично разпознаване и Надежден източник",
+          "instruction": "<h3>Автоматично разпознаване</h3>\n<p>Windows често разпознава стандартна периферия и използва наличен драйвер. Някои функции изискват драйвер от производителя. Поставянето на устройство не означава, че непременно трябва да инсталираме произволна програма от интернет.</p><figure><img src=\"https://upload.wikimedia.org/wikipedia/commons/thumb/c/c2/HDMI-Connector.jpg/960px-HDMI-Connector.jpg\" alt=\"HDMI кабел за дисплей.\" loading=\"lazy\" decoding=\"async\"><figcaption>HDMI кабел за дисплей. <a href=\"https://commons.wikimedia.org/wiki/File:HDMI-Connector.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">Източник, автор и лиценз: Wikimedia Commons</a>.</figcaption></figure>\n<h3>Надежден източник</h3>\n<p>При необходимост се използват Windows Update или официалният сайт на производителя за точния модел. Избягваме случайни сайтове и програми, обещаващи автоматично поправяне на всички драйвери. В училище инсталирането се извършва от отговорния администратор.</p>"
+        },
+        "step_rules": {
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "topic-7",
+        "step_content": {
+          "type": "information",
+          "title": "Device Manager и Ред на проверките",
+          "instruction": "<h3>Device Manager</h3>\n<p>Device Manager показва категориите устройства и състоянието им. Предупредителен знак е повод да проверим съобщението, но не е пълна диагноза. Не премахваме, не изключваме и не обновяваме устройства в това упражнение.</p><figure><img src=\"https://upload.wikimedia.org/wikipedia/commons/thumb/4/42/HDMI_Connector_Types.png/960px-HDMI_Connector_Types.png\" alt=\"Различни HDMI конектори: подходящата форма трябва да съвпада с порта.\" loading=\"lazy\" decoding=\"async\"><figcaption>Различни HDMI конектори: подходящата форма трябва да съвпада с порта. <a href=\"https://commons.wikimedia.org/wiki/File:HDMI_Connector_Types.png\" target=\"_blank\" rel=\"noopener noreferrer\">Източник, автор и лиценз: Wikimedia Commons</a>.</figcaption></figure>\n<h3>Ред на проверките</h3>\n<p>Провери дали устройството е включено, кабелът е поставен и портът е подходящ. После провери дали ОС го разпознава и дали е избрано в приложението. Например звукът може да отива към HDMI монитор вместо към говорителите.</p>"
+        },
+        "step_rules": {
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "check",
+        "step_content": {
+          "type": "multiple_choice",
+          "title": "Провери разбирането си",
+          "instruction": "<p>Кои са разумни първи проверки при проблем с периферия? Избери всички верни отговори.</p>\n<figure style=\"margin:16px 0\"><img src=\"https://upload.wikimedia.org/wikipedia/commons/thumb/c/c2/HDMI-Connector.jpg/960px-HDMI-Connector.jpg\" alt=\"HDMI кабел за дисплей.\" decoding=\"async\" style=\"display:block;max-width:100%;height:auto\"><figcaption>HDMI кабел за дисплей. <a href=\"https://commons.wikimedia.org/wiki/File:HDMI-Connector.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">Източник, автор и лиценз: Wikimedia Commons</a>.</figcaption></figure>",
+          "options": [
+            {
+              "id": "opt-4",
+              "text": "Преинсталираш ОС като първа стъпка."
+            },
+            {
+              "id": "opt-2",
+              "text": "Проверяваш дали е избрано правилното устройство."
+            },
+            {
+              "id": "opt-5",
+              "text": "Пробваш произволен драйвер, преди да видиш модела."
+            },
+            {
+              "id": "opt-3",
+              "text": "Проверяваш дали системата разпознава устройството, преди да търсиш драйвер."
+            },
+            {
+              "id": "opt-6",
+              "text": "При включен кабел е сигурно, че приложението е избрало правилното устройство."
+            },
+            {
+              "id": "opt-1",
+              "text": "Проверяваш захранването и физическата връзка."
+            }
+          ],
+          "correct_option_ids": [
+            "opt-2",
+            "opt-3",
+            "opt-1"
+          ],
+          "feedback": "Започни с прости и обратими проверки. После провери настройките и разпознаването в системата и потърси точен драйвер само ако е нужно."
+        },
+        "step_rules": {
+          "allow_ai_hint": false,
+          "automatic_feedback": true
+        }
+      },
+      {
+        "id": "work-context",
+        "step_content": {
+          "type": "information",
+          "title": "Приложи наученото",
+          "instruction": "<p>в демонстрацията ще видиш устройство, което не работи. Състави списък от проверки и отдели физическите от софтуерните причини. Отвори Device Manager само за наблюдение и запиши категорията на избрано устройство без серийни номера.</p>\n<figure style=\"margin:16px 0\"><img src=\"https://upload.wikimedia.org/wikipedia/commons/thumb/4/42/HDMI_Connector_Types.png/960px-HDMI_Connector_Types.png\" alt=\"Различни HDMI конектори: подходящата форма трябва да съвпада с порта.\" decoding=\"async\" style=\"display:block;max-width:100%;height:auto\"><figcaption>Различни HDMI конектори: подходящата форма трябва да съвпада с порта. <a href=\"https://commons.wikimedia.org/wiki/File:HDMI_Connector_Types.png\" target=\"_blank\" rel=\"noopener noreferrer\">Източник, автор и лиценз: Wikimedia Commons</a>.</figcaption></figure>"
+        },
+        "step_rules": {
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "practice",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Практическа задача",
+          "instruction": "<p>USB слушалки са включени, но звукът идва от монитора. Какво проверяваш и как потвърждаваш решението? Запиши кратко обяснение в полето за отговор.</p>\n<figure style=\"margin:16px 0\"><img src=\"https://upload.wikimedia.org/wikipedia/commons/thumb/4/42/HDMI_Connector_Types.png/960px-HDMI_Connector_Types.png\" alt=\"Различни HDMI конектори: подходящата форма трябва да съвпада с порта.\" decoding=\"async\" style=\"display:block;max-width:100%;height:auto\"><figcaption>Различни HDMI конектори: подходящата форма трябва да съвпада с порта. <a href=\"https://commons.wikimedia.org/wiki/File:HDMI_Connector_Types.png\" target=\"_blank\" rel=\"noopener noreferrer\">Източник, автор и лиценз: Wikimedia Commons</a>.</figcaption></figure>",
+          "reference_answer": "Примерен отговор: Проверявам дали слушалките са разпознати и ги избирам като изходно устройство. Пускам кратък звук и проверявам дали се чува от тях."
+        },
+        "step_rules": {
+          "allow_ai_hint": false,
+          "automatic_feedback": true,
+          "ai_feedback": false
+        }
+      },
+      {
+        "id": "summary",
+        "step_content": {
+          "type": "information",
+          "title": "Най-важното от урока",
+          "instruction": "<p>Започни с прости и обратими проверки. После провери настройките и разпознаването в системата и потърси точен драйвер само ако е нужно.</p>\n<figure style=\"margin:16px 0\"><img src=\"https://upload.wikimedia.org/wikipedia/commons/thumb/7/77/USB-A_demonstration.jpg/960px-USB-A_demonstration.jpg\" alt=\"USB-A конектор: формата е само част от описанието на връзката.\" decoding=\"async\" style=\"display:block;max-width:100%;height:auto\"><figcaption>USB-A конектор: формата е само част от описанието на връзката. <a href=\"https://commons.wikimedia.org/wiki/File:USB-A_demonstration.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">Източник, автор и лиценз: Wikimedia Commons</a>.</figcaption></figure>"
+        },
+        "step_rules": {
+          "allow_ai_hint": false
+        }
+      }
+    ]
+  },
+  "mission_rules": {
+    "allow_back_navigation": true,
+    "show_progress_panel": true
+  },
+  "next_mission_id": "2935ddc3-cee5-4d56-9e11-4ceb0b5ead88"
+}

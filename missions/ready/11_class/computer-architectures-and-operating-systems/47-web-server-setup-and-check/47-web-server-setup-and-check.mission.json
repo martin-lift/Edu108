@@ -1,0 +1,142 @@
+{
+  "mission_version": 4,
+  "mission_id": "4a35a65a-5894-4ddf-9c5e-6fdf4483a109",
+  "mission_content": {
+    "title": "Виртуални ОС - Уеб сървър: инсталация и проверка",
+    "class_name": "11 а",
+    "subject": "Компютърни архитектури и операционни системи",
+    "lesson": "Виртуални ОС - Уеб сървър: инсталация и проверка",
+    "content_format": "html",
+    "steps": [
+      {
+        "id": "intro",
+        "step_content": {
+          "type": "information",
+          "title": "За какво е този урок?",
+          "instruction": "<p>Ще проследим как HTML файл става страница, достъпна чрез уеб сървър. Инсталацията се показва в учебната среда в предварително подготвена среда.</p>\n<figure style=\"margin:16px 0\"><img src=\"https://upload.wikimedia.org/wikipedia/commons/thumb/c/c9/Client-server-model.svg/960px-Client-server-model.svg.png\" alt=\"Клиенти изпращат заявки към общ сървър и получават отговори.\" decoding=\"async\" style=\"display:block;max-width:100%;height:auto\"><figcaption>Клиенти изпращат заявки към общ сървър и получават отговори. <a href=\"https://commons.wikimedia.org/wiki/File:Client-server-model.svg\" target=\"_blank\" rel=\"noopener noreferrer\">Wikimedia Commons — автор и лиценз</a></figcaption></figure>"
+        },
+        "step_rules": {
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "topic-1",
+        "step_content": {
+          "type": "information",
+          "title": "Клиент, сървър и HTTP и Какво се инсталира",
+          "instruction": "<h3>Клиент, сървър и HTTP</h3>\n<p><strong>Уеб клиент</strong> е например браузърът. <strong>Уеб сървър</strong> е софтуерът, който приема уеб заявки и връща отговори. Apache и Nginx са примери. Думата „сървър“ може да означава и компютъра, върху който този софтуер работи.</p><p><strong>HTTP</strong> е протоколът — правилата за заявките и отговорите. Браузърът иска ресурс, например <code>/index.html</code>, а сървърът връща съдържание и код за резултата. Отваряне на файл с адрес <code>file:</code> не доказва работата на HTTP сървър.</p>\n<h3>Какво се инсталира</h3>\n<p>В подготвената среда Apache се инсталира от официалния източник за съответната ОС. В Ubuntu пакетът обичайно се нарича <code>apache2</code>. След инсталирането провери дали сървърът е стартиран като <strong>услуга</strong> — програма, която обслужва заявки във фонов режим.</p><p>Не преписваме административни команди на ученическите компютри. За наблюдението е важно да разграничим „пакетът е инсталиран“ от „услугата работи“ и от „страницата е достъпна“.</p><figure><img src=\"https://upload.wikimedia.org/wikipedia/commons/thumb/c/c9/Client-server-model.svg/960px-Client-server-model.svg.png\" alt=\"Клиенти изпращат заявки към общ сървър и получават отговори.\" loading=\"lazy\" decoding=\"async\"><figcaption>Клиенти изпращат заявки към общ сървър и получават отговори. <a href=\"https://commons.wikimedia.org/wiki/File:Client-server-model.svg\" target=\"_blank\" rel=\"noopener noreferrer\">Wikimedia Commons — автор и лиценз</a></figcaption></figure>"
+        },
+        "step_rules": {
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "topic-3",
+        "step_content": {
+          "type": "information",
+          "title": "Адрес, порт и уеб корен и Първа проверка от браузъра",
+          "instruction": "<h3>Адрес, порт и уеб корен</h3>\n<p><strong>IP адресът</strong> посочва мрежовото устройство, а <strong>портът</strong> — входната точка на услугата в него. HTTP обичайно използва TCP порт 80, HTTPS — 443. За учебна услуга може да се избере друг порт, например 8080, който тогава се изписва в адреса.</p><p><strong>Уеб корен</strong> е настроената папка за публикуваните файлове. При стандартна Ubuntu инсталация на Apache често е <code>/var/www/html</code>, но настройката може да е друга. Файл в личната папка не се публикува автоматично.</p>\n<h3>Първа проверка от браузъра</h3>\n<p>В учебния уеб корен има примерна страница с разпознаваем надпис. В браузъра на същата машина отваря <code>http://localhost/</code>. <strong>localhost</strong> означава „този компютър“: в госта посочва госта, а на хоста — хоста.</p><p>За достъп от хоста до госта се използва подходящият адрес и разрешеният мрежов път. NAT може да изисква пренасочване на порт. Успех на локалната проверка не доказва външен достъп. Използвай само адреса на учебната услуга в подготвената среда.</p><figure><img src=\"https://upload.wikimedia.org/wikipedia/commons/thumb/6/69/Wikimedia_Foundation_Servers-8055_35.jpg/960px-Wikimedia_Foundation_Servers-8055_35.jpg\" alt=\"Физическите сървъри също изискват място, захранване и поддръжка.\" loading=\"lazy\" decoding=\"async\"><figcaption>Физическите сървъри също изискват място, захранване и поддръжка. <a href=\"https://commons.wikimedia.org/wiki/File:Wikimedia_Foundation_Servers-8055_35.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">Wikimedia Commons — автор и лиценз</a></figcaption></figure>"
+        },
+        "step_rules": {
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "check",
+        "step_content": {
+          "type": "multiple_choice",
+          "title": "Провери разбирането си",
+          "instruction": "<p>Кои наблюдения участват в проверката на учебен уеб сървър? Избери всички верни отговори.</p>\n<figure style=\"margin:16px 0\"><img src=\"https://upload.wikimedia.org/wikipedia/commons/thumb/c/c9/Client-server-model.svg/960px-Client-server-model.svg.png\" alt=\"Клиенти изпращат заявки към общ сървър и получават отговори.\" decoding=\"async\" style=\"display:block;max-width:100%;height:auto\"><figcaption>Клиенти изпращат заявки към общ сървър и получават отговори. <a href=\"https://commons.wikimedia.org/wiki/File:Client-server-model.svg\" target=\"_blank\" rel=\"noopener noreferrer\">Wikimedia Commons — автор и лиценз</a></figcaption></figure>",
+          "options": [
+            {
+              "id": "opt-6",
+              "text": "Наличието на инсталационен пакет доказва, че браузърът получава страница."
+            },
+            {
+              "id": "opt-1",
+              "text": "Браузърът изпраща заявка по HTTP до правилния адрес."
+            },
+            {
+              "id": "opt-4",
+              "text": "Отварянето на файла през file: доказва работата на сървъра."
+            },
+            {
+              "id": "opt-2",
+              "text": "Сравняваш отговора с очакваната учебна страница."
+            },
+            {
+              "id": "opt-5",
+              "text": "localhost винаги сочи към хоста, дори в гостуваща ОС."
+            },
+            {
+              "id": "opt-3",
+              "text": "Вземаш предвид от коя машина се използва localhost."
+            }
+          ],
+          "correct_option_ids": [
+            "opt-1",
+            "opt-2",
+            "opt-3"
+          ],
+          "feedback": "Проверка е действителната заявка и полученият отговор. localhost се отнася до системата, в която е отворен браузърът."
+        },
+        "step_rules": {
+          "allow_ai_hint": false,
+          "automatic_feedback": true
+        }
+      },
+      {
+        "id": "topic-5",
+        "step_content": {
+          "type": "information",
+          "title": "Какво ни казват грешката и журналът и Чеклист за завършена демонстрация",
+          "instruction": "<h3>Какво ни казват грешката и журналът</h3>\n<p><strong>Журнал</strong> (log) е запис на събития. Журналът за достъп може да покаже получена заявка и нейния резултат, а журналът за грешки — проблем при обработката. Код <strong>404</strong> означава, че ресурсът не е намерен; <strong>403</strong> — че достъпът е отказан. При пълна липса на връзка първо проверяваме адрес, порт, услуга и мрежа.</p><p>Стара страница може да се вижда заради <strong>кеша</strong> — временно запазено копие за по-бързо зареждане. След промяна презареждаме и проверяваме конкретния надпис. Не решаваме всеки проблем чрез изключване на защитната стена.</p>\n<h3>Чеклист за завършена демонстрация</h3>\n<ul><li>Показана е работеща услуга.</li><li>Известни са адресът, портът и уеб коренът.</li><li>Тестовата страница е различима от стандартната.</li><li>Проверено е от коя машина е направена заявката.</li><li>Журналът потвърждава получаването ѝ.</li></ul><p>HTML файлът не бива да съдържа истински пароли, лични данни или служебни документи. Публикуването е съзнателно предоставяне на съдържание на определена аудитория.</p><figure><img src=\"https://upload.wikimedia.org/wikipedia/commons/thumb/0/0d/Let%27s_Encrypt_certificate_example_on_Firefox_133_screenshot.webp/960px-Let%27s_Encrypt_certificate_example_on_Firefox_133_screenshot.webp\" alt=\"Примерна информация за сертификат в браузър. Изгледът зависи от браузъра и версията.\" loading=\"lazy\" decoding=\"async\"><figcaption>Примерна информация за сертификат в браузър. Изгледът зависи от браузъра и версията. <a href=\"https://commons.wikimedia.org/wiki/File:Let%27s_Encrypt_certificate_example_on_Firefox_133_screenshot.webp\" target=\"_blank\" rel=\"noopener noreferrer\">Wikimedia Commons — автор и лиценз</a></figcaption></figure>"
+        },
+        "step_rules": {
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "work-context",
+        "step_content": {
+          "type": "information",
+          "title": "Приложи наученото",
+          "instruction": "<p>Наблюдавайте две показани заявки: правилна страница и липсващ файл. Запишете адреса, резултата и коя проверка го доказва. Обяснете защо localhost на вашия компютър няма да отвори автоматично сървъра в гостуващата виртуална машина.</p>\n<figure style=\"margin:16px 0\"><img src=\"https://upload.wikimedia.org/wikipedia/commons/thumb/0/0d/Let%27s_Encrypt_certificate_example_on_Firefox_133_screenshot.webp/960px-Let%27s_Encrypt_certificate_example_on_Firefox_133_screenshot.webp\" alt=\"Примерна информация за сертификат в браузър. Изгледът зависи от браузъра и версията.\" decoding=\"async\" style=\"display:block;max-width:100%;height:auto\"><figcaption>Примерна информация за сертификат в браузър. Изгледът зависи от браузъра и версията. <a href=\"https://commons.wikimedia.org/wiki/File:Let%27s_Encrypt_certificate_example_on_Firefox_133_screenshot.webp\" target=\"_blank\" rel=\"noopener noreferrer\">Wikimedia Commons — автор и лиценз</a></figcaption></figure>"
+        },
+        "step_rules": {
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "practice",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Практическа задача",
+          "instruction": "<p>Опиши две заявки към учебния сървър – за налична страница и за липсващ файл. Какво показва всяка? Запиши кратко обяснение в полето за отговор.</p>\n<figure style=\"margin:16px 0\"><img src=\"https://upload.wikimedia.org/wikipedia/commons/thumb/0/0d/Let%27s_Encrypt_certificate_example_on_Firefox_133_screenshot.webp/960px-Let%27s_Encrypt_certificate_example_on_Firefox_133_screenshot.webp\" alt=\"Примерна информация за сертификат в браузър. Изгледът зависи от браузъра и версията.\" decoding=\"async\" style=\"display:block;max-width:100%;height:auto\"><figcaption>Примерна информация за сертификат в браузър. Изгледът зависи от браузъра и версията. <a href=\"https://commons.wikimedia.org/wiki/File:Let%27s_Encrypt_certificate_example_on_Firefox_133_screenshot.webp\" target=\"_blank\" rel=\"noopener noreferrer\">Wikimedia Commons — автор и лиценз</a></figcaption></figure>",
+          "reference_answer": "Примерен отговор: За наличния ресурс очаквам правилната страница и успешен HTTP отговор. За несъществуващ ресурс очаквам съобщение за липса, например 404. И в двата случая записвам адреса и получения отговор."
+        },
+        "step_rules": {
+          "allow_ai_hint": false,
+          "automatic_feedback": true,
+          "ai_feedback": false
+        }
+      },
+      {
+        "id": "summary",
+        "step_content": {
+          "type": "information",
+          "title": "Най-важното от урока",
+          "instruction": "<p>Проверка е действителната заявка и полученият отговор. localhost се отнася до системата, в която е отворен браузърът.</p>\n<figure style=\"margin:16px 0\"><img src=\"https://upload.wikimedia.org/wikipedia/commons/thumb/c/c9/Client-server-model.svg/960px-Client-server-model.svg.png\" alt=\"Клиенти изпращат заявки към общ сървър и получават отговори.\" decoding=\"async\" style=\"display:block;max-width:100%;height:auto\"><figcaption>Клиенти изпращат заявки към общ сървър и получават отговори. <a href=\"https://commons.wikimedia.org/wiki/File:Client-server-model.svg\" target=\"_blank\" rel=\"noopener noreferrer\">Wikimedia Commons — автор и лиценз</a></figcaption></figure>"
+        },
+        "step_rules": {
+          "allow_ai_hint": false
+        }
+      }
+    ]
+  },
+  "mission_rules": {
+    "allow_back_navigation": true,
+    "show_progress_panel": true
+  },
+  "next_mission_id": "3f1c2735-5ad3-47f6-9bf8-1140057f8b3d"
+}

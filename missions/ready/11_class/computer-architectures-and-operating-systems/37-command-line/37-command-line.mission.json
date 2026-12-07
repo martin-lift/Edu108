@@ -1,0 +1,164 @@
+{
+  "mission_version": 4,
+  "mission_id": "3fba58c2-32cb-414e-bca5-b9822347eed9",
+  "mission_content": {
+    "title": "ОС - Команден ред",
+    "class_name": "11 а",
+    "subject": "Компютърни архитектури и операционни системи",
+    "lesson": "ОС - Команден ред",
+    "content_format": "html",
+    "steps": [
+      {
+        "id": "intro",
+        "step_content": {
+          "type": "information",
+          "title": "За какво е този урок?",
+          "instruction": "<p>Ще разгледаш темата „Команден ред“ и ще приложиш наученото в кратък практически случай.</p>\n<figure style=\"margin:16px 0\"><img src=\"https://upload.wikimedia.org/wikipedia/commons/thumb/1/10/Dir_command_in_Windows_Command_Prompt.png/960px-Dir_command_in_Windows_Command_Prompt.png\" alt=\"Примерен изход от dir в Command Prompt. Това е по-стар екран с други файлове; твоят изход ще зависи от текущата папка.\" decoding=\"async\" style=\"display:block;max-width:100%;height:auto\"><figcaption>Примерен изход от dir в Command Prompt. Това е по-стар екран с други файлове; твоят изход ще зависи от текущата папка. <a href=\"https://commons.wikimedia.org/wiki/File:Dir_command_in_Windows_Command_Prompt.png\" target=\"_blank\" rel=\"noopener noreferrer\">Източник, автор и лиценз: Wikimedia Commons</a>.</figcaption></figure>"
+        },
+        "step_rules": {
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "topic-1",
+        "step_content": {
+          "type": "information",
+          "title": "Какво е команден ред? и Команда и аргументи",
+          "instruction": "<h3>Какво е команден ред?</h3>\n<p>Командният ред позволява да задаваме операции чрез текст. В този урок работим в <strong>Command Prompt</strong>, програмата <code>cmd.exe</code> във Windows. Намери <code>cmd</code> от Start и го отвори като обикновен потребител. Windows Terminal може да показва различни командни обвивки; за посочените примери използвай Command Prompt, защото PowerShell има и различни правила.</p>\n<h3>Команда и аргументи</h3>\n<p><strong>Командата</strong> посочва действието, а <strong>аргументите</strong> дават допълнителни данни. В <code>dir Sources</code> командата е dir, а Sources е името на папката. <strong>Параметър</strong> като <code>/b</code> променя начина на работа; <code>dir /b</code> показва кратък списък. Въвеждай точно интервалите, наклонените черти и кавичките, когато са нужни.</p><figure><img src=\"https://upload.wikimedia.org/wikipedia/commons/thumb/1/10/Dir_command_in_Windows_Command_Prompt.png/960px-Dir_command_in_Windows_Command_Prompt.png\" alt=\"Примерен изход от dir в Command Prompt. Това е по-стар екран с други файлове; твоят изход ще зависи от текущата папка.\" loading=\"lazy\" decoding=\"async\"><figcaption>Примерен изход от dir в Command Prompt. Това е по-стар екран с други файлове; твоят изход ще зависи от текущата папка. <a href=\"https://commons.wikimedia.org/wiki/File:Dir_command_in_Windows_Command_Prompt.png\" target=\"_blank\" rel=\"noopener noreferrer\">Източник, автор и лиценз: Wikimedia Commons</a>.</figcaption></figure>"
+        },
+        "step_rules": {
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "topic-3",
+        "step_content": {
+          "type": "information",
+          "title": "Текуща директория и Навигация и пътища",
+          "instruction": "<h3>Текуща директория</h3>\n<p>Във всеки момент работим спрямо <strong>текуща директория</strong>. Командата <code>cd</code> без аргумент показва нейния път. <code>dir</code> показва съдържанието ѝ. Преди създаване или копиране проверяваме къде сме. За началото на упражнението <code>cd /d \"%USERPROFILE%\"</code> преминава към личната потребителска папка. <code>%USERPROFILE%</code> е системна променлива със съответния път, а <code>/d</code> позволява и смяна на устройството.</p>\n<h3>Навигация и пътища</h3>\n<p><code>cd Sources</code> влиза в подпапка, а <code>cd ..</code> преминава едно ниво нагоре. Абсолютният път започва от конкретен корен, например <code>C:\\Projects\\Sources</code>, а относителният е спрямо текущото място. При име с интервали използвай кавички: <code>cd \"My Project\"</code>. Името трябва действително да съществува; командата cd не създава папка.</p>\n<figure style=\"margin:16px 0\"><img src=\"https://upload.wikimedia.org/wikipedia/commons/thumb/1/10/Dir_command_in_Windows_Command_Prompt.png/960px-Dir_command_in_Windows_Command_Prompt.png\" alt=\"Примерен изход от dir в Command Prompt. Това е по-стар екран с други файлове; твоят изход ще зависи от текущата папка.\" decoding=\"async\" style=\"display:block;max-width:100%;height:auto\"><figcaption>Примерен изход от dir в Command Prompt. Това е по-стар екран с други файлове; твоят изход ще зависи от текущата папка. <a href=\"https://commons.wikimedia.org/wiki/File:Dir_command_in_Windows_Command_Prompt.png\" target=\"_blank\" rel=\"noopener noreferrer\">Източник, автор и лиценз: Wikimedia Commons</a>.</figcaption></figure>"
+        },
+        "step_rules": {
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "check",
+        "step_content": {
+          "type": "multiple_choice",
+          "title": "Провери разбирането си",
+          "instruction": "<p>Кои твърдения за пътищата са верни? Избери всички верни отговори.</p>\n<figure style=\"margin:16px 0\"><img src=\"https://upload.wikimedia.org/wikipedia/commons/thumb/1/10/Dir_command_in_Windows_Command_Prompt.png/960px-Dir_command_in_Windows_Command_Prompt.png\" alt=\"Примерен изход от dir в Command Prompt. Това е по-стар екран с други файлове; твоят изход ще зависи от текущата папка.\" decoding=\"async\" style=\"display:block;max-width:100%;height:auto\"><figcaption>Примерен изход от dir в Command Prompt. Това е по-стар екран с други файлове; твоят изход ще зависи от текущата папка. <a href=\"https://commons.wikimedia.org/wiki/File:Dir_command_in_Windows_Command_Prompt.png\" target=\"_blank\" rel=\"noopener noreferrer\">Източник, автор и лиценз: Wikimedia Commons</a>.</figcaption></figure>",
+          "options": [
+            {
+              "id": "opt-4",
+              "text": "Относителният път винаги обозначава един и същ файл независимо откъде го изпълниш."
+            },
+            {
+              "id": "opt-2",
+              "text": "Относителният път се тълкува спрямо текущата директория."
+            },
+            {
+              "id": "opt-5",
+              "text": "Смяната на текущата директория мести всички файлове."
+            },
+            {
+              "id": "opt-3",
+              "text": "Двойните точки обозначават родителската директория."
+            },
+            {
+              "id": "opt-6",
+              "text": "Път с интервали никога не може да се предаде като аргумент."
+            },
+            {
+              "id": "opt-1",
+              "text": "Абсолютният път определя местоположението от корена."
+            }
+          ],
+          "correct_option_ids": [
+            "opt-2",
+            "opt-3",
+            "opt-1"
+          ],
+          "feedback": "Текущата папка е отправна точка за относителните пътища. При интервали пътят обичайно се подава като един аргумент в кавички."
+        },
+        "step_rules": {
+          "allow_ai_hint": false,
+          "automatic_feedback": true
+        }
+      },
+      {
+        "id": "topic-5",
+        "step_content": {
+          "type": "information",
+          "title": "Създаване на тестови папки и Създаване и прочитане на файл",
+          "instruction": "<h3>Създаване на тестови папки</h3>\n<p><code>mkdir CAOS37_Practice</code> създава папка, а <code>cd CAOS37_Practice</code> влиза в нея. Ако такава папка вече съществува, избери ново име и го използвай последователно. В новата папка създай <code>mkdir Sources</code> и <code>mkdir Results</code>. Упражнението използва собствена, празна тестова структура, за да е ясно кои файлове създаваме.</p><figure><img src=\"https://upload.wikimedia.org/wikipedia/commons/thumb/d/db/Files11_directory_hierarchy.svg/960px-Files11_directory_hierarchy.svg.png\" alt=\"Навигацията следва структурата от директории и подпапки. Командата cd сменя текущото място в нея.\" loading=\"lazy\" decoding=\"async\"><figcaption>Навигацията следва структурата от директории и подпапки. Командата cd сменя текущото място в нея. <a href=\"https://commons.wikimedia.org/wiki/File:Files11_directory_hierarchy.svg\" target=\"_blank\" rel=\"noopener noreferrer\">Източник, автор и лиценз: Wikimedia Commons</a>.</figcaption></figure>\n<h3>Създаване и прочитане на файл</h3>\n<p>В Command Prompt <code>echo Lesson 37&gt;Sources\\notes.txt</code> записва кратък текст в тестов файл. Символът <code>&gt;</code> пренасочва изхода към файл и може да замени старото му съдържание, затова използваме новата тестова папка. С <code>type Sources\\notes.txt</code> прочитаме файла в прозореца. Провери резултата и през File Explorer.</p>"
+        },
+        "step_rules": {
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "topic-7",
+        "step_content": {
+          "type": "information",
+          "title": "Копиране и проверка и Помощ и сведения за системата",
+          "instruction": "<h3>Копиране и проверка</h3>\n<p><code>copy Sources\\notes.txt Results\\notes-copy.txt</code> създава копие с ново име в Results. След това използвай <code>dir Results</code> и <code>type Results\\notes-copy.txt</code>, за да провериш наличието и текста. Наличието на файл с правилно име не е достатъчно доказателство, че сме копирали очакваното съдържание. Ако се появи въпрос за замяна на съществуващ файл, първо провери папката и името.</p>\n<h3>Помощ и сведения за системата</h3>\n<p><code>help</code> показва налични команди, а <code>copy /?</code> и <code>dir /?</code> обясняват конкретните възможности. <code>ver</code> показва версия на Windows, а <code>whoami</code> — текущата самоличност в системата. Използваме справката, вместо да пробваме непознати параметри. Лични имена и идентификатори от изхода не се включват в общия отчет.</p><figure><img src=\"https://upload.wikimedia.org/wikipedia/commons/thumb/2/28/PowerShell_7.5.png/960px-PowerShell_7.5.png\" alt=\"PowerShell е различна командна обвивка. Примерите за упражнение в този урок се изпълняват в Command Prompt.\" loading=\"lazy\" decoding=\"async\"><figcaption>PowerShell е различна командна обвивка. Примерите за упражнение в този урок се изпълняват в Command Prompt. <a href=\"https://commons.wikimedia.org/wiki/File:PowerShell_7.5.png\" target=\"_blank\" rel=\"noopener noreferrer\">Източник, автор и лиценз: Wikimedia Commons</a>.</figcaption></figure>"
+        },
+        "step_rules": {
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "topic-9",
+        "step_content": {
+          "type": "information",
+          "title": "Защо текстовите команди са полезни?",
+          "instruction": "<p>Командите дават точен и повторим начин за описание на работа. Една и съща последователност може да се приложи към нова тестова структура, а изходът показва какво се е случило. Това е основа за автоматизация. Първо разбираме всяка отделна операция; изпълнението на непознат дълъг списък не е равнозначно на овладяване на командния ред.</p>\n<figure style=\"margin:16px 0\"><img src=\"https://upload.wikimedia.org/wikipedia/commons/thumb/2/28/PowerShell_7.5.png/960px-PowerShell_7.5.png\" alt=\"PowerShell е различна командна обвивка. Примерите за упражнение в този урок се изпълняват в Command Prompt.\" decoding=\"async\" style=\"display:block;max-width:100%;height:auto\"><figcaption>PowerShell е различна командна обвивка. Примерите за упражнение в този урок се изпълняват в Command Prompt. <a href=\"https://commons.wikimedia.org/wiki/File:PowerShell_7.5.png\" target=\"_blank\" rel=\"noopener noreferrer\">Източник, автор и лиценз: Wikimedia Commons</a>.</figcaption></figure>"
+        },
+        "step_rules": {
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "work-context",
+        "step_content": {
+          "type": "information",
+          "title": "Приложи наученото",
+          "instruction": "<p>Премини в потребителската папка, създай новата тестова структура Sources и Results, запиши notes.txt, направи копие и прочети двата файла. За всяка стъпка запиши командата и очаквания резултат. Посочи коя команда използва относителен път, коя сменя текущата папка и коя пренасочва изход. Накрая отвори структурата във File Explorer. Използваме само създадените тук файлове; не са нужни администраторски права.</p><pre><code>cd /d &quot;%USERPROFILE%&quot;\nmkdir CAOS37_Practice\ncd CAOS37_Practice\nmkdir Sources\nmkdir Results\necho Lesson 37>Sources\\notes.txt\ntype Sources\\notes.txt\ncopy Sources\\notes.txt Results\\notes-copy.txt\ndir Results\ntype Results\\notes-copy.txt</code></pre><p>Ако избраното име за основната папка вече съществува, използвай ново име и замени двете му срещания в примера. Изпълнявай командите една по една и проверявай резултата.</p>\n<figure style=\"margin:16px 0\"><img src=\"https://upload.wikimedia.org/wikipedia/commons/thumb/2/28/PowerShell_7.5.png/960px-PowerShell_7.5.png\" alt=\"PowerShell е различна командна обвивка. Примерите за упражнение в този урок се изпълняват в Command Prompt.\" decoding=\"async\" style=\"display:block;max-width:100%;height:auto\"><figcaption>PowerShell е различна командна обвивка. Примерите за упражнение в този урок се изпълняват в Command Prompt. <a href=\"https://commons.wikimedia.org/wiki/File:PowerShell_7.5.png\" target=\"_blank\" rel=\"noopener noreferrer\">Източник, автор и лиценз: Wikimedia Commons</a>.</figcaption></figure>"
+        },
+        "step_rules": {
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "practice",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Практическа задача",
+          "instruction": "<p>Имаш учебен файл в подпапка „Бележки“. Опиши как ще провериш текущата папка и ще прочетеш копие само в учебната среда. Запиши кратко обяснение в полето за отговор.</p>\n<figure style=\"margin:16px 0\"><img src=\"https://upload.wikimedia.org/wikipedia/commons/thumb/2/28/PowerShell_7.5.png/960px-PowerShell_7.5.png\" alt=\"PowerShell е различна командна обвивка. Примерите за упражнение в този урок се изпълняват в Command Prompt.\" decoding=\"async\" style=\"display:block;max-width:100%;height:auto\"><figcaption>PowerShell е различна командна обвивка. Примерите за упражнение в този урок се изпълняват в Command Prompt. <a href=\"https://commons.wikimedia.org/wiki/File:PowerShell_7.5.png\" target=\"_blank\" rel=\"noopener noreferrer\">Източник, автор и лиценз: Wikimedia Commons</a>.</figcaption></figure>",
+          "reference_answer": "Примерен отговор: Проверявам с Get-Location и Get-ChildItem. Избирам точния относителен път, копирам с Copy-Item в учебна папка и проверявам съдържанието с Get-Content."
+        },
+        "step_rules": {
+          "allow_ai_hint": false,
+          "automatic_feedback": true,
+          "ai_feedback": false
+        }
+      },
+      {
+        "id": "summary",
+        "step_content": {
+          "type": "information",
+          "title": "Най-важното от урока",
+          "instruction": "<p>Текущата папка е отправна точка за относителните пътища. При интервали пътят обичайно се подава като един аргумент в кавички.</p>\n<figure style=\"margin:16px 0\"><img src=\"https://upload.wikimedia.org/wikipedia/commons/thumb/1/10/Dir_command_in_Windows_Command_Prompt.png/960px-Dir_command_in_Windows_Command_Prompt.png\" alt=\"Примерен изход от dir в Command Prompt. Това е по-стар екран с други файлове; твоят изход ще зависи от текущата папка.\" decoding=\"async\" style=\"display:block;max-width:100%;height:auto\"><figcaption>Примерен изход от dir в Command Prompt. Това е по-стар екран с други файлове; твоят изход ще зависи от текущата папка. <a href=\"https://commons.wikimedia.org/wiki/File:Dir_command_in_Windows_Command_Prompt.png\" target=\"_blank\" rel=\"noopener noreferrer\">Източник, автор и лиценз: Wikimedia Commons</a>.</figcaption></figure>"
+        },
+        "step_rules": {
+          "allow_ai_hint": false
+        }
+      }
+    ]
+  },
+  "mission_rules": {
+    "allow_back_navigation": true,
+    "show_progress_panel": true
+  },
+  "next_mission_id": "2fcb13d6-f3df-4a0d-a565-da28123b7b85"
+}

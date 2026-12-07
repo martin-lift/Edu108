@@ -1,0 +1,153 @@
+{
+  "mission_version": 4,
+  "mission_id": "f5b61cc6-913b-40fb-8ffb-65f764f4ecaa",
+  "mission_content": {
+    "title": "Компютърни архитектури - Процесори: x86-64, ARM, CPU и GPU",
+    "class_name": "11 а",
+    "subject": "Компютърни архитектури и операционни системи",
+    "lesson": "Компютърни архитектури - Процесори: x86-64, ARM, CPU и GPU",
+    "content_format": "html",
+    "steps": [
+      {
+        "id": "intro",
+        "step_content": {
+          "type": "information",
+          "title": "За какво е този урок?",
+          "instruction": "<p>Ще разгледаш темата „Процесори: x86-64, ARM, CPU и GPU“ и ще приложиш наученото в кратък практически случай.</p>\n<figure style=\"margin:16px 0\"><img src=\"https://upload.wikimedia.org/wikipedia/commons/thumb/0/0a/Intel_i9-14900KF_CPU.jpg/960px-Intel_i9-14900KF_CPU.jpg\" alt=\"Пример за процесор от семейството x86-64.\" decoding=\"async\" style=\"display:block;max-width:100%;height:auto\"><figcaption>Пример за процесор от семейството x86-64. <a href=\"https://commons.wikimedia.org/wiki/File:Intel_i9-14900KF_CPU.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">Източник, автор и лиценз: Wikimedia Commons</a>.</figcaption></figure>"
+        },
+        "step_rules": {
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "topic-1",
+        "step_content": {
+          "type": "information",
+          "title": "Архитектура и съвместимост и x86 (32 бита) и x86-64 (64 бита)",
+          "instruction": "<h3>Архитектура и съвместимост</h3>\n<p>Наборът от инструкции определя машинните операции, които процесорът разбира. Програма, компилирана за една архитектура, не се изпълнява задължително пряко на друга. Нужни са подходяща версия, превод или емулация.</p>\n<h3>x86 (32 бита) и x86-64 (64 бита)</h3>\n<p><strong>Процесорът изпълнява машинните инструкции на програмата.</strong> Затова тя трябва да е подготвена за архитектура, която той поддържа.</p>\n<ul>\n<li><strong>32-битов x86 процесор:</strong> основните му регистри за цели числа са 32-битови. Изпълнява 32-битови x86 програми, но не и 64-битови x64 програми.</li>\n<li><strong>64-битов x86-64 процесор:</strong> разширява x86 с 64-битови регистри и инструкции. Поддържа и 32-битов x86 код, когато операционната система осигурява необходимата среда.</li>\n</ul>\n<p>Регистрите са малки, много бързи места за временно съхранение в процесора. <strong>64 бита не означава автоматично два пъти по-висока скорост.</strong> Производителността зависи и от устройството на процесора, ядрата, паметта и програмата.</p>\n<h3>Каква е връзката с паметта?</h3>\n<p>Програмата намира данните чрез адреси. При 32-битови адреси могат да се адресират 2<sup>32</sup> байта — <strong>4 GiB адресно пространство</strong> (приблизително 4 GB). Това не е RAM, достъпна изцяло за една програма. В Windows 32-битовото приложение обикновено има лимит от 2 GB виртуално адресно пространство; специално подготвено приложение под 64-битов Windows може да получи до 4 GB.</p>\n<p>64-битовата архитектура позволява много по-голямо адресно пространство — полезно за видео, големи изображения и виртуални машини. Реалните ограничения зависят от хардуера и операционната система.</p>\n<figure><img src=\"https://upload.wikimedia.org/wikipedia/commons/thumb/0/0a/Intel_i9-14900KF_CPU.jpg/960px-Intel_i9-14900KF_CPU.jpg\" alt=\"Пример за процесор от семейството x86-64.\" loading=\"lazy\" decoding=\"async\"><figcaption>Пример за процесор от семейството x86-64. <a href=\"https://commons.wikimedia.org/wiki/File:Intel_i9-14900KF_CPU.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">Източник, автор и лиценз: Wikimedia Commons</a>.</figcaption></figure>"
+        },
+        "step_rules": {
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "topic-3",
+        "step_content": {
+          "type": "information",
+          "title": "ARM и Процесор → Windows → програма",
+          "instruction": "<h3>ARM</h3>\n<p>Arm архитектурите се използват в телефони, вградени устройства, компютри и сървъри. Различни производители създават различни процесори. Не всеки ARM процесор е еднакъв по мощност, енергийна ефективност или поддържан софтуер.</p><p><strong>ARM има 32-битови и 64-битови архитектури.</strong> ARM64 и x86-64 са 64-битови, но използват различни набори от инструкции. Затова x64 програма не се изпълнява пряко като ARM64 програма: нужна е подходяща версия или поддържана емулация.</p>\n<h3>Процесор → Windows → програма</h3>\n<p><strong>И трите трябва да са съвместими.</strong> 64-битов процесор сам по себе си не е достатъчен за 64-битово приложение — нужен е и подходящ 64-битов Windows.</p>\n<h3>Защо има две версии на една програма?</h3>\n<p>Чрез <strong>компилация</strong> разработчикът превръща изходния код в машинен код за определена архитектура. При изтегляне <strong>x86 / 32-bit</strong> означава 32-битова x86 версия, а <strong>x64 / 64-bit</strong> — версия за x86-64. Функциите може да са еднакви, но машинният код и използваните библиотеки се различават.</p>\n<p>32-битовата версия се запазва за по-стари системи и компоненти. 64-битовата позволява работа с повече памет.</p>\n<div class=\"table-wrap\"><table>\n<caption>Съвместимост при x86 и x86-64 компютри</caption>\n<thead><tr><th scope=\"col\">Процесор</th><th scope=\"col\">Windows</th><th scope=\"col\">Приложения</th></tr></thead>\n<tbody>\n<tr><td>32-битов x86</td><td>32-битов</td><td>32-битови x86</td></tr>\n<tr><td>64-битов x86-64</td><td>32-битов</td><td>32-битови x86</td></tr>\n<tr><td>64-битов x86-64</td><td>64-битов x64</td><td>64-битови x64 и повечето 32-битови x86 чрез средата WOW64</td></tr>\n</tbody></table></div>\n<p><strong>Пример:</strong> При x86-64 процесор, 64-битов Windows и 16 GB RAM могат да работят x86 и x64 приложения. Отделна 32-битова програма обаче запазва своя адресен лимит и не може да използва всичките 16 GB.</p>\n<p>Драйверите също трябва да са предназначени за съответната операционна система и архитектура.</p>\n<figure style=\"margin:16px 0\"><img src=\"https://upload.wikimedia.org/wikipedia/commons/thumb/0/0a/Intel_i9-14900KF_CPU.jpg/960px-Intel_i9-14900KF_CPU.jpg\" alt=\"Пример за процесор от семейството x86-64.\" decoding=\"async\" style=\"display:block;max-width:100%;height:auto\"><figcaption>Пример за процесор от семейството x86-64. <a href=\"https://commons.wikimedia.org/wiki/File:Intel_i9-14900KF_CPU.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">Източник, автор и лиценз: Wikimedia Commons</a>.</figcaption></figure>"
+        },
+        "step_rules": {
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "check",
+        "step_content": {
+          "type": "multiple_choice",
+          "title": "Провери разбирането си",
+          "instruction": "<p>Кое проверяваш, когато избираш версия на програма за Windows? Избери всички верни отговори.</p>\n<figure style=\"margin:16px 0\"><img src=\"https://upload.wikimedia.org/wikipedia/commons/thumb/c/cd/Generic_block_diagram_of_a_GPU.svg/960px-Generic_block_diagram_of_a_GPU.svg.png\" alt=\"Обобщена GPU схема: множество изпълняващи части работят паралелно.\" decoding=\"async\" style=\"display:block;max-width:100%;height:auto\"><figcaption>Обобщена GPU схема: множество изпълняващи части работят паралелно. <a href=\"https://commons.wikimedia.org/wiki/File:Generic_block_diagram_of_a_GPU.svg\" target=\"_blank\" rel=\"noopener noreferrer\">Източник, автор и лиценз: Wikimedia Commons</a>.</figcaption></figure>",
+          "options": [
+            {
+              "id": "opt-3",
+              "text": "Архитектурата, за която е предназначена програмата."
+            },
+            {
+              "id": "opt-6",
+              "text": "Видът на съединителя за зарядно определя изданието на програмата."
+            },
+            {
+              "id": "opt-1",
+              "text": "Архитектурата на процесора."
+            },
+            {
+              "id": "opt-4",
+              "text": "Архитектурата на приложението зависи само от монитора."
+            },
+            {
+              "id": "opt-2",
+              "text": "Системния тип на инсталирания Windows."
+            },
+            {
+              "id": "opt-5",
+              "text": "Името Windows гарантира изпълнение на всяка програма за Windows."
+            }
+          ],
+          "correct_option_ids": [
+            "opt-3",
+            "opt-1",
+            "opt-2"
+          ],
+          "feedback": "Проверката минава през три нива — процесор, ОС и приложение. Подходящата версия трябва да работи в конкретната комбинация."
+        },
+        "step_rules": {
+          "allow_ai_hint": false,
+          "automatic_feedback": true
+        }
+      },
+      {
+        "id": "topic-5",
+        "step_content": {
+          "type": "information",
+          "title": "CPU и GPU",
+          "instruction": "<h3>CPU</h3>\n<p>CPU е подходящ за разнообразни задачи, управление и последователна логика. Той изпълнява операционната система и управлява работата на приложенията. Бързото приключване на една сложна последователност често зависи от него.</p><figure><img src=\"https://upload.wikimedia.org/wikipedia/commons/thumb/c/cd/Generic_block_diagram_of_a_GPU.svg/960px-Generic_block_diagram_of_a_GPU.svg.png\" alt=\"Обобщена GPU схема: множество изпълняващи части работят паралелно.\" loading=\"lazy\" decoding=\"async\"><figcaption>Обобщена GPU схема: множество изпълняващи части работят паралелно. <a href=\"https://commons.wikimedia.org/wiki/File:Generic_block_diagram_of_a_GPU.svg\" target=\"_blank\" rel=\"noopener noreferrer\">Източник, автор и лиценз: Wikimedia Commons</a>.</figcaption></figure>\n<h3>GPU</h3>\n<p>GPU е организиран за голям брой сходни операции, изпълнявани паралелно. Освен изображения, може да обработва подходящи научни и AI задачи. Не всяка програма може да използва GPU и не всяка задача се ускорява от него.</p>"
+        },
+        "step_rules": {
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "topic-7",
+        "step_content": {
+          "type": "information",
+          "title": "Вградена и отделна графика и Избор според задачата",
+          "instruction": "<h3>Вградена и отделна графика</h3>\n<p>Вградената графика често използва част от системната RAM. Отделната видеокарта обикновено има собствена видеопамет и допълнителни изисквания за захранване и охлаждане. За обичайни офис задачи отделна карта невинаги е необходима.</p><figure><img src=\"https://upload.wikimedia.org/wikipedia/commons/thumb/8/88/AMD_HD5470_GPU.JPG/960px-AMD_HD5470_GPU.JPG\" alt=\"Графичен чип върху платка. GPU не означава непременно цяла отделна видеокарта.\" loading=\"lazy\" decoding=\"async\"><figcaption>Графичен чип върху платка. GPU не означава непременно цяла отделна видеокарта. <a href=\"https://commons.wikimedia.org/wiki/File:AMD_HD5470_GPU.JPG\" target=\"_blank\" rel=\"noopener noreferrer\">Източник, автор и лиценз: Wikimedia Commons</a>.</figcaption></figure>\n<h3>Избор според задачата</h3>\n<p>За документи и браузър са важни съвместимостта и балансираната конфигурация. За 3D работа значение имат поддръжката на конкретното приложение и графичната памет. За мобилно устройство важни са и батерията и охлаждането.</p>"
+        },
+        "step_rules": {
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "work-context",
+        "step_content": {
+          "type": "information",
+          "title": "Приложи наученото",
+          "instruction": "<p>Отвори Settings → System → About и намери System type. Запиши разрядността на Windows и типа на процесора без име на устройството и лични данни. Посочи коя версия на приложение би избрал: x86, x64 или ARM64. Обясни защо преди инсталиране трябва да проверим както архитектурата, така и изискванията на приложението.</p>\n<figure style=\"margin:16px 0\"><img src=\"https://upload.wikimedia.org/wikipedia/commons/thumb/8/88/AMD_HD5470_GPU.JPG/960px-AMD_HD5470_GPU.JPG\" alt=\"Графичен чип върху платка. GPU не означава непременно цяла отделна видеокарта.\" decoding=\"async\" style=\"display:block;max-width:100%;height:auto\"><figcaption>Графичен чип върху платка. GPU не означава непременно цяла отделна видеокарта. <a href=\"https://commons.wikimedia.org/wiki/File:AMD_HD5470_GPU.JPG\" target=\"_blank\" rel=\"noopener noreferrer\">Източник, автор и лиценз: Wikimedia Commons</a>.</figcaption></figure>"
+        },
+        "step_rules": {
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "practice",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Практическа задача",
+          "instruction": "<p>Как ще провериш коя версия на приложение да изтеглиш, ако виждаш отделни варианти за x64 и ARM64? Запиши кратко обяснение в полето за отговор.</p>\n<figure style=\"margin:16px 0\"><img src=\"https://upload.wikimedia.org/wikipedia/commons/thumb/8/88/AMD_HD5470_GPU.JPG/960px-AMD_HD5470_GPU.JPG\" alt=\"Графичен чип върху платка. GPU не означава непременно цяла отделна видеокарта.\" decoding=\"async\" style=\"display:block;max-width:100%;height:auto\"><figcaption>Графичен чип върху платка. GPU не означава непременно цяла отделна видеокарта. <a href=\"https://commons.wikimedia.org/wiki/File:AMD_HD5470_GPU.JPG\" target=\"_blank\" rel=\"noopener noreferrer\">Източник, автор и лиценз: Wikimedia Commons</a>.</figcaption></figure>",
+          "reference_answer": "Примерен отговор: Проверявам системния тип в Settings → System → About и сравнявам архитектурата на Windows и процесора с изискванията на приложението."
+        },
+        "step_rules": {
+          "allow_ai_hint": false,
+          "automatic_feedback": true,
+          "ai_feedback": false
+        }
+      },
+      {
+        "id": "summary",
+        "step_content": {
+          "type": "information",
+          "title": "Най-важното от урока",
+          "instruction": "<p>Проверката минава през три нива — процесор, ОС и приложение. Подходящата версия трябва да работи в конкретната комбинация.</p>\n<figure style=\"margin:16px 0\"><img src=\"https://upload.wikimedia.org/wikipedia/commons/thumb/0/0a/Intel_i9-14900KF_CPU.jpg/960px-Intel_i9-14900KF_CPU.jpg\" alt=\"Пример за процесор от семейството x86-64.\" decoding=\"async\" style=\"display:block;max-width:100%;height:auto\"><figcaption>Пример за процесор от семейството x86-64. <a href=\"https://commons.wikimedia.org/wiki/File:Intel_i9-14900KF_CPU.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">Източник, автор и лиценз: Wikimedia Commons</a>.</figcaption></figure>"
+        },
+        "step_rules": {
+          "allow_ai_hint": false
+        }
+      }
+    ]
+  },
+  "mission_rules": {
+    "allow_back_navigation": true,
+    "show_progress_panel": true
+  },
+  "next_mission_id": "d7e21a2d-7e8f-4b51-b71a-d0e68be26892"
+}

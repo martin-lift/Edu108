@@ -1,0 +1,164 @@
+{
+  "mission_version": 4,
+  "mission_id": "920a4e08-43fb-4ab8-8470-f78c25138e28",
+  "mission_content": {
+    "title": "ОС - Сървърни ОС",
+    "class_name": "11 а",
+    "subject": "Компютърни архитектури и операционни системи",
+    "lesson": "ОС - Сървърни ОС",
+    "content_format": "html",
+    "steps": [
+      {
+        "id": "intro",
+        "step_content": {
+          "type": "information",
+          "title": "За какво е този урок?",
+          "instruction": "<p>Ще разгледаш темата „Сървърни ОС“ и ще приложиш наученото в кратък практически случай.</p>\n<figure style=\"margin:16px 0\"><img src=\"https://upload.wikimedia.org/wikipedia/commons/thumb/6/69/Wikimedia_Foundation_Servers-8055_35.jpg/960px-Wikimedia_Foundation_Servers-8055_35.jpg\" alt=\"Сървърен хардуер в шкафове. Операционната система и сървърните приложения са софтуерни слоеве върху него.\" decoding=\"async\" style=\"display:block;max-width:100%;height:auto\"><figcaption>Сървърен хардуер в шкафове. Операционната система и сървърните приложения са софтуерни слоеве върху него. <a href=\"https://commons.wikimedia.org/wiki/File:Wikimedia_Foundation_Servers-8055_35.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">Източник, автор и лиценз: Wikimedia Commons</a>.</figcaption></figure>"
+        },
+        "step_rules": {
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "topic-1",
+        "step_content": {
+          "type": "information",
+          "title": "Какво прави една ОС сървърна? и Windows Server",
+          "instruction": "<h3>Какво прави една ОС сървърна?</h3>\n<p>Сървърната употреба е насочена към предоставяне на услуги за други устройства и потребители. <strong>Сървърната ОС</strong> осигурява средата за тези услуги и тяхното управление. Тя координира същите основни ресурси като настолната ОС, но изборът често поставя акцент върху поддръжка, дистанционно управление и продължителна работа. Външният вид на работния плот не определя сам по себе си предназначението.</p>\n<h3>Windows Server</h3>\n<p>Windows Server е семейство сървърни операционни системи на Microsoft. В зависимост от конфигурацията може да предоставя файлови услуги, уеб услуги, домейн функции и други роли. <strong>Ролята</strong> е организиран набор от възможности за конкретно предназначение. Не всички роли са включени и настроени автоматично. Проверяват се нужните функции, поддържаните приложения и условията за използване.</p><figure><img src=\"https://upload.wikimedia.org/wikipedia/commons/thumb/6/69/Wikimedia_Foundation_Servers-8055_35.jpg/960px-Wikimedia_Foundation_Servers-8055_35.jpg\" alt=\"Сървърен хардуер в шкафове. Операционната система и сървърните приложения са софтуерни слоеве върху него.\" loading=\"lazy\" decoding=\"async\"><figcaption>Сървърен хардуер в шкафове. Операционната система и сървърните приложения са софтуерни слоеве върху него. <a href=\"https://commons.wikimedia.org/wiki/File:Wikimedia_Foundation_Servers-8055_35.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">Източник, автор и лиценз: Wikimedia Commons</a>.</figcaption></figure>"
+        },
+        "step_rules": {
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "topic-3",
+        "step_content": {
+          "type": "information",
+          "title": "Linux на сървър и ОС и сървърно приложение",
+          "instruction": "<h3>Linux на сървър</h3>\n<p>Linux се използва чрез различни <strong>дистрибуции</strong> — комплекти от ядро, системни инструменти и софтуер. Често върху тях работят уеб сървъри, бази данни и други услуги. Не е необходимо постоянно да има графична среда. Дистрибуцията и нейната версия трябва да се поддържат от приложението и от екипа, който ще я обслужва. Познаването само на името „Linux“ не е достатъчно за избор.</p><figure><img src=\"https://upload.wikimedia.org/wikipedia/commons/thumb/7/7a/Ubuntu_26.10_default_desktop_light_-_English.png/960px-Ubuntu_26.10_default_desktop_light_-_English.png\" alt=\"Ubuntu с графична среда — настолен пример от Linux света. При сървърна употреба графична среда не е задължителна.\" loading=\"lazy\" decoding=\"async\"><figcaption>Ubuntu с графична среда — настолен пример от Linux света. При сървърна употреба графична среда не е задължителна. <a href=\"https://commons.wikimedia.org/wiki/File:Ubuntu_26.10_default_desktop_light_-_English.png\" target=\"_blank\" rel=\"noopener noreferrer\">Източник, автор и лиценз: Wikimedia Commons</a>.</figcaption></figure>\n<h3>ОС и сървърно приложение</h3>\n<p>ОС управлява системните ресурси, а сървърното приложение реализира конкретната услуга. Например Apache или Nginx обработва уеб заявки, а MySQL или PostgreSQL управлява бази данни. Една и съща ОС може да има повече сървърни приложения. Наличието на инсталирана ОС не доказва, че сайтът е публикуван или базата е настроена.</p>"
+        },
+        "step_rules": {
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "topic-5",
+        "step_content": {
+          "type": "information",
+          "title": "Фонови услуги",
+          "instruction": "<p>Много сървърни програми се изпълняват като <strong>услуги</strong> във фонов режим. В Linux често се използва и думата <strong>daemon</strong> за такава фонова програма. Начинът на стартиране и управление зависи от системата. Статусът на процеса е само една проверка: услугата може да е стартирана, но да връща грешка, да няма достъп до данните или да не приема нужните връзки.</p>\n<figure style=\"margin:16px 0\"><img src=\"https://upload.wikimedia.org/wikipedia/commons/thumb/c/c9/Client-server-model.svg/960px-Client-server-model.svg.png\" alt=\"Клиентите използват услуга на сървър. Отдалеченият потребителски достъп и административното управление са различни задачи.\" decoding=\"async\" style=\"display:block;max-width:100%;height:auto\"><figcaption>Клиентите използват услуга на сървър. Отдалеченият потребителски достъп и административното управление са различни задачи. <a href=\"https://commons.wikimedia.org/wiki/File:Client-server-model.svg\" target=\"_blank\" rel=\"noopener noreferrer\">Източник, автор и лиценз: Wikimedia Commons</a>.</figcaption></figure>"
+        },
+        "step_rules": {
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "check",
+        "step_content": {
+          "type": "multiple_choice",
+          "title": "Провери разбирането си",
+          "instruction": "<p>Кои твърдения описват сървърната фоновa услуга? Избери всички верни отговори.</p>\n<figure style=\"margin:16px 0\"><img src=\"https://upload.wikimedia.org/wikipedia/commons/thumb/7/7a/Ubuntu_26.10_default_desktop_light_-_English.png/960px-Ubuntu_26.10_default_desktop_light_-_English.png\" alt=\"Ubuntu с графична среда — настолен пример от Linux света. При сървърна употреба графична среда не е задължителна.\" decoding=\"async\" style=\"display:block;max-width:100%;height:auto\"><figcaption>Ubuntu с графична среда — настолен пример от Linux света. При сървърна употреба графична среда не е задължителна. <a href=\"https://commons.wikimedia.org/wiki/File:Ubuntu_26.10_default_desktop_light_-_English.png\" target=\"_blank\" rel=\"noopener noreferrer\">Източник, автор и лиценз: Wikimedia Commons</a>.</figcaption></figure>",
+          "options": [
+            {
+              "id": "opt-6",
+              "text": "Наличието на ОС доказва, че всички услуги отговарят."
+            },
+            {
+              "id": "opt-1",
+              "text": "Може да работи без отворен потребителски прозорец."
+            },
+            {
+              "id": "opt-4",
+              "text": "Всеки инсталиран пакет непременно е стартирана услуга."
+            },
+            {
+              "id": "opt-2",
+              "text": "Може да стартира заедно със системата, ако е настроена така."
+            },
+            {
+              "id": "opt-5",
+              "text": "Фоновата услуга изисква някой да гледа прозореца ѝ."
+            },
+            {
+              "id": "opt-3",
+              "text": "Състоянието на услугата може да се провери отделно."
+            }
+          ],
+          "correct_option_ids": [
+            "opt-1",
+            "opt-2",
+            "opt-3"
+          ],
+          "feedback": "Инсталиране, състояние на услугата и успешна клиентска заявка са различни проверки."
+        },
+        "step_rules": {
+          "allow_ai_hint": false,
+          "automatic_feedback": true
+        }
+      },
+      {
+        "id": "topic-6",
+        "step_content": {
+          "type": "information",
+          "title": "Дистанционно управление и Акаунти на услугите",
+          "instruction": "<h3>Дистанционно управление</h3>\n<p>Администраторът може да управлява сървър от друг компютър чрез подходящ защитен механизъм. <strong>SSH</strong> е протокол за защитен отдалечен достъп, често използван за командна работа. <strong>RDP</strong> е протокол за отдалечена графична сесия при поддържани Windows конфигурации. Изборът изисква правилни акаунти, права и мрежови ограничения. Познаването на IP адрес не е разрешение за управление.</p><figure><img src=\"https://upload.wikimedia.org/wikipedia/commons/thumb/c/c9/Client-server-model.svg/960px-Client-server-model.svg.png\" alt=\"Клиентите използват услуга на сървър. Отдалеченият потребителски достъп и административното управление са различни задачи.\" loading=\"lazy\" decoding=\"async\"><figcaption>Клиентите използват услуга на сървър. Отдалеченият потребителски достъп и административното управление са различни задачи. <a href=\"https://commons.wikimedia.org/wiki/File:Client-server-model.svg\" target=\"_blank\" rel=\"noopener noreferrer\">Източник, автор и лиценз: Wikimedia Commons</a>.</figcaption></figure>\n<h3>Акаунти на услугите</h3>\n<p>Сървърната програма също работи с определена самоличност и разрешения. Например уеб приложението трябва да чете файловете си, но не е нужно да има право да променя всички чужди данни. Правилото е да получава необходимия за задачата достъп. Разграничаваме акаунта на администратора, самоличността на услугата и потребителите на самото приложение.</p>"
+        },
+        "step_rules": {
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "topic-8",
+        "step_content": {
+          "type": "information",
+          "title": "Обновяване, копия и наблюдение и Избор според цялата среда",
+          "instruction": "<h3>Обновяване, копия и наблюдение</h3>\n<p>Планът за поддръжка включва обновявания, наблюдение, копия и действия при проблем. <strong>Журналът</strong> пази сведения за събития и грешки. Обновяването може да изисква рестартиране или да повлияе на приложение, затова се съобразява с работата на фирмата. Преди важна промяна са нужни проверени копия и план за възстановяване, а след нея — тест на реалната услуга.</p>\n<h3>Избор според цялата среда</h3>\n<p>Сравняваме съвместимост с приложението, умения на екипа, поддръжка, лиценз, интеграция с акаунти и разходи. Windows Server и Linux могат да изпълняват сходни бизнес задачи с различни инструменти. Една услуга може да е на физическа машина, виртуална машина или наета инфраструктура. Подходящото решение трябва да се обслужва надеждно, а не просто да може да стартира.</p>\n<figure style=\"margin:16px 0\"><img src=\"https://upload.wikimedia.org/wikipedia/commons/thumb/c/c9/Client-server-model.svg/960px-Client-server-model.svg.png\" alt=\"Клиентите използват услуга на сървър. Отдалеченият потребителски достъп и административното управление са различни задачи.\" decoding=\"async\" style=\"display:block;max-width:100%;height:auto\"><figcaption>Клиентите използват услуга на сървър. Отдалеченият потребителски достъп и административното управление са различни задачи. <a href=\"https://commons.wikimedia.org/wiki/File:Client-server-model.svg\" target=\"_blank\" rel=\"noopener noreferrer\">Източник, автор и лиценз: Wikimedia Commons</a>.</figcaption></figure>"
+        },
+        "step_rules": {
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "work-context",
+        "step_content": {
+          "type": "information",
+          "title": "Приложи наученото",
+          "instruction": "<p>в демонстрацията ще видиш предварително подготвена уеб услуга. В таблица запиши: коя ОС работи, кое приложение предоставя услугата, как се вижда състоянието му и как клиентът проверява резултата. Отдели „ОС е включена“, „услугата е стартирана“ и „потребителят получава правилен отговор“. При липса на сървърна демонстрация използвай описан казус и преглед на Services във Windows 11. Не активираме дистанционно управление и не инсталираме сървърни роли.</p>\n<figure style=\"margin:16px 0\"><img src=\"https://upload.wikimedia.org/wikipedia/commons/thumb/c/c9/Client-server-model.svg/960px-Client-server-model.svg.png\" alt=\"Клиентите използват услуга на сървър. Отдалеченият потребителски достъп и административното управление са различни задачи.\" decoding=\"async\" style=\"display:block;max-width:100%;height:auto\"><figcaption>Клиентите използват услуга на сървър. Отдалеченият потребителски достъп и административното управление са различни задачи. <a href=\"https://commons.wikimedia.org/wiki/File:Client-server-model.svg\" target=\"_blank\" rel=\"noopener noreferrer\">Източник, автор и лиценз: Wikimedia Commons</a>.</figcaption></figure>"
+        },
+        "step_rules": {
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "practice",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Практическа задача",
+          "instruction": "<p>Уеб сървърът е инсталиран, но сайтът не се отваря. Дай три отделни проверки. Запиши кратко обяснение в полето за отговор.</p>\n<figure style=\"margin:16px 0\"><img src=\"https://upload.wikimedia.org/wikipedia/commons/thumb/c/c9/Client-server-model.svg/960px-Client-server-model.svg.png\" alt=\"Клиентите използват услуга на сървър. Отдалеченият потребителски достъп и административното управление са различни задачи.\" decoding=\"async\" style=\"display:block;max-width:100%;height:auto\"><figcaption>Клиентите използват услуга на сървър. Отдалеченият потребителски достъп и административното управление са различни задачи. <a href=\"https://commons.wikimedia.org/wiki/File:Client-server-model.svg\" target=\"_blank\" rel=\"noopener noreferrer\">Източник, автор и лиценз: Wikimedia Commons</a>.</figcaption></figure>",
+          "reference_answer": "Примерен отговор: Проверявам дали ОС работи, дали уеб услугата е стартирана и дали браузърът получава правилния отговор на указания адрес."
+        },
+        "step_rules": {
+          "allow_ai_hint": false,
+          "automatic_feedback": true,
+          "ai_feedback": false
+        }
+      },
+      {
+        "id": "summary",
+        "step_content": {
+          "type": "information",
+          "title": "Най-важното от урока",
+          "instruction": "<p>Инсталиране, състояние на услугата и успешна клиентска заявка са различни проверки.</p>\n<figure style=\"margin:16px 0\"><img src=\"https://upload.wikimedia.org/wikipedia/commons/thumb/6/69/Wikimedia_Foundation_Servers-8055_35.jpg/960px-Wikimedia_Foundation_Servers-8055_35.jpg\" alt=\"Сървърен хардуер в шкафове. Операционната система и сървърните приложения са софтуерни слоеве върху него.\" decoding=\"async\" style=\"display:block;max-width:100%;height:auto\"><figcaption>Сървърен хардуер в шкафове. Операционната система и сървърните приложения са софтуерни слоеве върху него. <a href=\"https://commons.wikimedia.org/wiki/File:Wikimedia_Foundation_Servers-8055_35.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">Източник, автор и лиценз: Wikimedia Commons</a>.</figcaption></figure>"
+        },
+        "step_rules": {
+          "allow_ai_hint": false
+        }
+      }
+    ]
+  },
+  "mission_rules": {
+    "allow_back_navigation": true,
+    "show_progress_panel": true
+  },
+  "next_mission_id": "b69d1370-f2cb-4777-8ef4-367351248f7f"
+}

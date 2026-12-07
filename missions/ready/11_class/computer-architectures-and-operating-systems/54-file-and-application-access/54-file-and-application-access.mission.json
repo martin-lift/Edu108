@@ -1,0 +1,142 @@
+{
+  "mission_version": 4,
+  "mission_id": "92b8336c-afc2-4ebc-be5d-05783a758976",
+  "mission_content": {
+    "title": "Сигурност и безопасност - Достъп до файлове и приложения",
+    "class_name": "11 а",
+    "subject": "Компютърни архитектури и операционни системи",
+    "lesson": "Сигурност и безопасност - Достъп до файлове и приложения",
+    "content_format": "html",
+    "steps": [
+      {
+        "id": "intro",
+        "step_content": {
+          "type": "information",
+          "title": "За какво е този урок?",
+          "instruction": "<p>Потребителят може да влиза успешно, но да няма право да променя конкретен файл или бизнес запис. Ще проверим достъпа чрез позволени и забранени действия.</p>\n<figure style=\"margin:16px 0\"><img src=\"https://upload.wikimedia.org/wikipedia/commons/thumb/d/db/Files11_directory_hierarchy.svg/960px-Files11_directory_hierarchy.svg.png\" alt=\"Дърво на папки и файлове: важно е да определим точния източник и път. Това е обща схема, не конкретен Windows екран.\" decoding=\"async\" style=\"display:block;max-width:100%;height:auto\"><figcaption>Дърво на папки и файлове: важно е да определим точния източник и път. Това е обща схема, не конкретен Windows екран. <a href=\"https://commons.wikimedia.org/wiki/File:Files11_directory_hierarchy.svg\" target=\"_blank\" rel=\"noopener noreferrer\">Wikimedia Commons — автор и лиценз</a></figcaption></figure>"
+        },
+        "step_rules": {
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "topic-1",
+        "step_content": {
+          "type": "information",
+          "title": "Четене, запис и изпълнение и Наследяване и групи",
+          "instruction": "<h3>Четене, запис и изпълнение</h3>\n<p><strong>Четене</strong> позволява преглед на съдържание; <strong>запис</strong> — създаване или промяна според вида разрешение; <strong>изпълнение</strong> — стартиране на файл като програма, когато това е приложимо. Точните възможности зависят от ОС и обекта.</p><p>В Windows разрешенията за папка могат да включват и изтриване или промяна на разрешения. В Linux правото за изпълнение върху папка означава преминаване през нея, а не „стартиране на папката“.</p>\n<h3>Наследяване и групи</h3>\n<p><strong>Наследяване</strong> е получаване на разрешения от родителска папка. Така подпапките могат да следват общо правило. Изричните настройки и членството в групи влияят върху действителния достъп.</p><p>Не заключаваме по един ред „Allow“, че всичко е разрешено. Проверяваме ефективния резултат за конкретния потребител. При мрежова папка участват както разрешенията за споделяне, така и разрешенията на файловата система.</p><figure><img src=\"https://upload.wikimedia.org/wikipedia/commons/thumb/d/db/Files11_directory_hierarchy.svg/960px-Files11_directory_hierarchy.svg.png\" alt=\"Дърво на папки и файлове: важно е да определим точния източник и път. Това е обща схема, не конкретен Windows екран.\" loading=\"lazy\" decoding=\"async\"><figcaption>Дърво на папки и файлове: важно е да определим точния източник и път. Това е обща схема, не конкретен Windows екран. <a href=\"https://commons.wikimedia.org/wiki/File:Files11_directory_hierarchy.svg\" target=\"_blank\" rel=\"noopener noreferrer\">Wikimedia Commons — автор и лиценз</a></figcaption></figure>"
+        },
+        "step_rules": {
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "check",
+        "step_content": {
+          "type": "multiple_choice",
+          "title": "Провери разбирането си",
+          "instruction": "<p>Кои твърдения описват влиянието на наследяването и групите? Избери всички верни отговори.</p>\n<figure style=\"margin:16px 0\"><img src=\"https://upload.wikimedia.org/wikipedia/commons/thumb/7/7c/Publishing_Company_Network_Diagram.png/960px-Publishing_Company_Network_Diagram.png\" alt=\"Примерна организационна мрежа с различни звена и общи ресурси. Надписите са на английски.\" decoding=\"async\" style=\"display:block;max-width:100%;height:auto\"><figcaption>Примерна организационна мрежа с различни звена и общи ресурси. Надписите са на английски. <a href=\"https://commons.wikimedia.org/wiki/File:Publishing_Company_Network_Diagram.png\" target=\"_blank\" rel=\"noopener noreferrer\">Wikimedia Commons — автор и лиценз</a></figcaption></figure>",
+          "options": [
+            {
+              "id": "opt-1",
+              "text": "Файл може да наследява разрешения от папката."
+            },
+            {
+              "id": "opt-4",
+              "text": "Наследяването се отнася само до имената на файловете."
+            },
+            {
+              "id": "opt-2",
+              "text": "Членството в група може да даде достъп."
+            },
+            {
+              "id": "opt-5",
+              "text": "Групите не влияят на достъпа."
+            },
+            {
+              "id": "opt-3",
+              "text": "За проверка разглеждаш действителните права на конкретния потребител."
+            },
+            {
+              "id": "opt-6",
+              "text": "Всяка папка автоматично дава на всички право за запис."
+            }
+          ],
+          "correct_option_ids": [
+            "opt-1",
+            "opt-2",
+            "opt-3"
+          ],
+          "feedback": "Оцени правата от папката, групите и директно зададените разрешения. Проверявай какво може да направи конкретният потребител."
+        },
+        "step_rules": {
+          "allow_ai_hint": false,
+          "automatic_feedback": true
+        }
+      },
+      {
+        "id": "topic-3",
+        "step_content": {
+          "type": "information",
+          "title": "Права в приложението и Как проверяваме с два потребителя",
+          "instruction": "<h3>Права в приложението</h3>\n<p>ERP или друга бизнес система може да ограничава кой вижда клиент, създава поръчка и одобрява документ. Тези действия се управляват от приложението и не се свеждат до достъп до неговата инсталационна папка.</p><p>Служителят може да използва приложението през браузър, без да има пряк достъп до файловете на базата данни. Такова разделяне пази правилата и проследимостта на операциите.</p>\n<h3>Как проверяваме с два потребителя</h3>\n<p>В примера има папка с измислен документ и два профила. Първият чете, вторият редактира. Проверяваме отваряне, промяна и опит за нежелано действие. Използваме действителната самоличност на тестовия потребител, а не администраторски прозорец.</p><p>Записваме „потребител — действие — очакван резултат — наблюдаван резултат“. Положителната проверка доказва достъп; отрицателната доказва, че ограничението действа.</p><figure><img src=\"https://upload.wikimedia.org/wikipedia/commons/thumb/7/7c/Publishing_Company_Network_Diagram.png/960px-Publishing_Company_Network_Diagram.png\" alt=\"Примерна организационна мрежа с различни звена и общи ресурси. Надписите са на английски.\" loading=\"lazy\" decoding=\"async\"><figcaption>Примерна организационна мрежа с различни звена и общи ресурси. Надписите са на английски. <a href=\"https://commons.wikimedia.org/wiki/File:Publishing_Company_Network_Diagram.png\" target=\"_blank\" rel=\"noopener noreferrer\">Wikimedia Commons — автор и лиценз</a></figcaption></figure>"
+        },
+        "step_rules": {
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "topic-5",
+        "step_content": {
+          "type": "information",
+          "title": "Поправяме причината",
+          "instruction": "<p>При отказ първо проверяваме пътя, самоличността и нужната роля. Даваме минималното необходимо разрешение на подходящата група. Разрешаване на пълен достъп за всички може да скрие първоначалния проблем и да създаде нов.</p><p>След промяната повтаряме и разрешените, и забранените действия. Нужната проверка се извършва в подготвена среда, без промяна на училищни споделяния.</p><figure><img src=\"https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/System-users-3.svg/960px-System-users-3.svg.png\" alt=\"Потребители: отделните акаунти имат собствена самоличност и достъп.\" loading=\"lazy\" decoding=\"async\"><figcaption>Потребители: отделните акаунти имат собствена самоличност и достъп. <a href=\"https://commons.wikimedia.org/wiki/File:System-users-3.svg\" target=\"_blank\" rel=\"noopener noreferrer\">Wikimedia Commons — автор и лиценз</a></figcaption></figure>"
+        },
+        "step_rules": {
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "work-context",
+        "step_content": {
+          "type": "information",
+          "title": "Приложи наученото",
+          "instruction": "<p>По демонстрацията съставете таблица за двама тестови потребители и три действия. После предложете как служител да получи само четене на обща справка, без да може да я редактира или да управлява достъпа.</p>\n<figure style=\"margin:16px 0\"><img src=\"https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/System-users-3.svg/960px-System-users-3.svg.png\" alt=\"Потребители: отделните акаунти имат собствена самоличност и достъп.\" decoding=\"async\" style=\"display:block;max-width:100%;height:auto\"><figcaption>Потребители: отделните акаунти имат собствена самоличност и достъп. <a href=\"https://commons.wikimedia.org/wiki/File:System-users-3.svg\" target=\"_blank\" rel=\"noopener noreferrer\">Wikimedia Commons — автор и лиценз</a></figcaption></figure>"
+        },
+        "step_rules": {
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "practice",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Практическа задача",
+          "instruction": "<p>Ученик вижда файл, но не може да запази промяна. Как ще разграничиш право за четене от право за промяна? Запиши кратко обяснение в полето за отговор.</p>\n<figure style=\"margin:16px 0\"><img src=\"https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/System-users-3.svg/960px-System-users-3.svg.png\" alt=\"Потребители: отделните акаунти имат собствена самоличност и достъп.\" decoding=\"async\" style=\"display:block;max-width:100%;height:auto\"><figcaption>Потребители: отделните акаунти имат собствена самоличност и достъп. <a href=\"https://commons.wikimedia.org/wiki/File:System-users-3.svg\" target=\"_blank\" rel=\"noopener noreferrer\">Wikimedia Commons — автор и лиценз</a></figcaption></figure>",
+          "reference_answer": "Примерен отговор: Проверявам групите и действителните разрешения върху файла и папката. С пробен потребител опитвам да отворя и да запиша отделен тестов документ."
+        },
+        "step_rules": {
+          "allow_ai_hint": false,
+          "automatic_feedback": true,
+          "ai_feedback": false
+        }
+      },
+      {
+        "id": "summary",
+        "step_content": {
+          "type": "information",
+          "title": "Най-важното от урока",
+          "instruction": "<p>Оцени правата от папката, групите и директно зададените разрешения. Проверявай какво може да направи конкретният потребител.</p>\n<figure style=\"margin:16px 0\"><img src=\"https://upload.wikimedia.org/wikipedia/commons/thumb/d/db/Files11_directory_hierarchy.svg/960px-Files11_directory_hierarchy.svg.png\" alt=\"Дърво на папки и файлове: важно е да определим точния източник и път. Това е обща схема, не конкретен Windows екран.\" decoding=\"async\" style=\"display:block;max-width:100%;height:auto\"><figcaption>Дърво на папки и файлове: важно е да определим точния източник и път. Това е обща схема, не конкретен Windows екран. <a href=\"https://commons.wikimedia.org/wiki/File:Files11_directory_hierarchy.svg\" target=\"_blank\" rel=\"noopener noreferrer\">Wikimedia Commons — автор и лиценз</a></figcaption></figure>"
+        },
+        "step_rules": {
+          "allow_ai_hint": false
+        }
+      }
+    ]
+  },
+  "mission_rules": {
+    "allow_back_navigation": true,
+    "show_progress_panel": true
+  },
+  "next_mission_id": "5d4ad205-64a3-456a-a191-544509217039"
+}

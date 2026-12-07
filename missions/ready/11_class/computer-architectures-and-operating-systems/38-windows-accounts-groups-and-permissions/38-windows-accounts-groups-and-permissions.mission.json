@@ -1,0 +1,164 @@
+{
+  "mission_version": 4,
+  "mission_id": "2fcb13d6-f3df-4a0d-a565-da28123b7b85",
+  "mission_content": {
+    "title": "ОС - Windows: акаунти, групи и права",
+    "class_name": "11 а",
+    "subject": "Компютърни архитектури и операционни системи",
+    "lesson": "ОС - Windows: акаунти, групи и права",
+    "content_format": "html",
+    "steps": [
+      {
+        "id": "intro",
+        "step_content": {
+          "type": "information",
+          "title": "За какво е този урок?",
+          "instruction": "<p>Ще разгледаш темата „Windows: акаунти, групи и права“ и ще приложиш наученото в кратък практически случай.</p>\n<figure style=\"margin:16px 0\"><img src=\"https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/System-users-3.svg/960px-System-users-3.svg.png\" alt=\"Потребителските акаунти представят самоличности. Членството в група позволява общо управление на разрешенията.\" decoding=\"async\" style=\"display:block;max-width:100%;height:auto\"><figcaption>Потребителските акаунти представят самоличности. Членството в група позволява общо управление на разрешенията. <a href=\"https://commons.wikimedia.org/wiki/File:System-users-3.svg\" target=\"_blank\" rel=\"noopener noreferrer\">Източник, автор и лиценз: Wikimedia Commons</a>.</figcaption></figure>"
+        },
+        "step_rules": {
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "topic-1",
+        "step_content": {
+          "type": "information",
+          "title": "Самоличност и разрешени действия и Локален акаунт",
+          "instruction": "<h3>Самоличност и разрешени действия</h3>\n<p><strong>Удостоверяването</strong> проверява кой влиза, а <strong>разрешаването на достъп</strong> определя какво може да прави след това. Потребител може успешно да влезе във Windows, но да няма право да променя чужда папка. <strong>Акаунтът</strong> представя самоличността пред системата и е свързан с настройки и разрешения.</p>\n<h3>Локален акаунт</h3>\n<p><strong>Локалният акаунт</strong> се управлява на конкретния компютър. Два компютъра могат да имат акаунти с еднакво видимо име, които са различни самоличности. Запис като <code>PC01\\ivan</code> показва акаунт ivan на PC01. Еднаквото име и парола не превръщат тези акаунти автоматично в един централизирано управляван профил.</p><figure><img src=\"https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/System-users-3.svg/960px-System-users-3.svg.png\" alt=\"Потребителските акаунти представят самоличности. Членството в група позволява общо управление на разрешенията.\" loading=\"lazy\" decoding=\"async\"><figcaption>Потребителските акаунти представят самоличности. Членството в група позволява общо управление на разрешенията. <a href=\"https://commons.wikimedia.org/wiki/File:System-users-3.svg\" target=\"_blank\" rel=\"noopener noreferrer\">Източник, автор и лиценз: Wikimedia Commons</a>.</figcaption></figure>"
+        },
+        "step_rules": {
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "topic-3",
+        "step_content": {
+          "type": "information",
+          "title": "Microsoft и организационен акаунт и Стандартен потребител и администратор",
+          "instruction": "<h3>Microsoft и организационен акаунт</h3>\n<p>Личният <strong>Microsoft акаунт</strong> може да свързва потребителя с лични Microsoft услуги. <strong>Организационният акаунт</strong> се управлява от училище или фирма и дава достъп според техните правила. Самото добавяне на служебен акаунт към приложение или към „Access work or school“ не доказва, че текущият Windows вход е организационен или че устройството е присъединено към домейн.</p>\n<h3>Стандартен потребител и администратор</h3>\n<p>Стандартният потребител работи с разрешените приложения и собствените си данни, а администраторът има права за по-широко управление на системата. <strong>UAC</strong> е механизмът на Windows, който може да поиска потвърждение или администраторски данни за определени промени. Членството в администраторска група не означава, че всяко приложение постоянно работи с всички административни права.</p>\n<figure style=\"margin:16px 0\"><img src=\"https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/System-users-3.svg/960px-System-users-3.svg.png\" alt=\"Потребителските акаунти представят самоличности. Членството в група позволява общо управление на разрешенията.\" decoding=\"async\" style=\"display:block;max-width:100%;height:auto\"><figcaption>Потребителските акаунти представят самоличности. Членството в група позволява общо управление на разрешенията. <a href=\"https://commons.wikimedia.org/wiki/File:System-users-3.svg\" target=\"_blank\" rel=\"noopener noreferrer\">Източник, автор и лиценз: Wikimedia Commons</a>.</figcaption></figure>"
+        },
+        "step_rules": {
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "topic-5",
+        "step_content": {
+          "type": "information",
+          "title": "Групи и NTFS разрешения",
+          "instruction": "<h3>Групи</h3>\n<p><strong>Групата</strong> събира акаунти, на които могат да бъдат зададени общи права. Например група „Счетоводство“ получава достъп до определена папка, а нов служител се добавя към групата. Това е по-лесно за управление от отделна настройка за всеки човек. Имената на вградените групи, като Users и Administrators, може да са преведени според езика на системата.</p><figure><img src=\"https://upload.wikimedia.org/wikipedia/commons/thumb/7/7c/Publishing_Company_Network_Diagram.png/960px-Publishing_Company_Network_Diagram.png\" alt=\"Примерна организация на домейн, групи и споделени папки в издателство. Групите свързват потребителите с разрешените ресурси.\" loading=\"lazy\" decoding=\"async\"><figcaption>Примерна организация на домейн, групи и споделени папки в издателство. Групите свързват потребителите с разрешените ресурси. <a href=\"https://commons.wikimedia.org/wiki/File:Publishing_Company_Network_Diagram.png\" target=\"_blank\" rel=\"noopener noreferrer\">Източник, автор и лиценз: Wikimedia Commons</a>.</figcaption></figure>\n<h3>NTFS разрешения</h3>\n<p>При <strong>NTFS</strong>, файловата система, използвана често във Windows, могат да се задават разрешения за четене, запис, промяна и други действия върху файлове и папки. Разрешенията може да идват от няколко групи и да се наследяват от родителска папка. <strong>Наследяване</strong> означава получаване на настройки от по-горно ниво. Реалният достъп се оценява от съчетанието на приложимите правила, а не само от един видим ред.</p>"
+        },
+        "step_rules": {
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "check",
+        "step_content": {
+          "type": "multiple_choice",
+          "title": "Провери разбирането си",
+          "instruction": "<p>Кои твърдения описват NTFS разрешенията? Избери всички верни отговори.</p>\n<figure style=\"margin:16px 0\"><img src=\"https://upload.wikimedia.org/wikipedia/commons/thumb/c/c9/Client-server-model.svg/960px-Client-server-model.svg.png\" alt=\"При централизиран достъп клиентът използва услуги на сървър. Успешният вход и правото за използване на конкретен ресурс са различни проверки.\" decoding=\"async\" style=\"display:block;max-width:100%;height:auto\"><figcaption>При централизиран достъп клиентът използва услуги на сървър. Успешният вход и правото за използване на конкретен ресурс са различни проверки. <a href=\"https://commons.wikimedia.org/wiki/File:Client-server-model.svg\" target=\"_blank\" rel=\"noopener noreferrer\">Източник, автор и лиценз: Wikimedia Commons</a>.</figcaption></figure>",
+          "options": [
+            {
+              "id": "opt-2",
+              "text": "Правата могат да са дадени на група."
+            },
+            {
+              "id": "opt-5",
+              "text": "Групите влияят само на името на акаунта."
+            },
+            {
+              "id": "opt-3",
+              "text": "Четенето и промяната са различни права."
+            },
+            {
+              "id": "opt-6",
+              "text": "Достъпът до папка винаги означава администраторски права."
+            },
+            {
+              "id": "opt-1",
+              "text": "Разрешения могат да се задават за файлове и папки."
+            },
+            {
+              "id": "opt-4",
+              "text": "Влизането в Windows дава право за промяна на всеки файл."
+            }
+          ],
+          "correct_option_ids": [
+            "opt-2",
+            "opt-3",
+            "opt-1"
+          ],
+          "feedback": "Акаунтът посочва кой действа. NTFS разрешенията описват какво може да прави на конкретни файлове и папки, включително чрез групи."
+        },
+        "step_rules": {
+          "allow_ai_hint": false,
+          "automatic_feedback": true
+        }
+      },
+      {
+        "id": "topic-7",
+        "step_content": {
+          "type": "information",
+          "title": "Домейн с Active Directory и Вход през домейн",
+          "instruction": "<h3>Домейн с Active Directory</h3>\n<p><strong>Домейнът с Active Directory Domain Services (AD DS)</strong> позволява централизирано управление на акаунти, компютри и политики. <strong>Домейн контролерът</strong> е сървър, който предоставя съответните каталогови и удостоверителни функции. <strong>Политиката</strong> задава правила за определени потребители или устройства. Думата „домейн“ тук описва среда за управление на самоличности, а не просто адрес на уебсайт.</p>\n<h3>Вход през домейн</h3>\n<p>При подходящо присъединен компютър потребителят може да използва домейн акаунт, например <code>SCHOOL\\ivan</code>, или разрешено име във вид <code>ivan@school.example</code>. Потребителят може да работи на различни поддържани компютри с централната си самоличност. Това не означава, че всички файлове и настройки се пренасят автоматично. Някои входове без връзка могат да използват кеширани сведения според конфигурацията.</p><figure><img src=\"https://upload.wikimedia.org/wikipedia/commons/thumb/c/c9/Client-server-model.svg/960px-Client-server-model.svg.png\" alt=\"При централизиран достъп клиентът използва услуги на сървър. Успешният вход и правото за използване на конкретен ресурс са различни проверки.\" loading=\"lazy\" decoding=\"async\"><figcaption>При централизиран достъп клиентът използва услуги на сървър. Успешният вход и правото за използване на конкретен ресурс са различни проверки. <a href=\"https://commons.wikimedia.org/wiki/File:Client-server-model.svg\" target=\"_blank\" rel=\"noopener noreferrer\">Източник, автор и лиценз: Wikimedia Commons</a>.</figcaption></figure>"
+        },
+        "step_rules": {
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "topic-9",
+        "step_content": {
+          "type": "information",
+          "title": "Microsoft Entra ID",
+          "instruction": "<p><strong>Microsoft Entra ID</strong> е облачна услуга за управление на самоличности и достъп, често използвана с Microsoft 365. Това е различна услуга от класическия AD DS домейн. Организацията може да използва едната, другата или свързана среда. Формата на името за вход не е достатъчна, за да различим настройката. Старото име Azure Active Directory може да се срещне в по-стари материали; то обозначава предишното име на Entra ID.</p>\n<figure style=\"margin:16px 0\"><img src=\"https://upload.wikimedia.org/wikipedia/commons/thumb/c/c9/Client-server-model.svg/960px-Client-server-model.svg.png\" alt=\"При централизиран достъп клиентът използва услуги на сървър. Успешният вход и правото за използване на конкретен ресурс са различни проверки.\" decoding=\"async\" style=\"display:block;max-width:100%;height:auto\"><figcaption>При централизиран достъп клиентът използва услуги на сървър. Успешният вход и правото за използване на конкретен ресурс са различни проверки. <a href=\"https://commons.wikimedia.org/wiki/File:Client-server-model.svg\" target=\"_blank\" rel=\"noopener noreferrer\">Източник, автор и лиценз: Wikimedia Commons</a>.</figcaption></figure>"
+        },
+        "step_rules": {
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "work-context",
+        "step_content": {
+          "type": "information",
+          "title": "Приложи наученото",
+          "instruction": "<p>В Settings → Accounts разгледай сведенията за текущия акаунт и „Access work or school“, без да добавяш или премахваш връзки. На собствен тестов файл върху NTFS отвори Properties → Security, ако разделът е достъпен, и намери пример за разрешение. Обясни кой може да чете и кой може да променя според показаното. Не променяме групи, акаунти, права или пароли. Ако няма достъп, в демонстрацията ще видиш пример. Предай обяснение на понятията без потребителски данни и идентификатори.</p>\n<figure style=\"margin:16px 0\"><img src=\"https://upload.wikimedia.org/wikipedia/commons/thumb/c/c9/Client-server-model.svg/960px-Client-server-model.svg.png\" alt=\"При централизиран достъп клиентът използва услуги на сървър. Успешният вход и правото за използване на конкретен ресурс са различни проверки.\" decoding=\"async\" style=\"display:block;max-width:100%;height:auto\"><figcaption>При централизиран достъп клиентът използва услуги на сървър. Успешният вход и правото за използване на конкретен ресурс са различни проверки. <a href=\"https://commons.wikimedia.org/wiki/File:Client-server-model.svg\" target=\"_blank\" rel=\"noopener noreferrer\">Източник, автор и лиценз: Wikimedia Commons</a>.</figcaption></figure>"
+        },
+        "step_rules": {
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "practice",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Практическа задача",
+          "instruction": "<p>Искаш стажанти да четат инструкции без редакция. Предложи група и проверка. Запиши кратко обяснение в полето за отговор.</p>\n<figure style=\"margin:16px 0\"><img src=\"https://upload.wikimedia.org/wikipedia/commons/thumb/c/c9/Client-server-model.svg/960px-Client-server-model.svg.png\" alt=\"При централизиран достъп клиентът използва услуги на сървър. Успешният вход и правото за използване на конкретен ресурс са различни проверки.\" decoding=\"async\" style=\"display:block;max-width:100%;height:auto\"><figcaption>При централизиран достъп клиентът използва услуги на сървър. Успешният вход и правото за използване на конкретен ресурс са различни проверки. <a href=\"https://commons.wikimedia.org/wiki/File:Client-server-model.svg\" target=\"_blank\" rel=\"noopener noreferrer\">Източник, автор и лиценз: Wikimedia Commons</a>.</figcaption></figure>",
+          "reference_answer": "Примерен отговор: Създавам група за стажанти в учебния пример и давам четене, без промяна. Проверявам с пробен член на групата дали вижда документа и не може да запише промени."
+        },
+        "step_rules": {
+          "allow_ai_hint": false,
+          "automatic_feedback": true,
+          "ai_feedback": false
+        }
+      },
+      {
+        "id": "summary",
+        "step_content": {
+          "type": "information",
+          "title": "Най-важното от урока",
+          "instruction": "<p>Акаунтът посочва кой действа. NTFS разрешенията описват какво може да прави на конкретни файлове и папки, включително чрез групи.</p>\n<figure style=\"margin:16px 0\"><img src=\"https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/System-users-3.svg/960px-System-users-3.svg.png\" alt=\"Потребителските акаунти представят самоличности. Членството в група позволява общо управление на разрешенията.\" decoding=\"async\" style=\"display:block;max-width:100%;height:auto\"><figcaption>Потребителските акаунти представят самоличности. Членството в група позволява общо управление на разрешенията. <a href=\"https://commons.wikimedia.org/wiki/File:System-users-3.svg\" target=\"_blank\" rel=\"noopener noreferrer\">Източник, автор и лиценз: Wikimedia Commons</a>.</figcaption></figure>"
+        },
+        "step_rules": {
+          "allow_ai_hint": false
+        }
+      }
+    ]
+  },
+  "mission_rules": {
+    "allow_back_navigation": true,
+    "show_progress_panel": true
+  },
+  "next_mission_id": "bf8e937c-90a3-408a-a9f7-a68800e51982"
+}

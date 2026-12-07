@@ -1,0 +1,142 @@
+{
+  "mission_version": 4,
+  "mission_id": "3f1c2735-5ad3-47f6-9bf8-1140057f8b3d",
+  "mission_content": {
+    "title": "Виртуални ОС - Офис пакет и бизнес приложение",
+    "class_name": "11 а",
+    "subject": "Компютърни архитектури и операционни системи",
+    "lesson": "Виртуални ОС - Офис пакет и бизнес приложение",
+    "content_format": "html",
+    "steps": [
+      {
+        "id": "intro",
+        "step_content": {
+          "type": "information",
+          "title": "За какво е този урок?",
+          "instruction": "<p>Офис пакетът и бизнес системата решават различни задачи. Ще сравним документ, изготвен от човек, с данни и действия, споделяни от много служители.</p>\n<figure style=\"margin:16px 0\"><img src=\"https://upload.wikimedia.org/wikipedia/commons/thumb/f/f4/Screenshot_of_LibreOffice_25_on_Debian_Trixie.png/960px-Screenshot_of_LibreOffice_25_on_Debian_Trixie.png\" alt=\"Примерен интерфейс на LibreOffice върху Linux: офис приложенията могат да имат версии за различни ОС.\" decoding=\"async\" style=\"display:block;max-width:100%;height:auto\"><figcaption>Примерен интерфейс на LibreOffice върху Linux: офис приложенията могат да имат версии за различни ОС. <a href=\"https://commons.wikimedia.org/wiki/File:Screenshot_of_LibreOffice_25_on_Debian_Trixie.png\" target=\"_blank\" rel=\"noopener noreferrer\">Wikimedia Commons — автор и лиценз</a></figcaption></figure>"
+        },
+        "step_rules": {
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "topic-1",
+        "step_content": {
+          "type": "information",
+          "title": "Какво включва офис пакетът и Какво е ERP",
+          "instruction": "<h3>Какво включва офис пакетът</h3>\n<p><strong>Офис пакет</strong> е набор приложения за текстови документи, таблици и презентации. LibreOffice и WPS Office са примери. В него можем да напишем оферта, да изчислим бюджет и да представим резултати.</p><p>Файлът обикновено е отделен документ. Неговото име, място, формат и версия имат значение. Таблица със стоки може да е полезна, но сама по себе си не осигурява надеждно общо управление на наличности от няколко души.</p>\n<h3>Какво е ERP</h3>\n<p><strong>ERP</strong> (Enterprise Resource Planning) е система за планиране и управление на фирмени ресурси и процеси. Пример е Odoo. <strong>Модул</strong> е част за определена дейност — например продажби, склад или фактуриране.</p><p>Продажбата може да свърже клиент, поръчка, стока и складово движение. <strong>База данни</strong> съхранява тези свързани записи. Това позволява обща информация и разграничени роли, но изисква правилна настройка, поддръжка и резервни копия.</p><figure><img src=\"https://upload.wikimedia.org/wikipedia/commons/thumb/f/f4/Screenshot_of_LibreOffice_25_on_Debian_Trixie.png/960px-Screenshot_of_LibreOffice_25_on_Debian_Trixie.png\" alt=\"Примерен интерфейс на LibreOffice върху Linux: офис приложенията могат да имат версии за различни ОС.\" loading=\"lazy\" decoding=\"async\"><figcaption>Примерен интерфейс на LibreOffice върху Linux: офис приложенията могат да имат версии за различни ОС. <a href=\"https://commons.wikimedia.org/wiki/File:Screenshot_of_LibreOffice_25_on_Debian_Trixie.png\" target=\"_blank\" rel=\"noopener noreferrer\">Wikimedia Commons — автор и лиценз</a></figcaption></figure>"
+        },
+        "step_rules": {
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "topic-3",
+        "step_content": {
+          "type": "information",
+          "title": "Локално приложение или услуга и Лиценз, формат и зависимости",
+          "instruction": "<h3>Локално приложение или услуга</h3>\n<p>Офис приложение може да работи на работното място. ERP може да е предоставена чрез уеб сървър и да се използва с браузър. Някои решения се предлагат като <strong>SaaS</strong> — готово приложение като услуга, за което доставчикът управлява основната среда.</p><p>„Отваря се в браузъра“ не означава „няма сървър“. Проверяваме къде са данните, как се влиза, какво става без връзка и как организацията получава собствено копие или износ на данните.</p>\n<h3>Лиценз, формат и зависимости</h3>\n<p><strong>Лицензът</strong> определя разрешените начини за използване и разпространяване. Безплатна версия и версия с отворен код не са едно и също. При WPS и Odoo възможностите и условията зависят от изданието и услугата; проверяваме официалните условия.</p><p><strong>Форматът</strong> определя как документът е записан — например ODT, DOCX или PDF. След преобразуване проверяваме оформление, формули и шрифтове. <strong>Зависимост</strong> е необходим допълнителен компонент, например база данни за бизнес приложението. Инсталационен пакет от непроверен сайт не е подходящ заместител.</p><figure><img src=\"https://upload.wikimedia.org/wikipedia/commons/thumb/5/55/Odoo_apps_page.png/960px-Odoo_apps_page.png\" alt=\"Начален екран с приложения на Odoo. Показаните модули и видът зависят от изданието и настройката.\" loading=\"lazy\" decoding=\"async\"><figcaption>Начален екран с приложения на Odoo. Показаните модули и видът зависят от изданието и настройката. <a href=\"https://commons.wikimedia.org/wiki/File:Odoo_apps_page.png\" target=\"_blank\" rel=\"noopener noreferrer\">Wikimedia Commons — автор и лиценз</a></figcaption></figure>"
+        },
+        "step_rules": {
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "check",
+        "step_content": {
+          "type": "multiple_choice",
+          "title": "Провери разбирането си",
+          "instruction": "<p>Кои проверки са нужни преди внедряване на приложение? Избери всички верни отговори.</p>\n<figure style=\"margin:16px 0\"><img src=\"https://upload.wikimedia.org/wikipedia/commons/thumb/f/f4/Screenshot_of_LibreOffice_25_on_Debian_Trixie.png/960px-Screenshot_of_LibreOffice_25_on_Debian_Trixie.png\" alt=\"Примерен интерфейс на LibreOffice върху Linux: офис приложенията могат да имат версии за различни ОС.\" decoding=\"async\" style=\"display:block;max-width:100%;height:auto\"><figcaption>Примерен интерфейс на LibreOffice върху Linux: офис приложенията могат да имат версии за различни ОС. <a href=\"https://commons.wikimedia.org/wiki/File:Screenshot_of_LibreOffice_25_on_Debian_Trixie.png\" target=\"_blank\" rel=\"noopener noreferrer\">Wikimedia Commons — автор и лиценз</a></figcaption></figure>",
+          "options": [
+            {
+              "id": "opt-1",
+              "text": "Проверяваш лиценза и разрешената употреба."
+            },
+            {
+              "id": "opt-4",
+              "text": "Изборът на лиценз определя автоматично файловия формат."
+            },
+            {
+              "id": "opt-2",
+              "text": "Пробваш поддръжката на действителните формати."
+            },
+            {
+              "id": "opt-5",
+              "text": "Успешната инсталация доказва, че всяка работна задача е възможна."
+            },
+            {
+              "id": "opt-3",
+              "text": "Проверяваш необходимата ОС и зависимости."
+            },
+            {
+              "id": "opt-6",
+              "text": "При облачна услуга няма нужда да се пробват документи."
+            }
+          ],
+          "correct_option_ids": [
+            "opt-1",
+            "opt-2",
+            "opt-3"
+          ],
+          "feedback": "Лицензът, файловите формати и зависимостите от средата са отделни условия. Провери и реалната операция, за която ще използвате приложението."
+        },
+        "step_rules": {
+          "allow_ai_hint": false,
+          "automatic_feedback": true
+        }
+      },
+      {
+        "id": "topic-5",
+        "step_content": {
+          "type": "information",
+          "title": "Как протича демонстрацията и Успешно внедряване",
+          "instruction": "<h3>Как протича демонстрацията</h3>\n<p>в демонстрацията ще видиш избор на официален пакет и основните стъпки в подготвената среда. След стартиране отваря примерен документ и проверява запазване и повторно отваряне. За ERP използва подготвена тестова база и показва продукт, клиент и поръчка с измислени данни.</p><p>Не регистрираме лични акаунти и не въвеждаме реални клиентски данни. При ученическата работа се използва наличният разрешен офис софтуер или наблюдение. Не е необходимо всеки компютър да има инсталирана ERP.</p>\n<h3>Успешно внедряване</h3>\n<p>Инсталацията е само една стъпка. Проверяваме входа, нужния език, формата, ролите, записването и възстановяването на данните. За бизнес процеса има значение дали служителят може да завърши правилно поръчка, а не само дали началният екран се отваря.</p><p>Документираме използваното издание, примерната задача, резултата и ограниченията. Така следващият човек може да повтори проверката.</p><figure><img src=\"https://upload.wikimedia.org/wikipedia/commons/thumb/c/c9/Client-server-model.svg/960px-Client-server-model.svg.png\" alt=\"Клиенти изпращат заявки към общ сървър и получават отговори.\" loading=\"lazy\" decoding=\"async\"><figcaption>Клиенти изпращат заявки към общ сървър и получават отговори. <a href=\"https://commons.wikimedia.org/wiki/File:Client-server-model.svg\" target=\"_blank\" rel=\"noopener noreferrer\">Wikimedia Commons — автор и лиценз</a></figcaption></figure>"
+        },
+        "step_rules": {
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "work-context",
+        "step_content": {
+          "type": "information",
+          "title": "Приложи наученото",
+          "instruction": "<p>Изберете подходящ инструмент за писане на оферта, изчисляване на малък бюджет и общо следене на складови наличности. По демонстрацията запишете какво доказва успешно запазване на документ и успешно изпълнение на бизнес операция.</p>\n<figure style=\"margin:16px 0\"><img src=\"https://upload.wikimedia.org/wikipedia/commons/thumb/c/c9/Client-server-model.svg/960px-Client-server-model.svg.png\" alt=\"Клиенти изпращат заявки към общ сървър и получават отговори.\" decoding=\"async\" style=\"display:block;max-width:100%;height:auto\"><figcaption>Клиенти изпращат заявки към общ сървър и получават отговори. <a href=\"https://commons.wikimedia.org/wiki/File:Client-server-model.svg\" target=\"_blank\" rel=\"noopener noreferrer\">Wikimedia Commons — автор и лиценз</a></figcaption></figure>"
+        },
+        "step_rules": {
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "practice",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Практическа задача",
+          "instruction": "<p>Фирма избира нов офис пакет и система за склад. Формулирай по една пробна задача за всяка. Запиши кратко обяснение в полето за отговор.</p>\n<figure style=\"margin:16px 0\"><img src=\"https://upload.wikimedia.org/wikipedia/commons/thumb/c/c9/Client-server-model.svg/960px-Client-server-model.svg.png\" alt=\"Клиенти изпращат заявки към общ сървър и получават отговори.\" decoding=\"async\" style=\"display:block;max-width:100%;height:auto\"><figcaption>Клиенти изпращат заявки към общ сървър и получават отговори. <a href=\"https://commons.wikimedia.org/wiki/File:Client-server-model.svg\" target=\"_blank\" rel=\"noopener noreferrer\">Wikimedia Commons — автор и лиценз</a></figcaption></figure>",
+          "reference_answer": "Примерен отговор: В офис пакета отварям, редактирам и експортирам типичен документ. В складовата система създавам тестова поръчка и проверявам дали наличността се обновява."
+        },
+        "step_rules": {
+          "allow_ai_hint": false,
+          "automatic_feedback": true,
+          "ai_feedback": false
+        }
+      },
+      {
+        "id": "summary",
+        "step_content": {
+          "type": "information",
+          "title": "Най-важното от урока",
+          "instruction": "<p>Лицензът, файловите формати и зависимостите от средата са отделни условия. Провери и реалната операция, за която ще използвате приложението.</p>\n<figure style=\"margin:16px 0\"><img src=\"https://upload.wikimedia.org/wikipedia/commons/thumb/f/f4/Screenshot_of_LibreOffice_25_on_Debian_Trixie.png/960px-Screenshot_of_LibreOffice_25_on_Debian_Trixie.png\" alt=\"Примерен интерфейс на LibreOffice върху Linux: офис приложенията могат да имат версии за различни ОС.\" decoding=\"async\" style=\"display:block;max-width:100%;height:auto\"><figcaption>Примерен интерфейс на LibreOffice върху Linux: офис приложенията могат да имат версии за различни ОС. <a href=\"https://commons.wikimedia.org/wiki/File:Screenshot_of_LibreOffice_25_on_Debian_Trixie.png\" target=\"_blank\" rel=\"noopener noreferrer\">Wikimedia Commons — автор и лиценз</a></figcaption></figure>"
+        },
+        "step_rules": {
+          "allow_ai_hint": false
+        }
+      }
+    ]
+  },
+  "mission_rules": {
+    "allow_back_navigation": true,
+    "show_progress_panel": true
+  },
+  "next_mission_id": "cb60a0eb-ebd2-4825-a93c-3cf0fad1faed"
+}

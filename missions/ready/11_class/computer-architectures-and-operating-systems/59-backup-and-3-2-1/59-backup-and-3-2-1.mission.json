@@ -1,0 +1,142 @@
+{
+  "mission_version": 4,
+  "mission_id": "9fcf7440-ba87-4548-bae3-021aae9a7d89",
+  "mission_content": {
+    "title": "Сигурност и безопасност - Резервни копия и стратегия 3–2–1",
+    "class_name": "11 а",
+    "subject": "Компютърни архитектури и операционни системи",
+    "lesson": "Сигурност и безопасност - Резервни копия и стратегия 3–2–1",
+    "content_format": "html",
+    "steps": [
+      {
+        "id": "intro",
+        "step_content": {
+          "type": "information",
+          "title": "За какво е този урок?",
+          "instruction": "<p>Резервното копие има смисъл, когато от него можем да възстановим нужните данни навреме. Ще изберем обхват, честота и отделено съхранение.</p>\n<figure style=\"margin:16px 0\"><img src=\"https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/DVD%2C_USB_flash_drive_and_external_hard_drive.jpg/960px-DVD%2C_USB_flash_drive_and_external_hard_drive.jpg\" alt=\"Различни носители за съхранение. Носителят е само част от плана за резервни копия.\" decoding=\"async\" style=\"display:block;max-width:100%;height:auto\"><figcaption>Различни носители за съхранение. Носителят е само част от плана за резервни копия. <a href=\"https://commons.wikimedia.org/wiki/File:DVD%2C_USB_flash_drive_and_external_hard_drive.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">Wikimedia Commons — автор и лиценз</a></figcaption></figure>"
+        },
+        "step_rules": {
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "topic-1",
+        "step_content": {
+          "type": "information",
+          "title": "От какво пази копието и Пълно, инкрементално и диференциално",
+          "instruction": "<h3>От какво пази копието</h3>\n<p><strong>Резервно копие</strong> (backup) е отделно съхранени данни за възстановяване след загуба, грешка или инцидент. Копие на същия физически диск може да помогне при случайно изтриване, но не и при повреда на целия диск.</p><p>Първо описваме важните документи, бази данни и настройки. Записваме отговорник и кои данни не са включени. Архивен файл, който никой не е проверявал, не е достатъчно доказателство за възстановимост.</p>\n<h3>Пълно, инкрементално и диференциално</h3>\n<p><strong>Пълното копие</strong> съдържа целия избран обхват. <strong>Инкременталното</strong> пази промените след последното съответно копиране. <strong>Диференциалното</strong> пази промените след последното пълно копие.</p><p>При типичен инкрементален комплект за възстановяване са нужни пълното копие и последователните промени. При диференциален — пълното и избраното последно диференциално копие. Конкретният инструмент може да управлява веригата по-сложно, затова следваме неговата документация.</p><figure><img src=\"https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/DVD%2C_USB_flash_drive_and_external_hard_drive.jpg/960px-DVD%2C_USB_flash_drive_and_external_hard_drive.jpg\" alt=\"Различни носители за съхранение. Носителят е само част от плана за резервни копия.\" loading=\"lazy\" decoding=\"async\"><figcaption>Различни носители за съхранение. Носителят е само част от плана за резервни копия. <a href=\"https://commons.wikimedia.org/wiki/File:DVD%2C_USB_flash_drive_and_external_hard_drive.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">Wikimedia Commons — автор и лиценз</a></figcaption></figure>"
+        },
+        "step_rules": {
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "topic-3",
+        "step_content": {
+          "type": "information",
+          "title": "Стратегия 3–2–1",
+          "instruction": "<p>Основното правило е <strong>3 копия общо</strong> — работните данни и две резервни; <strong>2 различни вида носители или независимо организирано съхранение</strong>; <strong>1 копие извън основното място</strong>. Целта е един инцидент да не унищожи всичко.</p><p>Добавяме копие, отделено от обичайния достъп — например офлайн носител или хранилище с подходяща защита от промяна. „В облака“ не означава автоматично независимо, защитено или проверено копие.</p>\n<figure style=\"margin:16px 0\"><img src=\"https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/DVD%2C_USB_flash_drive_and_external_hard_drive.jpg/960px-DVD%2C_USB_flash_drive_and_external_hard_drive.jpg\" alt=\"Различни носители за съхранение. Носителят е само част от плана за резервни копия.\" decoding=\"async\" style=\"display:block;max-width:100%;height:auto\"><figcaption>Различни носители за съхранение. Носителят е само част от плана за резервни копия. <a href=\"https://commons.wikimedia.org/wiki/File:DVD%2C_USB_flash_drive_and_external_hard_drive.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">Wikimedia Commons — автор и лиценз</a></figcaption></figure>"
+        },
+        "step_rules": {
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "check",
+        "step_content": {
+          "type": "multiple_choice",
+          "title": "Провери разбирането си",
+          "instruction": "<p>Кои числа и роли изграждат стратегията 3–2–1? Избери всички верни отговори.</p>\n<figure style=\"margin:16px 0\"><img src=\"https://upload.wikimedia.org/wikipedia/commons/thumb/6/69/Wikimedia_Foundation_Servers-8055_35.jpg/960px-Wikimedia_Foundation_Servers-8055_35.jpg\" alt=\"Физическите сървъри също изискват място, захранване и поддръжка.\" decoding=\"async\" style=\"display:block;max-width:100%;height:auto\"><figcaption>Физическите сървъри също изискват място, захранване и поддръжка. <a href=\"https://commons.wikimedia.org/wiki/File:Wikimedia_Foundation_Servers-8055_35.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">Wikimedia Commons — автор и лиценз</a></figcaption></figure>",
+          "options": [
+            {
+              "id": "opt-6",
+              "text": "Един синхронизиран файл заменя всяко резервно копие."
+            },
+            {
+              "id": "opt-1",
+              "text": "Три копия общо, включително работното."
+            },
+            {
+              "id": "opt-4",
+              "text": "Три папки на един диск покриват цялата стратегия."
+            },
+            {
+              "id": "opt-2",
+              "text": "Два вида носители или независими среди."
+            },
+            {
+              "id": "opt-5",
+              "text": "Всички копия трябва да са до работния компютър."
+            },
+            {
+              "id": "opt-3",
+              "text": "Едно копие отделено от основното място."
+            }
+          ],
+          "correct_option_ids": [
+            "opt-1",
+            "opt-2",
+            "opt-3"
+          ],
+          "feedback": "Три копия, две различни среди и едно отделено копие намаляват риска една повреда или инцидент да засегне всичко."
+        },
+        "step_rules": {
+          "allow_ai_hint": false,
+          "automatic_feedback": true
+        }
+      },
+      {
+        "id": "topic-4",
+        "step_content": {
+          "type": "information",
+          "title": "Честота и срок на пазене и Синхронизацията е различна",
+          "instruction": "<h3>Честота и срок на пазене</h3>\n<p>Питаме колко работа може да бъде загубена: ден, час или по-малко. Това определя честотата. Питаме и колко дълго услугата може да бъде спряна: това влияе на начина и скоростта на възстановяване.</p><p><strong>Срок на пазене</strong> е периодът, през който съхраняваме съответните версии. Няколко дати помагат, ако грешката бъде открита по-късно. Капацитетът и изтриването на стари копия трябва да са планирани.</p><figure><img src=\"https://upload.wikimedia.org/wikipedia/commons/thumb/6/69/Wikimedia_Foundation_Servers-8055_35.jpg/960px-Wikimedia_Foundation_Servers-8055_35.jpg\" alt=\"Физическите сървъри също изискват място, захранване и поддръжка.\" loading=\"lazy\" decoding=\"async\"><figcaption>Физическите сървъри също изискват място, захранване и поддръжка. <a href=\"https://commons.wikimedia.org/wiki/File:Wikimedia_Foundation_Servers-8055_35.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">Wikimedia Commons — автор и лиценз</a></figcaption></figure>\n<h3>Синхронизацията е различна</h3>\n<p><strong>Синхронизацията</strong> поддържа сходно съдържание на няколко места. Тя може бързо да разпространи и погрешно изтриване или шифрован файл. Някои услуги имат версии и възстановяване, но проверяваме точния обхват и срок.</p><p>Кошчето, RAID и snapshot също не заменят независим план за копия. Истинската проверка включва връщане на примерен файл и потвърждение, че той се отваря правилно.</p><figure><img src=\"https://upload.wikimedia.org/wikipedia/commons/thumb/d/db/Files11_directory_hierarchy.svg/960px-Files11_directory_hierarchy.svg.png\" alt=\"Дърво на папки и файлове: важно е да определим точния източник и път. Това е обща схема, не конкретен Windows екран.\" loading=\"lazy\" decoding=\"async\"><figcaption>Дърво на папки и файлове: важно е да определим точния източник и път. Това е обща схема, не конкретен Windows екран. <a href=\"https://commons.wikimedia.org/wiki/File:Files11_directory_hierarchy.svg\" target=\"_blank\" rel=\"noopener noreferrer\">Wikimedia Commons — автор и лиценз</a></figcaption></figure>"
+        },
+        "step_rules": {
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "work-context",
+        "step_content": {
+          "type": "information",
+          "title": "Приложи наученото",
+          "instruction": "<p>За измислена фирмена папка определете какво копирате, колко често, къде, колко версии пазите и кой тества възстановяването. Проверете дали планът покрива повреда на диск, изтриване и загуба на цялото помещение.</p>\n<figure style=\"margin:16px 0\"><img src=\"https://upload.wikimedia.org/wikipedia/commons/thumb/d/db/Files11_directory_hierarchy.svg/960px-Files11_directory_hierarchy.svg.png\" alt=\"Дърво на папки и файлове: важно е да определим точния източник и път. Това е обща схема, не конкретен Windows екран.\" decoding=\"async\" style=\"display:block;max-width:100%;height:auto\"><figcaption>Дърво на папки и файлове: важно е да определим точния източник и път. Това е обща схема, не конкретен Windows екран. <a href=\"https://commons.wikimedia.org/wiki/File:Files11_directory_hierarchy.svg\" target=\"_blank\" rel=\"noopener noreferrer\">Wikimedia Commons — автор и лиценз</a></figcaption></figure>"
+        },
+        "step_rules": {
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "practice",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Практическа задача",
+          "instruction": "<p>Планирай защита на домашен архив от снимки според 3–2–1 и посочи пробна проверка. Запиши кратко обяснение в полето за отговор.</p>\n<figure style=\"margin:16px 0\"><img src=\"https://upload.wikimedia.org/wikipedia/commons/thumb/d/db/Files11_directory_hierarchy.svg/960px-Files11_directory_hierarchy.svg.png\" alt=\"Дърво на папки и файлове: важно е да определим точния източник и път. Това е обща схема, не конкретен Windows екран.\" decoding=\"async\" style=\"display:block;max-width:100%;height:auto\"><figcaption>Дърво на папки и файлове: важно е да определим точния източник и път. Това е обща схема, не конкретен Windows екран. <a href=\"https://commons.wikimedia.org/wiki/File:Files11_directory_hierarchy.svg\" target=\"_blank\" rel=\"noopener noreferrer\">Wikimedia Commons — автор и лиценз</a></figcaption></figure>",
+          "reference_answer": "Примерен отговор: Работно копие на компютъра, копие на външен диск и трето в защитено отдалечено хранилище. Възстановявам примерна снимка в отделна папка и проверявам дали се отваря."
+        },
+        "step_rules": {
+          "allow_ai_hint": false,
+          "automatic_feedback": true,
+          "ai_feedback": false
+        }
+      },
+      {
+        "id": "summary",
+        "step_content": {
+          "type": "information",
+          "title": "Най-важното от урока",
+          "instruction": "<p>Три копия, две различни среди и едно отделено копие намаляват риска една повреда или инцидент да засегне всичко.</p>\n<figure style=\"margin:16px 0\"><img src=\"https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/DVD%2C_USB_flash_drive_and_external_hard_drive.jpg/960px-DVD%2C_USB_flash_drive_and_external_hard_drive.jpg\" alt=\"Различни носители за съхранение. Носителят е само част от плана за резервни копия.\" decoding=\"async\" style=\"display:block;max-width:100%;height:auto\"><figcaption>Различни носители за съхранение. Носителят е само част от плана за резервни копия. <a href=\"https://commons.wikimedia.org/wiki/File:DVD%2C_USB_flash_drive_and_external_hard_drive.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">Wikimedia Commons — автор и лиценз</a></figcaption></figure>"
+        },
+        "step_rules": {
+          "allow_ai_hint": false
+        }
+      }
+    ]
+  },
+  "mission_rules": {
+    "allow_back_navigation": true,
+    "show_progress_panel": true
+  },
+  "next_mission_id": "062cbbab-5ced-41c5-a130-9a408f7d8f52"
+}

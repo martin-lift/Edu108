@@ -1,0 +1,164 @@
+{
+  "mission_version": 4,
+  "mission_id": "d6e875a2-5bd9-402b-afc3-373e25ff06fc",
+  "mission_content": {
+    "title": "ОС - Процеси и процесорно време",
+    "class_name": "11 а",
+    "subject": "Компютърни архитектури и операционни системи",
+    "lesson": "ОС - Процеси и процесорно време",
+    "content_format": "html",
+    "steps": [
+      {
+        "id": "intro",
+        "step_content": {
+          "type": "information",
+          "title": "За какво е този урок?",
+          "instruction": "<p>Ще разгледаш темата „Процеси и процесорно време“ и ще приложиш наученото в кратък практически случай.</p>\n<figure style=\"margin:16px 0\"><img src=\"https://upload.wikimedia.org/wikipedia/commons/thumb/0/0a/Intel_i9-14900KF_CPU.jpg/960px-Intel_i9-14900KF_CPU.jpg\" alt=\"Корпус на процесор. Физическият процесор и софтуерният процес са различни понятия.\" decoding=\"async\" style=\"display:block;max-width:100%;height:auto\"><figcaption>Корпус на процесор. Физическият процесор и софтуерният процес са различни понятия. <a href=\"https://commons.wikimedia.org/wiki/File:Intel_i9-14900KF_CPU.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">Източник, автор и лиценз: Wikimedia Commons</a>.</figcaption></figure>"
+        },
+        "step_rules": {
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "topic-1",
+        "step_content": {
+          "type": "information",
+          "title": "Програма и процес и Какво е нишка?",
+          "instruction": "<h3>Програма и процес</h3>\n<p><strong>Програмата</strong> е записан софтуер, например изпълним файл върху диска. <strong>Процесът</strong> е работещ екземпляр с отделени ресурси и състояние. Когато стартираш редактор, ОС създава процес или група свързани процеси. Едно приложение може да използва повече процеси, а един процес не е задължително равен на един видим прозорец.</p>\n<h3>Какво е нишка?</h3>\n<p><strong>Нишката</strong> е последователност от изпълнявани инструкции в процеса. Процесът има поне една нишка и може да има повече. Например една нишка поддържа реакцията на интерфейса, а друга обработва задача. Нишките в един процес споделят неговата памет и други ресурси. Затова съвместната им работа трябва да е организирана правилно.</p><figure><img src=\"https://upload.wikimedia.org/wikipedia/commons/thumb/0/0a/Intel_i9-14900KF_CPU.jpg/960px-Intel_i9-14900KF_CPU.jpg\" alt=\"Корпус на процесор. Физическият процесор и софтуерният процес са различни понятия.\" loading=\"lazy\" decoding=\"async\"><figcaption>Корпус на процесор. Физическият процесор и софтуерният процес са различни понятия. <a href=\"https://commons.wikimedia.org/wiki/File:Intel_i9-14900KF_CPU.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">Източник, автор и лиценз: Wikimedia Commons</a>.</figcaption></figure>"
+        },
+        "step_rules": {
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "topic-3",
+        "step_content": {
+          "type": "information",
+          "title": "Процесорно време и Многозадачност и превключване",
+          "instruction": "<h3>Процесорно време</h3>\n<p><strong>Процесорното време</strong> е времето, през което процесорът изпълнява работа за дадена нишка или процес. ОС избира коя готова нишка да получи възможност за изпълнение. Тази организация се нарича <strong>планиране</strong>. Не всяка отворена програма използва процесора непрекъснато: тя може да чака клавиш, отговор от мрежата или данни от диск.</p>\n<h3>Многозадачност и превключване</h3>\n<p>При <strong>многозадачност</strong> системата поддържа работата на много задачи. На едно ядро ОС редува изпълнението им, като запазва нужното състояние при превключване. Това създава усещане за едновременна работа. При повече ядра някои нишки могат действително да се изпълняват паралелно. Превключването също има разход, затова повече задачи не означават автоматично повече свършена работа.</p>\n<figure style=\"margin:16px 0\"><img src=\"https://upload.wikimedia.org/wikipedia/commons/thumb/0/0a/Intel_i9-14900KF_CPU.jpg/960px-Intel_i9-14900KF_CPU.jpg\" alt=\"Корпус на процесор. Физическият процесор и софтуерният процес са различни понятия.\" decoding=\"async\" style=\"display:block;max-width:100%;height:auto\"><figcaption>Корпус на процесор. Физическият процесор и софтуерният процес са различни понятия. <a href=\"https://commons.wikimedia.org/wiki/File:Intel_i9-14900KF_CPU.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">Източник, автор и лиценз: Wikimedia Commons</a>.</figcaption></figure>"
+        },
+        "step_rules": {
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "topic-5",
+        "step_content": {
+          "type": "information",
+          "title": "Готовност, изпълнение и изчакване",
+          "instruction": "<p>В опростен модел нишката е <strong>готова</strong>, когато може да работи, но чака процесор; <strong>изпълняваща се</strong>, когато използва процесора; или <strong>изчакваща</strong>, когато ѝ трябва събитие или ресурс. Например програма може да чака отговор от сайт. Това е различно от задача, която е готова, но не е избрана от планиращия механизъм.</p><figure><img src=\"https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/Process_states.svg/960px-Process_states.svg.png\" alt=\"Разширен учебен модел на състоянията: Running е изпълнение, Waiting тук означава готовност за процесора, а Blocked — изчакване на събитие. Допълнителните състояния показват и преместване на памет към диск.\" loading=\"lazy\" decoding=\"async\"><figcaption>Разширен учебен модел на състоянията: Running е изпълнение, Waiting тук означава готовност за процесора, а Blocked — изчакване на събитие. Допълнителните състояния показват и преместване на памет към диск. <a href=\"https://commons.wikimedia.org/wiki/File:Process_states.svg\" target=\"_blank\" rel=\"noopener noreferrer\">Източник, автор и лиценз: Wikimedia Commons</a>.</figcaption></figure>"
+        },
+        "step_rules": {
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "check",
+        "step_content": {
+          "type": "multiple_choice",
+          "title": "Провери разбирането си",
+          "instruction": "<p>Кои състояния на процеса са описани правилно? Избери всички верни отговори.</p>\n<figure style=\"margin:16px 0\"><img src=\"https://upload.wikimedia.org/wikipedia/commons/thumb/0/0a/Intel_i9-14900KF_CPU.jpg/960px-Intel_i9-14900KF_CPU.jpg\" alt=\"Корпус на процесор. Физическият процесор и софтуерният процес са различни понятия.\" decoding=\"async\" style=\"display:block;max-width:100%;height:auto\"><figcaption>Корпус на процесор. Физическият процесор и софтуерният процес са различни понятия. <a href=\"https://commons.wikimedia.org/wiki/File:Intel_i9-14900KF_CPU.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">Източник, автор и лиценз: Wikimedia Commons</a>.</figcaption></figure>",
+          "options": [
+            {
+              "id": "opt-2",
+              "text": "Изпълняващият се процес използва процесорно време."
+            },
+            {
+              "id": "opt-5",
+              "text": "Готовият процес винаги работи в този момент."
+            },
+            {
+              "id": "opt-3",
+              "text": "Изчакващ процес може да чака вход, данни или устройство."
+            },
+            {
+              "id": "opt-6",
+              "text": "Изчакването на вход доказва повреда на приложението."
+            },
+            {
+              "id": "opt-1",
+              "text": "Готовият процес може да чака процесорно време."
+            },
+            {
+              "id": "opt-4",
+              "text": "Всеки чакащ процес е приключил."
+            }
+          ],
+          "correct_option_ids": [
+            "opt-2",
+            "opt-3",
+            "opt-1"
+          ],
+          "feedback": "Готов означава, че процесът може да работи, щом получи време. Изчакващият има нужда от събитие или ресурс. Изпълняващият се вече е получил време."
+        },
+        "step_rules": {
+          "allow_ai_hint": false,
+          "automatic_feedback": true
+        }
+      },
+      {
+        "id": "topic-6",
+        "step_content": {
+          "type": "information",
+          "title": "Приоритет и Какво показва Task Manager?",
+          "instruction": "<h3>Приоритет</h3>\n<p><strong>Приоритетът</strong> влияе на реда, по който готовите нишки получават процесорно време. По-висок приоритет не добавя ядра и не прави диска по-бърз. Неподходящи настройки могат да влошат реакцията на други задачи. За наблюдението използваме зададените от системата стойности, без да променяме приоритети или ограничения за ядра.</p>\n<h3>Какво показва Task Manager?</h3>\n<p><strong>Task Manager</strong> — Диспечер на задачите — показва процеси и използвани ресурси. Отвори го с Ctrl + Shift + Esc. В Processes се виждат приложенията и натоварването, а в Performance — обобщение по компоненти. <strong>PID</strong> е идентификаторът на процеса и може да се види в Details. Той помага да различаваме работещи екземпляри с еднакво име.</p>\n<figure style=\"margin:16px 0\"><img src=\"https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/Process_states.svg/960px-Process_states.svg.png\" alt=\"Разширен учебен модел на състоянията: Running е изпълнение, Waiting тук означава готовност за процесора, а Blocked — изчакване на събитие. Допълнителните състояния показват и преместване на памет към диск.\" decoding=\"async\" style=\"display:block;max-width:100%;height:auto\"><figcaption>Разширен учебен модел на състоянията: Running е изпълнение, Waiting тук означава готовност за процесора, а Blocked — изчакване на събитие. Допълнителните състояния показват и преместване на памет към диск. <a href=\"https://commons.wikimedia.org/wiki/File:Process_states.svg\" target=\"_blank\" rel=\"noopener noreferrer\">Източник, автор и лиценз: Wikimedia Commons</a>.</figcaption></figure>"
+        },
+        "step_rules": {
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "topic-8",
+        "step_content": {
+          "type": "information",
+          "title": "Натоварване и липса на реакция и Приключване на собствен процес",
+          "instruction": "<h3>Натоварване и липса на реакция</h3>\n<p>Високото използване на CPU може да е нормално при пресмятане, а ниското не доказва, че програмата работи правилно. Тя може да чака мрежа или друг ресурс. „Не отговаря“ означава проблем с навременната реакция на интерфейса; причината трябва да се провери. Разглеждаме процесора, паметта, диска и обстоятелствата заедно.</p><figure><img src=\"https://upload.wikimedia.org/wikipedia/commons/thumb/0/0c/Thread_pool.svg/960px-Thread_pool.svg.png\" alt=\"Пример за група работни нишки (Thread pool), които поемат задачи от опашка (Task queue). Това е организация на задачите в софтуера, а не конкретният алгоритъм на Windows за планиране.\" loading=\"lazy\" decoding=\"async\"><figcaption>Пример за група работни нишки (Thread pool), които поемат задачи от опашка (Task queue). Това е организация на задачите в софтуера, а не конкретният алгоритъм на Windows за планиране. <a href=\"https://commons.wikimedia.org/wiki/File:Thread_pool.svg\" target=\"_blank\" rel=\"noopener noreferrer\">Източник, автор и лиценз: Wikimedia Commons</a>.</figcaption></figure>\n<h3>Приключване на собствен процес</h3>\n<p>Първо затваряме приложението по обичайния начин и запазваме работата си. <strong>End task</strong> прекратява избрания процес принудително и може да загуби незаписани данни. Използваме го само за собствено тестово приложение, посочено в учебната среда. Не прекратяваме системни процеси или чужда работа. След приключването проверяваме какво се е променило.</p>"
+        },
+        "step_rules": {
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "work-context",
+        "step_content": {
+          "type": "information",
+          "title": "Приложи наученото",
+          "instruction": "<p>Отвори празен Notepad и Task Manager. Намери приложението, наблюдавай CPU при писане и сравни с момента, когато не въвеждаш нищо. Запиши защо отворен прозорец може да има почти нулево натоварване. Затвори тестовия документ нормално и провери дали процесът е приключил. Ако има други отворени раздели или прозорци на Notepad, процесът може да продължи да работи. По указание в демонстрацията можеш да повториш с празен, незаписван тестов прозорец и End task. Не е нужно да предизвикваш зависване.</p>\n<figure style=\"margin:16px 0\"><img src=\"https://upload.wikimedia.org/wikipedia/commons/thumb/0/0c/Thread_pool.svg/960px-Thread_pool.svg.png\" alt=\"Пример за група работни нишки (Thread pool), които поемат задачи от опашка (Task queue). Това е организация на задачите в софтуера, а не конкретният алгоритъм на Windows за планиране.\" decoding=\"async\" style=\"display:block;max-width:100%;height:auto\"><figcaption>Пример за група работни нишки (Thread pool), които поемат задачи от опашка (Task queue). Това е организация на задачите в софтуера, а не конкретният алгоритъм на Windows за планиране. <a href=\"https://commons.wikimedia.org/wiki/File:Thread_pool.svg\" target=\"_blank\" rel=\"noopener noreferrer\">Източник, автор и лиценз: Wikimedia Commons</a>.</figcaption></figure>"
+        },
+        "step_rules": {
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "practice",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Практическа задача",
+          "instruction": "<p>Прозорец показва „Не отговаря“. Как ще провериш състоянието му, преди да приключиш пробния си процес? Запиши кратко обяснение в полето за отговор.</p>\n<figure style=\"margin:16px 0\"><img src=\"https://upload.wikimedia.org/wikipedia/commons/thumb/0/0c/Thread_pool.svg/960px-Thread_pool.svg.png\" alt=\"Пример за група работни нишки (Thread pool), които поемат задачи от опашка (Task queue). Това е организация на задачите в софтуера, а не конкретният алгоритъм на Windows за планиране.\" decoding=\"async\" style=\"display:block;max-width:100%;height:auto\"><figcaption>Пример за група работни нишки (Thread pool), които поемат задачи от опашка (Task queue). Това е организация на задачите в софтуера, а не конкретният алгоритъм на Windows за планиране. <a href=\"https://commons.wikimedia.org/wiki/File:Thread_pool.svg\" target=\"_blank\" rel=\"noopener noreferrer\">Източник, автор и лиценз: Wikimedia Commons</a>.</figcaption></figure>",
+          "reference_answer": "Примерен отговор: Проверявам дали операцията още обработва данни и какво показва Task Manager. Изчаквам разумно и приключвам само познат собствен пробен процес, ако няма реакция."
+        },
+        "step_rules": {
+          "allow_ai_hint": false,
+          "automatic_feedback": true,
+          "ai_feedback": false
+        }
+      },
+      {
+        "id": "summary",
+        "step_content": {
+          "type": "information",
+          "title": "Най-важното от урока",
+          "instruction": "<p>Готов означава, че процесът може да работи, щом получи време. Изчакващият има нужда от събитие или ресурс. Изпълняващият се вече е получил време.</p>\n<figure style=\"margin:16px 0\"><img src=\"https://upload.wikimedia.org/wikipedia/commons/thumb/0/0a/Intel_i9-14900KF_CPU.jpg/960px-Intel_i9-14900KF_CPU.jpg\" alt=\"Корпус на процесор. Физическият процесор и софтуерният процес са различни понятия.\" decoding=\"async\" style=\"display:block;max-width:100%;height:auto\"><figcaption>Корпус на процесор. Физическият процесор и софтуерният процес са различни понятия. <a href=\"https://commons.wikimedia.org/wiki/File:Intel_i9-14900KF_CPU.jpg\" target=\"_blank\" rel=\"noopener noreferrer\">Източник, автор и лиценз: Wikimedia Commons</a>.</figcaption></figure>"
+        },
+        "step_rules": {
+          "allow_ai_hint": false
+        }
+      }
+    ]
+  },
+  "mission_rules": {
+    "allow_back_navigation": true,
+    "show_progress_panel": true
+  },
+  "next_mission_id": "f300b56a-3663-4c56-a878-5bdb46e30bde"
+}

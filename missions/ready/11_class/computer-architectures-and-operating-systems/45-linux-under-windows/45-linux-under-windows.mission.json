@@ -1,0 +1,142 @@
+{
+  "mission_version": 4,
+  "mission_id": "75b82ea5-1a0a-4919-a9c9-a2ddabc2122c",
+  "mission_content": {
+    "title": "Виртуални ОС - Демонстрация на Linux под Windows",
+    "class_name": "11 а",
+    "subject": "Компютърни архитектури и операционни системи",
+    "lesson": "Виртуални ОС - Демонстрация на Linux под Windows",
+    "content_format": "html",
+    "steps": [
+      {
+        "id": "intro",
+        "step_content": {
+          "type": "information",
+          "title": "За какво е този урок?",
+          "instruction": "<p>Linux може да работи във виртуална машина на компютър с Windows 11. Ще наблюдаваме подготвена демонстрация и ще сравним познати действия в двете ОС.</p>\n<figure style=\"margin:16px 0\"><img src=\"https://upload.wikimedia.org/wikipedia/commons/thumb/7/7a/Ubuntu_26.10_default_desktop_light_-_English.png/960px-Ubuntu_26.10_default_desktop_light_-_English.png\" alt=\"Примерен работен плот на Ubuntu. За демонстрацията не е необходима точно показаната версия.\" decoding=\"async\" style=\"display:block;max-width:100%;height:auto\"><figcaption>Примерен работен плот на Ubuntu. За демонстрацията не е необходима точно показаната версия. <a href=\"https://commons.wikimedia.org/wiki/File:Ubuntu_26.10_default_desktop_light_-_English.png\" target=\"_blank\" rel=\"noopener noreferrer\">Wikimedia Commons — автор и лиценз</a></figcaption></figure>"
+        },
+        "step_rules": {
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "topic-1",
+        "step_content": {
+          "type": "information",
+          "title": "Linux и дистрибуция и Как протича инсталирането във виртуалната машина",
+          "instruction": "<h3>Linux и дистрибуция</h3>\n<p><strong>Linux</strong> е ядро на операционна система. <strong>Дистрибуция</strong> е комплект от това ядро, системни инструменти, приложения и начин за тяхното обновяване. Ubuntu е пример за дистрибуция. Работният плот е графичната среда, която виждаме, а не цялата ОС.</p><p>Виртуалната машина позволява да разгледаме Linux, без да заменяме Windows на физическия компютър. Тя все пак използва неговите процесор, RAM и дисково пространство.</p>\n<h3>Как протича инсталирането във виртуалната машина</h3>\n<p>При предварително създадена виртуална машина се свързва официален ISO образ. Инсталаторът предлага език, клавиатура, часова зона, избор на виртуален диск и първи потребител. След копиране на файловете машината се рестартира и се стартира от виртуалния диск.</p><p>Операциите за изтриване или разделяне на диск се показват само в подготвената виртуална среда. не изпълняват инсталатор върху физическия диск на училищния компютър. Преди потвърждение провери дали избраният диск е виртуалният диск на госта. Ако не можеш да го разпознаеш, спри дотук.</p><figure><img src=\"https://upload.wikimedia.org/wikipedia/commons/thumb/7/7a/Ubuntu_26.10_default_desktop_light_-_English.png/960px-Ubuntu_26.10_default_desktop_light_-_English.png\" alt=\"Примерен работен плот на Ubuntu. За демонстрацията не е необходима точно показаната версия.\" loading=\"lazy\" decoding=\"async\"><figcaption>Примерен работен плот на Ubuntu. За демонстрацията не е необходима точно показаната версия. <a href=\"https://commons.wikimedia.org/wiki/File:Ubuntu_26.10_default_desktop_light_-_English.png\" target=\"_blank\" rel=\"noopener noreferrer\">Wikimedia Commons — автор и лиценз</a></figcaption></figure>"
+        },
+        "step_rules": {
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "check",
+        "step_content": {
+          "type": "multiple_choice",
+          "title": "Провери разбирането си",
+          "instruction": "<p>Кои действия участват в подготовката на Linux гост? Избери всички верни отговори.</p>\n<figure style=\"margin:16px 0\"><img src=\"https://upload.wikimedia.org/wikipedia/commons/thumb/1/1f/Virt-manager_3.2.0_QEMU_KVM_screenshot.png/960px-Virt-manager_3.2.0_QEMU_KVM_screenshot.png\" alt=\"Примерен интерфейс за управление на виртуални машини. на различни системи интерфейсът може да изглежда различно.\" decoding=\"async\" style=\"display:block;max-width:100%;height:auto\"><figcaption>Примерен интерфейс за управление на виртуални машини. на различни системи интерфейсът може да изглежда различно. <a href=\"https://commons.wikimedia.org/wiki/File:Virt-manager_3.2.0_QEMU_KVM_screenshot.png\" target=\"_blank\" rel=\"noopener noreferrer\">Wikimedia Commons — автор и лиценз</a></figcaption></figure>",
+          "options": [
+            {
+              "id": "opt-5",
+              "text": "ISO образът е резервно копие на личните файлове от Windows."
+            },
+            {
+              "id": "opt-3",
+              "text": "След инсталацията гостът се стартира от виртуалния диск."
+            },
+            {
+              "id": "opt-6",
+              "text": "Изборът на виртуална машина премахва нуждата да свериш инсталационния носител."
+            },
+            {
+              "id": "opt-1",
+              "text": "Свързва се подходящ официален ISO образ."
+            },
+            {
+              "id": "opt-4",
+              "text": "Физическият диск на хоста е правилната цел за упражнението."
+            },
+            {
+              "id": "opt-2",
+              "text": "Инсталацията използва виртуалния диск, определен за госта."
+            }
+          ],
+          "correct_option_ids": [
+            "opt-3",
+            "opt-1",
+            "opt-2"
+          ],
+          "feedback": "ISO дава началните файлове, а виртуалният диск запазва инсталираната система. Провери коя среда и кой диск са избрани."
+        },
+        "step_rules": {
+          "allow_ai_hint": false,
+          "automatic_feedback": true
+        }
+      },
+      {
+        "id": "topic-3",
+        "step_content": {
+          "type": "information",
+          "title": "Работен плот и файлове и Потребител и системни промени",
+          "instruction": "<h3>Работен плот и файлове</h3>\n<p>От менюто за приложения отваряме файловия мениджър, редактор на текст и браузър. В личната папка създаваме учебна папка и записваме малък текст. <strong>Път</strong> е адресът на файл в дървото на папките; например <code>/home/student/Practice/note.txt</code>.</p><p>Linux използва единно дърво, започващо от <code>/</code>, вместо обичайните за Windows букви като <code>C:</code>. Имената обикновено различават главни и малки букви: <code>Report.txt</code> и <code>report.txt</code> могат да са различни файлове. Не всички папки са достъпни за запис от обикновен потребител.</p>\n<h3>Потребител и системни промени</h3>\n<p>Входът определя чии файлове и права използваме. Личните документи не изискват администраторски права. Инсталиране на системен пакет или промяна на защитена настройка може да поиска допълнително удостоверяване.</p><p><strong>sudo</strong> е инструмент за изпълнение на разрешена команда с права на друг потребител, често администратора <code>root</code>. Познаването на команда не дава автоматично право да я изпълним. В демонстрацията учениците разграничават ежедневна работа от администриране.</p><figure><img src=\"https://upload.wikimedia.org/wikipedia/commons/thumb/1/1f/Virt-manager_3.2.0_QEMU_KVM_screenshot.png/960px-Virt-manager_3.2.0_QEMU_KVM_screenshot.png\" alt=\"Примерен интерфейс за управление на виртуални машини. на различни системи интерфейсът може да изглежда различно.\" loading=\"lazy\" decoding=\"async\"><figcaption>Примерен интерфейс за управление на виртуални машини. на различни системи интерфейсът може да изглежда различно. <a href=\"https://commons.wikimedia.org/wiki/File:Virt-manager_3.2.0_QEMU_KVM_screenshot.png\" target=\"_blank\" rel=\"noopener noreferrer\">Wikimedia Commons — автор и лиценз</a></figcaption></figure>"
+        },
+        "step_rules": {
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "topic-5",
+        "step_content": {
+          "type": "information",
+          "title": "Приложения и актуализации и Сравняваме еднакви задачи",
+          "instruction": "<h3>Приложения и актуализации</h3>\n<p><strong>Пакетен мениджър</strong> е инструмент за инсталиране и обновяване на софтуер от настроени източници. Той следи и <strong>зависимостите</strong> — други компоненти, нужни на приложението. в демонстрацията ще видиш как се виждат налични актуализации, без всеки ученик да инсталира програми.</p><p>Приложение за Windows не става Linux приложение само защото сме копирали неговия <code>.exe</code> файл. Търсим подходяща версия или проверен съвместим заместител. Документи със сложни формати също се проверяват след отваряне.</p>\n<h3>Сравняваме еднакви задачи</h3>\n<p>И в двете ОС можем да създадем папка, да запишем документ, да използваме браузър и да заключим сесията. Различават се интерфейсът, пътищата и част от инструментите. При оценка на резултата питаме дали файлът е на правилното място и дали се отваря, а не дали бутонът изглежда познат.</p><p>След демонстрацията изключваме госта от неговото меню. Принудителното спиране от хипервайзора е подобно на прекъсване на захранването и може да загуби незаписани данни.</p><figure><img src=\"https://upload.wikimedia.org/wikipedia/commons/thumb/8/8f/Kernel_Layout.svg/960px-Kernel_Layout.svg.png\" alt=\"Приложения, ядро и хардуер: различни нива в една система.\" loading=\"lazy\" decoding=\"async\"><figcaption>Приложения, ядро и хардуер: различни нива в една система. <a href=\"https://commons.wikimedia.org/wiki/File:Kernel_Layout.svg\" target=\"_blank\" rel=\"noopener noreferrer\">Wikimedia Commons — автор и лиценз</a></figcaption></figure>"
+        },
+        "step_rules": {
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "work-context",
+        "step_content": {
+          "type": "information",
+          "title": "Приложи наученото",
+          "instruction": "<p>По демонстрацията запишете съответствия Windows–Linux за файлов мениджър, лична папка, приложение и актуализации. Посочете кое действие е ежедневна работа и кое изисква администратор. Не е нужна инсталация на ученическия компютър.</p>\n<figure style=\"margin:16px 0\"><img src=\"https://upload.wikimedia.org/wikipedia/commons/thumb/8/8f/Kernel_Layout.svg/960px-Kernel_Layout.svg.png\" alt=\"Приложения, ядро и хардуер: различни нива в една система.\" decoding=\"async\" style=\"display:block;max-width:100%;height:auto\"><figcaption>Приложения, ядро и хардуер: различни нива в една система. <a href=\"https://commons.wikimedia.org/wiki/File:Kernel_Layout.svg\" target=\"_blank\" rel=\"noopener noreferrer\">Wikimedia Commons — автор и лиценз</a></figcaption></figure>"
+        },
+        "step_rules": {
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "practice",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Практическа задача",
+          "instruction": "<p>Сравни отварянето и записването на текстов файл в Windows и в Linux госта. Кои наблюдения биха показали, че гостът е отделна ОС? Запиши кратко обяснение в полето за отговор.</p>\n<figure style=\"margin:16px 0\"><img src=\"https://upload.wikimedia.org/wikipedia/commons/thumb/8/8f/Kernel_Layout.svg/960px-Kernel_Layout.svg.png\" alt=\"Приложения, ядро и хардуер: различни нива в една система.\" decoding=\"async\" style=\"display:block;max-width:100%;height:auto\"><figcaption>Приложения, ядро и хардуер: различни нива в една система. <a href=\"https://commons.wikimedia.org/wiki/File:Kernel_Layout.svg\" target=\"_blank\" rel=\"noopener noreferrer\">Wikimedia Commons — автор и лиценз</a></figcaption></figure>",
+          "reference_answer": "Примерен отговор: И в двете среди отварям редактор и записвам файл. В Linux госта виждам неговия редактор и път в неговата домашна папка. Файлът на госта не се появява автоматично в домашната папка на Windows."
+        },
+        "step_rules": {
+          "allow_ai_hint": false,
+          "automatic_feedback": true,
+          "ai_feedback": false
+        }
+      },
+      {
+        "id": "summary",
+        "step_content": {
+          "type": "information",
+          "title": "Най-важното от урока",
+          "instruction": "<p>ISO дава началните файлове, а виртуалният диск запазва инсталираната система. Провери коя среда и кой диск са избрани.</p>\n<figure style=\"margin:16px 0\"><img src=\"https://upload.wikimedia.org/wikipedia/commons/thumb/7/7a/Ubuntu_26.10_default_desktop_light_-_English.png/960px-Ubuntu_26.10_default_desktop_light_-_English.png\" alt=\"Примерен работен плот на Ubuntu. За демонстрацията не е необходима точно показаната версия.\" decoding=\"async\" style=\"display:block;max-width:100%;height:auto\"><figcaption>Примерен работен плот на Ubuntu. За демонстрацията не е необходима точно показаната версия. <a href=\"https://commons.wikimedia.org/wiki/File:Ubuntu_26.10_default_desktop_light_-_English.png\" target=\"_blank\" rel=\"noopener noreferrer\">Wikimedia Commons — автор и лиценз</a></figcaption></figure>"
+        },
+        "step_rules": {
+          "allow_ai_hint": false
+        }
+      }
+    ]
+  },
+  "mission_rules": {
+    "allow_back_navigation": true,
+    "show_progress_panel": true
+  },
+  "next_mission_id": "f74ec94c-ad32-43ea-b153-806a87ed2785"
+}

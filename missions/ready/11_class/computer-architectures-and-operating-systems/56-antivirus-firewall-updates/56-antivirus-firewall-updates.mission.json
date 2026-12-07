@@ -1,0 +1,142 @@
+{
+  "mission_version": 4,
+  "mission_id": "e65148b2-9993-4187-8a8b-c9d554713151",
+  "mission_content": {
+    "title": "Сигурност и безопасност - Антивирус, защитна стена и актуализации",
+    "class_name": "11 а",
+    "subject": "Компютърни архитектури и операционни системи",
+    "lesson": "Сигурност и безопасност - Антивирус, защитна стена и актуализации",
+    "content_format": "html",
+    "steps": [
+      {
+        "id": "intro",
+        "step_content": {
+          "type": "information",
+          "title": "За какво е този урок?",
+          "instruction": "<p>Защитата е съчетание от инструменти и поведение. Ще разграничим какво правят антивирусът, защитната стена и актуализациите.</p>\n<figure style=\"margin:16px 0\"><img src=\"https://support.microsoft.com/en-us/windows/media/windows-security-home.png\" alt=\"Начален екран на Windows Security с разделите за защита.\" decoding=\"async\" style=\"display:block;max-width:100%;height:auto\"><figcaption>Начален екран на Windows Security с разделите за защита. <a href=\"https://support.microsoft.com/en-us/windows/security/windows-security/stay-protected-with-the-windows-security-app\" target=\"_blank\" rel=\"noopener noreferrer\">Microsoft Support</a></figcaption></figure>"
+        },
+        "step_rules": {
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "topic-1",
+        "step_content": {
+          "type": "information",
+          "title": "Антивирусна защита и Защитна стена",
+          "instruction": "<h3>Антивирусна защита</h3>\n<p><strong>Антивирусният софтуер</strong> проверява файлове и поведение за признаци на заплахи. Защитата в реално време наблюдава текущата работа, а ръчното сканиране проверява избрано съдържание. Актуалните компоненти за откриване подобряват разпознаването.</p><p><strong>Карантина</strong> е отделяне на подозрителен обект, така че да не се използва обичайно. Предупреждението се разглежда от отговорния човек; не възстановяваме файл само защото ни е нужен.</p>\n<h3>Защитна стена</h3>\n<p><strong>Защитната стена</strong> (firewall) разрешава или блокира мрежов трафик според правила. Правилото може да отчита приложение, адрес, порт, посока и мрежов профил. Тя не е същото като антивирусна проверка на файлове.</p><p>За тестов уеб сървър разрешението трябва да е ограничено до нужната услуга и среда. Отваряне на всички портове или изключване на стената не е правилна диагностична стъпка.</p><figure><img src=\"https://support.microsoft.com/en-us/windows/media/windows-security-home.png\" alt=\"Начален екран на Windows Security с разделите за защита.\" loading=\"lazy\" decoding=\"async\"><figcaption>Начален екран на Windows Security с разделите за защита. <a href=\"https://support.microsoft.com/en-us/windows/security/windows-security/stay-protected-with-the-windows-security-app\" target=\"_blank\" rel=\"noopener noreferrer\">Microsoft Support</a></figcaption></figure>"
+        },
+        "step_rules": {
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "topic-3",
+        "step_content": {
+          "type": "information",
+          "title": "Защо актуализациите са част от защитата и Наблюдение в Windows 11",
+          "instruction": "<h3>Защо актуализациите са част от защитата</h3>\n<p><strong>Уязвимост</strong> е слабост, която може да позволи неразрешено действие. Актуализацията може да поправя такава слабост, както и грешки и съвместимост. Обновяваме ОС, браузър и други приложения през доверени източници.</p><p>Някои промени изискват рестартиране. В организацията графикът и тестовете се управляват, за да се съчетаят защита и работоспособност. Не отлагаме безкрайно и не стартираме произволно обновяване на училищните машини.</p>\n<h3>Наблюдение в Windows 11</h3>\n<p>В показаната в учебната среда Windows Security разглеждаме състоянието на защитата от заплахи и на мрежовата защита. В Windows Update виждаме налични или завършени актуализации. Организационните правила могат да управляват част от настройките.</p><p>Записваме статус, предупреждение и необходима реакция. Зелен индикатор е полезна информация, но не доказва, че всяко съобщение и всеки сайт са безопасни.</p><figure><img src=\"https://upload.wikimedia.org/wikipedia/commons/thumb/5/5b/Firewall.png/960px-Firewall.png\" alt=\"Защитна стена между мрежови области: трафикът се проверява според правила.\" loading=\"lazy\" decoding=\"async\"><figcaption>Защитна стена между мрежови области: трафикът се проверява според правила. <a href=\"https://commons.wikimedia.org/wiki/File:Firewall.png\" target=\"_blank\" rel=\"noopener noreferrer\">Wikimedia Commons — автор и лиценз</a></figcaption></figure>"
+        },
+        "step_rules": {
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "topic-5",
+        "step_content": {
+          "type": "information",
+          "title": "Какво не решават инструментите",
+          "instruction": "<p>Разрешена мрежова връзка може да пренася фишинг страница. Нов вид заплаха може да остане неразпознат. Злоупотреба с валиден акаунт може да изглежда като нормален вход.</p><p>Затова допълваме инструментите с минимални права, MFA, проверка на източници и проверени резервни копия. В изолираната учебна среда можеш да наблюдаваш конкретно правило и неговия резултат, без да намалява общата защита.</p><figure><img src=\"https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Example_bank_phishing_email.svg/960px-Example_bank_phishing_email.svg.png\" alt=\"Учебен пример за фишинг писмо. Не следвайте показаните адреси; анализирайте искането и подателя.\" loading=\"lazy\" decoding=\"async\"><figcaption>Учебен пример за фишинг писмо. Не следвайте показаните адреси; анализирайте искането и подателя. <a href=\"https://commons.wikimedia.org/wiki/File:Example_bank_phishing_email.svg\" target=\"_blank\" rel=\"noopener noreferrer\">Wikimedia Commons — автор и лиценз</a></figcaption></figure>"
+        },
+        "step_rules": {
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "check",
+        "step_content": {
+          "type": "multiple_choice",
+          "title": "Провери разбирането си",
+          "instruction": "<p>Кои изводи са верни за защитните инструменти? Избери всички верни отговори.</p>\n<figure style=\"margin:16px 0\"><img src=\"https://upload.wikimedia.org/wikipedia/commons/thumb/5/5b/Firewall.png/960px-Firewall.png\" alt=\"Защитна стена между мрежови области: трафикът се проверява според правила.\" decoding=\"async\" style=\"display:block;max-width:100%;height:auto\"><figcaption>Защитна стена между мрежови области: трафикът се проверява според правила. <a href=\"https://commons.wikimedia.org/wiki/File:Firewall.png\" target=\"_blank\" rel=\"noopener noreferrer\">Wikimedia Commons — автор и лиценз</a></figcaption></figure>",
+          "options": [
+            {
+              "id": "opt-2",
+              "text": "Потребителят продължава да проверява рискови съобщения и файлове."
+            },
+            {
+              "id": "opt-5",
+              "text": "Антивирусът гарантира откриване на всеки нов риск."
+            },
+            {
+              "id": "opt-3",
+              "text": "Проверките и безопасното поведение остават нужни дори при включена защита."
+            },
+            {
+              "id": "opt-6",
+              "text": "Положителният статус на защитата доказва, че всички връзки са безопасни."
+            },
+            {
+              "id": "opt-1",
+              "text": "Мерките се допълват."
+            },
+            {
+              "id": "opt-4",
+              "text": "Работещата защитна стена прави актуализациите излишни."
+            }
+          ],
+          "correct_option_ids": [
+            "opt-2",
+            "opt-3",
+            "opt-1"
+          ],
+          "feedback": "Антивирусът, защитната стена и актуализациите ограничават различни рискове. Внимателното поведение и проверените копия допълват защитата."
+        },
+        "step_rules": {
+          "allow_ai_hint": false,
+          "automatic_feedback": true
+        }
+      },
+      {
+        "id": "work-context",
+        "step_content": {
+          "type": "information",
+          "title": "Приложи наученото",
+          "instruction": "<p>По показани екрани отбележете кой инструмент отговаря за файл, мрежова връзка и поправка на уязвимост. Анализирайте пример: уеб услугата не се отваря. Посочете какво се проверява преди промяна на правило.</p>\n<figure style=\"margin:16px 0\"><img src=\"https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Example_bank_phishing_email.svg/960px-Example_bank_phishing_email.svg.png\" alt=\"Учебен пример за фишинг писмо. Не следвайте показаните адреси; анализирайте искането и подателя.\" decoding=\"async\" style=\"display:block;max-width:100%;height:auto\"><figcaption>Учебен пример за фишинг писмо. Не следвайте показаните адреси; анализирайте искането и подателя. <a href=\"https://commons.wikimedia.org/wiki/File:Example_bank_phishing_email.svg\" target=\"_blank\" rel=\"noopener noreferrer\">Wikimedia Commons — автор и лиценз</a></figcaption></figure>"
+        },
+        "step_rules": {
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "practice",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Практическа задача",
+          "instruction": "<p>Актуализациите са спрени, а антивирусът показва нормален статус. Как ще обясниш защо проблемът остава? Запиши кратко обяснение в полето за отговор.</p>\n<figure style=\"margin:16px 0\"><img src=\"https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Example_bank_phishing_email.svg/960px-Example_bank_phishing_email.svg.png\" alt=\"Учебен пример за фишинг писмо. Не следвайте показаните адреси; анализирайте искането и подателя.\" decoding=\"async\" style=\"display:block;max-width:100%;height:auto\"><figcaption>Учебен пример за фишинг писмо. Не следвайте показаните адреси; анализирайте искането и подателя. <a href=\"https://commons.wikimedia.org/wiki/File:Example_bank_phishing_email.svg\" target=\"_blank\" rel=\"noopener noreferrer\">Wikimedia Commons — автор и лиценз</a></figcaption></figure>",
+          "reference_answer": "Примерен отговор: Нормалният статус на антивируса не поправя известни слабости в ОС. Проверявам статуса на обновяването и съобщавам на отговорния човек, без да променям училищни настройки."
+        },
+        "step_rules": {
+          "allow_ai_hint": false,
+          "automatic_feedback": true,
+          "ai_feedback": false
+        }
+      },
+      {
+        "id": "summary",
+        "step_content": {
+          "type": "information",
+          "title": "Най-важното от урока",
+          "instruction": "<p>Антивирусът, защитната стена и актуализациите ограничават различни рискове. Внимателното поведение и проверените копия допълват защитата.</p>\n<figure style=\"margin:16px 0\"><img src=\"https://support.microsoft.com/en-us/windows/media/windows-security-home.png\" alt=\"Начален екран на Windows Security с разделите за защита.\" decoding=\"async\" style=\"display:block;max-width:100%;height:auto\"><figcaption>Начален екран на Windows Security с разделите за защита. <a href=\"https://support.microsoft.com/en-us/windows/security/windows-security/stay-protected-with-the-windows-security-app\" target=\"_blank\" rel=\"noopener noreferrer\">Microsoft Support</a></figcaption></figure>"
+        },
+        "step_rules": {
+          "allow_ai_hint": false
+        }
+      }
+    ]
+  },
+  "mission_rules": {
+    "allow_back_navigation": true,
+    "show_progress_panel": true
+  },
+  "next_mission_id": "e56e8241-b5dd-4c6f-b63d-be20a3a711bd"
+}

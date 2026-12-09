@@ -1,0 +1,109 @@
+{
+  "mission_version": 4,
+  "mission_id": "economics-four-checks-20261209",
+  "mission_content": {
+    "title": "Обобщения, адреси и текст — кратка практическа мисия",
+    "mission_type": "practice",
+    "class_name": "11 а",
+    "subject": "Икономическа информатика",
+    "category": "Практическа проверка",
+    "description": "Четири задачи в един Excel файл: обобщения, празна клетка и нула, фиксирани адреси и съединяване на имена.",
+    "content_format": "html",
+    "steps": [
+      {
+        "id": "start",
+        "step_content": {
+          "type": "information",
+          "title": "Отвори работния файл",
+          "instruction_format": "html",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><style>body{font:19px/1.6 Segoe UI,Arial,sans-serif;color:#233b50;margin:0;padding:22px}main{max-width:900px;margin:auto}li{margin:10px 0}code{font:18px Consolas,monospace;background:#edf2f5;padding:2px 4px}a{color:#165b8b}strong{color:#17394e}.note{background:#fff5d8;padding:12px}</style></head><body><main><p>Работи в Excel или LibreOffice Calc. Ще направиш четири кратки проверки в един файл. Отдели около 20–25 минути. Няма ограничение на времето.</p><p><a href=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/economic-informatics/spreadsheet-skills-check/spreadsheet-skills-practice.xlsx\">Изтегли работния файл spreadsheet-skills-practice.xlsx</a></p><ol><li>Отвори файла от папка Downloads (Изтегляния). В Excel при нужда избери Enable Editing.</li><li>Запиши свое копие като <strong>Proverki-Ime-Familia.xlsx</strong> в Documents (Документи), като замениш Ime-Familia с твоето име и фамилия.</li><li>Файлът има листове <strong>Продажби</strong>, <strong>Средни</strong> и <strong>Имена</strong>. Запази и трите листа. Не променяй началните данни, освен при изрично описания опит.</li></ol><p>В жълтите полета поставяй формули, наблюдения или обяснения според задачата. Формулите започват с =. Ако Excel изисква запетая вместо точка и запетая между аргументите, използвай запетая.</p></main></body></html>"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "allow_ai_hint": false,
+          "allow_browser": true
+        }
+      },
+      {
+        "id": "totals",
+        "step_content": {
+          "type": "information",
+          "title": "Задача 1. Разграничи бройки, стойност и средна цена",
+          "instruction_format": "html",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><style>body{font:19px/1.6 Segoe UI,Arial,sans-serif;color:#233b50;margin:0;padding:22px}main{max-width:900px;margin:auto}li{margin:10px 0}code{font:18px Consolas,monospace;background:#edf2f5;padding:2px 4px}a{color:#165b8b}strong{color:#17394e}.note{background:#fff5d8;padding:12px}</style></head><body><main><p><strong>Лист Продажби.</strong> Бройките са в C, цените в D. Стойност на продажбата = брой × цена.</p><ol><li>В <strong>E7</strong> въведи формула за стойността на първата продажба. Копирай я до <strong>E10</strong>.</li><li>С <code>SUM</code> изчисли общите бройки в <strong>C13</strong> и общата стойност в <strong>C14</strong>. Избери правилния диапазон за всяко обобщение.</li><li>С <code>AVERAGE</code> изчисли средната единична цена в <strong>C15</strong>. Осредни D7:D10, без претегляне по бройки.</li><li>Запиши текущите резултати от C13 и C14 като <strong>числа</strong> в C19 и C20.</li><li>Промени само <strong>C7 от 3 на 4</strong>. Запиши новите резултати като числа в D19 и D20.</li><li>Върни C7 на <strong>3</strong>. Запиши възстановените резултати като числа в E19 и E20. Обобщенията C13:C15 трябва да останат с формули.</li></ol><p class=\"note\"><strong>Самопроверка:</strong> в началото има 14 броя и обща стойност 330 EUR. При промяната бройките нарастват с 1, а стойността — с цената на един маркер. След връщането началните резултати трябва да се възстановят.</p></main></body></html>"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "allow_ai_hint": false,
+          "allow_browser": true
+        }
+      },
+      {
+        "id": "blank-zero",
+        "step_content": {
+          "type": "information",
+          "title": "Задача 2. Сравни празна клетка и нула",
+          "instruction_format": "html",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><style>body{font:19px/1.6 Segoe UI,Arial,sans-serif;color:#233b50;margin:0;padding:22px}main{max-width:900px;margin:auto}li{margin:10px 0}code{font:18px Consolas,monospace;background:#edf2f5;padding:2px 4px}a{color:#165b8b}strong{color:#17394e}.note{background:#fff5d8;padding:12px}</style></head><body><main><p><strong>Лист Средни.</strong> AVERAGE пропуска действително празната клетка, но включва числовата нула.</p><ol><li>Провери: <strong>C10 трябва да остане празна</strong>, а D10 трябва да съдържа числото <strong>0</strong>. Не въвеждай интервал или текст в C10.</li><li>В <strong>C12</strong> изчисли с AVERAGE средната цена за <strong>C7:C10</strong>.</li><li>В <strong>D12</strong> изчисли с AVERAGE средната цена за <strong>D7:D10</strong>.</li><li>В <strong>C15</strong> напиши с 1–2 изречения защо резултатите се различават. Посочи колко числа участват във всяка средна стойност. Можеш да увеличиш височината на реда, ако текстът не се вижда целият.</li></ol><p class=\"note\"><strong>Самопроверка:</strong> сумата на цените е еднаква в двете колони. Средната стойност в C12 трябва да е по-голяма от тази в D12.</p></main></body></html>"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "allow_ai_hint": false,
+          "allow_browser": true
+        }
+      },
+      {
+        "id": "fixed-address",
+        "step_content": {
+          "type": "information",
+          "title": "Задача 3. Използвай обща ставка и я възстанови",
+          "instruction_format": "html",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><style>body{font:19px/1.6 Segoe UI,Arial,sans-serif;color:#233b50;margin:0;padding:22px}main{max-width:900px;margin:auto}li{margin:10px 0}code{font:18px Consolas,monospace;background:#edf2f5;padding:2px 4px}a{color:#165b8b}strong{color:#17394e}.note{background:#fff5d8;padding:12px}</style></head><body><main><p><strong>Лист Продажби.</strong> Отстъпка има при стойност на продажбата <strong>поне 100 EUR</strong>. Ставката е в <strong>I6</strong>. Използвай IF и ROUND до 2 знака. Във формулата фиксирай I6 с два знака $.</p><ol><li>В <strong>F7</strong> напиши формула: ако E7 е поне 100, отстъпката е E7 × общата ставка, закръглена до стотинки; иначе е 0. Копирай до <strong>F10</strong>.</li><li>При ставка <strong>10%</strong> запиши стойността от F8 като число в <strong>I10</strong>.</li><li>Промени I6 на <strong>15%</strong>. Запиши новата стойност от F8 като число в <strong>I11</strong>.</li><li><strong>Върни I6 на 10%.</strong> Запази формулите във F7:F10, а в I10:I11 остави двете различни наблюдения.</li><li>В <strong>C23</strong>, <strong>C24</strong> и <strong>C25</strong> обясни съответно какво фиксират <strong>$I$6</strong>, <strong>I$6</strong> и <strong>$I6</strong>. За всеки адрес посочи как ще изглежда след копиране с един ред надолу и с една колона надясно.</li></ol><p class=\"note\"><strong>Самопроверка:</strong> Тетрадки е продажба за точно 100 EUR и трябва да получи отстъпка. Маркер е под прага и остава без отстъпка. В края I6 отново показва 10%.</p></main></body></html>"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "allow_ai_hint": false,
+          "allow_browser": true
+        }
+      },
+      {
+        "id": "names",
+        "step_content": {
+          "type": "information",
+          "title": "Задача 4. Съедини имената с един интервал",
+          "instruction_format": "html",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><style>body{font:19px/1.6 Segoe UI,Arial,sans-serif;color:#233b50;margin:0;padding:22px}main{max-width:900px;margin:auto}li{margin:10px 0}code{font:18px Consolas,monospace;background:#edf2f5;padding:2px 4px}a{color:#165b8b}strong{color:#17394e}.note{background:#fff5d8;padding:12px}</style></head><body><main><p><strong>Лист Имена.</strong> TRIM почиства излишните обикновени интервали, а &amp; съединява текст. Между две части можеш да добавиш текст в двойни кавички.</p><ol><li>В <strong>D7</strong> въведи формула, която съединява почистеното име от B7 и почистената фамилия от C7 с <strong>точно един интервал между тях</strong>.</li><li>Копирай формулата до <strong>D9</strong>. Не поправяй ръчно оригиналните B7:C9.</li><li>В <strong>C12</strong> обясни с едно изречение защо <code>\" \"</code> и <code>\"\"</code> дават различни резултати при съединяване.</li></ol><p class=\"note\"><strong>Самопроверка:</strong> D7 трябва да показва <strong>Елена Петрова</strong>, а не ЕленаПетрова. Провери и останалите два реда.</p></main></body></html>"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "allow_ai_hint": false,
+          "allow_browser": true
+        }
+      },
+      {
+        "id": "submit",
+        "step_content": {
+          "type": "file",
+          "title": "Запиши, провери и предай файла",
+          "instruction_format": "html",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><style>body{font:19px/1.6 Segoe UI,Arial,sans-serif;color:#233b50;margin:0;padding:22px}main{max-width:900px;margin:auto}li{margin:10px 0}code{font:18px Consolas,monospace;background:#edf2f5;padding:2px 4px}a{color:#165b8b}strong{color:#17394e}.note{background:#fff5d8;padding:12px}</style></head><body><main><ol><li>Провери, че C7 в Продажби е <strong>3</strong>, I6 е <strong>10%</strong>, C10 в Средни е действително празна, а D10 е <strong>0</strong>.</li><li>Провери формулите, запазените наблюдения и кратките обяснения и в трите листа.</li><li>Запиши <strong>Proverki-Ime-Familia.xlsx</strong>, затвори го и го отвори отново. Провери, че резултатите са запазени.</li><li>Натисни <strong>„Избери файл…“</strong> и предай готовия Excel файл. Предаваш <strong>един файл с трите листа</strong>.</li></ol></main></body></html>"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "allow_ai_hint": false,
+          "allow_browser": true
+        }
+      }
+    ]
+  },
+  "mission_rules": {
+    "show_progress_panel": true,
+    "allow_back_navigation": true
+  }
+}

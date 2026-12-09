@@ -1,6 +1,6 @@
 {
   "mission_version": 4,
-  "mission_id": "ae6326d9-c042-4245-8306-ad1daca21638",
+  "mission_id": "896e906a-fd69-469e-b6e1-5e746f50f2dc",
   "next_mission_id": null,
   "mission_content": {
     "title": "Нов облик на сайта на 108. СУ",
@@ -86,23 +86,11 @@
         }
       },
       {
-        "id": "request-design",
-        "step_content": {
-          "type": "information",
-          "title": "Поискай новия дизайн",
-          "instruction": "<div style=\"font-family:Arial,sans-serif;line-height:1.6;color:#17233b\"><p>Копирай примерното искане и го промени според собствената си идея. После го изпрати на AI заедно с прикачения ZIP.</p><pre style=\"white-space:pre-wrap;background:#eef3fb;border-left:4px solid #2463b4;padding:16px\">Прикачвам ZIP с началната страница на училищен сайт. Разархивирай го и направи нов дизайн.\n\nПредпочитам тъмносиньо, бяло и жълти акценти. Искам модерен, минималистичен стил, хоризонтално меню отгоре, голяма снимка на училището и новини в карти.\n\nЗапази текстовете, изображенията и връзките. Направи страницата удобна за компютър и телефон.\n\nСайтът трябва да се отваря директно от index.html, без сървър и инсталации. Използвай относителни пътища към ресурсите.\n\nВърни готов ZIP с index.html и всички необходими файлове, а не само код в разговора.</pre></div>"
-        },
-        "step_rules": {
-          "allow_browser": true,
-          "allow_ai_hint": false
-        }
-      },
-      {
         "id": "save-new-zip",
         "step_content": {
           "type": "information",
-          "title": "Запиши новия ZIP с различно име",
-          "instruction": "<div style=\"font-family:Arial,sans-serif;line-height:1.6;color:#17233b\"><ol><li>Когато AI върне готовия архив, натисни връзката или бутона за изтегляне.</li>\n<li>Запиши го в своята работна папка с име например <code>homepage-108su-Ivan-nov-design.zip</code>.</li>\n<li>Ако се запише автоматично в <strong>Изтегляния</strong>, премести го в работната папка. За преименуване избери файла и натисни <strong>F2</strong>.</li></ol>\n<p>Запази разширението <code>.zip</code>. Ако Windows скрива разширенията, промени само видимото име. Запази и оригиналния архив.</p>\n<p>Ако AI върне само код в разговора, поискай: <em>„Дай ми готов ZIP за изтегляне с всички файлове.“</em></p></div>"
+          "title": "Запиши получения ZIP от AI",
+          "instruction": "<div style=\"font-family:Arial,sans-serif;line-height:1.6;color:#17233b\"><p>Запиши получения ZIP от AI в папка <code>Documents\\home108su</code>.</p><p>Увери се, че е с <strong>различно име от първоначалния ZIP файл</strong>.</p></div>"
         },
         "step_rules": {
           "allow_browser": true,

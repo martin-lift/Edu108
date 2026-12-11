@@ -1,0 +1,195 @@
+{
+  "mission_version": 4,
+  "mission_id": "multimedia-11b-raster-vector-20261211",
+  "mission_content": {
+    "title": "От пиксел до вектор — растерни и векторни изображения",
+    "description": "Мисия за 11. Б клас по мултимедия: растер, вектор, отсечки, кръгове и криви; собствена рисунка и сравнение на SVG и PNG.",
+    "class_name": "11.б",
+    "subject": "Мултимедия",
+    "category": "Компютърна графика",
+    "lesson": "Растерни и векторни изображения",
+    "content_format": "html",
+    "persistent_text": "Запази SVG оригинала и PNG версията. Предай ги в последните две стъпки.",
+    "steps": [
+      {
+        "id": "start",
+        "step_content": {
+          "type": "information",
+          "title": "Твоята мисия: от пиксел до вектор",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><style>body{margin:0;background:#eef3f8;color:#17354d;font:18px/1.65 Segoe UI,Arial,sans-serif}main{max-width:880px;margin:auto;padding:24px}section{background:white;border-radius:18px;padding:24px;margin:20px 0}svg,img{display:block;max-width:100%;height:auto;margin:18px auto}h1,h2,h3{line-height:1.25}h2{color:#176b78}li{margin:8px 0}.note{background:#e8f5f2;padding:14px;border-radius:10px}table{border-collapse:collapse;width:100%}td,th{border:1px solid #cbd6df;padding:10px;text-align:left}details{background:#eef3f8;padding:12px;margin-top:16px}</style></head><body><main><p><strong>11. Б клас · Мултимедия</strong></p><p>Как една картинка може да бъде описана чрез цветни квадратчета, а друга — чрез геометрични обекти?</p><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 760 280\" role=\"img\" aria-label=\"Примерна композиция: къща от отсечки, слънце от кръг и пътека от крива\"><title>Примерна композиция: къща от отсечки, слънце от кръг и пътека от крива</title><rect width=\"760\" height=\"280\" rx=\"16\" fill=\"#f2f6fa\"/><circle cx=\"590\" cy=\"70\" r=\"36\" fill=\"#f4ba54\"/><path d=\"M120 210 L120 120 L220 40 L320 120 L320 210 Z\" fill=\"#b4ded7\" stroke=\"#17354d\" stroke-width=\"5\"/><path d=\"M105 120 L220 30 L335 120\" fill=\"none\" stroke=\"#188591\" stroke-width=\"9\"/><path d=\"M390 220 C470 95 560 265 685 145\" fill=\"none\" stroke=\"#188591\" stroke-width=\"9\"/></svg><p>Ще разпознаваш растерни и векторни изображения, ще откриеш ролята на отсечките, кръговете и кривите и ще създадеш собствена композиция.</p><p>Нужен е векторен редактор, например Inkscape. Ориентировъчно време: 2 учебни часа.</p></main></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true
+        }
+      },
+      {
+        "id": "raster",
+        "step_content": {
+          "type": "information",
+          "title": "Какво е растерно изображение?",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><style>body{margin:0;background:#eef3f8;color:#17354d;font:18px/1.65 Segoe UI,Arial,sans-serif}main{max-width:880px;margin:auto;padding:24px}section{background:white;border-radius:18px;padding:24px;margin:20px 0}svg,img{display:block;max-width:100%;height:auto;margin:18px auto}h1,h2,h3{line-height:1.25}h2{color:#176b78}li{margin:8px 0}.note{background:#e8f5f2;padding:14px;border-radius:10px}table{border-collapse:collapse;width:100%}td,th{border:1px solid #cbd6df;padding:10px;text-align:left}details{background:#eef3f8;padding:12px;margin-top:16px}</style></head><body><main><p><strong>Растерното изображение е правоъгълна мрежа от пиксели.</strong> Всеки пиксел съдържа информация за цвят. Заедно пикселите образуват картината.</p><figure><img src=\"data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAIAAACQkWg2AAAAPklEQVR4nGP49O0XSYgBq6hE60QgIqwBog4TYdeASzWaHgZiVCProY8GYlTD9ZClYRB6mpyIIydpkJP4iEEA3ojzoEcesXAAAAAASUVORK5CYII=\" width=\"256\" height=\"256\" style=\"image-rendering:pixelated;width:256px;height:256px\" alt=\"Растерна рисунка 16 на 16 пиксела: увеличен кръг със стъпаловиден ръб\"><figcaption>Реална PNG картинка, 16 × 16 пиксела, показана увеличена 16 пъти. Виждат се отделните пиксели.</figcaption></figure><p>Размерът 1920 × 1080 означава 1920 пиксела по ширина и 1080 по височина. Снимките обикновено са растерни: така се представят множество цветове и плавни преходи.</p><p>При силно увеличение могат да се видят пиксели или размазване според начина на преоразмеряване. Увеличаването не възстановява автоматично липсващите детайли. Типични формати: <strong>JPEG, PNG, GIF, WebP</strong>.</p></main></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true
+        }
+      },
+      {
+        "id": "raster-check",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Провери: какво означават размерите?",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><style>body{margin:0;background:#eef3f8;color:#17354d;font:18px/1.65 Segoe UI,Arial,sans-serif}main{max-width:880px;margin:auto;padding:24px}section{background:white;border-radius:18px;padding:24px;margin:20px 0}svg,img{display:block;max-width:100%;height:auto;margin:18px auto}h1,h2,h3{line-height:1.25}h2{color:#176b78}li{margin:8px 0}.note{background:#e8f5f2;padding:14px;border-radius:10px}table{border-collapse:collapse;width:100%}td,th{border:1px solid #cbd6df;padding:10px;text-align:left}details{background:#eef3f8;padding:12px;margin-top:16px}</style></head><body><main><p>Изображение е с размер 800 × 600 пиксела. Какво означават двете числа? Колко пиксела има общо? Какво може да се наблюдава при силно увеличение?</p></main></body></html>",
+          "instruction_format": "html",
+          "reference_answer": "800 пиксела по ширина и 600 по височина, общо 480 000 пиксела. При силно увеличение могат да се видят стъпаловидни ръбове или размазване. Преоразмеряването не добавя автоматично реални детайли от оригиналния обект."
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true,
+          "ai_feedback": false
+        }
+      },
+      {
+        "id": "vector",
+        "step_content": {
+          "type": "information",
+          "title": "Какво е векторно изображение?",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><style>body{margin:0;background:#eef3f8;color:#17354d;font:18px/1.65 Segoe UI,Arial,sans-serif}main{max-width:880px;margin:auto;padding:24px}section{background:white;border-radius:18px;padding:24px;margin:20px 0}svg,img{display:block;max-width:100%;height:auto;margin:18px auto}h1,h2,h3{line-height:1.25}h2{color:#176b78}li{margin:8px 0}.note{background:#e8f5f2;padding:14px;border-radius:10px}table{border-collapse:collapse;width:100%}td,th{border:1px solid #cbd6df;padding:10px;text-align:left}details{background:#eef3f8;padding:12px;margin-top:16px}</style></head><body><main><p><strong>Векторното изображение описва обекти чрез геометрия и свойства:</strong> точки с координати, отсечки, криви, контури и запълвания. Например един кръг може да се опише чрез център, радиус и цвят.</p><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 760 280\" role=\"img\" aria-label=\"Два векторни кръга с различен размер и гладки контури\"><title>Два векторни кръга с различен размер и гладки контури</title><rect width=\"760\" height=\"280\" rx=\"16\" fill=\"#f2f6fa\"/><circle cx=\"180\" cy=\"140\" r=\"85\" fill=\"#188591\"/><circle cx=\"535\" cy=\"140\" r=\"115\" fill=\"#188591\"/><text x=\"95\" y=\"252\" font-family=\"Segoe UI,Arial,sans-serif\" font-size=\"22\" fill=\"#17354d\">Малък кръг</text><text x=\"445\" y=\"270\" font-family=\"Segoe UI,Arial,sans-serif\" font-size=\"22\" fill=\"#17354d\">Увеличен кръг</text></svg><p>При увеличение програмата преизчислява геометрията. Затова векторните контури остават гладки при различни размери. Векторите са подходящи за лога, икони, схеми и илюстрации. Типичен формат е <strong>SVG</strong>.</p><p class=\"note\">Екранът показва всичко чрез пиксели. Разликата е как изображението е описано и съхранено. SVG може да съдържа и вградена растерна снимка — тя запазва ограниченията на растера.</p></main></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true
+        }
+      },
+      {
+        "id": "segments",
+        "step_content": {
+          "type": "information",
+          "title": "Векторни форми: отсечки",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><style>body{margin:0;background:#eef3f8;color:#17354d;font:18px/1.65 Segoe UI,Arial,sans-serif}main{max-width:880px;margin:auto;padding:24px}section{background:white;border-radius:18px;padding:24px;margin:20px 0}svg,img{display:block;max-width:100%;height:auto;margin:18px auto}h1,h2,h3{line-height:1.25}h2{color:#176b78}li{margin:8px 0}.note{background:#e8f5f2;padding:14px;border-radius:10px}table{border-collapse:collapse;width:100%}td,th{border:1px solid #cbd6df;padding:10px;text-align:left}details{background:#eef3f8;padding:12px;margin-top:16px}</style></head><body><main><p><strong>Отсечката има две крайни точки.</strong> Положението им определя посоката и дължината ѝ. Контурът има цвят и дебелина.</p><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 760 280\" role=\"img\" aria-label=\"Отсечка с два края, триъгълник от три отсечки и покрив от две отсечки\"><title>Отсечка с два края, триъгълник от три отсечки и покрив от две отсечки</title><rect width=\"760\" height=\"280\" rx=\"16\" fill=\"#f2f6fa\"/><path d=\"M70 190 L220 65 M300 190 L375 65 L450 190 Z M520 190 L620 80 L710 190\" fill=\"none\" stroke=\"#188591\" stroke-width=\"8\"/><g fill=\"#e67b3f\"><circle cx=\"70\" cy=\"190\" r=\"8\"/><circle cx=\"220\" cy=\"65\" r=\"8\"/></g><text x=\"85\" y=\"240\" font-family=\"Segoe UI,Arial,sans-serif\" font-size=\"22\" fill=\"#17354d\">Отсечка</text><text x=\"305\" y=\"240\" font-family=\"Segoe UI,Arial,sans-serif\" font-size=\"22\" fill=\"#17354d\">Триъгълник</text><text x=\"550\" y=\"240\" font-family=\"Segoe UI,Arial,sans-serif\" font-size=\"22\" fill=\"#17354d\">Покрив</text></svg><p>Няколко свързани отсечки образуват начупена линия. Затворена начупена линия може да очертае многоъгълник, например триъгълник или правоъгълник.</p><p><strong>Опитай:</strong> с инструмента за прави линии/Безие постави три точки и затвори контура чрез първата точка. Създай триъгълник. Промени цвета и дебелината на контура.</p></main></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true
+        }
+      },
+      {
+        "id": "circles",
+        "step_content": {
+          "type": "information",
+          "title": "Векторни форми: кръгове и елипси",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><style>body{margin:0;background:#eef3f8;color:#17354d;font:18px/1.65 Segoe UI,Arial,sans-serif}main{max-width:880px;margin:auto;padding:24px}section{background:white;border-radius:18px;padding:24px;margin:20px 0}svg,img{display:block;max-width:100%;height:auto;margin:18px auto}h1,h2,h3{line-height:1.25}h2{color:#176b78}li{margin:8px 0}.note{background:#e8f5f2;padding:14px;border-radius:10px}table{border-collapse:collapse;width:100%}td,th{border:1px solid #cbd6df;padding:10px;text-align:left}details{background:#eef3f8;padding:12px;margin-top:16px}</style></head><body><main><p><strong>Окръжността е линия, а кръгът включва вътрешната област.</strong> В редактора можеш да задаваш поотделно запълване и контур. При елипсата двата радиуса могат да са различни; при окръжността са равни.</p><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 760 280\" role=\"img\" aria-label=\"Запълнен кръг, елипса и окръжност само с контур\"><title>Запълнен кръг, елипса и окръжност само с контур</title><rect width=\"760\" height=\"280\" rx=\"16\" fill=\"#f2f6fa\"/><circle cx=\"135\" cy=\"125\" r=\"70\" fill=\"#f4ba54\" stroke=\"#17354d\" stroke-width=\"5\"/><ellipse cx=\"385\" cy=\"125\" rx=\"110\" ry=\"65\" fill=\"#b4ded7\" stroke=\"#188591\" stroke-width=\"5\"/><circle cx=\"625\" cy=\"125\" r=\"70\" fill=\"none\" stroke=\"#188591\" stroke-width=\"12\"/><text x=\"92\" y=\"235\" font-family=\"Segoe UI,Arial,sans-serif\" font-size=\"22\" fill=\"#17354d\">Кръг</text><text x=\"340\" y=\"235\" font-family=\"Segoe UI,Arial,sans-serif\" font-size=\"22\" fill=\"#17354d\">Елипса</text><text x=\"555\" y=\"235\" font-family=\"Segoe UI,Arial,sans-serif\" font-size=\"22\" fill=\"#17354d\">Окръжност</text></svg><p>Примери: слънце, колело, балон, око.</p><p><strong>Опитай:</strong> с инструмента за елипси създай кръг и елипса. Ако формата е разтеглена, задай еднакви ширина и височина, за да получиш кръг. На единия обект задай запълване, на другия — само контур.</p></main></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true
+        }
+      },
+      {
+        "id": "curves",
+        "step_content": {
+          "type": "information",
+          "title": "Векторни форми: криви",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><style>body{margin:0;background:#eef3f8;color:#17354d;font:18px/1.65 Segoe UI,Arial,sans-serif}main{max-width:880px;margin:auto;padding:24px}section{background:white;border-radius:18px;padding:24px;margin:20px 0}svg,img{display:block;max-width:100%;height:auto;margin:18px auto}h1,h2,h3{line-height:1.25}h2{color:#176b78}li{margin:8px 0}.note{background:#e8f5f2;padding:14px;border-radius:10px}table{border-collapse:collapse;width:100%}td,th{border:1px solid #cbd6df;padding:10px;text-align:left}details{background:#eef3f8;padding:12px;margin-top:16px}</style></head><body><main><p><strong>Кривите позволяват да създаваме плавни очертания.</strong> При кривите на Безие възлите и управляващите точки определят формата. Помощните линии на илюстрацията показват управлението; те не са част от готовата рисунка.</p><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 760 280\" role=\"img\" aria-label=\"Крива на Безие с две крайни точки и две управляващи точки, свързани с помощни линии\"><title>Крива на Безие с две крайни точки и две управляващи точки, свързани с помощни линии</title><rect width=\"760\" height=\"280\" rx=\"16\" fill=\"#f2f6fa\"/><path d=\"M80 200 L230 35 M530 35 L680 200\" fill=\"none\" stroke=\"#99aab9\" stroke-width=\"3\" stroke-dasharray=\"8 5\"/><path d=\"M80 200 C230 35 530 35 680 200\" fill=\"none\" stroke=\"#188591\" stroke-width=\"9\"/><g fill=\"#e67b3f\"><circle cx=\"80\" cy=\"200\" r=\"8\"/><circle cx=\"680\" cy=\"200\" r=\"8\"/><rect x=\"222\" y=\"27\" width=\"16\" height=\"16\"/><rect x=\"522\" y=\"27\" width=\"16\" height=\"16\"/></g><text x=\"250\" y=\"260\" font-family=\"Segoe UI,Arial,sans-serif\" font-size=\"22\" fill=\"#17354d\">Крива на Безие</text></svg><p>Примери: вълна, листо, пътека, контур на буква.</p><p><strong>Опитай:</strong> с инструмента Безие натисни и плъзни, за да зададеш посока, после постави следващ възел с плъзгане. Завърши линията. С инструмента за възли премести управляваща дръжка и наблюдавай промяната. Остави само контур, без запълване.</p></main></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true
+        }
+      },
+      {
+        "id": "choose",
+        "step_content": {
+          "type": "information",
+          "title": "Кога да използваш растер и кога — вектор?",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><style>body{margin:0;background:#eef3f8;color:#17354d;font:18px/1.65 Segoe UI,Arial,sans-serif}main{max-width:880px;margin:auto;padding:24px}section{background:white;border-radius:18px;padding:24px;margin:20px 0}svg,img{display:block;max-width:100%;height:auto;margin:18px auto}h1,h2,h3{line-height:1.25}h2{color:#176b78}li{margin:8px 0}.note{background:#e8f5f2;padding:14px;border-radius:10px}table{border-collapse:collapse;width:100%}td,th{border:1px solid #cbd6df;padding:10px;text-align:left}details{background:#eef3f8;padding:12px;margin-top:16px}</style></head><body><main><table><tr><th>Задача</th><th>Подходящ избор</th><th>Причина</th></tr><tr><td>Снимка от екскурзия</td><td>Растер</td><td>Много детайли и цветови преходи</td></tr><tr><td>Лого за визитка и голям плакат</td><td>Вектор</td><td>Едни и същи форми в различни размери</td></tr><tr><td>Схема от геометрични обекти</td><td>Вектор</td><td>Лесно местене и редактиране на отделни обекти</td></tr></table><p>Файловият размер зависи от съдържанието и начина на запис. Векторният файл не е задължително по-малък. Записването на снимка в SVG само по себе си не я превръща във векторни обекти.</p></main></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true
+        }
+      },
+      {
+        "id": "composition",
+        "step_content": {
+          "type": "information",
+          "title": "Практическа задача: състави собствена рисунка",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><style>body{margin:0;background:#eef3f8;color:#17354d;font:18px/1.65 Segoe UI,Arial,sans-serif}main{max-width:880px;margin:auto;padding:24px}section{background:white;border-radius:18px;padding:24px;margin:20px 0}svg,img{display:block;max-width:100%;height:auto;margin:18px auto}h1,h2,h3{line-height:1.25}h2{color:#176b78}li{margin:8px 0}.note{background:#e8f5f2;padding:14px;border-radius:10px}table{border-collapse:collapse;width:100%}td,th{border:1px solid #cbd6df;padding:10px;text-align:left}details{background:#eef3f8;padding:12px;margin-top:16px}</style></head><body><main><p>Създай композиция <strong>„Къща, слънце и пътека“</strong> във векторен редактор. Примерът е отправна точка — избери свои цветове и разположение.</p><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 760 280\" role=\"img\" aria-label=\"Примерна композиция: къща от отсечки, слънце от кръг и пътека от крива\"><title>Примерна композиция: къща от отсечки, слънце от кръг и пътека от крива</title><rect width=\"760\" height=\"280\" rx=\"16\" fill=\"#f2f6fa\"/><circle cx=\"590\" cy=\"70\" r=\"36\" fill=\"#f4ba54\"/><path d=\"M120 210 L120 120 L220 40 L320 120 L320 210 Z\" fill=\"#b4ded7\" stroke=\"#17354d\" stroke-width=\"5\"/><path d=\"M105 120 L220 30 L335 120\" fill=\"none\" stroke=\"#188591\" stroke-width=\"9\"/><path d=\"M390 220 C470 95 560 265 685 145\" fill=\"none\" stroke=\"#188591\" stroke-width=\"9\"/></svg><ol><li>Построй къща или покрив с поне три отсечки.</li><li>Добави поне два кръга или елипси: например слънце и прозорец.</li><li>Добави поне една крива: пътека, облак или хълм.</li><li>Използвай запълване и контур. Премести един обект пред или зад друг.</li><li>Запиши като <strong>11B-Multimedia-Ime-Familia.svg</strong>, като замениш Ime-Familia със своите имена.</li></ol><p>Провери дали можеш да избираш и редактираш отделните обекти.</p></main></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true
+        }
+      },
+      {
+        "id": "experiment",
+        "step_content": {
+          "type": "information",
+          "title": "Експеримент: една рисунка, два формата",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><style>body{margin:0;background:#eef3f8;color:#17354d;font:18px/1.65 Segoe UI,Arial,sans-serif}main{max-width:880px;margin:auto;padding:24px}section{background:white;border-radius:18px;padding:24px;margin:20px 0}svg,img{display:block;max-width:100%;height:auto;margin:18px auto}h1,h2,h3{line-height:1.25}h2{color:#176b78}li{margin:8px 0}.note{background:#e8f5f2;padding:14px;border-radius:10px}table{border-collapse:collapse;width:100%}td,th{border:1px solid #cbd6df;padding:10px;text-align:left}details{background:#eef3f8;padding:12px;margin-top:16px}</style></head><body><main><p>Това е следващата важна стъпка: да провериш разликата чрез собствен резултат.</p><ol><li>Запази SVG файла. Чрез командата за експортиране създай PNG на цялата страница с ширина <strong>200 пиксела</strong>. Запиши като <strong>11B-Multimedia-Ime-Familia.png</strong>.</li><li>В нов документ постави PNG и чрез отваряне на копие на SVG разгледай векторната рисунка. Увеличи и двете приблизително до 800%.</li><li>Сравни ръбовете на слънцето и пътеката. В PNG може да видиш пиксели или размазване; SVG контурите се преизчисляват.</li><li>Опитай да промениш само цвета на слънцето. В SVG то остава отделен обект. В PNG целият резултат е мрежа от пиксели.</li></ol><p class=\"note\">PNG експортирането създава растерна версия. То не заменя оригиналния SVG файл. Обясни защо е полезно да запазиш и двата.</p></main></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true
+        }
+      },
+      {
+        "id": "reflection",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Обясни резултата със свои думи",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><style>body{margin:0;background:#eef3f8;color:#17354d;font:18px/1.65 Segoe UI,Arial,sans-serif}main{max-width:880px;margin:auto;padding:24px}section{background:white;border-radius:18px;padding:24px;margin:20px 0}svg,img{display:block;max-width:100%;height:auto;margin:18px auto}h1,h2,h3{line-height:1.25}h2{color:#176b78}li{margin:8px 0}.note{background:#e8f5f2;padding:14px;border-radius:10px}table{border-collapse:collapse;width:100%}td,th{border:1px solid #cbd6df;padding:10px;text-align:left}details{background:#eef3f8;padding:12px;margin-top:16px}</style></head><body><main><p>Отговори с 4–6 изречения:</p><ol><li>Каква е основната разлика между растерно и векторно изображение?</li><li>Какво забеляза при увеличението на PNG и SVG?</li><li>Кои отсечки, кръгове и криви използва в рисунката си?</li><li>Защо запазваш SVG оригинала, дори когато ти е нужен PNG?</li></ol></main></body></html>",
+          "instruction_format": "html",
+          "reference_answer": "Растерът съхранява мрежа от пиксели, а векторът описва геометрични обекти и свойства. При голямо увеличение PNG може да има видими пиксели или размазване, а векторните контури в SVG се преизчисляват. В примерната композиция покривът използва отсечки, слънцето е кръг, а пътеката е крива. SVG запазва отделните обекти за бъдеща редакция и създаване на версии в различни размери; PNG е растерен резултат за използване в други материали. Собствените наблюдения и примери на ученика може да са различни."
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true,
+          "ai_feedback": false
+        }
+      },
+      {
+        "id": "submit-svg",
+        "step_content": {
+          "type": "file",
+          "title": "Предай векторния оригинал",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><style>body{margin:0;background:#eef3f8;color:#17354d;font:18px/1.65 Segoe UI,Arial,sans-serif}main{max-width:880px;margin:auto;padding:24px}section{background:white;border-radius:18px;padding:24px;margin:20px 0}svg,img{display:block;max-width:100%;height:auto;margin:18px auto}h1,h2,h3{line-height:1.25}h2{color:#176b78}li{margin:8px 0}.note{background:#e8f5f2;padding:14px;border-radius:10px}table{border-collapse:collapse;width:100%}td,th{border:1px solid #cbd6df;padding:10px;text-align:left}details{background:#eef3f8;padding:12px;margin-top:16px}</style></head><body><main><p>Прикачи <strong>11B-Multimedia-Ime-Familia.svg</strong>.</p><p>Преди предаване провери: поне три отсечки, поне два кръга/елипси, поне една крива, използвани запълване и контур, запазени отделни векторни обекти.</p></main></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true
+        }
+      },
+      {
+        "id": "submit-png",
+        "step_content": {
+          "type": "file",
+          "title": "Предай растерната версия",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><style>body{margin:0;background:#eef3f8;color:#17354d;font:18px/1.65 Segoe UI,Arial,sans-serif}main{max-width:880px;margin:auto;padding:24px}section{background:white;border-radius:18px;padding:24px;margin:20px 0}svg,img{display:block;max-width:100%;height:auto;margin:18px auto}h1,h2,h3{line-height:1.25}h2{color:#176b78}li{margin:8px 0}.note{background:#e8f5f2;padding:14px;border-radius:10px}table{border-collapse:collapse;width:100%}td,th{border:1px solid #cbd6df;padding:10px;text-align:left}details{background:#eef3f8;padding:12px;margin-top:16px}</style></head><body><main><p>Прикачи <strong>11B-Multimedia-Ime-Familia.png</strong> с ширина 200 пиксела.</p><p>Отвори файла и провери, че показва цялата композиция. С това завършваш мисията.</p></main></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true
+        }
+      }
+    ]
+  },
+  "mission_rules": {
+    "allow_back_navigation": true,
+    "show_progress_panel": true
+  }
+}

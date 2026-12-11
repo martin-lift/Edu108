@@ -3,20 +3,20 @@
   "mission_id": "multimedia-11b-raster-vector-20261211",
   "mission_content": {
     "title": "От пиксел до вектор — растерни и векторни изображения",
-    "description": "Мисия за 11. Б клас по мултимедия: растер, вектор, отсечки, кръгове и криви; собствена рисунка и сравнение на SVG и PNG.",
+    "description": "Мисия за 11. Б клас по мултимедия: растерни и векторни изображения, отсечки, кръгове и криви, обяснен пример, въпрос за основната разлика с готова обратна връзка и обобщение.",
     "class_name": "11.б",
     "subject": "Мултимедия",
     "category": "Компютърна графика",
     "lesson": "Растерни и векторни изображения",
     "content_format": "html",
-    "persistent_text": "Запази SVG оригинала и PNG версията. Предай ги в последните две стъпки.",
+    "persistent_text": "Разгледай илюстрациите и обясненията. Отговори със свои думи на въпросите и използвай готовата обратна връзка за самопроверка.",
     "steps": [
       {
         "id": "start",
         "step_content": {
           "type": "information",
           "title": "Твоята мисия: от пиксел до вектор",
-          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><style>body{margin:0;background:#eef3f8;color:#17354d;font:18px/1.65 Segoe UI,Arial,sans-serif}main{max-width:880px;margin:auto;padding:24px}section{background:white;border-radius:18px;padding:24px;margin:20px 0}svg,img{display:block;max-width:100%;height:auto;margin:18px auto}h1,h2,h3{line-height:1.25}h2{color:#176b78}li{margin:8px 0}.note{background:#e8f5f2;padding:14px;border-radius:10px}table{border-collapse:collapse;width:100%}td,th{border:1px solid #cbd6df;padding:10px;text-align:left}details{background:#eef3f8;padding:12px;margin-top:16px}</style></head><body><main><p><strong>11. Б клас · Мултимедия</strong></p><p>Как една картинка може да бъде описана чрез цветни квадратчета, а друга — чрез геометрични обекти?</p><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 760 280\" role=\"img\" aria-label=\"Примерна композиция: къща от отсечки, слънце от кръг и пътека от крива\"><title>Примерна композиция: къща от отсечки, слънце от кръг и пътека от крива</title><rect width=\"760\" height=\"280\" rx=\"16\" fill=\"#f2f6fa\"/><circle cx=\"590\" cy=\"70\" r=\"36\" fill=\"#f4ba54\"/><path d=\"M120 210 L120 120 L220 40 L320 120 L320 210 Z\" fill=\"#b4ded7\" stroke=\"#17354d\" stroke-width=\"5\"/><path d=\"M105 120 L220 30 L335 120\" fill=\"none\" stroke=\"#188591\" stroke-width=\"9\"/><path d=\"M390 220 C470 95 560 265 685 145\" fill=\"none\" stroke=\"#188591\" stroke-width=\"9\"/></svg><p>Ще разпознаваш растерни и векторни изображения, ще откриеш ролята на отсечките, кръговете и кривите и ще създадеш собствена композиция.</p><p>Нужен е векторен редактор, например Inkscape. Ориентировъчно време: 2 учебни часа.</p></main></body></html>",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><style>body{margin:0;background:#eef3f8;color:#17354d;font:18px/1.65 Segoe UI,Arial,sans-serif}main{max-width:880px;margin:auto;padding:24px}section{background:white;border-radius:18px;padding:24px;margin:20px 0}svg,img{display:block;max-width:100%;height:auto;margin:18px auto}h1,h2,h3{line-height:1.25}h2{color:#176b78}li{margin:8px 0}.note{background:#e8f5f2;padding:14px;border-radius:10px}table{border-collapse:collapse;width:100%}td,th{border:1px solid #cbd6df;padding:10px;text-align:left}details{background:#eef3f8;padding:12px;margin-top:16px}</style></head><body><main><p><strong>11. Б клас · Мултимедия</strong></p><p>Как една картинка може да бъде описана чрез цветни квадратчета, а друга — чрез геометрични обекти?</p><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 760 280\" role=\"img\" aria-label=\"Примерна композиция: къща от отсечки, слънце от кръг и пътека от крива\"><title>Примерна композиция: къща от отсечки, слънце от кръг и пътека от крива</title><rect width=\"760\" height=\"280\" rx=\"16\" fill=\"#f2f6fa\"/><circle cx=\"590\" cy=\"70\" r=\"36\" fill=\"#f4ba54\"/><path d=\"M120 210 L120 120 L220 40 L320 120 L320 210 Z\" fill=\"#b4ded7\" stroke=\"#17354d\" stroke-width=\"5\"/><path d=\"M105 120 L220 30 L335 120\" fill=\"none\" stroke=\"#188591\" stroke-width=\"9\"/><path d=\"M390 220 C470 95 560 265 685 145\" fill=\"none\" stroke=\"#188591\" stroke-width=\"9\"/></svg><p>Ще разпознаваш растерни и векторни изображения, ще откриеш ролята на отсечките, кръговете и кривите и ще разгледаш как се изгражда векторна композиция.</p><p>За примерите с форми можеш да използваш векторен редактор, например Inkscape. Ориентировъчно време: 2 учебни часа.</p></main></body></html>",
           "instruction_format": "html"
         },
         "step_rules": {
@@ -132,26 +132,13 @@
         }
       },
       {
-        "id": "experiment",
-        "step_content": {
-          "type": "information",
-          "title": "Експеримент: една рисунка, два формата",
-          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><style>body{margin:0;background:#eef3f8;color:#17354d;font:18px/1.65 Segoe UI,Arial,sans-serif}main{max-width:880px;margin:auto;padding:24px}section{background:white;border-radius:18px;padding:24px;margin:20px 0}svg,img{display:block;max-width:100%;height:auto;margin:18px auto}h1,h2,h3{line-height:1.25}h2{color:#176b78}li{margin:8px 0}.note{background:#e8f5f2;padding:14px;border-radius:10px}table{border-collapse:collapse;width:100%}td,th{border:1px solid #cbd6df;padding:10px;text-align:left}details{background:#eef3f8;padding:12px;margin-top:16px}</style></head><body><main><p>Това е следващата важна стъпка: да провериш разликата чрез собствен резултат.</p><ol><li>Запази SVG файла. Чрез командата за експортиране създай PNG на цялата страница с ширина <strong>200 пиксела</strong>. Запиши като <strong>11B-Multimedia-Ime-Familia.png</strong>.</li><li>В нов документ постави PNG и чрез отваряне на копие на SVG разгледай векторната рисунка. Увеличи и двете приблизително до 800%.</li><li>Сравни ръбовете на слънцето и пътеката. В PNG може да видиш пиксели или размазване; SVG контурите се преизчисляват.</li><li>Опитай да промениш само цвета на слънцето. В SVG то остава отделен обект. В PNG целият резултат е мрежа от пиксели.</li></ol><p class=\"note\">PNG експортирането създава растерна версия. То не заменя оригиналния SVG файл. Обясни защо е полезно да запазиш и двата.</p></main></body></html>",
-          "instruction_format": "html"
-        },
-        "step_rules": {
-          "time_limit_seconds": 0,
-          "send_progress": true
-        }
-      },
-      {
-        "id": "reflection",
+        "id": "raster-vector-difference",
         "step_content": {
           "type": "open_answer",
-          "title": "Обясни резултата със свои думи",
-          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><style>body{margin:0;background:#eef3f8;color:#17354d;font:18px/1.65 Segoe UI,Arial,sans-serif}main{max-width:880px;margin:auto;padding:24px}section{background:white;border-radius:18px;padding:24px;margin:20px 0}svg,img{display:block;max-width:100%;height:auto;margin:18px auto}h1,h2,h3{line-height:1.25}h2{color:#176b78}li{margin:8px 0}.note{background:#e8f5f2;padding:14px;border-radius:10px}table{border-collapse:collapse;width:100%}td,th{border:1px solid #cbd6df;padding:10px;text-align:left}details{background:#eef3f8;padding:12px;margin-top:16px}</style></head><body><main><p>Отговори с 4–6 изречения:</p><ol><li>Каква е основната разлика между растерно и векторно изображение?</li><li>Какво забеляза при увеличението на PNG и SVG?</li><li>Кои отсечки, кръгове и криви използва в рисунката си?</li><li>Защо запазваш SVG оригинала, дори когато ти е нужен PNG?</li></ol></main></body></html>",
+          "title": "Каква е основната разлика между растерно и векторно изображение?",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><style>body{margin:0;background:#eef3f8;color:#17354d;font:18px/1.65 Segoe UI,Arial,sans-serif}main{max-width:880px;margin:auto;padding:24px}section{background:white;border-radius:18px;padding:24px;margin:20px 0}svg,img{display:block;max-width:100%;height:auto;margin:18px auto}h1,h2,h3{line-height:1.25}h2{color:#176b78}li{margin:8px 0}.note{background:#e8f5f2;padding:14px;border-radius:10px}table{border-collapse:collapse;width:100%}td,th{border:1px solid #cbd6df;padding:10px;text-align:left}details{background:#eef3f8;padding:12px;margin-top:16px}</style></head><body><main><p>Каква е основната разлика между растерно и векторно изображение?</p></main></body></html>",
           "instruction_format": "html",
-          "reference_answer": "Растерът съхранява мрежа от пиксели, а векторът описва геометрични обекти и свойства. При голямо увеличение PNG може да има видими пиксели или размазване, а векторните контури в SVG се преизчисляват. В примерната композиция покривът използва отсечки, слънцето е кръг, а пътеката е крива. SVG запазва отделните обекти за бъдеща редакция и създаване на версии в различни размери; PNG е растерен резултат за използване в други материали. Собствените наблюдения и примери на ученика може да са различни."
+          "reference_answer": "Растерното изображение е мрежа от пиксели, всеки със свой цвят. Векторното изображение описва геометрични обекти — точки, отсечки, кръгове и криви — чрез координати и свойства. При силно увеличение на растер могат да се видят пиксели или размазване, а векторните контури се преизчисляват и остават гладки. Основната разлика е начинът, по който се описва и съхранява изображението: като пиксели или като геометрични обекти."
         },
         "step_rules": {
           "time_limit_seconds": 0,
@@ -161,24 +148,11 @@
         }
       },
       {
-        "id": "submit-svg",
+        "id": "lesson-summary",
         "step_content": {
-          "type": "file",
-          "title": "Предай векторния оригинал",
-          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><style>body{margin:0;background:#eef3f8;color:#17354d;font:18px/1.65 Segoe UI,Arial,sans-serif}main{max-width:880px;margin:auto;padding:24px}section{background:white;border-radius:18px;padding:24px;margin:20px 0}svg,img{display:block;max-width:100%;height:auto;margin:18px auto}h1,h2,h3{line-height:1.25}h2{color:#176b78}li{margin:8px 0}.note{background:#e8f5f2;padding:14px;border-radius:10px}table{border-collapse:collapse;width:100%}td,th{border:1px solid #cbd6df;padding:10px;text-align:left}details{background:#eef3f8;padding:12px;margin-top:16px}</style></head><body><main><p>Прикачи <strong>11B-Multimedia-Ime-Familia.svg</strong>.</p><p>Преди предаване провери: поне три отсечки, поне два кръга/елипси, поне една крива, използвани запълване и контур, запазени отделни векторни обекти.</p></main></body></html>",
-          "instruction_format": "html"
-        },
-        "step_rules": {
-          "time_limit_seconds": 0,
-          "send_progress": true
-        }
-      },
-      {
-        "id": "submit-png",
-        "step_content": {
-          "type": "file",
-          "title": "Предай растерната версия",
-          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><style>body{margin:0;background:#eef3f8;color:#17354d;font:18px/1.65 Segoe UI,Arial,sans-serif}main{max-width:880px;margin:auto;padding:24px}section{background:white;border-radius:18px;padding:24px;margin:20px 0}svg,img{display:block;max-width:100%;height:auto;margin:18px auto}h1,h2,h3{line-height:1.25}h2{color:#176b78}li{margin:8px 0}.note{background:#e8f5f2;padding:14px;border-radius:10px}table{border-collapse:collapse;width:100%}td,th{border:1px solid #cbd6df;padding:10px;text-align:left}details{background:#eef3f8;padding:12px;margin-top:16px}</style></head><body><main><p>Прикачи <strong>11B-Multimedia-Ime-Familia.png</strong> с ширина 200 пиксела.</p><p>Отвори файла и провери, че показва цялата композиция. С това завършваш мисията.</p></main></body></html>",
+          "type": "information",
+          "title": "Обобщение на урока",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><style>body{margin:0;background:#eef3f8;color:#17354d;font:18px/1.65 Segoe UI,Arial,sans-serif}main{max-width:880px;margin:auto;padding:24px}section{background:white;border-radius:18px;padding:24px;margin:20px 0}svg,img{display:block;max-width:100%;height:auto;margin:18px auto}h1,h2,h3{line-height:1.25}h2{color:#176b78}li{margin:8px 0}.note{background:#e8f5f2;padding:14px;border-radius:10px}table{border-collapse:collapse;width:100%}td,th{border:1px solid #cbd6df;padding:10px;text-align:left}details{background:#eef3f8;padding:12px;margin-top:16px}</style></head><body><main><p>В този урок научи как се изграждат растерните и векторните изображения и как се държат при увеличение.</p><ul><li><strong>Растерното изображение</strong> е мрежа от цветни пиксели. Подходящо е за снимки и богати цветови преходи. При силно увеличение могат да се видят пиксели или размазване.</li><li><strong>Векторното изображение</strong> описва геометрични обекти чрез координати и свойства. При увеличение контурите се преизчисляват и остават гладки. Подходящо е за лога, икони, схеми и илюстрации.</li><li><strong>Отсечките</strong> изграждат прави контури и многоъгълници. <strong>Кръговете и елипсите</strong> създават кръгли и овални форми. <strong>Кривите на Безие</strong> позволяват плавни очертания.</li><li><strong>Запълването и контурът</strong> определят цветовете на вътрешната област и очертанието на обектите.</li><li><strong>PNG и JPEG</strong> са растерни формати. <strong>SVG</strong> е векторен формат и може да съдържа и растерни изображения. Експортирането на векторна рисунка като PNG създава растерна версия.</li></ul><p class=\"note\"><strong>Запомни:</strong> пикселите описват растера, а геометричните обекти — вектора. Избирай според съдържанието и начина, по който изображението ще се използва.</p></main></body></html>",
           "instruction_format": "html"
         },
         "step_rules": {

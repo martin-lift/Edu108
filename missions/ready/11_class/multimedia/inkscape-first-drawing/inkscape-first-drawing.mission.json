@@ -1,0 +1,176 @@
+{
+  "mission_version": 4,
+  "mission_id": "multimedia-11-inkscape-first-drawing-20261211",
+  "mission_content": {
+    "title": "Първа векторна рисунка с Inkscape",
+    "description": "Практическа мисия: стартиране на Inkscape, картичка от правоъгълник, кръг, звезда и един текст, запис на диска като SVG, проверка и предаване на файла.",
+    "class_name": "11",
+    "subject": "Мултимедия",
+    "category": "Векторна графика",
+    "lesson": "Inkscape — първа рисунка и запис на файл",
+    "content_format": "html",
+    "persistent_text": "Работи в Inkscape. Създай три фигури и един текст, запиши като SVG и предай файла в последната стъпка.",
+    "steps": [
+      {
+        "id": "goal",
+        "step_content": {
+          "type": "information",
+          "title": "Какво ще създадеш",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><style>body{margin:0;background:#eef3f8;color:#17354d;font:18px/1.65 \"Segoe UI\",Arial,sans-serif}main{max-width:880px;margin:auto;padding:24px}svg{display:block;width:100%;height:auto;margin:20px auto}h3{color:#176b78}li{margin:9px 0}.note{background:#e8f5f2;padding:14px;border-radius:10px}kbd{background:#e8edf2;border:1px solid #bdcbd5;border-radius:4px;padding:2px 6px;font:inherit}a{color:#176b78}</style></head><body><main><p>Ще направиш първата си векторна картичка в <strong>Inkscape</strong>: <strong>три фигури — правоъгълник, кръг и звезда — и един текстов обект</strong> с надпис „Мултимедия“.</p><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 760 380\" role=\"img\" aria-label=\"Примерна картичка: правоъгълник, кръг, звезда и текст Мултимедия\"><rect x=\"70\" y=\"40\" width=\"620\" height=\"300\" fill=\"#c9e8ef\"/><circle cx=\"570\" cy=\"125\" r=\"52\" fill=\"#f3bd45\"/><path d=\"M190 78 L208 118 L252 123 L219 153 L228 197 L190 175 L152 197 L161 153 L128 123 L172 118 Z\" fill=\"#e47743\"/><text x=\"380\" y=\"280\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"48\" fill=\"#17354d\">Мултимедия</text></svg><p>Следвай стъпките в програмата. Можеш да избереш свои цветове. Накрая ще запишеш рисунката на диска като <strong>SVG</strong> и ще предадеш този файл.</p></main></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true
+        }
+      },
+      {
+        "id": "launch-start",
+        "step_content": {
+          "type": "information",
+          "title": "Стартирай Inkscape от менюто „Старт“",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><style>body{margin:0;background:#eef3f8;color:#17354d;font:18px/1.65 \"Segoe UI\",Arial,sans-serif}main{max-width:880px;margin:auto;padding:24px}svg{display:block;width:100%;height:auto;margin:20px auto}h3{color:#176b78}li{margin:9px 0}.note{background:#e8f5f2;padding:14px;border-radius:10px}kbd{background:#e8edf2;border:1px solid #bdcbd5;border-radius:4px;padding:2px 6px;font:inherit}a{color:#176b78}</style></head><body><main><ol><li>Натисни клавиша <kbd>Windows</kbd> или бутона <strong>Старт</strong>.</li><li>Напиши <strong>Inkscape</strong>.</li><li>В резултатите избери приложението <strong>Inkscape</strong> и натисни <kbd>Enter</kbd>.</li><li>Изчакай да се отвори прозорецът. Ако има начален екран, избери нов документ.</li></ol><p class=\"note\">Ако Inkscape вече е отворен, премини към неговия прозорец. Не е нужно да стартираш второ копие.</p></main></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true
+        }
+      },
+      {
+        "id": "launch-shortcut",
+        "step_content": {
+          "type": "information",
+          "title": "Друг начин за стартиране: икона на работния плот",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><style>body{margin:0;background:#eef3f8;color:#17354d;font:18px/1.65 \"Segoe UI\",Arial,sans-serif}main{max-width:880px;margin:auto;padding:24px}svg{display:block;width:100%;height:auto;margin:20px auto}h3{color:#176b78}li{margin:9px 0}.note{background:#e8f5f2;padding:14px;border-radius:10px}kbd{background:#e8edf2;border:1px solid #bdcbd5;border-radius:4px;padding:2px 6px;font:inherit}a{color:#176b78}</style></head><body><main><p>Ако на работния плот има пряк път <strong>Inkscape</strong>, можеш да го стартираш и с <strong>двойно щракване с левия бутон</strong> върху иконата.</p><p>Двата начина отварят една и съща програма. Ако вече я стартира от менюто „Старт“, продължи със следващата стъпка.</p><p class=\"note\">Ако приложението не се намира нито в „Старт“, нито на работния плот, уведоми учителя.</p></main></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true
+        }
+      },
+      {
+        "id": "new-document",
+        "step_content": {
+          "type": "information",
+          "title": "Създай нов празен документ",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><style>body{margin:0;background:#eef3f8;color:#17354d;font:18px/1.65 \"Segoe UI\",Arial,sans-serif}main{max-width:880px;margin:auto;padding:24px}svg{display:block;width:100%;height:auto;margin:20px auto}h3{color:#176b78}li{margin:9px 0}.note{background:#e8f5f2;padding:14px;border-radius:10px}kbd{background:#e8edf2;border:1px solid #bdcbd5;border-radius:4px;padding:2px 6px;font:inherit}a{color:#176b78}</style></head><body><main><ol><li>В Inkscape избери <strong>File → New</strong> (Файл → Нов) или натисни <kbd>Ctrl</kbd> + <kbd>N</kbd>.</li><li>Намери бялата страница в средата. Това е областта, в която ще разположиш картичката.</li><li>Натисни <kbd>5</kbd>, за да побереш страницата в прозореца. Ако пишеш в поле, първо щракни извън него.</li></ol><p>Инструментите за рисуване са в лентата отляво. Цветовата палитра обикновено е долу. След като избереш инструмент, неговите настройки се показват над страницата.</p></main></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true
+        }
+      },
+      {
+        "id": "rectangle",
+        "step_content": {
+          "type": "information",
+          "title": "Фигура 1: правоъгълник за фон",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><style>body{margin:0;background:#eef3f8;color:#17354d;font:18px/1.65 \"Segoe UI\",Arial,sans-serif}main{max-width:880px;margin:auto;padding:24px}svg{display:block;width:100%;height:auto;margin:20px auto}h3{color:#176b78}li{margin:9px 0}.note{background:#e8f5f2;padding:14px;border-radius:10px}kbd{background:#e8edf2;border:1px solid #bdcbd5;border-radius:4px;padding:2px 6px;font:inherit}a{color:#176b78}</style></head><body><main><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 760 380\" role=\"img\" aria-label=\"Примерна картичка: правоъгълник\"><rect x=\"70\" y=\"40\" width=\"620\" height=\"300\" fill=\"#c9e8ef\"/></svg><ol><li>Избери инструмента <strong>Rectangle / Правоъгълник</strong> отляво или натисни <kbd>F4</kbd>.</li><li>В горната половина на бялата страница натисни левия бутон, плъзни надясно и надолу и отпусни. Направи достатъчно голям правоъгълник за цялата композиция.</li><li>Докато фигурата е избрана, щракни върху светъл цвят от долната палитра. Той става нейното запълване.</li></ol><p>Това е първата от трите фигури. Не рисувай допълнителен фон — самият правоъгълник е фонът на картичката.</p></main></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true
+        }
+      },
+      {
+        "id": "circle",
+        "step_content": {
+          "type": "information",
+          "title": "Фигура 2: кръг",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><style>body{margin:0;background:#eef3f8;color:#17354d;font:18px/1.65 \"Segoe UI\",Arial,sans-serif}main{max-width:880px;margin:auto;padding:24px}svg{display:block;width:100%;height:auto;margin:20px auto}h3{color:#176b78}li{margin:9px 0}.note{background:#e8f5f2;padding:14px;border-radius:10px}kbd{background:#e8edf2;border:1px solid #bdcbd5;border-radius:4px;padding:2px 6px;font:inherit}a{color:#176b78}</style></head><body><main><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 760 380\" role=\"img\" aria-label=\"Примерна картичка: правоъгълник, кръг\"><rect x=\"70\" y=\"40\" width=\"620\" height=\"300\" fill=\"#c9e8ef\"/><circle cx=\"570\" cy=\"125\" r=\"52\" fill=\"#f3bd45\"/></svg><ol><li>Избери <strong>Ellipse / Елипса</strong> или натисни <kbd>F5</kbd>.</li><li>Постави показалеца в горната дясна част на правоъгълника. Задръж <kbd>Ctrl</kbd>, натисни левия бутон и плъзни по диагонал, за да създадеш кръг. Отпусни първо мишката, после Ctrl.</li><li>Щракни върху жълт или друг избран цвят от палитрата.</li></ol><p>Ако се получи дъга или сектор, използвай настройката за цяла елипса в горната лента на инструмента. Ако рисунката не се получи, <kbd>Ctrl</kbd> + <kbd>Z</kbd> отменя последното действие.</p></main></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true
+        }
+      },
+      {
+        "id": "star",
+        "step_content": {
+          "type": "information",
+          "title": "Фигура 3: звезда",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><style>body{margin:0;background:#eef3f8;color:#17354d;font:18px/1.65 \"Segoe UI\",Arial,sans-serif}main{max-width:880px;margin:auto;padding:24px}svg{display:block;width:100%;height:auto;margin:20px auto}h3{color:#176b78}li{margin:9px 0}.note{background:#e8f5f2;padding:14px;border-radius:10px}kbd{background:#e8edf2;border:1px solid #bdcbd5;border-radius:4px;padding:2px 6px;font:inherit}a{color:#176b78}</style></head><body><main><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 760 380\" role=\"img\" aria-label=\"Примерна картичка: правоъгълник, кръг, звезда\"><rect x=\"70\" y=\"40\" width=\"620\" height=\"300\" fill=\"#c9e8ef\"/><circle cx=\"570\" cy=\"125\" r=\"52\" fill=\"#f3bd45\"/><path d=\"M190 78 L208 118 L252 123 L219 153 L228 197 L190 175 L152 197 L161 153 L128 123 L172 118 Z\" fill=\"#e47743\"/></svg><ol><li>Избери инструмента <strong>Stars and polygons / Звезди и многоъгълници</strong> — иконата със звезда отляво.</li><li>В настройките над страницата избери режим <strong>звезда</strong>, задай <strong>5 върха</strong>, закръгляне <strong>0</strong> и случайност <strong>0</strong>. Ако има настройка за отношение на радиусите, избери около <strong>0,5</strong>.</li><li>В горната лява част на правоъгълника натисни и плъзни, за да нарисуваш звездата.</li><li>Избери оранжево или друг цвят от палитрата.</li></ol><p>Вече имаш трите фигури: правоъгълник, кръг и звезда. Следва само един текстов обект.</p></main></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true
+        }
+      },
+      {
+        "id": "text",
+        "step_content": {
+          "type": "information",
+          "title": "Добави един текстов обект",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><style>body{margin:0;background:#eef3f8;color:#17354d;font:18px/1.65 \"Segoe UI\",Arial,sans-serif}main{max-width:880px;margin:auto;padding:24px}svg{display:block;width:100%;height:auto;margin:20px auto}h3{color:#176b78}li{margin:9px 0}.note{background:#e8f5f2;padding:14px;border-radius:10px}kbd{background:#e8edf2;border:1px solid #bdcbd5;border-radius:4px;padding:2px 6px;font:inherit}a{color:#176b78}</style></head><body><main><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 760 380\" role=\"img\" aria-label=\"Примерна картичка: правоъгълник, кръг, звезда и текст Мултимедия\"><rect x=\"70\" y=\"40\" width=\"620\" height=\"300\" fill=\"#c9e8ef\"/><circle cx=\"570\" cy=\"125\" r=\"52\" fill=\"#f3bd45\"/><path d=\"M190 78 L208 118 L252 123 L219 153 L228 197 L190 175 L152 197 L161 153 L128 123 L172 118 Z\" fill=\"#e47743\"/><text x=\"380\" y=\"280\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"48\" fill=\"#17354d\">Мултимедия</text></svg><ol><li>Избери <strong>Text / Текст</strong> — инструмента с буквата A — или натисни <kbd>F8</kbd>.</li><li><strong>Щракни веднъж</strong> в долната част на правоъгълника и напиши <strong>Мултимедия</strong>. Не плъзгай текстова рамка.</li><li>С <kbd>Ctrl</kbd> + <kbd>A</kbd>, докато редактираш текста, избери всички букви в този текстов обект.</li><li>От горната лента избери шрифт, например <strong>Arial</strong>, и подходящ размер. Ако надписът е твърде малък или голям, промени размера.</li><li>Щракни върху тъмен цвят в палитрата, за да се чете ясно надписът.</li></ol><p>Не добавяй втори текст. Картичката трябва да съдържа точно три фигури и един текстов обект.</p></main></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true
+        }
+      },
+      {
+        "id": "arrange",
+        "step_content": {
+          "type": "information",
+          "title": "Подреди и провери картичката",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><style>body{margin:0;background:#eef3f8;color:#17354d;font:18px/1.65 \"Segoe UI\",Arial,sans-serif}main{max-width:880px;margin:auto;padding:24px}svg{display:block;width:100%;height:auto;margin:20px auto}h3{color:#176b78}li{margin:9px 0}.note{background:#e8f5f2;padding:14px;border-radius:10px}kbd{background:#e8edf2;border:1px solid #bdcbd5;border-radius:4px;padding:2px 6px;font:inherit}a{color:#176b78}</style></head><body><main><ol><li>Натисни <kbd>F1</kbd> за инструмента <strong>Select / Избор</strong>.</li><li>Щракни върху фигура или върху текста и плъзни, за да го преместиш. Подреди кръга и звездата над надписа.</li><li>За промяна на размер плъзни ъглова стрелка на избрания обект. Задръж <kbd>Ctrl</kbd>, за да запазиш пропорциите.</li><li>Ако правоъгълникът закрива другите обекти, избери само него и натисни <kbd>End</kbd>, за да го изпратиш най-отзад.</li><li>Провери, че цялата картичка е в бялата страница, надписът се чете и всички три фигури се виждат.</li></ol><p class=\"note\">При грешка използвай Ctrl + Z. Ако случайно си създал излишен обект, избери само него и натисни Delete.</p><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 760 380\" role=\"img\" aria-label=\"Примерна картичка: правоъгълник, кръг, звезда и текст Мултимедия\"><rect x=\"70\" y=\"40\" width=\"620\" height=\"300\" fill=\"#c9e8ef\"/><circle cx=\"570\" cy=\"125\" r=\"52\" fill=\"#f3bd45\"/><path d=\"M190 78 L208 118 L252 123 L219 153 L228 197 L190 175 L152 197 L161 153 L128 123 L172 118 Z\" fill=\"#e47743\"/><text x=\"380\" y=\"280\" text-anchor=\"middle\" font-family=\"sans-serif\" font-size=\"48\" fill=\"#17354d\">Мултимедия</text></svg></main></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true
+        }
+      },
+      {
+        "id": "save",
+        "step_content": {
+          "type": "information",
+          "title": "Запиши изображението на диска като SVG",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><style>body{margin:0;background:#eef3f8;color:#17354d;font:18px/1.65 \"Segoe UI\",Arial,sans-serif}main{max-width:880px;margin:auto;padding:24px}svg{display:block;width:100%;height:auto;margin:20px auto}h3{color:#176b78}li{margin:9px 0}.note{background:#e8f5f2;padding:14px;border-radius:10px}kbd{background:#e8edf2;border:1px solid #bdcbd5;border-radius:4px;padding:2px 6px;font:inherit}a{color:#176b78}</style></head><body><main><ol><li>Избери <strong>File → Save As…</strong> (Файл → Записване като…) или натисни <kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>S</kbd>.</li><li>Избери папката <strong>Documents / Документи</strong>. В нея създай папка <strong>Multimedia</strong> чрез бутона за нова папка и я отвори. Ако вече съществува, използвай нея.</li><li>В полето за име напиши <strong>11-Multimedia-Ime-Familia.svg</strong>. Замени Ime-Familia със своето име и фамилия.</li><li>В полето за тип избери <strong>Inkscape SVG (*.svg)</strong> и натисни <strong>Save / Запиши</strong>.</li><li>След всяка следваща промяна натискай <kbd>Ctrl</kbd> + <kbd>S</kbd>, за да обновиш записания файл.</li></ol><p>SVG запазва векторните обекти и текста за бъдещо редактиране. За тази мисия предаваш <strong>SVG файл</strong>, а не снимка на екрана.</p><p><a href=\"https://inkscape-manuals.readthedocs.io/en/latest/saving.html\">Помощ за записване на файлове — Inkscape Beginners’ Guide</a></p></main></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true
+        }
+      },
+      {
+        "id": "check-file",
+        "step_content": {
+          "type": "information",
+          "title": "Провери записания файл преди предаване",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><style>body{margin:0;background:#eef3f8;color:#17354d;font:18px/1.65 \"Segoe UI\",Arial,sans-serif}main{max-width:880px;margin:auto;padding:24px}svg{display:block;width:100%;height:auto;margin:20px auto}h3{color:#176b78}li{margin:9px 0}.note{background:#e8f5f2;padding:14px;border-radius:10px}kbd{background:#e8edf2;border:1px solid #bdcbd5;border-radius:4px;padding:2px 6px;font:inherit}a{color:#176b78}</style></head><body><main><ol><li>Натисни <kbd>Ctrl</kbd> + <kbd>S</kbd> за последен запис.</li><li>Избери <strong>File → Open</strong> (Файл → Отвори) или <kbd>Ctrl</kbd> + <kbd>O</kbd>. Отиди в <strong>Документи → Multimedia</strong> и отвори своя SVG файл.</li><li>Провери дали се показват правоъгълникът, кръгът, звездата и надписът <strong>Мултимедия</strong>.</li><li>С инструмента за избор щракни върху кръга. Ако се избира отделно, обектите са запазени като редактируеми елементи.</li><li>Провери името на файла. Запомни папката — от нея ще го избереш за предаване.</li></ol><p class=\"note\">Готовият резултат е една SVG рисунка с три фигури и един текстов обект. Ако направиш поправка при проверката, запиши я с Ctrl + S.</p></main></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true
+        }
+      },
+      {
+        "id": "submit",
+        "step_content": {
+          "type": "file",
+          "title": "Предай готовото изображение като файл",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><style>body{margin:0;background:#eef3f8;color:#17354d;font:18px/1.65 \"Segoe UI\",Arial,sans-serif}main{max-width:880px;margin:auto;padding:24px}svg{display:block;width:100%;height:auto;margin:20px auto}h3{color:#176b78}li{margin:9px 0}.note{background:#e8f5f2;padding:14px;border-radius:10px}kbd{background:#e8edf2;border:1px solid #bdcbd5;border-radius:4px;padding:2px 6px;font:inherit}a{color:#176b78}</style></head><body><main><p>Прикачи готовия си файл <strong>11-Multimedia-Ime-Familia.svg</strong>.</p><ol><li>В тази стъпка използвай бутона за прилагане на файл.</li><li>Отвори <strong>Документи → Multimedia</strong> и избери своя <strong>.svg</strong> файл.</li><li>Провери, че се показва името на правилния файл, преди да приключиш мисията.</li></ol><p>Предай <strong>един SVG файл</strong>, който съдържа правоъгълник, кръг, звезда и един текст „Мултимедия“.</p></main></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true
+        }
+      }
+    ]
+  },
+  "mission_rules": {
+    "allow_back_navigation": true,
+    "show_progress_panel": true
+  }
+}

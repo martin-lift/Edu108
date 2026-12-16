@@ -193,6 +193,68 @@
         }
       },
       {
+        "id": "raster-vector-conversion",
+        "step_content": {
+          "type": "information",
+          "title": "Преобразуване от векторно към растерно и обратно",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><style>body{margin:0;background:#eef3f8;color:#17354d;font:18px/1.65 Segoe UI,Arial,sans-serif}main{max-width:880px;margin:auto;padding:24px}section{background:white;border-radius:18px;padding:24px;margin:20px 0}svg,img{display:block;max-width:100%;height:auto;margin:18px auto}h1,h2,h3{line-height:1.25}h2{color:#176b78}li{margin:8px 0}.note{background:#e8f5f2;padding:14px;border-radius:10px}table{border-collapse:collapse;width:100%}td,th{border:1px solid #cbd6df;padding:10px;text-align:left}details{background:#eef3f8;padding:12px;margin-top:16px}</style></head><body><main><h2>От векторно към растерно</h2><p><strong>Векторно изображение лесно може да се запише като растерно с определени размери.</strong> Избираме ширина и височина в пиксели, например 800 × 600, и програмата изчислява цветовете на пикселите. Това се нарича <strong>растеризация</strong>. Полученият файл може да бъде PNG или JPEG.</p><p>Например векторно лого може да се експортира като PNG с ширина 200 px за малка картинка или 2000 px за по-голяма. Растерната версия вече има фиксиран брой пиксели. Запазваме и векторния оригинал, за да можем по-късно да създадем версия с други размери.</p><figure style=\"margin:24px 0\"><img src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/multimedia/raster-vector-images/images/raster-vector-conversion.svg\" width=\"880\" height=\"450\" alt=\"Векторен кръг и негово представяне като мрежа от пиксели. Растеризацията използва избрани размери, а обратната векторизация изисква проследяване или прерисуване.\"><figcaption>Схематичен пример: от геометричен обект към пиксели и обратно. Пикселите са показани едри, за да се виждат.</figcaption></figure><h2>От растерно към векторно</h2><p><strong>Обратното преобразуване е по-трудно, а точното възстановяване на първоначалните векторни обекти може да е невъзможно.</strong> Растерът пази цветове на пиксели, но не казва кои от тях са били кръг, линия или отделен обект. Разполагаме с няколко възможности:</p><ul><li><strong>Автоматично проследяване (векторизация).</strong> Програма открива цветни области и контури и ги превръща във векторни форми. Подходящо е най-вече за ясни лога, силуети и прости рисунки. Често се налага поправяне на получените контури.</li><li><strong>Ръчно прерисуване.</strong> Поставяме растерната картинка като образец и изграждаме върху нея отсечки, кръгове и криви. Това изисква време и работа, но позволява контрол върху формите.</li><li><strong>Запазване на растера или опростяване на изображението.</strong> Снимка с много детайли и плавни преходи обикновено е по-подходящо да остане растерна. Можем да я превърнем в опростена векторна илюстрация, но тя ще е приближение с променен вид.</li></ul><p class=\"note\"><strong>Важно:</strong> липсващите детайли от малка или размазана снимка не могат надеждно да се възстановят само чрез векторизация. Поставянето на PNG в SVG файл също не го превръща във векторни обекти.</p></main></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true
+        }
+      },
+      {
+        "id": "conversion-check",
+        "step_content": {
+          "type": "multiple_choice",
+          "title": "Провери: преобразуване на изображения",
+          "instruction": "Кои твърдения за преобразуването на изображения са верни? Избери всички верни отговори.",
+          "instruction_format": "text",
+          "options": [
+            {
+              "id": "rasterize-size",
+              "text": "При запис на векторна рисунка като растерно изображение можем да изберем ширина и височина в пиксели."
+            },
+            {
+              "id": "photo-perfect",
+              "text": "Всяка снимка може автоматично да се превърне в прост векторен файл, който възпроизвежда точно всички нейни детайли."
+            },
+            {
+              "id": "trace-simple",
+              "text": "Автоматичната векторизация е подходяща най-вече за ясни лога, силуети и прости рисунки, но резултатът може да се нуждае от поправки."
+            },
+            {
+              "id": "manual-redraw",
+              "text": "Растерна рисунка може да служи като образец за ръчно прерисуване с векторни обекти."
+            },
+            {
+              "id": "svg-embed",
+              "text": "Поставянето на PNG изображение в SVG файл автоматично го превръща в редактируеми векторни форми."
+            },
+            {
+              "id": "missing-detail",
+              "text": "Векторизацията не гарантира възстановяване на детайлите, които липсват в малко или размазано растерно изображение."
+            }
+          ],
+          "correct_option_ids": [
+            "rasterize-size",
+            "trace-simple",
+            "manual-redraw",
+            "missing-detail"
+          ],
+          "feedback": "Верни са твърденията за избраните размери в пиксели, автоматичното проследяване на прости изображения, ръчното прерисуване и ограниченията при липсващи детайли.\n\n• При растеризация програмата изчислява пикселите за избраните ширина и височина. Полезно е да запазим векторния оригинал за други размери.\n• Автоматичното проследяване превръща откритите области и контури във форми. При ясни лога и силуети това е по-лесно, но често трябват поправки.\n• При ръчно прерисуване човек изгражда векторните обекти по растерния образец.\n• Липсващите детайли не могат надеждно да се възстановят само чрез векторизация.\n\nНеверни са обещанието за точно автоматично преобразуване на всяка снимка в прост векторен файл и твърдението, че поставянето на PNG в SVG създава векторни форми. Сложната снимка може да изисква множество форми или опростяване, а вграденото PNG остава растерно."
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "do_not_shuffle_answers": false,
+          "automatic_feedback": true,
+          "allow_ai_hint": false
+        }
+      },
+      {
         "id": "raster-vector-difference",
         "step_content": {
           "type": "open_answer",
@@ -213,7 +275,7 @@
         "step_content": {
           "type": "information",
           "title": "Обобщение на урока",
-          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><style>body{margin:0;background:#eef3f8;color:#17354d;font:18px/1.65 Segoe UI,Arial,sans-serif}main{max-width:880px;margin:auto;padding:24px}section{background:white;border-radius:18px;padding:24px;margin:20px 0}svg,img{display:block;max-width:100%;height:auto;margin:18px auto}h1,h2,h3{line-height:1.25}h2{color:#176b78}li{margin:8px 0}.note{background:#e8f5f2;padding:14px;border-radius:10px}table{border-collapse:collapse;width:100%}td,th{border:1px solid #cbd6df;padding:10px;text-align:left}details{background:#eef3f8;padding:12px;margin-top:16px}</style></head><body><main><p>В този урок научи как се изграждат растерните и векторните изображения и как се държат при увеличение.</p><ul><li><strong>Растерното изображение</strong> е мрежа от цветни пиксели. Подходящо е за снимки и богати цветови преходи. При силно увеличение могат да се видят пиксели или размазване.</li><li><strong>Векторното изображение</strong> описва геометрични обекти чрез координати и свойства. При увеличение контурите се преизчисляват и остават гладки. Подходящо е за лога, икони, схеми и илюстрации.</li><li><strong>Отсечките</strong> изграждат прави контури и многоъгълници. <strong>Кръговете и елипсите</strong> създават кръгли и овални форми. <strong>Кривите на Безие</strong> позволяват плавни очертания.</li><li><strong>Запълването и контурът</strong> определят цветовете на вътрешната област и очертанието на обектите.</li><li><strong>PNG и JPEG</strong> са растерни формати. <strong>SVG</strong> е векторен формат и може да съдържа и растерни изображения. Експортирането на векторна рисунка като PNG създава растерна версия.</li></ul><p class=\"note\"><strong>Запомни:</strong> растерното изображение е изградено от цветни пиксели (точки), а векторното — от геометрични обекти. При силно увеличение растерът може да изглежда на квадратчета или размазан, докато векторните контури остават гладки. Затова растерът е подходящ за снимки, а векторът — за лога, икони и схеми, които ще използваме в различни размери.</p></main></body></html>",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><style>body{margin:0;background:#eef3f8;color:#17354d;font:18px/1.65 Segoe UI,Arial,sans-serif}main{max-width:880px;margin:auto;padding:24px}section{background:white;border-radius:18px;padding:24px;margin:20px 0}svg,img{display:block;max-width:100%;height:auto;margin:18px auto}h1,h2,h3{line-height:1.25}h2{color:#176b78}li{margin:8px 0}.note{background:#e8f5f2;padding:14px;border-radius:10px}table{border-collapse:collapse;width:100%}td,th{border:1px solid #cbd6df;padding:10px;text-align:left}details{background:#eef3f8;padding:12px;margin-top:16px}</style></head><body><main><p>В този урок научи как се изграждат растерните и векторните изображения и как се държат при увеличение.</p><ul><li><strong>Растерното изображение</strong> е мрежа от цветни пиксели. Подходящо е за снимки и богати цветови преходи. При силно увеличение могат да се видят пиксели или размазване.</li><li><strong>Векторното изображение</strong> описва геометрични обекти чрез координати и свойства. При увеличение контурите се преизчисляват и остават гладки. Подходящо е за лога, икони, схеми и илюстрации.</li><li><strong>Отсечките</strong> изграждат прави контури и многоъгълници. <strong>Кръговете и елипсите</strong> създават кръгли и овални форми. <strong>Кривите на Безие</strong> позволяват плавни очертания.</li><li><strong>Запълването и контурът</strong> определят цветовете на вътрешната област и очертанието на обектите.</li><li><strong>PNG и JPEG</strong> са растерни формати. <strong>SVG</strong> е векторен формат и може да съдържа и растерни изображения.</li></ul><p class=\"note\"><strong>Запомни:</strong> растерното изображение е изградено от цветни пиксели (точки), а векторното — от геометрични обекти. При силно увеличение растерът може да изглежда на квадратчета или размазан, докато векторните контури остават гладки. Затова растерът е подходящ за снимки, а векторът — за лога, икони и схеми, които ще използваме в различни размери.</p></main></body></html>",
           "instruction_format": "html"
         },
         "step_rules": {

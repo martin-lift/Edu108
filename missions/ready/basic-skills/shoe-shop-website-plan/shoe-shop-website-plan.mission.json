@@ -1,0 +1,42 @@
+{
+  "mission_version": 4,
+  "mission_id": "7c91d3de-c64d-46f7-a4e1-af515bfd8d77",
+  "mission_content": {
+    "title": "Планирай удобен сайт за спортни обувки",
+    "description": "Свържи нуждите на магазина и посетителите с решенията в готов план за сайт. Обоснови избора в свързан текст и получи AI обратна връзка.",
+    "category": "Базови умения",
+    "content_format": "html",
+    "steps": [
+      {
+        "id": "needs-and-website-plan",
+        "step_content": {
+          "type": "information",
+          "title": "От нуждите на посетителите до готовия план",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><style>body{margin:0;background:#fff;color:#20354c;font:19px/1.65 \"Segoe UI\",Arial,sans-serif}main{max-width:900px;margin:auto;padding:22px}h2{font-size:24px;color:#146b80;margin:24px 0 10px}p,li{margin:12px 0}.focus{padding:15px 19px;background:#e7f5ef;border-left:5px solid #269378;border-radius:8px}.example{padding:15px 19px;background:#fff3db;border-left:5px solid #e4ad3b;border-radius:8px}table{width:100%;border-collapse:collapse;font-size:18px}td,th{border:1px solid #c9dce5;padding:11px;text-align:left;vertical-align:top}th{background:#e6f0f6}figure{margin:20px 0}img{display:block;width:100%;height:auto}figcaption{font-size:14px;color:#52687d;margin-top:8px}@media(max-width:550px){main{padding:14px}td,th{font-size:16px;padding:8px}}</style></head><body><main><p>Преди да изберем цветовете и страниците на един сайт, трябва да разберем <strong>за кого е предназначен и какво трябва да помага на хората да правят</strong>. След това свързваме решенията в плана с тези нужди.</p>\n<h2>Нуждите на магазина и посетителите</h2>\n<p>Магазин за спортни обувки иска сайт, който да представя предлаганите продукти и да помага на ученици и родители да намират подходящи обувки. Магазинът има следните изисквания:</p>\n<ul><li>Посетителите да намират лесно модели за <strong>конкретен спорт и размер</strong>.</li><li>Преди да изберат продукт, да виждат <strong>цената и наличните размери</strong>.</li><li>Да могат да разгледат <strong>външния вид, материала и предназначението</strong> на обувките.</li><li>Информацията да е <strong>четима и подредена последователно</strong> във всички продуктови страници.</li><li>Посетителят да може да <strong>запази няколко интересни модела в списък</strong>, докато разглежда останалите.</li></ul>\n<h2>Готовият план</h2>\n<figure><img src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/8_class/information-technology/static-website-planning/illustrations/shoe-plan.svg\" width=\"1100\" height=\"446\" alt=\"План на сайт: посетителят търси обувки по размер и спорт; продуктът има снимки, цена, материал и размери; категориите са Бягане, Футбол и Зала.\"><figcaption>Примерна схема на връзката между посетител, продукт и структура.</figcaption></figure>\n<table><tr><th>Част от плана</th><th>Предложено решение</th></tr>\n<tr><td>Структура</td><td>Начална страница, каталог с категории „Бягане“, „Футбол“ и „Зала“, отделна страница за всеки модел и страница „Контакти“.</td></tr>\n<tr><td>Намиране на продукти</td><td>В каталога има филтри по спорт и наличен размер. Филтърът оставя видими продуктите, които отговарят на избраните условия.</td></tr>\n<tr><td>Продуктова страница</td><td>Име на модела, снимки с възможност за увеличаване, цена, материал, налични размери и описание за какъв спорт е подходящ.</td></tr>\n<tr><td>Списък с избрани модели</td><td>Бутон „Добави в избрани“ и достъпен списък, от който посетителят може да отвори отново запазените модели. Списъкът не означава, че е направена поръчка.</td></tr>\n<tr><td>Оформление и навигация</td><td>Светъл фон, тъмен четим текст и зелен акцент за основните действия. Менюто е на едно и също място, а данните за всеки продукт са подредени в еднакъв ред.</td></tr></table>\n<h2>Как обосноваваме решение?</h2>\n<p>Не е достатъчно да кажем „В сайта има филтър“. Трябва да обясним <strong>на кого помага, за какво и по какъв начин</strong>.</p>\n<p class=\"example\"><strong>Пример:</strong> Посетител търси обувки номер 40. Филтърът по наличен размер му показва само моделите, които се предлагат в този размер. Така не се налага да отваря всяка продуктова страница, за да проверява дали обувките му стават.</p>\n<p>Категорията обединява продукти с общо предназначение, например „Футбол“. Филтърът стеснява показаните резултати според избрани условия. Продуктовата страница дава подробности за конкретен модел, а списъкът с избрани запазва интересните модели за повторно разглеждане.</p>\n<p class=\"focus\"><strong>Нужда → решение → полза за посетителя.</strong> Един план се оценява според това дали помага да се изпълнят описаните задачи. Ако откриеш непокрита нужда, посочи я конкретно и предложи подходящо допълнение.</p></main></body></html>"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "explain-website-plan",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Как планът отговаря на нуждите?",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><style>body{margin:0;background:#fff;color:#20354c;font:19px/1.65 \"Segoe UI\",Arial,sans-serif}main{max-width:900px;margin:auto;padding:22px}h2{font-size:24px;color:#146b80;margin:24px 0 10px}p,li{margin:12px 0}.focus{padding:15px 19px;background:#e7f5ef;border-left:5px solid #269378;border-radius:8px}.example{padding:15px 19px;background:#fff3db;border-left:5px solid #e4ad3b;border-radius:8px}table{width:100%;border-collapse:collapse;font-size:18px}td,th{border:1px solid #c9dce5;padding:11px;text-align:left;vertical-align:top}th{background:#e6f0f6}figure{margin:20px 0}img{display:block;width:100%;height:auto}figcaption{font-size:14px;color:#52687d;margin-top:8px}@media(max-width:550px){main{padding:14px}td,th{font-size:16px;padding:8px}}</style></head><body><main><p><strong>Обясни как готовият план отговаря на нуждите на магазина и неговите посетители.</strong> Използвай описаните изисквания и решения от предходната стъпка.</p>\n<p>Напиши един свързан текст, в който:</p>\n<ol><li><strong>Свържеш поне четири решения с конкретни нужди.</strong> За всяко обясни на кого помага и по какъв начин. Не се ограничавай до изброяване на функции.</li><li><strong>Проследиш конкретен посетител:</strong> родител търси футболни обувки номер 38. Обясни кои части от сайта ще му помогнат да намери подходящи модели, да прецени един от тях и да го запази за повторно разглеждане.</li><li><strong>Оцениш пълнотата на плана.</strong> Посочи една от описаните нужди, която според теб е покрита недостатъчно, и предложи подобрение. Ако смяташ, че всички са покрити, обоснови това с конкретни решения от плана. Не е задължително да откриеш недостатък.</li></ol>\n<p class=\"focus\">Пиши <strong>със свои думи в 2–3 абзаца</strong>, ориентировъчно <strong>150–220 думи</strong>. За всяко избрано решение следвай връзката „нужда → решение → полза“.</p>\n<p>Преди да предадеш, провери дали си използвал конкретни примери и си разграничил филтър, продуктова страница и списък с избрани модели. След предаване ще получиш <strong>AI обратна връзка върху своя отговор</strong>.</p></main></body></html>"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "automatic_feedback": false,
+          "ai_feedback": true,
+          "allow_ai_hint": false
+        }
+      }
+    ]
+  },
+  "mission_rules": {
+    "allow_back_navigation": true,
+    "show_progress_panel": true
+  }
+}

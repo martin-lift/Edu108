@@ -193,6 +193,22 @@
         }
       },
       {
+        "id": "raster-vector-difference",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Каква е основната разлика между растерно и векторно изображение?",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><style>body{margin:0;background:#eef3f8;color:#17354d;font:18px/1.65 Segoe UI,Arial,sans-serif}main{max-width:880px;margin:auto;padding:24px}section{background:white;border-radius:18px;padding:24px;margin:20px 0}svg,img{display:block;max-width:100%;height:auto;margin:18px auto}h1,h2,h3{line-height:1.25}h2{color:#176b78}li{margin:8px 0}.note{background:#e8f5f2;padding:14px;border-radius:10px}table{border-collapse:collapse;width:100%}td,th{border:1px solid #cbd6df;padding:10px;text-align:left}details{background:#eef3f8;padding:12px;margin-top:16px}</style></head><body><main><p>Каква е основната разлика между растерно и векторно изображение?</p></main></body></html>",
+          "instruction_format": "html",
+          "reference_answer": "Растерното изображение е мрежа от пиксели, всеки със свой цвят. Векторното изображение описва геометрични обекти — точки, отсечки, кръгове и криви — чрез координати и свойства. При силно увеличение на растер могат да се видят пиксели или размазване, а векторните контури се преизчисляват и остават гладки. Основната разлика е начинът, по който се описва и съхранява изображението: като пиксели или като геометрични обекти."
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true,
+          "ai_feedback": false
+        }
+      },
+      {
         "id": "raster-vector-conversion",
         "step_content": {
           "type": "information",
@@ -313,22 +329,6 @@
           "do_not_shuffle_answers": false,
           "automatic_feedback": true,
           "allow_ai_hint": false
-        }
-      },
-      {
-        "id": "raster-vector-difference",
-        "step_content": {
-          "type": "open_answer",
-          "title": "Каква е основната разлика между растерно и векторно изображение?",
-          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><style>body{margin:0;background:#eef3f8;color:#17354d;font:18px/1.65 Segoe UI,Arial,sans-serif}main{max-width:880px;margin:auto;padding:24px}section{background:white;border-radius:18px;padding:24px;margin:20px 0}svg,img{display:block;max-width:100%;height:auto;margin:18px auto}h1,h2,h3{line-height:1.25}h2{color:#176b78}li{margin:8px 0}.note{background:#e8f5f2;padding:14px;border-radius:10px}table{border-collapse:collapse;width:100%}td,th{border:1px solid #cbd6df;padding:10px;text-align:left}details{background:#eef3f8;padding:12px;margin-top:16px}</style></head><body><main><p>Каква е основната разлика между растерно и векторно изображение?</p></main></body></html>",
-          "instruction_format": "html",
-          "reference_answer": "Растерното изображение е мрежа от пиксели, всеки със свой цвят. Векторното изображение описва геометрични обекти — точки, отсечки, кръгове и криви — чрез координати и свойства. При силно увеличение на растер могат да се видят пиксели или размазване, а векторните контури се преизчисляват и остават гладки. Основната разлика е начинът, по който се описва и съхранява изображението: като пиксели или като геометрични обекти."
-        },
-        "step_rules": {
-          "time_limit_seconds": 0,
-          "send_progress": true,
-          "automatic_feedback": true,
-          "ai_feedback": false
         }
       },
       {

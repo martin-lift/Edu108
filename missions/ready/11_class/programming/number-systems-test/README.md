@@ -6,7 +6,7 @@
 - [Директен JSON за Student108](https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/programming/number-systems-test/number-systems-test.mission.json)
 - [Проверка на съдържанието](content-review.md)
 
-10 стъпки: 2 information, 8 open_answer.
+11 стъпки: 3 information, 8 open_answer.
 
 C# е основният език, Python е алтернатива. Кратките решения и кодът се предават в отворени отговори с предварително зададена обратна връзка. AI обратната връзка и AI подсказките са изключени. Връщането назад е разрешено, без времеви лимит. Последната стъпка обобщава до пет основни идеи.
 

@@ -6,7 +6,7 @@
 - [Директен JSON за Student108](https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/programming/loops-test/loops-test.mission.json)
 - [Проверка на съдържанието](content-review.md)
 
-7 стъпки: 2 information, 5 open_answer.
+8 стъпки: 3 information, 5 open_answer.
 
 C# е основният език, Python е алтернатива. Кратките решения и кодът се предават в отворени отговори с предварително зададена обратна връзка. AI обратната връзка и AI подсказките са изключени. Връщането назад е разрешено, без времеви лимит. Последната стъпка обобщава до пет основни идеи.
 

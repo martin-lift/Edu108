@@ -1,0 +1,245 @@
+{
+  "mission_version": 4,
+  "mission_id": "0f405bf1-0a38-43b3-8d8c-89325134b4a7",
+  "next_mission_id": "4ebd028e-b4ac-43d6-ad3e-64c019d766af",
+  "mission_content": {
+    "title": "Цикъл с предварително условие",
+    "description": "Учебна мисия с обяснения, конкретни проверки и предварително зададена обратна връзка. C# е основен език, Python е алтернатива.",
+    "class_name": "11. клас",
+    "subject": "Програмиране",
+    "category": "Основи на програмирането",
+    "lesson": "46. Цикъл с предварително условие",
+    "content_format": "html",
+    "steps": [
+      {
+        "id": "step-1",
+        "step_content": {
+          "type": "information",
+          "title": "За какво е този урок?",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><style>*{box-sizing:border-box}html{color-scheme:light}body{font-family:Arial,sans-serif;line-height:1.6;color:#202b33;background:#fff;margin:0}main{max-width:980px;margin:auto;padding:20px}p,li{overflow-wrap:anywhere}h2,h3{color:#183b56}h3{font-size:1.05rem}pre{padding:14px;background:#eef3f7;border:1px solid #d5e0e9;white-space:pre;overflow:auto;line-height:1.5;tab-size:4}code{font-family:Consolas,monospace}p code,li code{background:#edf2f5;padding:2px 4px}table{border-collapse:collapse;width:100%;margin:16px 0}th,td{border:1px solid #aebfca;padding:8px;text-align:left}th{background:#edf3f7}.table-scroll{overflow:auto}figure{margin:20px 0}figure img{display:block;width:100%;height:auto;min-width:0}figcaption{font-size:.92rem;color:#536576;margin-top:8px}details{border:1px solid #bbcbd5;padding:12px 15px;margin:18px 0}summary{cursor:pointer;color:#174c79}.python-alternative{background:#fafcfd}.code-grid{display:block}.note,.example,.core,.online-input,.contract{padding:12px 16px;background:#f3f7fa;border-left:4px solid #52738a;margin:16px 0}.sample-input,.output{background:#f8fafb}a{color:#174c79;text-underline-offset:3px}li{margin:7px 0}@media(max-width:700px){main{padding:14px}pre{padding:10px}th,td{padding:6px}}</style></head><body><main><p class=\"lead\">При while условието се проверява преди всяка итерация, включително преди първата. Затова тялото може да не се изпълни нито веднъж.</p><aside class=\"online-lab\" aria-label=\"Работа онлайн\"><p><strong>Основна работа:</strong> <a href=\"https://dotnetfiddle.net/\">C# — .NET Fiddle</a>. <strong>Алтернатива:</strong> <a href=\"https://www.programiz.com/python-programming/online-compiler/\">Python — Programiz</a>.</p><details><summary>Как да изпълниш пример</summary><p>Замени целия код в съответния редактор с примера за избрания език и натисни Run. В .NET Fiddle избери Language: C#, Project Type: Console, съвременна .NET версия и Auto Run: No. Примерите използват кратък C# запис; не ги вмъквай в предварителния Main. В Programiz използвай main.py и Output. При вход въвеждай всяка стойност в конзолата на отделен ред с Enter.</p></details></aside><p><strong>Цел:</strong> Да използваш while и когато тялото няма нито едно изпълнение.</p><figure><img style=\"width:100%;height:auto\" alt=\"Вход n → n &gt; 0? → Покажи и намали → Край\" src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/programming/assets/2bbb27473c5d8b164a2a.svg\"><figcaption>Проследи основната връзка в темата.</figcaption></figure></main></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true
+        }
+      },
+      {
+        "id": "step-2",
+        "step_content": {
+          "type": "information",
+          "title": "Зависимост от входа",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><style>*{box-sizing:border-box}html{color-scheme:light}body{font-family:Arial,sans-serif;line-height:1.6;color:#202b33;background:#fff;margin:0}main{max-width:980px;margin:auto;padding:20px}p,li{overflow-wrap:anywhere}h2,h3{color:#183b56}h3{font-size:1.05rem}pre{padding:14px;background:#eef3f7;border:1px solid #d5e0e9;white-space:pre;overflow:auto;line-height:1.5;tab-size:4}code{font-family:Consolas,monospace}p code,li code{background:#edf2f5;padding:2px 4px}table{border-collapse:collapse;width:100%;margin:16px 0}th,td{border:1px solid #aebfca;padding:8px;text-align:left}th{background:#edf3f7}.table-scroll{overflow:auto}figure{margin:20px 0}figure img{display:block;width:100%;height:auto;min-width:0}figcaption{font-size:.92rem;color:#536576;margin-top:8px}details{border:1px solid #bbcbd5;padding:12px 15px;margin:18px 0}summary{cursor:pointer;color:#174c79}.python-alternative{background:#fafcfd}.code-grid{display:block}.note,.example,.core,.online-input,.contract{padding:12px 16px;background:#f3f7fa;border-left:4px solid #52738a;margin:16px 0}.sample-input,.output{background:#f8fafb}a{color:#174c79;text-underline-offset:3px}li{margin:7px 0}@media(max-width:700px){main{padding:14px}pre{padding:10px}th,td{padding:6px}}</style></head><body><main><p>Краят на броенето може да е зададен в кода или да зависи от въведена стойност. Сега потребителят ще въведе неотрицателно цяло n. Ще броим от n надолу до 1. При 0 няма число за извеждане и преминаваме направо след цикъла.</p><h3>Обратно броене</h3><p>Всяка итерация намалява положителното n с 1, така че в крайна сметка то достига 0.</p><div class=\"online-input\"><p><strong>Вход за този тест — по един ред:</strong></p><pre class=\"sample-input\">3</pre><p>След Run въведи редовете последователно в конзолата и натискай Enter. Ако програмата чака без съобщение, щракни след знака &gt; в .NET Fiddle; за Python използвай Output на Programiz. Показаните по-долу изходни редове не включват въведения от теб текст.</p></div><div class=\"code-grid main-language\"><div><h3>C#</h3><pre><code data-language=\"csharp\">using System;\n\nint n = int.Parse(Console.ReadLine() ?? \"\");\nwhile (n &gt; 0)\n{\n    Console.WriteLine(n);\n    n = n - 1;\n}\nConsole.WriteLine(\"Готово\");</code></pre></div></div><details class=\"python-alternative\"><summary>Алтернатива: Python</summary><pre><code data-language=\"python\">n = int(input())\nwhile n &gt; 0:\n    print(n)\n    n = n - 1\nprint(\"Готово\")</code></pre></details><p><strong>Изход на програмата (Python и C#):</strong></p><pre class=\"output\">3\n2\n1\nГотово</pre><div class=\"table-scroll\"><figure><img style=\"width:100%;height:auto\" alt=\"Таблица: n преди проверката | n &gt; 0 | Показваме | n след тялото; 3 | вярно | 3 | 2; 2 | вярно | 2 | 1; 1 | вярно | 1 | 0; 0 | невярно | няма ново число | без промяна\" src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/programming/assets/23fef6e0617665926069.svg\"><figcaption>Сравни данните по редове и колони.</figcaption></figure></div></main></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true
+        }
+      },
+      {
+        "id": "step-3",
+        "step_content": {
+          "type": "multiple_choice",
+          "title": "Провери нулата повторения",
+          "instruction": "<p>Броим от неотрицателно n надолу до 1 с while (n &gt; 0). Кои твърдения са верни?</p><p>Избери всички верни твърдения.</p>",
+          "instruction_format": "html",
+          "options": [
+            {
+              "id": "option-1",
+              "text": "При n = 0 няма число за извеждане от тялото."
+            },
+            {
+              "id": "option-2",
+              "text": "При n = 1 първо се показва 0."
+            },
+            {
+              "id": "option-3",
+              "text": "При n = 3 намаляваме стойността след извеждането."
+            },
+            {
+              "id": "option-4",
+              "text": "Невярната първа проверка задължително изпълнява тялото веднъж."
+            },
+            {
+              "id": "option-5",
+              "text": "Началното n = 0 означава безкрайно повторение."
+            },
+            {
+              "id": "option-6",
+              "text": "Условието n > 0 включва нулата в извежданата редица."
+            }
+          ],
+          "correct_option_ids": [
+            "option-1",
+            "option-3"
+          ],
+          "feedback": "При 0 условието е невярно още в началото. При положително n първо го показваме, после намаляваме; така достигаме 0 без да я извеждаме."
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true
+        }
+      },
+      {
+        "id": "step-4",
+        "step_content": {
+          "type": "information",
+          "title": "Проверката е преди тялото",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><style>*{box-sizing:border-box}html{color-scheme:light}body{font-family:Arial,sans-serif;line-height:1.6;color:#202b33;background:#fff;margin:0}main{max-width:980px;margin:auto;padding:20px}p,li{overflow-wrap:anywhere}h2,h3{color:#183b56}h3{font-size:1.05rem}pre{padding:14px;background:#eef3f7;border:1px solid #d5e0e9;white-space:pre;overflow:auto;line-height:1.5;tab-size:4}code{font-family:Consolas,monospace}p code,li code{background:#edf2f5;padding:2px 4px}table{border-collapse:collapse;width:100%;margin:16px 0}th,td{border:1px solid #aebfca;padding:8px;text-align:left}th{background:#edf3f7}.table-scroll{overflow:auto}figure{margin:20px 0}figure img{display:block;width:100%;height:auto;min-width:0}figcaption{font-size:.92rem;color:#536576;margin-top:8px}details{border:1px solid #bbcbd5;padding:12px 15px;margin:18px 0}summary{cursor:pointer;color:#174c79}.python-alternative{background:#fafcfd}.code-grid{display:block}.note,.example,.core,.online-input,.contract{padding:12px 16px;background:#f3f7fa;border-left:4px solid #52738a;margin:16px 0}.sample-input,.output{background:#f8fafb}a{color:#174c79;text-underline-offset:3px}li{margin:7px 0}@media(max-width:700px){main{padding:14px}pre{padding:10px}th,td{padding:6px}}</style></head><body><main><p>При n = 1 проверката е вярна, показваме 1 и намаляваме до 0. Едва след това отново проверяваме. Втората проверка е невярна, затова не показваме 0. Ако задачата иска и нулата, условието и броят повторения трябва да бъдат променени съзнателно.</p><figure><img style=\"width:100%;height:auto\" alt=\"Опорни понятия: Проверката е преди тялото; При n = 1 проверката е вярна, показваме 1 и намаляваме до 0. Едва след това отново проверяваме. Втората проверка е невярна, затова не показваме 0. Ако…\" src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/programming/assets/9f62aaf4fddb3d84b6ad.svg\"><figcaption>Свържи опорните понятия с обяснението.</figcaption></figure></main></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true
+        }
+      },
+      {
+        "id": "step-5",
+        "step_content": {
+          "type": "information",
+          "title": "Изведи четни числа до граница",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><style>*{box-sizing:border-box}html{color-scheme:light}body{font-family:Arial,sans-serif;line-height:1.6;color:#202b33;background:#fff;margin:0}main{max-width:980px;margin:auto;padding:20px}p,li{overflow-wrap:anywhere}h2,h3{color:#183b56}h3{font-size:1.05rem}pre{padding:14px;background:#eef3f7;border:1px solid #d5e0e9;white-space:pre;overflow:auto;line-height:1.5;tab-size:4}code{font-family:Consolas,monospace}p code,li code{background:#edf2f5;padding:2px 4px}table{border-collapse:collapse;width:100%;margin:16px 0}th,td{border:1px solid #aebfca;padding:8px;text-align:left}th{background:#edf3f7}.table-scroll{overflow:auto}figure{margin:20px 0}figure img{display:block;width:100%;height:auto;min-width:0}figcaption{font-size:.92rem;color:#536576;margin-top:8px}details{border:1px solid #bbcbd5;padding:12px 15px;margin:18px 0}summary{cursor:pointer;color:#174c79}.python-alternative{background:#fafcfd}.code-grid{display:block}.note,.example,.core,.online-input,.contract{padding:12px 16px;background:#f3f7fa;border-left:4px solid #52738a;margin:16px 0}.sample-input,.output{background:#f8fafb}a{color:#174c79;text-underline-offset:3px}li{margin:7px 0}@media(max-width:700px){main{padding:14px}pre{padding:10px}th,td{padding:6px}}</style></head><body><main><p>За този пример входът е цяла граница от 0 до 10000. След последното извеждане броячът се увеличава още веднъж; избраният предел осигурява, че и тази стойност се побира в C# int. <strong>Стъпка</strong> е промяната на брояча между две последователни итерации. Стъпката 2 прескача нечетните стойности. При граница под 2 няма изходни редове.</p><div class=\"online-input\"><p><strong>Вход за този тест — по един ред:</strong></p><pre class=\"sample-input\">6</pre><p>След Run въведи редовете последователно в конзолата и натискай Enter. Ако програмата чака без съобщение, щракни след знака &gt; в .NET Fiddle; за Python използвай Output на Programiz. Показаните по-долу изходни редове не включват въведения от теб текст.</p></div><div class=\"code-grid main-language\"><div><h3>C#</h3><pre><code data-language=\"csharp\">using System;\n\nint limit = int.Parse(Console.ReadLine() ?? \"\");\nint i = 2;\nwhile (i &lt;= limit)\n{\n    Console.WriteLine(i);\n    i = i + 2;\n}</code></pre></div></div><details class=\"python-alternative\"><summary>Алтернатива: Python</summary><pre><code data-language=\"python\">limit = int(input())\ni = 2\nwhile i &lt;= limit:\n    print(i)\n    i = i + 2</code></pre></details><p><strong>Изход на програмата (Python и C#):</strong></p><pre class=\"output\">2\n4\n6</pre><figure><img style=\"width:100%;height:auto\" alt=\"Вход: 6 → Изведи четни числа до граница → Изход: 2 4 6\" src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/programming/assets/83b4048338f5fcf5748e.svg\"><figcaption>Входът преминава през действията в програмата до показания изход.</figcaption></figure></main></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true
+        }
+      },
+      {
+        "id": "step-6",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Проследи конкретния вариант",
+          "instruction": "<p>Проследи този вариант, преди да го изпълниш. Запиши точните изходни редове и обясни кои промени или проверки ги получават.</p><p><strong>C#:</strong></p><pre><code data-language=\"csharp\">using System;\n\nint limit = int.Parse(Console.ReadLine() ?? &quot;&quot;);\nint i = 2;\nwhile (i &lt;= limit)\n{\n    Console.WriteLine(i);\n    i = i + 2;\n}</code></pre><details><summary>Алтернатива: Python</summary><pre><code data-language=\"python\">limit = int(input())\ni = 2\nwhile i &lt;= limit:\n    print(i)\n    i = i + 2</code></pre></details><p><strong>Вход — всеки ред отделно:</strong></p><pre>1</pre>",
+          "instruction_format": "html",
+          "reference_answer": "<p><strong>Няма изходни редове.</strong></p><p>Границата е 1, а първото четно число за проверка е 2. Първата проверка е невярна: няма итерации и няма изходни редове.</p>"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true,
+          "ai_feedback": false,
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "step-7",
+        "step_content": {
+          "type": "information",
+          "title": "Промяна на входната променлива",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><style>*{box-sizing:border-box}html{color-scheme:light}body{font-family:Arial,sans-serif;line-height:1.6;color:#202b33;background:#fff;margin:0}main{max-width:980px;margin:auto;padding:20px}p,li{overflow-wrap:anywhere}h2,h3{color:#183b56}h3{font-size:1.05rem}pre{padding:14px;background:#eef3f7;border:1px solid #d5e0e9;white-space:pre;overflow:auto;line-height:1.5;tab-size:4}code{font-family:Consolas,monospace}p code,li code{background:#edf2f5;padding:2px 4px}table{border-collapse:collapse;width:100%;margin:16px 0}th,td{border:1px solid #aebfca;padding:8px;text-align:left}th{background:#edf3f7}.table-scroll{overflow:auto}figure{margin:20px 0}figure img{display:block;width:100%;height:auto;min-width:0}figcaption{font-size:.92rem;color:#536576;margin-top:8px}details{border:1px solid #bbcbd5;padding:12px 15px;margin:18px 0}summary{cursor:pointer;color:#174c79}.python-alternative{background:#fafcfd}.code-grid{display:block}.note,.example,.core,.online-input,.contract{padding:12px 16px;background:#f3f7fa;border-left:4px solid #52738a;margin:16px 0}.sample-input,.output{background:#f8fafb}a{color:#174c79;text-underline-offset:3px}li{margin:7px 0}@media(max-width:700px){main{padding:14px}pre{padding:10px}th,td{padding:6px}}</style></head><body><main><p>В обратното броене използвахме самото n и след цикъла то е 0. Ако първоначалният вход е нужен по-късно, запази го и използвай отделен брояч. Във втория пример limit остава непроменено, а се променя i.</p><p>Не поставяй празна точка и запетая след while в C#: това би отделило празно тяло от желания блок. Използвай еднакво ясно оформление на всеки цикъл.</p><figure><img style=\"width:100%;height:auto\" alt=\"Опорни понятия: Промяна на входната променлива; В обратното броене използвахме самото n и след цикъла то е 0. Ако първоначалният вход е нужен по-късно, запази го и използвай отделен брояч. Във втори…\" src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/programming/assets/8650c72788ea23c8e89b.svg\"><figcaption>Свържи опорните понятия с обяснението.</figcaption></figure><details><summary>Справка за конструкциите</summary><p><a href=\"https://docs.python.org/3/tutorial/controlflow.html\">Python: официална документация</a> · <a href=\"https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/statements/iteration-statements\">C#: официална документация</a></p></details></main></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true
+        }
+      },
+      {
+        "id": "step-8",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Запази първоначалното число",
+          "instruction": "<p>Въвеждаме n = 3. След обратното броене искаме да покажем и първоначално въведеното 3. Коя променлива трябва да намаляваме — n или отделен i? Запиши началното задаване и стойностите на n и i след броенето до 1.</p>",
+          "instruction_format": "html",
+          "reference_answer": "<p>Задаваме i = n преди цикъла, проверяваме i &gt; 0 и намаляваме i. След тялото за 1 броячът i става 0, а n остава 3. Ако намаляваме самото n, ще загубим първоначалния вход.</p>"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true,
+          "ai_feedback": false,
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "step-9",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Самостоятелни задачи — задача 1",
+          "instruction": "<p>За неотрицателен вход n промени обратното броене така, че да показва и 0. Запиши условието и целия числов изход за n = 2.</p>",
+          "instruction_format": "html",
+          "reference_answer": "<p>Условието е n &gt;= 0, а след извеждането намаляваме n с 1. За n = 2 числовият изход е 2, 1, 0. След това n става −1 и условието е невярно.</p>"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true,
+          "ai_feedback": false,
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "step-10",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Самостоятелни задачи — задача 2",
+          "instruction": "<p>Броячът i започва от 2, условието е i &lt;= limit, а стъпката е +2. За limit = 7 запиши изведените стойности и крайното i.</p>",
+          "instruction_format": "html",
+          "reference_answer": "<p>Показват се 2, 4 и 6. След третото тяло i става 8, затова следващата проверка 8 &lt;= 7 е невярна. limit остава 7.</p>"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true,
+          "ai_feedback": false,
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "step-11",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Самостоятелни задачи — задача 3",
+          "instruction": "<p>За вход n = 3 искаме броене 3, 2, 1 и после достъп до първоначалния вход. Запиши фрагмент с отделен брояч i и посочи крайните n и i.</p>",
+          "instruction_format": "html",
+          "reference_answer": "<p>Преди цикъла: i = n. В условието: i &gt; 0. В тялото: извеждаме i и задаваме i = i - 1. След цикъла n = 3 и i = 0. В C# пред началното задаване декларираме int i = n;.</p>"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true,
+          "ai_feedback": false,
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "step-12",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Самостоятелни задачи — задача 4",
+          "instruction": "<p>Кое доказва, че обратното броене приключва?</p>",
+          "instruction_format": "html",
+          "reference_answer": "<p>Неотрицателната стойност намалява към границата с фиксирана положителна стъпка.</p>"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true,
+          "ai_feedback": false,
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "step-13",
+        "step_content": {
+          "type": "information",
+          "title": "Какво да запомниш",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><style>*{box-sizing:border-box}html{color-scheme:light}body{font-family:Arial,sans-serif;line-height:1.6;color:#202b33;background:#fff;margin:0}main{max-width:980px;margin:auto;padding:20px}p,li{overflow-wrap:anywhere}h2,h3{color:#183b56}h3{font-size:1.05rem}pre{padding:14px;background:#eef3f7;border:1px solid #d5e0e9;white-space:pre;overflow:auto;line-height:1.5;tab-size:4}code{font-family:Consolas,monospace}p code,li code{background:#edf2f5;padding:2px 4px}table{border-collapse:collapse;width:100%;margin:16px 0}th,td{border:1px solid #aebfca;padding:8px;text-align:left}th{background:#edf3f7}.table-scroll{overflow:auto}figure{margin:20px 0}figure img{display:block;width:100%;height:auto;min-width:0}figcaption{font-size:.92rem;color:#536576;margin-top:8px}details{border:1px solid #bbcbd5;padding:12px 15px;margin:18px 0}summary{cursor:pointer;color:#174c79}.python-alternative{background:#fafcfd}.code-grid{display:block}.note,.example,.core,.online-input,.contract{padding:12px 16px;background:#f3f7fa;border-left:4px solid #52738a;margin:16px 0}.sample-input,.output{background:#f8fafb}a{color:#174c79;text-underline-offset:3px}li{margin:7px 0}@media(max-width:700px){main{padding:14px}pre{padding:10px}th,td{padding:6px}}</style></head><body><main><ol><li>While проверява преди тялото.</li><li>Възможни са нула итерации.</li><li>Намаляването води до край.</li><li>Първоначалният вход може да се пази отделно.</li></ol><figure><img style=\"width:100%;height:auto\" alt=\"Вход n → n &gt; 0? → Покажи и намали → Край\" src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/programming/assets/2bbb27473c5d8b164a2a.svg\"><figcaption>Свържи наученото в една обща картина.</figcaption></figure></main></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true
+        }
+      }
+    ]
+  },
+  "mission_rules": {
+    "allow_back_navigation": true,
+    "show_progress_panel": true
+  }
+}

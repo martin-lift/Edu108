@@ -1,0 +1,276 @@
+{
+  "mission_version": 4,
+  "mission_id": "901f68ca-9d99-4026-8aba-52a5181c2e20",
+  "next_mission_id": "8dd929d0-71b6-4105-a715-de1766ada7e9",
+  "mission_content": {
+    "title": "Обработка на едномерен масив или списък чрез цикъл",
+    "description": "Учебна мисия с обяснения, конкретни проверки и предварително зададена обратна връзка. C# е основен език, Python е алтернатива.",
+    "class_name": "11. клас",
+    "subject": "Програмиране",
+    "category": "Основи на програмирането",
+    "lesson": "63. Обработка на едномерен масив или списък чрез цикъл",
+    "content_format": "html",
+    "steps": [
+      {
+        "id": "step-1",
+        "step_content": {
+          "type": "information",
+          "title": "За какво е този урок?",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><style>*{box-sizing:border-box}html{color-scheme:light}body{font-family:Arial,sans-serif;line-height:1.6;color:#202b33;background:#fff;margin:0}main{max-width:980px;margin:auto;padding:20px}p,li{overflow-wrap:anywhere}h2,h3{color:#183b56}h3{font-size:1.05rem}pre{padding:14px;background:#eef3f7;border:1px solid #d5e0e9;white-space:pre;overflow:auto;line-height:1.5;tab-size:4}code{font-family:Consolas,monospace}p code,li code{background:#edf2f5;padding:2px 4px}table{border-collapse:collapse;width:100%;margin:16px 0}th,td{border:1px solid #aebfca;padding:8px;text-align:left}th{background:#edf3f7}.table-scroll{overflow:auto}figure{margin:20px 0}figure img{display:block;width:100%;height:auto;min-width:0}figcaption{font-size:.92rem;color:#536576;margin-top:8px}details{border:1px solid #bbcbd5;padding:12px 15px;margin:18px 0}summary{cursor:pointer;color:#174c79}.python-alternative{background:#fafcfd}.code-grid{display:block}.note,.example,.core,.online-input,.contract{padding:12px 16px;background:#f3f7fa;border-left:4px solid #52738a;margin:16px 0}.sample-input,.output{background:#f8fafb}a{color:#174c79;text-underline-offset:3px}li{margin:7px 0}@media(max-width:700px){main{padding:14px}pre{padding:10px}th,td{padding:6px}}</style></head><body><main><p class=\"lead\">Ще приложим едно и също действие върху всеки запазен елемент. Можем да обхождаме по индекс или направо по стойност.</p><aside class=\"online-lab\" aria-label=\"Работа онлайн\"><p><strong>Основна работа:</strong> <a href=\"https://dotnetfiddle.net/\">C# — .NET Fiddle</a>. <strong>Алтернатива:</strong> <a href=\"https://www.programiz.com/python-programming/online-compiler/\">Python — Programiz</a>.</p><details><summary>Как да изпълниш пример</summary><p>Замени целия код в съответния редактор с примера за избрания език и натисни Run. В .NET Fiddle избери Language: C#, Project Type: Console, съвременна .NET версия и Auto Run: No. Примерите използват кратък C# запис; не ги вмъквай в предварителния Main. В Programiz използвай main.py и Output. При вход въвеждай всяка стойност в конзолата на отделен ред с Enter.</p></details></aside><p><strong>Цел:</strong> Да избереш обхождане по индекс или по стойност според действието.</p><figure><img style=\"width:100%;height:auto\" alt=\"Индекс → Прочети елемента → Промени позицията\" src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/programming/assets/aab3612842c484eef5f0.svg\"><figcaption>Проследи основната връзка в темата.</figcaption></figure></main></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true
+        }
+      },
+      {
+        "id": "step-2",
+        "step_content": {
+          "type": "information",
+          "title": "Кога е нужен индексът?",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><style>*{box-sizing:border-box}html{color-scheme:light}body{font-family:Arial,sans-serif;line-height:1.6;color:#202b33;background:#fff;margin:0}main{max-width:980px;margin:auto;padding:20px}p,li{overflow-wrap:anywhere}h2,h3{color:#183b56}h3{font-size:1.05rem}pre{padding:14px;background:#eef3f7;border:1px solid #d5e0e9;white-space:pre;overflow:auto;line-height:1.5;tab-size:4}code{font-family:Consolas,monospace}p code,li code{background:#edf2f5;padding:2px 4px}table{border-collapse:collapse;width:100%;margin:16px 0}th,td{border:1px solid #aebfca;padding:8px;text-align:left}th{background:#edf3f7}.table-scroll{overflow:auto}figure{margin:20px 0}figure img{display:block;width:100%;height:auto;min-width:0}figcaption{font-size:.92rem;color:#536576;margin-top:8px}details{border:1px solid #bbcbd5;padding:12px 15px;margin:18px 0}summary{cursor:pointer;color:#174c79}.python-alternative{background:#fafcfd}.code-grid{display:block}.note,.example,.core,.online-input,.contract{padding:12px 16px;background:#f3f7fa;border-left:4px solid #52738a;margin:16px 0}.sample-input,.output{background:#f8fafb}a{color:#174c79;text-underline-offset:3px}li{margin:7px 0}@media(max-width:700px){main{padding:14px}pre{padding:10px}th,td{padding:6px}}</style></head><body><main><p>Когато променяме елемент или ни трябва позицията му, обхождаме индексите от 0 до дължината минус 1. Когато само прочитаме стойности, можем да използваме <code>for value in values</code> в Python или <code>foreach (int value in values)</code> в C#.</p><p><strong>Обхождане</strong> означава последователно посещаване на елементите. foreach е новият тук C# запис: тялото се изпълнява за всяка стойност на масива в реда на позициите.</p><figure><img style=\"width:100%;height:auto\" alt=\"Опорни понятия: Кога е нужен индексът?; Когато променяме елемент или ни трябва позицията му, обхождаме индексите от 0 до дължината минус 1. Когато само прочитаме стойности, можем да използва…\" src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/programming/assets/a16cba630a8622bfb6a2.svg\"><figcaption>Свържи опорните понятия с обяснението.</figcaption></figure></main></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true
+        }
+      },
+      {
+        "id": "step-3",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Кога е нужен индексът",
+          "instruction": "<p>За [3, 1, 4] имаме две задачи: А) намери сумата; Б) замени всеки елемент с двойния му. За коя задача е достатъчно само да прочитаме стойностите и за коя трябва да посочим позицията за присвояване? Запиши сумата и крайната поредица.</p>",
+          "instruction_format": "html",
+          "reference_answer": "<p>За А е достатъчно обхождане по стойност (foreach в C#): сумата е 8. За Б използваме индекс и присвояваме values[i] = values[i] * 2; получаваме [6, 2, 8]. Промяната на отделна локална целочислена променлива не е замяна на клетката в масива.</p>"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true,
+          "ai_feedback": false,
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "step-4",
+        "step_content": {
+          "type": "information",
+          "title": "Промени по индекс и покажи по стойност",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><style>*{box-sizing:border-box}html{color-scheme:light}body{font-family:Arial,sans-serif;line-height:1.6;color:#202b33;background:#fff;margin:0}main{max-width:980px;margin:auto;padding:20px}p,li{overflow-wrap:anywhere}h2,h3{color:#183b56}h3{font-size:1.05rem}pre{padding:14px;background:#eef3f7;border:1px solid #d5e0e9;white-space:pre;overflow:auto;line-height:1.5;tab-size:4}code{font-family:Consolas,monospace}p code,li code{background:#edf2f5;padding:2px 4px}table{border-collapse:collapse;width:100%;margin:16px 0}th,td{border:1px solid #aebfca;padding:8px;text-align:left}th{background:#edf3f7}.table-scroll{overflow:auto}figure{margin:20px 0}figure img{display:block;width:100%;height:auto;min-width:0}figcaption{font-size:.92rem;color:#536576;margin-top:8px}details{border:1px solid #bbcbd5;padding:12px 15px;margin:18px 0}summary{cursor:pointer;color:#174c79}.python-alternative{background:#fafcfd}.code-grid{display:block}.note,.example,.core,.online-input,.contract{padding:12px 16px;background:#f3f7fa;border-left:4px solid #52738a;margin:16px 0}.sample-input,.output{background:#f8fafb}a{color:#174c79;text-underline-offset:3px}li{margin:7px 0}@media(max-width:700px){main{padding:14px}pre{padding:10px}th,td{padding:6px}}</style></head><body><main><p>Първото обхождане заменя всяка стойност с двойната. Второто само показва елементите, без да използва индекс.</p><div class=\"code-grid main-language\"><div><h3>C#</h3><pre><code data-language=\"csharp\">using System;\n\nint[] values = new int[] { 3, 1, 4 };\nfor (int i = 0; i &lt; values.Length; i = i + 1)\n{\n    values[i] = values[i] * 2;\n}\nforeach (int value in values)\n{\n    Console.WriteLine(value);\n}</code></pre></div></div><details class=\"python-alternative\"><summary>Алтернатива: Python</summary><pre><code data-language=\"python\">values = [3, 1, 4]\nfor i in range(len(values)):\n    values[i] = values[i] * 2\nfor value in values:\n    print(value)</code></pre></details><p><strong>Изход на програмата (Python и C#):</strong></p><pre class=\"output\">6\n2\n8</pre><div class=\"table-scroll\"><figure><img style=\"width:100%;height:auto\" alt=\"Таблица: Индекс | Преди | След умножение по 2; 0 | 3 | 6; 1 | 1 | 2; 2 | 4 | 8\" src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/programming/assets/477933c00b7ccd1ccb58.svg\"><figcaption>Сравни данните по редове и колони.</figcaption></figure></div></main></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true
+        }
+      },
+      {
+        "id": "step-5",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Проследи конкретния вариант",
+          "instruction": "<p>Проследи този вариант, преди да го изпълниш. Запиши точните изходни редове и обясни кои промени или проверки ги получават.</p><p><strong>C#:</strong></p><pre><code data-language=\"csharp\">using System;\n\nint[] values = new int[] { 2, 0, -1 };\nfor (int i = 0; i &lt; values.Length; i = i + 1)\n{\n    values[i] = values[i] * 2;\n}\nforeach (int value in values)\n{\n    Console.WriteLine(value);\n}</code></pre><details><summary>Алтернатива: Python</summary><pre><code data-language=\"python\">values = [2, 0, -1]\nfor i in range(len(values)):\n    values[i] = values[i] * 2\nfor value in values:\n    print(value)</code></pre></details><p>Няма вход от клавиатурата.</p>",
+          "instruction_format": "html",
+          "reference_answer": "<p><strong>Очакван изход:</strong></p><pre>4\n0\n-2</pre><p>Индексният цикъл удвоява 2, 0 и −1 до 4, 0 и −2. Второто обхождане само показва получените стойности.</p>"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true,
+          "ai_feedback": false,
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "step-6",
+        "step_content": {
+          "type": "information",
+          "title": "Променлива в цикъла или елемент?",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><style>*{box-sizing:border-box}html{color-scheme:light}body{font-family:Arial,sans-serif;line-height:1.6;color:#202b33;background:#fff;margin:0}main{max-width:980px;margin:auto;padding:20px}p,li{overflow-wrap:anywhere}h2,h3{color:#183b56}h3{font-size:1.05rem}pre{padding:14px;background:#eef3f7;border:1px solid #d5e0e9;white-space:pre;overflow:auto;line-height:1.5;tab-size:4}code{font-family:Consolas,monospace}p code,li code{background:#edf2f5;padding:2px 4px}table{border-collapse:collapse;width:100%;margin:16px 0}th,td{border:1px solid #aebfca;padding:8px;text-align:left}th{background:#edf3f7}.table-scroll{overflow:auto}figure{margin:20px 0}figure img{display:block;width:100%;height:auto;min-width:0}figcaption{font-size:.92rem;color:#536576;margin-top:8px}details{border:1px solid #bbcbd5;padding:12px 15px;margin:18px 0}summary{cursor:pointer;color:#174c79}.python-alternative{background:#fafcfd}.code-grid{display:block}.note,.example,.core,.online-input,.contract{padding:12px 16px;background:#f3f7fa;border-left:4px solid #52738a;margin:16px 0}.sample-input,.output{background:#f8fafb}a{color:#174c79;text-underline-offset:3px}li{margin:7px 0}@media(max-width:700px){main{padding:14px}pre{padding:10px}th,td{padding:6px}}</style></head><body><main><p>В Python присвояването value = value * 2 в цикъл по стойност не заменя целочисления елемент в списъка. То свързва името value с друг резултат. За промяна използвай values[i] = ... . В C# не присвояваме нова стойност на променливата от този foreach; за замяна на int елемент също използваме индексния for.</p><figure><img style=\"width:100%;height:auto\" alt=\"Опорни понятия: Променлива в цикъла или елемент?; В Python присвояването value = value * 2 в цикъл по стойност не заменя целочисления елемент в списъка. То свързва името value с друг резултат. За пром…\" src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/programming/assets/b5c1446f8021afd0e9f2.svg\"><figcaption>Свържи опорните понятия с обяснението.</figcaption></figure></main></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true
+        }
+      },
+      {
+        "id": "step-7",
+        "step_content": {
+          "type": "multiple_choice",
+          "title": "Избери целта на промяната",
+          "instruction": "<p>Кои твърдения разграничават прочитане от замяна на елемент?</p><p>Избери всички верни твърдения.</p>",
+          "instruction_format": "html",
+          "options": [
+            {
+              "id": "option-1",
+              "text": "За замяна използваме values[i] като цел на присвояването."
+            },
+            {
+              "id": "option-2",
+              "text": "В Python value = value * 2 само променя свързването на името value."
+            },
+            {
+              "id": "option-3",
+              "text": "В показания C# foreach не присвояваме нова стойност на управляващата променлива."
+            },
+            {
+              "id": "option-4",
+              "text": "Самото прочитане на value заменя целочисления елемент."
+            },
+            {
+              "id": "option-5",
+              "text": "Промяната на отделно име създава автоматично нова позиция в масива."
+            },
+            {
+              "id": "option-6",
+              "text": "За замяна не е нужно да посочим коя позиция променяме."
+            }
+          ],
+          "correct_option_ids": [
+            "option-1",
+            "option-2",
+            "option-3"
+          ],
+          "feedback": "Името на прочетената стойност и позицията в структурата са различни цели. За промяна на int елемент използваме индексния достъп."
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true
+        }
+      },
+      {
+        "id": "step-8",
+        "step_content": {
+          "type": "information",
+          "title": "Сума при обхождане по стойност",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><style>*{box-sizing:border-box}html{color-scheme:light}body{font-family:Arial,sans-serif;line-height:1.6;color:#202b33;background:#fff;margin:0}main{max-width:980px;margin:auto;padding:20px}p,li{overflow-wrap:anywhere}h2,h3{color:#183b56}h3{font-size:1.05rem}pre{padding:14px;background:#eef3f7;border:1px solid #d5e0e9;white-space:pre;overflow:auto;line-height:1.5;tab-size:4}code{font-family:Consolas,monospace}p code,li code{background:#edf2f5;padding:2px 4px}table{border-collapse:collapse;width:100%;margin:16px 0}th,td{border:1px solid #aebfca;padding:8px;text-align:left}th{background:#edf3f7}.table-scroll{overflow:auto}figure{margin:20px 0}figure img{display:block;width:100%;height:auto;min-width:0}figcaption{font-size:.92rem;color:#536576;margin-top:8px}details{border:1px solid #bbcbd5;padding:12px 15px;margin:18px 0}summary{cursor:pointer;color:#174c79}.python-alternative{background:#fafcfd}.code-grid{display:block}.note,.example,.core,.online-input,.contract{padding:12px 16px;background:#f3f7fa;border-left:4px solid #52738a;margin:16px 0}.sample-input,.output{background:#f8fafb}a{color:#174c79;text-underline-offset:3px}li{margin:7px 0}@media(max-width:700px){main{padding:14px}pre{padding:10px}th,td{padding:6px}}</style></head><body><main><p>Няма нужда от позиция, защото само натрупваме сумата. За празна структура началното total остава 0.</p><div class=\"code-grid main-language\"><div><h3>C#</h3><pre><code data-language=\"csharp\">using System;\n\nint[] values = new int[] { 3, -1, 4 };\nint total = 0;\nforeach (int value in values)\n{\n    total = total + value;\n}\nConsole.WriteLine(total);</code></pre></div></div><details class=\"python-alternative\"><summary>Алтернатива: Python</summary><pre><code data-language=\"python\">values = [3, -1, 4]\ntotal = 0\nfor value in values:\n    total = total + value\nprint(total)</code></pre></details><p><strong>Изход на програмата (Python и C#):</strong></p><pre class=\"output\">6</pre><figure><img style=\"width:100%;height:auto\" alt=\"Стойности в кода → Сума при обхождане по стойност → Изход: 6\" src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/programming/assets/34a593cce5c87808b8d4.svg\"><figcaption>Входът преминава през действията в програмата до показания изход.</figcaption></figure></main></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true
+        }
+      },
+      {
+        "id": "step-9",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Проследи конкретния вариант",
+          "instruction": "<p>Проследи този вариант, преди да го изпълниш. Запиши точните изходни редове и обясни кои промени или проверки ги получават.</p><p><strong>C#:</strong></p><pre><code data-language=\"csharp\">using System;\n\nint[] values = new int[] { 3, -1, -2 };\nint total = 0;\nforeach (int value in values)\n{\n    total = total + value;\n}\nConsole.WriteLine(total);</code></pre><details><summary>Алтернатива: Python</summary><pre><code data-language=\"python\">values = [3, -1, -2]\ntotal = 0\nfor value in values:\n    total = total + value\nprint(total)</code></pre></details><p>Няма вход от клавиатурата.</p>",
+          "instruction_format": "html",
+          "reference_answer": "<p><strong>Очакван изход:</strong></p><pre>0</pre><p>Натрупваме 3, −1 и −2: междинните суми са 3, 2 и 0. Показва се само крайната сума 0.</p>"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true,
+          "ai_feedback": false,
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "step-10",
+        "step_content": {
+          "type": "information",
+          "title": "Едно преминаване",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><style>*{box-sizing:border-box}html{color-scheme:light}body{font-family:Arial,sans-serif;line-height:1.6;color:#202b33;background:#fff;margin:0}main{max-width:980px;margin:auto;padding:20px}p,li{overflow-wrap:anywhere}h2,h3{color:#183b56}h3{font-size:1.05rem}pre{padding:14px;background:#eef3f7;border:1px solid #d5e0e9;white-space:pre;overflow:auto;line-height:1.5;tab-size:4}code{font-family:Consolas,monospace}p code,li code{background:#edf2f5;padding:2px 4px}table{border-collapse:collapse;width:100%;margin:16px 0}th,td{border:1px solid #aebfca;padding:8px;text-align:left}th{background:#edf3f7}.table-scroll{overflow:auto}figure{margin:20px 0}figure img{display:block;width:100%;height:auto;min-width:0}figcaption{font-size:.92rem;color:#536576;margin-top:8px}details{border:1px solid #bbcbd5;padding:12px 15px;margin:18px 0}summary{cursor:pointer;color:#174c79}.python-alternative{background:#fafcfd}.code-grid{display:block}.note,.example,.core,.online-input,.contract{padding:12px 16px;background:#f3f7fa;border-left:4px solid #52738a;margin:16px 0}.sample-input,.output{background:#f8fafb}a{color:#174c79;text-underline-offset:3px}li{margin:7px 0}@media(max-width:700px){main{padding:14px}pre{padding:10px}th,td{padding:6px}}</style></head><body><main><p>Във всеки от циклите всеки елемент се посещава точно веднъж. За n елемента има n повторения. Проверявай дали границата е самата дължина, а не предварително написано число 3: така алгоритъмът остава правилен при друга дължина.</p><figure><img style=\"width:100%;height:auto\" alt=\"Опорни понятия: Едно преминаване; Във всеки от циклите всеки елемент се посещава точно веднъж. За n елемента има n повторения. Проверявай дали границата е самата дължина, а не предвари…\" src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/programming/assets/58e34e9c3c6ee5c83a9f.svg\"><figcaption>Свържи опорните понятия с обяснението.</figcaption></figure><details><summary>Справка за конструкциите</summary><p><a href=\"https://docs.python.org/3/tutorial/datastructures.html\">Python: официална документация</a> · <a href=\"https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/builtin-types/arrays\">C#: официална документация</a></p></details></main></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true
+        }
+      },
+      {
+        "id": "step-11",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Самостоятелни задачи — задача 1",
+          "instruction": "<p>Замени умножението по 2 с добавяне на 5 към всеки елемент.</p>",
+          "instruction_format": "html",
+          "reference_answer": "<p>Променяме всяка конкретна позиция чрез values[i]. Второто обхождане показва вече променените данни.</p><p><strong>C#:</strong></p><pre><code data-language=\"csharp\">using System;\nint[] values = new int[] { 3, 1, 4 };\nfor (int i = 0; i &lt; values.Length; i = i + 1)\n{\n    values[i] = values[i] + 5;\n}\nforeach (int value in values)\n{\n    Console.WriteLine(value);\n}</code></pre><details><summary>Алтернатива: Python</summary><pre><code data-language=\"python\">values = [3, 1, 4]\nfor i in range(len(values)):\n    values[i] = values[i] + 5\nfor value in values:\n    print(value)</code></pre></details><p><strong>Самопроверка:</strong> Точният изход е 8, 6 и 9 на отделни редове.</p>"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true,
+          "ai_feedback": false,
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "step-12",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Самостоятелни задачи — задача 2",
+          "instruction": "<p>За [3, 1, 4] покажи на всеки ред индекс, интервал и стойност. Запиши индексния цикъл и трите реда.</p>",
+          "instruction_format": "html",
+          "reference_answer": "<p>C#: for (int i = 0; i &lt; values.Length; i = i + 1) { Console.WriteLine(i + \" \" + values[i]); }. Python: for i in range(len(values)): с print(i, values[i]) в отстъп. Редовете са „0 3“, „1 1“, „2 4“.</p>"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true,
+          "ai_feedback": false,
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "step-13",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Самостоятелни задачи — задача 3",
+          "instruction": "<p>Кой цикъл е удобен само за сумата?</p>",
+          "instruction_format": "html",
+          "reference_answer": "<p>Цикъл по стойност: for value / foreach.</p>"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true,
+          "ai_feedback": false,
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "step-14",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Самостоятелни задачи — задача 4",
+          "instruction": "<p>Защо промяна на value не е замяна на values[i] в Python?</p>",
+          "instruction_format": "html",
+          "reference_answer": "<p>Името и позицията в структурата са различни цели на присвояване.</p>"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true,
+          "ai_feedback": false,
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "step-15",
+        "step_content": {
+          "type": "information",
+          "title": "Какво да запомниш",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><style>*{box-sizing:border-box}html{color-scheme:light}body{font-family:Arial,sans-serif;line-height:1.6;color:#202b33;background:#fff;margin:0}main{max-width:980px;margin:auto;padding:20px}p,li{overflow-wrap:anywhere}h2,h3{color:#183b56}h3{font-size:1.05rem}pre{padding:14px;background:#eef3f7;border:1px solid #d5e0e9;white-space:pre;overflow:auto;line-height:1.5;tab-size:4}code{font-family:Consolas,monospace}p code,li code{background:#edf2f5;padding:2px 4px}table{border-collapse:collapse;width:100%;margin:16px 0}th,td{border:1px solid #aebfca;padding:8px;text-align:left}th{background:#edf3f7}.table-scroll{overflow:auto}figure{margin:20px 0}figure img{display:block;width:100%;height:auto;min-width:0}figcaption{font-size:.92rem;color:#536576;margin-top:8px}details{border:1px solid #bbcbd5;padding:12px 15px;margin:18px 0}summary{cursor:pointer;color:#174c79}.python-alternative{background:#fafcfd}.code-grid{display:block}.note,.example,.core,.online-input,.contract{padding:12px 16px;background:#f3f7fa;border-left:4px solid #52738a;margin:16px 0}.sample-input,.output{background:#f8fafb}a{color:#174c79;text-underline-offset:3px}li{margin:7px 0}@media(max-width:700px){main{padding:14px}pre{padding:10px}th,td{padding:6px}}</style></head><body><main><ol><li>Индексът е нужен за замяна.</li><li>Обхождането по стойност е удобно за четене.</li><li>Дължината определя броя посещения.</li><li>Променлива и елемент не са една цел.</li></ol><figure><img style=\"width:100%;height:auto\" alt=\"Индекс → Прочети елемента → Промени позицията\" src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/programming/assets/aab3612842c484eef5f0.svg\"><figcaption>Свържи наученото в една обща картина.</figcaption></figure></main></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true
+        }
+      }
+    ]
+  },
+  "mission_rules": {
+    "allow_back_navigation": true,
+    "show_progress_panel": true
+  }
+}

@@ -1,0 +1,182 @@
+{
+  "mission_version": 4,
+  "mission_id": "8569afeb-5f05-4820-8d94-d1d35584590b",
+  "next_mission_id": "c54ca835-5601-4cc0-bc3e-9dd7ebd00641",
+  "mission_content": {
+    "title": "Контролна работа",
+    "description": "Учебна мисия с обяснения, конкретни проверки и предварително зададена обратна връзка. C# е основен език, Python е алтернатива.",
+    "class_name": "11. клас",
+    "subject": "Програмиране",
+    "category": "Бройни системи",
+    "lesson": "16. Контролна работа",
+    "content_format": "html",
+    "steps": [
+      {
+        "id": "step-1",
+        "step_content": {
+          "type": "information",
+          "title": "За какво е този урок?",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><style>*{box-sizing:border-box}html{color-scheme:light}body{font-family:Arial,sans-serif;line-height:1.6;color:#202b33;background:#fff;margin:0}main{max-width:980px;margin:auto;padding:20px}p,li{overflow-wrap:anywhere}h2,h3{color:#183b56}h3{font-size:1.05rem}pre{padding:14px;background:#eef3f7;border:1px solid #d5e0e9;white-space:pre;overflow:auto;line-height:1.5;tab-size:4}code{font-family:Consolas,monospace}p code,li code{background:#edf2f5;padding:2px 4px}table{border-collapse:collapse;width:100%;margin:16px 0}th,td{border:1px solid #aebfca;padding:8px;text-align:left}th{background:#edf3f7}.table-scroll{overflow:auto}figure{margin:20px 0}figure img{display:block;width:100%;height:auto;min-width:0}figcaption{font-size:.92rem;color:#536576;margin-top:8px}details{border:1px solid #bbcbd5;padding:12px 15px;margin:18px 0}summary{cursor:pointer;color:#174c79}.python-alternative{background:#fafcfd}.code-grid{display:block}.note,.example,.core,.online-input,.contract{padding:12px 16px;background:#f3f7fa;border-left:4px solid #52738a;margin:16px 0}.sample-input,.output{background:#f8fafb}a{color:#174c79;text-underline-offset:3px}li{margin:7px 0}@media(max-width:700px){main{padding:14px}pre{padding:10px}th,td{padding:6px}}</style></head><body><main><p class=\"note\"><strong>Време: 40 минути.</strong> Работи писмено, без компютър, калкулатор и готови решения. Отдели последните 5 минути за проверка. За всяка задача се оценяват методът и резултатът: единична сметна грешка не заличава правилно показаните стъпки.</p><p class=\"lead\">Работи самостоятелно. Записвай основата на всяко число и показвай стъпките на решенията. Не е достатъчно да запишеш само крайния резултат.</p><p><strong>Общо: 30 точки.</strong> Решавай без калкулатор. При задача 8 обоснови всяка стъпка на преобразуването. Ако е зададен брой битове, спазвай го точно.</p><p><strong>Какво се проверява:</strong> избор на метод, правилно означени записи, показани разрядни действия и обоснована проверка.</p><figure><img style=\"width:100%;height:auto\" alt=\"Метод → Стъпки → Резултат → Проверка\" src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/programming/assets/b9e79efb756da1d41975.svg\"><figcaption>Проследи основната връзка в темата.</figcaption></figure></main></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true
+        }
+      },
+      {
+        "id": "step-2",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Позиционен принцип — 4 точки",
+          "instruction": "<ol><li>Посочи основата и допустимите цифри на двоичната система. (1 т.)</li><li>Обясни каква е стойността на цифрата A в шестнадесетичен запис. (1 т.)</li><li>Обясни защо 10₂ и 10₁₆ имат различни стойности и посочи стойностите им в десетична система. (2 т.)</li></ol>",
+          "instruction_format": "html",
+          "reference_answer": "<ol><li>Основа 2; цифри 0 и 1.</li><li>A означава десетичната стойност 10.</li><li>10₂ = 2₁₀, а 10₁₆ = 16₁₀: единицата е в различен по тежест разряд според основата.</li></ol>"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true,
+          "ai_feedback": false,
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "step-3",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Двоична и десетична система — 4 точки",
+          "instruction": "<ol><li>Преобразувай 101011₂ в десетична система чрез разрядни стойности. (2 т.)</li><li>Преобразувай 54₁₀ в двоична система чрез последователно деление. Запиши частните, остатъците и крайния запис. (2 т.)</li></ol>",
+          "instruction_format": "html",
+          "reference_answer": "<p>101011₂ = 32 + 8 + 2 + 1 = <strong>43₁₀</strong>.</p><p>За 54: 54 = 2×27 + 0; 27 = 2×13 + 1; 13 = 2×6 + 1; 6 = 2×3 + 0; 3 = 2×1 + 1; 1 = 2×0 + 1. Четем остатъците обратно: <strong>110110₂</strong>.</p>"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true,
+          "ai_feedback": false,
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "step-4",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Шестнадесетична и десетична система — 4 точки",
+          "instruction": "<ol><li>Преобразувай 3E₁₆ в десетична система. (2 т.)</li><li>Преобразувай 186₁₀ в шестнадесетична система чрез деление с остатък. (2 т.)</li></ol>",
+          "instruction_format": "html",
+          "reference_answer": "<p>3E₁₆ = 3×16 + 14 = <strong>62₁₀</strong>.</p><p>186 = 11×16 + 10; 11 = 0×16 + 11. Остатъците 10 и 11 са A и B; обратно получаваме <strong>BA₁₆</strong>. Проверка: 11×16 + 10 = 186.</p>"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true,
+          "ai_feedback": false,
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "step-5",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Пряко преобразуване — 4 точки",
+          "instruction": "<ol><li>Преобразувай C5₁₆ в двоична система с по четири бита за всяка цифра. (2 т.)</li><li>Преобразувай 1101101₂ в шестнадесетична система. Покажи групирането и допълването. (2 т.)</li></ol>",
+          "instruction_format": "html",
+          "reference_answer": "<p>C5₁₆ = <strong>1100 0101₂</strong>. В обратната задача: 1101101₂ → 0110 1101₂ → <strong>6D₁₆</strong>. Групирането започва отдясно и допълва само най-лявата група.</p>"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true,
+          "ai_feedback": false,
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "step-6",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Аритметични операции — 4 точки",
+          "instruction": "<ol><li>Пресметни 1110₂ + 0101₂ без ограничение на дължината. Покажи преносите. (1 т.)</li><li>Пресметни 11010₂ − 00111₂. (1 т.)</li><li>Пресметни 4C₁₆ + 3F₁₆ и покажи преноса. (1 т.)</li><li>Пресметни 83₁₆ − 3D₁₆ и покажи заемането. (1 т.)</li></ol>",
+          "instruction_format": "html",
+          "reference_answer": "<p>1110₂+0101₂=10011₂. Отдясно:0+1=1;1+0=1;1+1=10₂ — пишем 0,пренасяме 1;вляво 1+0+1=10₂ — пишем 0 и изнасяме 1. Проверка:14+5=19.</p><p>11010₂−00111₂=10011₂. Проверка:26−7=19. За единиците заемаме от съседната 1; за следващия разряд заемането преминава през нулата в разряд 2.</p><p>4C₁₆+3F₁₆:12+15=27=1×16+11;записваме B и пренасяме 1. Ляво:4+3+1=8. Резултат 8B₁₆.</p><p>83₁₆−3D₁₆:3+16−13=6;след заемането 8 става 7 и 7−3=4. Резултат 46₁₆.</p>"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true,
+          "ai_feedback": false,
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "step-7",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Допълнителен код — 4 точки",
+          "instruction": "<ol><li>Представи −3 с 4-битов допълнителен код. Покажи положителния запис, обръщането и прибавянето на 1. (2 т.)</li><li>Каква стойност означава 1101 като число без знак и в 4-битов допълнителен код? (1 т.)</li><li>Има ли препълване при +6 + 3 в 4-битов допълнителен код? Обоснови се с диапазона. (1 т.)</li></ol>",
+          "instruction_format": "html",
+          "reference_answer": "<ol><li>+3: 0011; обръщане: 1100; плюс 1: <strong>1101</strong>, което представя −3 с четири бита.</li><li>1101 е 13 без знак и −8 + 4 + 1 = −3 в четирибитов допълнителен код.</li><li>+6 + 3 = 9 е извън диапазона −8…7, следователно има препълване.</li></ol>"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true,
+          "ai_feedback": false,
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "step-8",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Отместване — 4 точки",
+          "instruction": "<ol><li>Отмести 00010101 наляво с една позиция в 8-битово поле без знак. Посочи началната и получената десетична стойност. (1 т.)</li><li>Отмести същия запис надясно с две позиции. Посочи цялото частно и остатъка при деление на 4. (2 т.)</li><li>Какво остава от 10000000 след отместване наляво с една позиция, ако се пазят само 8 бита? Обясни загубата. (1 т.)</li></ol>",
+          "instruction_format": "html",
+          "reference_answer": "<ol><li>00010101 → <strong>00101010</strong>, тоест 21 → 42.</li><li>Надясно с две позиции: <strong>00000101</strong>; частно 5, остатък 01₂ = 1. Проверка: 21 = 4×5 + 1.</li><li>10000000 → <strong>00000000</strong> при запазени осем бита. Математическото 128×2 = 256 не се побира и най-лявата единица се губи.</li></ol>"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true,
+          "ai_feedback": false,
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "step-9",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Проверка на преобразуване — 2 точки",
+          "instruction": "<p>Дадено е числото 46₁₀.</p><ol><li>Запиши го в шестнадесетична система и провери чрез разрядните стойности. (1 т.)</li><li>Преобразувай получения шестнадесетичен запис в двоичен чрез групи по четири бита и провери десетичната стойност. (1 т.)</li></ol>",
+          "instruction_format": "html",
+          "reference_answer": "<p>46 = 2×16 + 14, затова <strong>46₁₀ = 2E₁₆</strong>. Проверка: 2×16 + 14 = 46. По групи: 2 → 0010, E → 1110, следователно <strong>0010 1110₂</strong>. Разрядна проверка: 32 + 8 + 4 + 2 = 46.</p>"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true,
+          "ai_feedback": false,
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "step-10",
+        "step_content": {
+          "type": "information",
+          "title": "Какво да запомниш",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><style>*{box-sizing:border-box}html{color-scheme:light}body{font-family:Arial,sans-serif;line-height:1.6;color:#202b33;background:#fff;margin:0}main{max-width:980px;margin:auto;padding:20px}p,li{overflow-wrap:anywhere}h2,h3{color:#183b56}h3{font-size:1.05rem}pre{padding:14px;background:#eef3f7;border:1px solid #d5e0e9;white-space:pre;overflow:auto;line-height:1.5;tab-size:4}code{font-family:Consolas,monospace}p code,li code{background:#edf2f5;padding:2px 4px}table{border-collapse:collapse;width:100%;margin:16px 0}th,td{border:1px solid #aebfca;padding:8px;text-align:left}th{background:#edf3f7}.table-scroll{overflow:auto}figure{margin:20px 0}figure img{display:block;width:100%;height:auto;min-width:0}figcaption{font-size:.92rem;color:#536576;margin-top:8px}details{border:1px solid #bbcbd5;padding:12px 15px;margin:18px 0}summary{cursor:pointer;color:#174c79}.python-alternative{background:#fafcfd}.code-grid{display:block}.note,.example,.core,.online-input,.contract{padding:12px 16px;background:#f3f7fa;border-left:4px solid #52738a;margin:16px 0}.sample-input,.output{background:#f8fafb}a{color:#174c79;text-underline-offset:3px}li{margin:7px 0}@media(max-width:700px){main{padding:14px}pre{padding:10px}th,td{padding:6px}}</style></head><body><main><ol><li>Означавай основата на всяко число.</li><li>Показвай метода, не само крайния резултат.</li><li>Пази преноса, заемането и реда на остатъците.</li><li>Уточнявай броя битове и тълкуването със знак.</li><li>Проверявай числовата стойност независимо.</li></ol><figure><img style=\"width:100%;height:auto\" alt=\"Метод → Стъпки → Резултат → Проверка\" src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/programming/assets/b9e79efb756da1d41975.svg\"><figcaption>Свържи наученото в една обща картина.</figcaption></figure></main></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true
+        }
+      }
+    ]
+  },
+  "mission_rules": {
+    "allow_back_navigation": true,
+    "show_progress_panel": true
+  }
+}

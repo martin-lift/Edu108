@@ -1,0 +1,246 @@
+{
+  "mission_version": 4,
+  "mission_id": "af44d059-f5bb-4461-94af-8c339d2b0c20",
+  "next_mission_id": "30e4283b-4f1d-4341-9093-9c87ffd88e43",
+  "mission_content": {
+    "title": "Въвеждане и извеждане на елементи на масив или списък",
+    "description": "Учебна мисия с обяснения, конкретни проверки и предварително зададена обратна връзка. C# е основен език, Python е алтернатива.",
+    "class_name": "11. клас",
+    "subject": "Програмиране",
+    "category": "Основи на програмирането",
+    "lesson": "61. Въвеждане и извеждане на елементи на масив или списък",
+    "content_format": "html",
+    "steps": [
+      {
+        "id": "step-1",
+        "step_content": {
+          "type": "information",
+          "title": "За какво е този урок?",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><style>*{box-sizing:border-box}html{color-scheme:light}body{font-family:Arial,sans-serif;line-height:1.6;color:#202b33;background:#fff;margin:0}main{max-width:980px;margin:auto;padding:20px}p,li{overflow-wrap:anywhere}h2,h3{color:#183b56}h3{font-size:1.05rem}pre{padding:14px;background:#eef3f7;border:1px solid #d5e0e9;white-space:pre;overflow:auto;line-height:1.5;tab-size:4}code{font-family:Consolas,monospace}p code,li code{background:#edf2f5;padding:2px 4px}table{border-collapse:collapse;width:100%;margin:16px 0}th,td{border:1px solid #aebfca;padding:8px;text-align:left}th{background:#edf3f7}.table-scroll{overflow:auto}figure{margin:20px 0}figure img{display:block;width:100%;height:auto;min-width:0}figcaption{font-size:.92rem;color:#536576;margin-top:8px}details{border:1px solid #bbcbd5;padding:12px 15px;margin:18px 0}summary{cursor:pointer;color:#174c79}.python-alternative{background:#fafcfd}.code-grid{display:block}.note,.example,.core,.online-input,.contract{padding:12px 16px;background:#f3f7fa;border-left:4px solid #52738a;margin:16px 0}.sample-input,.output{background:#f8fafb}a{color:#174c79;text-underline-offset:3px}li{margin:7px 0}@media(max-width:700px){main{padding:14px}pre{padding:10px}th,td{padding:6px}}</style></head><body><main><p class=\"lead\">Ще запазим n въведени стойности и едва след това ще ги покажем. Това позволява повторна работа с вече съхранените данни.</p><aside class=\"online-lab\" aria-label=\"Работа онлайн\"><p><strong>Основна работа:</strong> <a href=\"https://dotnetfiddle.net/\">C# — .NET Fiddle</a>. <strong>Алтернатива:</strong> <a href=\"https://www.programiz.com/python-programming/online-compiler/\">Python — Programiz</a>.</p><details><summary>Как да изпълниш пример</summary><p>Замени целия код в съответния редактор с примера за избрания език и натисни Run. В .NET Fiddle избери Language: C#, Project Type: Console, съвременна .NET версия и Auto Run: No. Примерите използват кратък C# запис; не ги вмъквай в предварителния Main. В Programiz използвай main.py и Output. При вход въвеждай всяка стойност в конзолата на отделен ред с Enter.</p></details></aside><p><strong>Цел:</strong> Да отделиш попълването от повторното показване на данните.</p><figure><img style=\"width:100%;height:auto\" alt=\"Създай → Попълни → Запази → Покажи отново\" src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/programming/assets/250ce8ca397b1fb08d42.svg\"><figcaption>Проследи основната връзка в темата.</figcaption></figure></main></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true
+        }
+      },
+      {
+        "id": "step-2",
+        "step_content": {
+          "type": "information",
+          "title": "Създаване преди попълване",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><style>*{box-sizing:border-box}html{color-scheme:light}body{font-family:Arial,sans-serif;line-height:1.6;color:#202b33;background:#fff;margin:0}main{max-width:980px;margin:auto;padding:20px}p,li{overflow-wrap:anywhere}h2,h3{color:#183b56}h3{font-size:1.05rem}pre{padding:14px;background:#eef3f7;border:1px solid #d5e0e9;white-space:pre;overflow:auto;line-height:1.5;tab-size:4}code{font-family:Consolas,monospace}p code,li code{background:#edf2f5;padding:2px 4px}table{border-collapse:collapse;width:100%;margin:16px 0}th,td{border:1px solid #aebfca;padding:8px;text-align:left}th{background:#edf3f7}.table-scroll{overflow:auto}figure{margin:20px 0}figure img{display:block;width:100%;height:auto;min-width:0}figcaption{font-size:.92rem;color:#536576;margin-top:8px}details{border:1px solid #bbcbd5;padding:12px 15px;margin:18px 0}summary{cursor:pointer;color:#174c79}.python-alternative{background:#fafcfd}.code-grid{display:block}.note,.example,.core,.online-input,.contract{padding:12px 16px;background:#f3f7fa;border-left:4px solid #52738a;margin:16px 0}.sample-input,.output{background:#f8fafb}a{color:#174c79;text-underline-offset:3px}li{margin:7px 0}@media(max-width:700px){main{padding:14px}pre{padding:10px}th,td{padding:6px}}</style></head><body><main><p>В C# създаваме <code>new int[n]</code>: масив с n позиции, първоначално запълнени с нули. После присвояваме входа на всяка позиция.</p><details class=\"python-alternative\"><summary>Попълване на Python списък</summary><p>Започваме с празен списък и добавяме с <code>append(value)</code>. Методът добавя една стойност в края и увеличава дължината с 1.</p></details><p>Създай структурата веднъж преди цикъла. Ако я създаваш отново вътре, ще изтриваш предишните данни. За n = 0 няма елементи за попълване.</p><figure><img style=\"width:100%;height:auto\" alt=\"Опорни понятия: Създаване преди попълване; В C# създаваме new int[n]: масив с n позиции, първоначално запълнени с нули. После присвояваме входа на всяка позиция.\" src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/programming/assets/ad5a55e8a09bce0855fa.svg\"><figcaption>Свържи опорните понятия с обяснението.</figcaption></figure></main></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true
+        }
+      },
+      {
+        "id": "step-3",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Създай паметта само веднъж",
+          "instruction": "<p>Искаме да запазим две стойности 4 и 7. Всяка итерация създава отново new int[2], а после записва текущата стойност на текущия индекс. Какво ще има в масива след второто записване? Къде трябва да бъде създаването, за да останат и двете стойности?</p>",
+          "instruction_format": "html",
+          "reference_answer": "<p>След второто създаване предишната 4 е загубена: новият масив започва с [0, 0], после индекс 1 става 7 и получаваме [0, 7]. Създаваме new int[2] веднъж преди цикъла, после записваме 4 и 7 на индексите им. Така остава [4, 7].</p>"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true,
+          "ai_feedback": false,
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "step-4",
+        "step_content": {
+          "type": "information",
+          "title": "Прочети и после покажи",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><style>*{box-sizing:border-box}html{color-scheme:light}body{font-family:Arial,sans-serif;line-height:1.6;color:#202b33;background:#fff;margin:0}main{max-width:980px;margin:auto;padding:20px}p,li{overflow-wrap:anywhere}h2,h3{color:#183b56}h3{font-size:1.05rem}pre{padding:14px;background:#eef3f7;border:1px solid #d5e0e9;white-space:pre;overflow:auto;line-height:1.5;tab-size:4}code{font-family:Consolas,monospace}p code,li code{background:#edf2f5;padding:2px 4px}table{border-collapse:collapse;width:100%;margin:16px 0}th,td{border:1px solid #aebfca;padding:8px;text-align:left}th{background:#edf3f7}.table-scroll{overflow:auto}figure{margin:20px 0}figure img{display:block;width:100%;height:auto;min-width:0}figcaption{font-size:.92rem;color:#536576;margin-top:8px}details{border:1px solid #bbcbd5;padding:12px 15px;margin:18px 0}summary{cursor:pointer;color:#174c79}.python-alternative{background:#fafcfd}.code-grid{display:block}.note,.example,.core,.online-input,.contract{padding:12px 16px;background:#f3f7fa;border-left:4px solid #52738a;margin:16px 0}.sample-input,.output{background:#f8fafb}a{color:#174c79;text-underline-offset:3px}li{margin:7px 0}@media(max-width:700px){main{padding:14px}pre{padding:10px}th,td{padding:6px}}</style></head><body><main><p>За упражненията избирай n до 100. <strong>Обхождане</strong> е последователно посещаване на елементите. Първият цикъл попълва, а вторият обхожда и показва вече запазената поредица.</p><div class=\"online-input\"><p><strong>Вход за този тест — по един ред:</strong></p><pre class=\"sample-input\">3\n4\n-2\n7</pre><p>След Run въведи редовете последователно в конзолата и натискай Enter. Ако програмата чака без съобщение, щракни след знака &gt; в .NET Fiddle; за Python използвай Output на Programiz. Показаните по-долу изходни редове не включват въведения от теб текст.</p></div><div class=\"code-grid main-language\"><div><h3>C#</h3><pre><code data-language=\"csharp\">using System;\n\nint n = int.Parse(Console.ReadLine() ?? \"\");\nif (n &lt; 0)\n{\n    Console.WriteLine(\"Невалиден брой\");\n}\nelse\n{\n    int[] values = new int[n];\n    for (int i = 0; i &lt; n; i = i + 1)\n    {\n        values[i] = int.Parse(Console.ReadLine() ?? \"\");\n    }\n    Console.WriteLine(\"Елементи:\");\n    for (int i = 0; i &lt; values.Length; i = i + 1)\n    {\n        Console.WriteLine(values[i]);\n    }\n}</code></pre></div></div><details class=\"python-alternative\"><summary>Алтернатива: Python</summary><pre><code data-language=\"python\">n = int(input())\nif n &lt; 0:\n    print(\"Невалиден брой\")\nelse:\n    values = []\n    for i in range(n):\n        values.append(int(input()))\n    print(\"Елементи:\")\n    for i in range(len(values)):\n        print(values[i])</code></pre></details><p><strong>Изход на програмата (Python и C#):</strong></p><pre class=\"output\">Елементи:\n4\n-2\n7</pre><div class=\"table-scroll\"><figure><img style=\"width:100%;height:auto\" alt=\"Таблица: Момент | Съдържание на C# масива; Преди входа | [0, 0, 0]; След първото измерване | [4, 0, 0]; След второто измерване | [4, −2, 0]; След третото измерване | [4, −2, 7]\" src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/programming/assets/6eb6a7ce5f5df5b032ab.svg\"><figcaption>Сравни данните по редове и колони.</figcaption></figure></div><p>Преди да покажеш данните, посочи кои позиции вече са попълнени. Началните нули не са доказателство за прочетен вход.</p></main></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true
+        }
+      },
+      {
+        "id": "step-5",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Проследи конкретния вариант",
+          "instruction": "<p>Проследи този вариант, преди да го изпълниш. Запиши точните изходни редове и обясни кои промени или проверки ги получават.</p><p><strong>C#:</strong></p><pre><code data-language=\"csharp\">using System;\n\nint n = int.Parse(Console.ReadLine() ?? &quot;&quot;);\nif (n &lt; 0)\n{\n    Console.WriteLine(&quot;Невалиден брой&quot;);\n}\nelse\n{\n    int[] values = new int[n];\n    for (int i = 0; i &lt; n; i = i + 1)\n    {\n        values[i] = int.Parse(Console.ReadLine() ?? &quot;&quot;);\n    }\n    Console.WriteLine(&quot;Елементи:&quot;);\n    for (int i = 0; i &lt; values.Length; i = i + 1)\n    {\n        Console.WriteLine(values[i]);\n    }\n}</code></pre><details><summary>Алтернатива: Python</summary><pre><code data-language=\"python\">n = int(input())\nif n &lt; 0:\n    print(&quot;Невалиден брой&quot;)\nelse:\n    values = []\n    for i in range(n):\n        values.append(int(input()))\n    print(&quot;Елементи:&quot;)\n    for i in range(len(values)):\n        print(values[i])</code></pre></details><p><strong>Вход — всеки ред отделно:</strong></p><pre>0</pre>",
+          "instruction_format": "html",
+          "reference_answer": "<p><strong>Очакван изход:</strong></p><pre>Елементи:</pre><p>Създава се празна структура. Двата цикъла имат нула повторения, но надписът „Елементи:“ е извън тях и се показва.</p>"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true,
+          "ai_feedback": false,
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "step-6",
+        "step_content": {
+          "type": "information",
+          "title": "Защо два цикъла?",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><style>*{box-sizing:border-box}html{color-scheme:light}body{font-family:Arial,sans-serif;line-height:1.6;color:#202b33;background:#fff;margin:0}main{max-width:980px;margin:auto;padding:20px}p,li{overflow-wrap:anywhere}h2,h3{color:#183b56}h3{font-size:1.05rem}pre{padding:14px;background:#eef3f7;border:1px solid #d5e0e9;white-space:pre;overflow:auto;line-height:1.5;tab-size:4}code{font-family:Consolas,monospace}p code,li code{background:#edf2f5;padding:2px 4px}table{border-collapse:collapse;width:100%;margin:16px 0}th,td{border:1px solid #aebfca;padding:8px;text-align:left}th{background:#edf3f7}.table-scroll{overflow:auto}figure{margin:20px 0}figure img{display:block;width:100%;height:auto;min-width:0}figcaption{font-size:.92rem;color:#536576;margin-top:8px}details{border:1px solid #bbcbd5;padding:12px 15px;margin:18px 0}summary{cursor:pointer;color:#174c79}.python-alternative{background:#fafcfd}.code-grid{display:block}.note,.example,.core,.online-input,.contract{padding:12px 16px;background:#f3f7fa;border-left:4px solid #52738a;margin:16px 0}.sample-input,.output{background:#f8fafb}a{color:#174c79;text-underline-offset:3px}li{margin:7px 0}@media(max-width:700px){main{padding:14px}pre{padding:10px}th,td{padding:6px}}</style></head><body><main><p>Първото преминаване получава всички данни. Второто няма нов вход, а чете от структурата. Така можем да покажем същите данни още веднъж без потребителят да ги въвежда повторно.</p><p>В Python append не е присвояване на резултат в списъка. Не записвай values = values.append(...): методът променя списъка и не връща нов списък за това присвояване. Използвай го като отделно действие.</p><figure><img style=\"width:100%;height:auto\" alt=\"Опорни понятия: Защо два цикъла?; Първото преминаване получава всички данни. Второто няма нов вход, а чете от структурата. Така можем да покажем същите данни още веднъж без потребителя…\" src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/programming/assets/13bea216efe561d2927a.svg\"><figcaption>Свържи опорните понятия с обяснението.</figcaption></figure></main></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true
+        }
+      },
+      {
+        "id": "step-7",
+        "step_content": {
+          "type": "multiple_choice",
+          "title": "Отдели входа от показването",
+          "instruction": "<p>Кои твърдения описват двата цикъла в примера?</p><p>Избери всички верни твърдения.</p>",
+          "instruction_format": "html",
+          "options": [
+            {
+              "id": "option-1",
+              "text": "Първият получава и запазва данните."
+            },
+            {
+              "id": "option-2",
+              "text": "Вторият чете от вече запазената структура."
+            },
+            {
+              "id": "option-3",
+              "text": "Можем да покажем същите данни още веднъж без нов потребителски вход."
+            },
+            {
+              "id": "option-4",
+              "text": "Вторият цикъл трябва да въвежда същите стойности от клавиатурата."
+            },
+            {
+              "id": "option-5",
+              "text": "След показването съхранените стойности изчезват автоматично."
+            },
+            {
+              "id": "option-6",
+              "text": "Създаването на нов празен масив във всяка итерация пази предишните елементи."
+            }
+          ],
+          "correct_option_ids": [
+            "option-1",
+            "option-2",
+            "option-3"
+          ],
+          "feedback": "Попълването и показването са различни действия. Запазените данни позволяват повторно обхождане без повторно въвеждане."
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true
+        }
+      },
+      {
+        "id": "step-8",
+        "step_content": {
+          "type": "information",
+          "title": "Дължина и брой прочитания",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><style>*{box-sizing:border-box}html{color-scheme:light}body{font-family:Arial,sans-serif;line-height:1.6;color:#202b33;background:#fff;margin:0}main{max-width:980px;margin:auto;padding:20px}p,li{overflow-wrap:anywhere}h2,h3{color:#183b56}h3{font-size:1.05rem}pre{padding:14px;background:#eef3f7;border:1px solid #d5e0e9;white-space:pre;overflow:auto;line-height:1.5;tab-size:4}code{font-family:Consolas,monospace}p code,li code{background:#edf2f5;padding:2px 4px}table{border-collapse:collapse;width:100%;margin:16px 0}th,td{border:1px solid #aebfca;padding:8px;text-align:left}th{background:#edf3f7}.table-scroll{overflow:auto}figure{margin:20px 0}figure img{display:block;width:100%;height:auto;min-width:0}figcaption{font-size:.92rem;color:#536576;margin-top:8px}details{border:1px solid #bbcbd5;padding:12px 15px;margin:18px 0}summary{cursor:pointer;color:#174c79}.python-alternative{background:#fafcfd}.code-grid{display:block}.note,.example,.core,.online-input,.contract{padding:12px 16px;background:#f3f7fa;border-left:4px solid #52738a;margin:16px 0}.sample-input,.output{background:#f8fafb}a{color:#174c79;text-underline-offset:3px}li{margin:7px 0}@media(max-width:700px){main{padding:14px}pre{padding:10px}th,td{padding:6px}}</style></head><body><main><p>При Python след k добавяния дължината е k. При C# дължината е n още преди първото прочитане, но това не означава, че потребителските стойности вече са въведени. Непопълнените позиции съдържат началните нули.</p><figure><img style=\"width:100%;height:auto\" alt=\"Опорни понятия: Дължина и брой прочитания; При Python след k добавяния дължината е k. При C# дължината е n още преди първото прочитане, но това не означава, че потребителските стойности вече са…\" src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/programming/assets/349dd5c1ccdcb7f4eadb.svg\"><figcaption>Свържи опорните понятия с обяснението.</figcaption></figure><details><summary>Справка за конструкциите</summary><p><a href=\"https://docs.python.org/3/tutorial/datastructures.html\">Python: официална документация</a> · <a href=\"https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/builtin-types/arrays\">C#: официална документация</a></p></details></main></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true
+        }
+      },
+      {
+        "id": "step-9",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Самостоятелни задачи — задача 1",
+          "instruction": "<p>Запазените стойности са [4, 7]. Покажи всяка два пъти, една след друга, без ново четене. Запиши изходния цикъл и четирите изходни реда.</p>",
+          "instruction_format": "html",
+          "reference_answer": "<p>В C# foreach (int value in values) { Console.WriteLine(value); Console.WriteLine(value); }. В Python for value in values: с два print(value) в отстъп. Изходът е 4, 4, 7, 7 на отделни редове. Повторно обхождане би дало друг ред: 4, 7, 4, 7, затова тук използваме две извеждания за всяка стойност.</p>"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true,
+          "ai_feedback": false,
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "step-10",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Самостоятелни задачи — задача 2",
+          "instruction": "<p>В програмата за попълване и показване на масив/списък провери n = 0 и n = −1. Запиши точния изход във всеки случай.</p>",
+          "instruction_format": "html",
+          "reference_answer": "<p>При n = 0 се показва единствено „Елементи:“, без редове за стойности. При n = −1 се показва „Невалиден брой“ и не се създава/попълва структура за отрицателна дължина.</p>"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true,
+          "ai_feedback": false,
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "step-11",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Самостоятелни задачи — задача 3",
+          "instruction": "<p>Каква е разликата между append и присвояване на values[i]?</p>",
+          "instruction_format": "html",
+          "reference_answer": "<p>append създава нова крайна позиция; присвояването заменя съществуваща.</p>"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true,
+          "ai_feedback": false,
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "step-12",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Самостоятелни задачи — задача 4",
+          "instruction": "<p>Защо условието на изходния цикъл е i &lt; Length, а не &lt;=?</p>",
+          "instruction_format": "html",
+          "reference_answer": "<p>Индексът Length е извън границите.</p>"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true,
+          "ai_feedback": false,
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "step-13",
+        "step_content": {
+          "type": "information",
+          "title": "Какво да запомниш",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><style>*{box-sizing:border-box}html{color-scheme:light}body{font-family:Arial,sans-serif;line-height:1.6;color:#202b33;background:#fff;margin:0}main{max-width:980px;margin:auto;padding:20px}p,li{overflow-wrap:anywhere}h2,h3{color:#183b56}h3{font-size:1.05rem}pre{padding:14px;background:#eef3f7;border:1px solid #d5e0e9;white-space:pre;overflow:auto;line-height:1.5;tab-size:4}code{font-family:Consolas,monospace}p code,li code{background:#edf2f5;padding:2px 4px}table{border-collapse:collapse;width:100%;margin:16px 0}th,td{border:1px solid #aebfca;padding:8px;text-align:left}th{background:#edf3f7}.table-scroll{overflow:auto}figure{margin:20px 0}figure img{display:block;width:100%;height:auto;min-width:0}figcaption{font-size:.92rem;color:#536576;margin-top:8px}details{border:1px solid #bbcbd5;padding:12px 15px;margin:18px 0}summary{cursor:pointer;color:#174c79}.python-alternative{background:#fafcfd}.code-grid{display:block}.note,.example,.core,.online-input,.contract{padding:12px 16px;background:#f3f7fa;border-left:4px solid #52738a;margin:16px 0}.sample-input,.output{background:#f8fafb}a{color:#174c79;text-underline-offset:3px}li{margin:7px 0}@media(max-width:700px){main{padding:14px}pre{padding:10px}th,td{padding:6px}}</style></head><body><main><ol><li>Създай структурата преди попълване.</li><li>Всеки вход заема своя позиция.</li><li>Показването чете запазеното.</li><li>Дължината определя границата.</li></ol><figure><img style=\"width:100%;height:auto\" alt=\"Създай → Попълни → Запази → Покажи отново\" src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/programming/assets/250ce8ca397b1fb08d42.svg\"><figcaption>Свържи наученото в една обща картина.</figcaption></figure></main></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true
+        }
+      }
+    ]
+  },
+  "mission_rules": {
+    "allow_back_navigation": true,
+    "show_progress_panel": true
+  }
+}

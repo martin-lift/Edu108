@@ -1,0 +1,276 @@
+{
+  "mission_version": 4,
+  "mission_id": "66ba24d9-a781-4c4b-ba1b-7b596c65ff36",
+  "next_mission_id": "b539601b-0a59-41fc-93a6-e3d45574f267",
+  "mission_content": {
+    "title": "Архитектура на съвременния компютър. Хардуер, софтуер",
+    "description": "Учебна мисия с обяснения, конкретни проверки и предварително зададена обратна връзка. C# е основен език, Python е алтернатива.",
+    "class_name": "11. клас",
+    "subject": "Програмиране",
+    "category": "Въведение",
+    "lesson": "2. Архитектура на съвременния компютър. Хардуер, софтуер",
+    "content_format": "html",
+    "steps": [
+      {
+        "id": "step-1",
+        "step_content": {
+          "type": "information",
+          "title": "За какво е този урок?",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><style>*{box-sizing:border-box}html{color-scheme:light}body{font-family:Arial,sans-serif;line-height:1.6;color:#202b33;background:#fff;margin:0}main{max-width:980px;margin:auto;padding:20px}p,li{overflow-wrap:anywhere}h2,h3{color:#183b56}h3{font-size:1.05rem}pre{padding:14px;background:#eef3f7;border:1px solid #d5e0e9;white-space:pre;overflow:auto;line-height:1.5;tab-size:4}code{font-family:Consolas,monospace}p code,li code{background:#edf2f5;padding:2px 4px}table{border-collapse:collapse;width:100%;margin:16px 0}th,td{border:1px solid #aebfca;padding:8px;text-align:left}th{background:#edf3f7}.table-scroll{overflow:auto}figure{margin:20px 0}figure img{display:block;width:100%;height:auto;min-width:0}figcaption{font-size:.92rem;color:#536576;margin-top:8px}details{border:1px solid #bbcbd5;padding:12px 15px;margin:18px 0}summary{cursor:pointer;color:#174c79}.python-alternative{background:#fafcfd}.code-grid{display:block}.note,.example,.core,.online-input,.contract{padding:12px 16px;background:#f3f7fa;border-left:4px solid #52738a;margin:16px 0}.sample-input,.output{background:#f8fafb}a{color:#174c79;text-underline-offset:3px}li{margin:7px 0}@media(max-width:700px){main{padding:14px}pre{padding:10px}th,td{padding:6px}}</style></head><body><main><p class=\"lead\">Когато въвеждаш числа и виждаш резултат, участват различни части на компютъра. Ще проследим една сметка и ще свържем всяко действие с подходяща част.</p><p><strong>Цел:</strong> Да свържеш входа, обработката, показването и запазването с частите на компютъра.</p><figure><img style=\"width:100%;height:auto\" alt=\"Входни устройства → RAM и процесор → Изход → Запис\" src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/programming/assets/ceecb8dfd822c53e6c0a.svg\"><figcaption>Проследи основната връзка в темата.</figcaption></figure></main></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true
+        }
+      },
+      {
+        "id": "step-2",
+        "step_content": {
+          "type": "information",
+          "title": "Хардуер и софтуер",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><style>*{box-sizing:border-box}html{color-scheme:light}body{font-family:Arial,sans-serif;line-height:1.6;color:#202b33;background:#fff;margin:0}main{max-width:980px;margin:auto;padding:20px}p,li{overflow-wrap:anywhere}h2,h3{color:#183b56}h3{font-size:1.05rem}pre{padding:14px;background:#eef3f7;border:1px solid #d5e0e9;white-space:pre;overflow:auto;line-height:1.5;tab-size:4}code{font-family:Consolas,monospace}p code,li code{background:#edf2f5;padding:2px 4px}table{border-collapse:collapse;width:100%;margin:16px 0}th,td{border:1px solid #aebfca;padding:8px;text-align:left}th{background:#edf3f7}.table-scroll{overflow:auto}figure{margin:20px 0}figure img{display:block;width:100%;height:auto;min-width:0}figcaption{font-size:.92rem;color:#536576;margin-top:8px}details{border:1px solid #bbcbd5;padding:12px 15px;margin:18px 0}summary{cursor:pointer;color:#174c79}.python-alternative{background:#fafcfd}.code-grid{display:block}.note,.example,.core,.online-input,.contract{padding:12px 16px;background:#f3f7fa;border-left:4px solid #52738a;margin:16px 0}.sample-input,.output{background:#f8fafb}a{color:#174c79;text-underline-offset:3px}li{margin:7px 0}@media(max-width:700px){main{padding:14px}pre{padding:10px}th,td{padding:6px}}</style></head><body><main><p><strong>Хардуер</strong> са физическите части на компютъра: процесор, памет, клавиатура и други устройства. <strong>Софтуер</strong> са програмите и свързаните с тях данни. Например клавиатурата е хардуер, а текстовият редактор е софтуер.</p><p><strong>Архитектура на компютъра</strong> означава как са организирани основните му части и как си взаимодействат при изпълнение на инструкции. В съвременния компютър и инструкциите, и обработваните данни могат да се намират в паметта.</p><figure><img style=\"width:100%;height:auto\" alt=\"Опорни понятия: Хардуер; Софтуер; Архитектура на компютъра\" src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/programming/assets/370a2c84a8540c3b0cfe.svg\"><figcaption>Свържи опорните понятия с обяснението.</figcaption></figure></main></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true
+        }
+      },
+      {
+        "id": "step-3",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Устройство или програма?",
+          "instruction": "<p>Използваш клавиатура, за да напишеш текст в браузър. Кое е хардуер и кое е софтуер? Обоснови с по едно свойство.</p>",
+          "instruction_format": "html",
+          "reference_answer": "<p>Клавиатурата е хардуер — физическо устройство. Браузърът е софтуер — програма, изпълнявана от компютъра. Физическите клавиши не са самата програма.</p>"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true,
+          "ai_feedback": false,
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "step-4",
+        "step_content": {
+          "type": "information",
+          "title": "Основни части",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><style>*{box-sizing:border-box}html{color-scheme:light}body{font-family:Arial,sans-serif;line-height:1.6;color:#202b33;background:#fff;margin:0}main{max-width:980px;margin:auto;padding:20px}p,li{overflow-wrap:anywhere}h2,h3{color:#183b56}h3{font-size:1.05rem}pre{padding:14px;background:#eef3f7;border:1px solid #d5e0e9;white-space:pre;overflow:auto;line-height:1.5;tab-size:4}code{font-family:Consolas,monospace}p code,li code{background:#edf2f5;padding:2px 4px}table{border-collapse:collapse;width:100%;margin:16px 0}th,td{border:1px solid #aebfca;padding:8px;text-align:left}th{background:#edf3f7}.table-scroll{overflow:auto}figure{margin:20px 0}figure img{display:block;width:100%;height:auto;min-width:0}figcaption{font-size:.92rem;color:#536576;margin-top:8px}details{border:1px solid #bbcbd5;padding:12px 15px;margin:18px 0}summary{cursor:pointer;color:#174c79}.python-alternative{background:#fafcfd}.code-grid{display:block}.note,.example,.core,.online-input,.contract{padding:12px 16px;background:#f3f7fa;border-left:4px solid #52738a;margin:16px 0}.sample-input,.output{background:#f8fafb}a{color:#174c79;text-underline-offset:3px}li{margin:7px 0}@media(max-width:700px){main{padding:14px}pre{padding:10px}th,td{padding:6px}}</style></head><body><main><div class=\"table-scroll\"><table><thead><tr><th>Част</th><th>Предназначение</th><th>Пример</th></tr></thead><tbody><tr><td>Процесор (CPU)</td><td>Изпълнява машинни инструкции — елементарни действия, които разбира.</td><td>Извършва събиране или сравнява стойности.</td></tr><tr><td>Оперативна памет (RAM)</td><td>Пази данни и инструкции, нужни по време на работа.</td><td>Съдържа текста, който редактираш.</td></tr><tr><td>Устройство за дълготрайно съхранение</td><td>Запазва файловете и след изключване.</td><td>SSD — устройство с електронна памет; HDD — твърд диск с магнитни плочи.</td></tr><tr><td>Входни устройства</td><td>Подават данни към компютъра.</td><td>Клавиатура, мишка, микрофон.</td></tr><tr><td>Изходни устройства</td><td>Представят резултатите.</td><td>Монитор, принтер, високоговорители.</td></tr></tbody></table></div><p><strong>Дънната платка</strong> е основната платка, към която се свързват компонентите. Пътищата за обмен на данни между тях се наричат <strong>шини</strong>. Някои устройства са едновременно входни и изходни: сензорният екран показва изображение и приема докосвания.</p><figure class=\"teaching-figure\"><img src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/programming/assets/a20242e774126e67726b.svg\" alt=\"Клавиатура → RAM ↔ процесор → монитор; RAM ↔ SSD/HDD.\" loading=\"lazy\" width=\"880\"><figcaption>Проследи въвеждане, обработка, показване и записване. Стрелките показват опростен обмен на данни.</figcaption></figure></main></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true
+        }
+      },
+      {
+        "id": "step-5",
+        "step_content": {
+          "type": "multiple_choice",
+          "title": "Свържи част и действие",
+          "instruction": "<p>Кои съответствия между част на компютъра и работа са правилни?</p><p>Избери всички верни твърдения.</p>",
+          "instruction_format": "html",
+          "options": [
+            {
+              "id": "option-1",
+              "text": "Процесорът извършва пресмятане или сравнение."
+            },
+            {
+              "id": "option-2",
+              "text": "RAM е мястото за надеждно дълготрайно запазване без ток."
+            },
+            {
+              "id": "option-3",
+              "text": "Клавиатурата подава входни данни."
+            },
+            {
+              "id": "option-4",
+              "text": "SSD може да запази файла и след изключване."
+            },
+            {
+              "id": "option-5",
+              "text": "Мониторът въвежда натиснатите клавиши."
+            },
+            {
+              "id": "option-6",
+              "text": "SSD изпълнява машинните инструкции вместо процесора."
+            }
+          ],
+          "correct_option_ids": [
+            "option-1",
+            "option-3",
+            "option-4"
+          ],
+          "feedback": "Процесорът обработва, клавиатурата подава вход, а SSD запазва файлове. Работната RAM обичайно губи съдържанието си без захранване. SSD съхранява данните; изпълнението на машинните инструкции е работа на процесора."
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true
+        }
+      },
+      {
+        "id": "step-6",
+        "step_content": {
+          "type": "information",
+          "title": "RAM и съхранение не са едно и също",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><style>*{box-sizing:border-box}html{color-scheme:light}body{font-family:Arial,sans-serif;line-height:1.6;color:#202b33;background:#fff;margin:0}main{max-width:980px;margin:auto;padding:20px}p,li{overflow-wrap:anywhere}h2,h3{color:#183b56}h3{font-size:1.05rem}pre{padding:14px;background:#eef3f7;border:1px solid #d5e0e9;white-space:pre;overflow:auto;line-height:1.5;tab-size:4}code{font-family:Consolas,monospace}p code,li code{background:#edf2f5;padding:2px 4px}table{border-collapse:collapse;width:100%;margin:16px 0}th,td{border:1px solid #aebfca;padding:8px;text-align:left}th{background:#edf3f7}.table-scroll{overflow:auto}figure{margin:20px 0}figure img{display:block;width:100%;height:auto;min-width:0}figcaption{font-size:.92rem;color:#536576;margin-top:8px}details{border:1px solid #bbcbd5;padding:12px 15px;margin:18px 0}summary{cursor:pointer;color:#174c79}.python-alternative{background:#fafcfd}.code-grid{display:block}.note,.example,.core,.online-input,.contract{padding:12px 16px;background:#f3f7fa;border-left:4px solid #52738a;margin:16px 0}.sample-input,.output{background:#f8fafb}a{color:#174c79;text-underline-offset:3px}li{margin:7px 0}@media(max-width:700px){main{padding:14px}pre{padding:10px}th,td{padding:6px}}</style></head><body><main><p>Обичайната RAM е бърза работна памет, чието съдържание се губи при прекъсване на захранването. SSD и HDD пазят записаното и без захранване. При отваряне на програма нужните инструкции и данни се зареждат от съхранението в RAM. При записване на документ данните се запазват като файл.</p><div class=\"example\"><p>Отваряш редактор от SSD → части от програмата се зареждат в RAM → процесорът изпълнява инструкции → клавиатурата подава букви → мониторът показва текста → при „Запиши“ документът се съхранява в SSD.</p></div><figure><img style=\"width:100%;height:auto\" alt=\"Опорни понятия: RAM и съхранение не са едно и също; Обичайната RAM е бърза работна памет, чието съдържание се губи при прекъсване на захранването. SSD и HDD пазят записаното и без захранване. При отваря…\" src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/programming/assets/ac1844b2c9214a080fb6.svg\"><figcaption>Свържи опорните понятия с обяснението.</figcaption></figure></main></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true
+        }
+      },
+      {
+        "id": "step-7",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Какво запазва бутонът „Запиши“?",
+          "instruction": "<p>Записваш документ на SSD, после добавяш едно изречение и токът прекъсва преди следващото записване. Коя част може да се загуби и защо?</p>",
+          "instruction_format": "html",
+          "reference_answer": "<p>Може да се загуби последното незаписано изречение, което е било само в работната RAM. По-рано записаният файл остава на SSD. Записването пренася промените към дълготрайното съхранение; RAM обичайно губи съдържанието си без захранване.</p>"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true,
+          "ai_feedback": false,
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "step-8",
+        "step_content": {
+          "type": "information",
+          "title": "Видове софтуер",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><style>*{box-sizing:border-box}html{color-scheme:light}body{font-family:Arial,sans-serif;line-height:1.6;color:#202b33;background:#fff;margin:0}main{max-width:980px;margin:auto;padding:20px}p,li{overflow-wrap:anywhere}h2,h3{color:#183b56}h3{font-size:1.05rem}pre{padding:14px;background:#eef3f7;border:1px solid #d5e0e9;white-space:pre;overflow:auto;line-height:1.5;tab-size:4}code{font-family:Consolas,monospace}p code,li code{background:#edf2f5;padding:2px 4px}table{border-collapse:collapse;width:100%;margin:16px 0}th,td{border:1px solid #aebfca;padding:8px;text-align:left}th{background:#edf3f7}.table-scroll{overflow:auto}figure{margin:20px 0}figure img{display:block;width:100%;height:auto;min-width:0}figcaption{font-size:.92rem;color:#536576;margin-top:8px}details{border:1px solid #bbcbd5;padding:12px 15px;margin:18px 0}summary{cursor:pointer;color:#174c79}.python-alternative{background:#fafcfd}.code-grid{display:block}.note,.example,.core,.online-input,.contract{padding:12px 16px;background:#f3f7fa;border-left:4px solid #52738a;margin:16px 0}.sample-input,.output{background:#f8fafb}a{color:#174c79;text-underline-offset:3px}li{margin:7px 0}@media(max-width:700px){main{padding:14px}pre{padding:10px}th,td{padding:6px}}</style></head><body><main><p><strong>Системният софтуер</strong> осигурява работата на компютъра. Най-важният пример е <strong>операционната система</strong> — програмите, които управляват ресурсите и предоставят услуги на приложенията. <strong>Ресурс</strong> е нещо, необходимо за работа: памет, процесорно време или устройство. <strong>Приложният софтуер</strong> решава потребителски задачи: браузър, редактор, игра. Браузърът е приложение за отваряне на уебстраници.</p><figure><img style=\"width:100%;height:auto\" alt=\"Опорни понятия: Системният софтуер; операционната система; Ресурс\" src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/programming/assets/dc1da7feb8ea2d1cd39b.svg\"><figcaption>Свържи опорните понятия с обяснението.</figcaption></figure></main></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true
+        }
+      },
+      {
+        "id": "step-9",
+        "step_content": {
+          "type": "information",
+          "title": "Защо две състояния?",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><style>*{box-sizing:border-box}html{color-scheme:light}body{font-family:Arial,sans-serif;line-height:1.6;color:#202b33;background:#fff;margin:0}main{max-width:980px;margin:auto;padding:20px}p,li{overflow-wrap:anywhere}h2,h3{color:#183b56}h3{font-size:1.05rem}pre{padding:14px;background:#eef3f7;border:1px solid #d5e0e9;white-space:pre;overflow:auto;line-height:1.5;tab-size:4}code{font-family:Consolas,monospace}p code,li code{background:#edf2f5;padding:2px 4px}table{border-collapse:collapse;width:100%;margin:16px 0}th,td{border:1px solid #aebfca;padding:8px;text-align:left}th{background:#edf3f7}.table-scroll{overflow:auto}figure{margin:20px 0}figure img{display:block;width:100%;height:auto;min-width:0}figcaption{font-size:.92rem;color:#536576;margin-top:8px}details{border:1px solid #bbcbd5;padding:12px 15px;margin:18px 0}summary{cursor:pointer;color:#174c79}.python-alternative{background:#fafcfd}.code-grid{display:block}.note,.example,.core,.online-input,.contract{padding:12px 16px;background:#f3f7fa;border-left:4px solid #52738a;margin:16px 0}.sample-input,.output{background:#f8fafb}a{color:#174c79;text-underline-offset:3px}li{margin:7px 0}@media(max-width:700px){main{padding:14px}pre{padding:10px}th,td{padding:6px}}</style></head><body><main><p>В електронните схеми е удобно надеждно да се различават два диапазона на електрическо напрежение. Условно ги означаваме с 0 и 1. Не става дума непременно за пълна липса и наличие на ток. Поредици от такива състояния могат да представят числа, текст и инструкции. С две различими състояния можем да започнем да записваме данни чрез 0 и 1.</p><figure><img style=\"width:100%;height:auto\" alt=\"Опорни понятия: Защо две състояния?; В електронните схеми е удобно надеждно да се различават два диапазона на електрическо напрежение. Условно ги означаваме с 0 и 1. Не става дума непреме…\" src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/programming/assets/db11d3276f4131f85665.svg\"><figcaption>Свържи опорните понятия с обяснението.</figcaption></figure></main></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true
+        }
+      },
+      {
+        "id": "step-10",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Какво означават 0 и 1?",
+          "instruction": "<p>Защо електронните схеми използват две надеждно различими състояния, означени с 0 и 1? Задължително ли това означава „няма ток“ и „има ток“?</p>",
+          "instruction_format": "html",
+          "reference_answer": "<p>Две различими състояния могат да се разпознават надеждно и чрез поредици от тях да се представят данни и инструкции. 0 и 1 са условни означения на два диапазона на напрежение; не означават непременно пълна липса и наличие на ток.</p>"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true,
+          "ai_feedback": false,
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "step-11",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Задачи — задача 1",
+          "instruction": "<p>Разпредели като хардуер или софтуер: RAM, браузър, процесор, операционна система.</p>",
+          "instruction_format": "html",
+          "reference_answer": "<p>Хардуер: RAM и процесор. Софтуер: браузър и операционна система.</p>"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true,
+          "ai_feedback": false,
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "step-12",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Задачи — задача 2",
+          "instruction": "<p>Защо незаписан документ може да се загуби при изключване?</p>",
+          "instruction_format": "html",
+          "reference_answer": "<p>Промените може да са само в RAM; не е гарантирано, че са записани в дълготрайното съхранение.</p>"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true,
+          "ai_feedback": false,
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "step-13",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Задачи — задача 3",
+          "instruction": "<p>Кои устройства участват, когато въвеждаш 3 и 2 и виждаш произведението им?</p>",
+          "instruction_format": "html",
+          "reference_answer": "<p>Клавиатура за вход, процесор за пресмятане, RAM за работните данни, монитор за изход.</p>"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true,
+          "ai_feedback": false,
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "step-14",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Задачи — задача 4",
+          "instruction": "<p>Защо сензорният екран е и входно, и изходно устройство?</p>",
+          "instruction_format": "html",
+          "reference_answer": "<p>Приема докосване и показва информация.</p>"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true,
+          "ai_feedback": false,
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "step-15",
+        "step_content": {
+          "type": "information",
+          "title": "Какво да запомниш",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><style>*{box-sizing:border-box}html{color-scheme:light}body{font-family:Arial,sans-serif;line-height:1.6;color:#202b33;background:#fff;margin:0}main{max-width:980px;margin:auto;padding:20px}p,li{overflow-wrap:anywhere}h2,h3{color:#183b56}h3{font-size:1.05rem}pre{padding:14px;background:#eef3f7;border:1px solid #d5e0e9;white-space:pre;overflow:auto;line-height:1.5;tab-size:4}code{font-family:Consolas,monospace}p code,li code{background:#edf2f5;padding:2px 4px}table{border-collapse:collapse;width:100%;margin:16px 0}th,td{border:1px solid #aebfca;padding:8px;text-align:left}th{background:#edf3f7}.table-scroll{overflow:auto}figure{margin:20px 0}figure img{display:block;width:100%;height:auto;min-width:0}figcaption{font-size:.92rem;color:#536576;margin-top:8px}details{border:1px solid #bbcbd5;padding:12px 15px;margin:18px 0}summary{cursor:pointer;color:#174c79}.python-alternative{background:#fafcfd}.code-grid{display:block}.note,.example,.core,.online-input,.contract{padding:12px 16px;background:#f3f7fa;border-left:4px solid #52738a;margin:16px 0}.sample-input,.output{background:#f8fafb}a{color:#174c79;text-underline-offset:3px}li{margin:7px 0}@media(max-width:700px){main{padding:14px}pre{padding:10px}th,td{padding:6px}}</style></head><body><main><ol><li>Хардуерът включва физическите устройства.</li><li>Софтуерът включва програмите и данните им.</li><li>Процесорът изпълнява инструкции, а RAM пази работните данни.</li><li>SSD и HDD съхраняват записаното и без захранване.</li><li>Едно устройство може да е едновременно входно и изходно.</li></ol><figure><img style=\"width:100%;height:auto\" alt=\"Входни устройства → RAM и процесор → Изход → Запис\" src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/programming/assets/ceecb8dfd822c53e6c0a.svg\"><figcaption>Свържи наученото в една обща картина.</figcaption></figure></main></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true
+        }
+      }
+    ]
+  },
+  "mission_rules": {
+    "allow_back_navigation": true,
+    "show_progress_panel": true
+  }
+}

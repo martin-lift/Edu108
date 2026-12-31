@@ -1,0 +1,247 @@
+{
+  "mission_version": 4,
+  "mission_id": "29e32463-db19-4220-933d-8fd2635c69c7",
+  "next_mission_id": "21fbfac4-5e1a-4574-8182-2fa996ab2be3",
+  "mission_content": {
+    "title": "Съчетаване на условни и циклични конструкции",
+    "description": "Учебна мисия с обяснения, конкретни проверки и предварително зададена обратна връзка. C# е основен език, Python е алтернатива.",
+    "class_name": "11. клас",
+    "subject": "Програмиране",
+    "category": "Основи на програмирането",
+    "lesson": "53. Съчетаване на условни и циклични конструкции",
+    "content_format": "html",
+    "steps": [
+      {
+        "id": "step-1",
+        "step_content": {
+          "type": "information",
+          "title": "За какво е този урок?",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><style>*{box-sizing:border-box}html{color-scheme:light}body{font-family:Arial,sans-serif;line-height:1.6;color:#202b33;background:#fff;margin:0}main{max-width:980px;margin:auto;padding:20px}p,li{overflow-wrap:anywhere}h2,h3{color:#183b56}h3{font-size:1.05rem}pre{padding:14px;background:#eef3f7;border:1px solid #d5e0e9;white-space:pre;overflow:auto;line-height:1.5;tab-size:4}code{font-family:Consolas,monospace}p code,li code{background:#edf2f5;padding:2px 4px}table{border-collapse:collapse;width:100%;margin:16px 0}th,td{border:1px solid #aebfca;padding:8px;text-align:left}th{background:#edf3f7}.table-scroll{overflow:auto}figure{margin:20px 0}figure img{display:block;width:100%;height:auto;min-width:0}figcaption{font-size:.92rem;color:#536576;margin-top:8px}details{border:1px solid #bbcbd5;padding:12px 15px;margin:18px 0}summary{cursor:pointer;color:#174c79}.python-alternative{background:#fafcfd}.code-grid{display:block}.note,.example,.core,.online-input,.contract{padding:12px 16px;background:#f3f7fa;border-left:4px solid #52738a;margin:16px 0}.sample-input,.output{background:#f8fafb}a{color:#174c79;text-underline-offset:3px}li{margin:7px 0}@media(max-width:700px){main{padding:14px}pre{padding:10px}th,td{padding:6px}}</style></head><body><main><p class=\"lead\">Ще изпълняваме едно и също условие за всяка нова стойност. Цикълът определя колко данни се посещават, а if — кои от тях се обработват допълнително.</p><aside class=\"online-lab\" aria-label=\"Работа онлайн\"><p><strong>Основна работа:</strong> <a href=\"https://dotnetfiddle.net/\">C# — .NET Fiddle</a>. <strong>Алтернатива:</strong> <a href=\"https://www.programiz.com/python-programming/online-compiler/\">Python — Programiz</a>.</p><details><summary>Как да изпълниш пример</summary><p>Замени целия код в съответния редактор с примера за избрания език и натисни Run. В .NET Fiddle избери Language: C#, Project Type: Console, съвременна .NET версия и Auto Run: No. Примерите използват кратък C# запис; не ги вмъквай в предварителния Main. В Programiz използвай main.py и Output. При вход въвеждай всяка стойност в конзолата на отделен ред с Enter.</p></details></aside><p><strong>Цел:</strong> Да поставиш условие вътре в цикъл, без да пропускаш входни стойности.</p><figure><img style=\"width:100%;height:auto\" alt=\"Всеки вход → Проверка → Избрана обработка → Краен резултат\" src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/programming/assets/08ea07877fced7f175b2.svg\"><figcaption>Проследи основната връзка в темата.</figcaption></figure></main></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true
+        }
+      },
+      {
+        "id": "step-2",
+        "step_content": {
+          "type": "information",
+          "title": "Проверка за всяка стойност",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><style>*{box-sizing:border-box}html{color-scheme:light}body{font-family:Arial,sans-serif;line-height:1.6;color:#202b33;background:#fff;margin:0}main{max-width:980px;margin:auto;padding:20px}p,li{overflow-wrap:anywhere}h2,h3{color:#183b56}h3{font-size:1.05rem}pre{padding:14px;background:#eef3f7;border:1px solid #d5e0e9;white-space:pre;overflow:auto;line-height:1.5;tab-size:4}code{font-family:Consolas,monospace}p code,li code{background:#edf2f5;padding:2px 4px}table{border-collapse:collapse;width:100%;margin:16px 0}th,td{border:1px solid #aebfca;padding:8px;text-align:left}th{background:#edf3f7}.table-scroll{overflow:auto}figure{margin:20px 0}figure img{display:block;width:100%;height:auto;min-width:0}figcaption{font-size:.92rem;color:#536576;margin-top:8px}details{border:1px solid #bbcbd5;padding:12px 15px;margin:18px 0}summary{cursor:pointer;color:#174c79}.python-alternative{background:#fafcfd}.code-grid{display:block}.note,.example,.core,.online-input,.contract{padding:12px 16px;background:#f3f7fa;border-left:4px solid #52738a;margin:16px 0}.sample-input,.output{background:#f8fafb}a{color:#174c79;text-underline-offset:3px}li{margin:7px 0}@media(max-width:700px){main{padding:14px}pre{padding:10px}th,td{padding:6px}}</style></head><body><main><p>Въвеждаме n цели числа. Търсим само тези от затворения интервал [10, 20]. Всички n числа трябва да бъдат прочетени, дори когато част от тях не отговарят на условието. Условното извеждане и увеличаването на брояча са в едно и също разклонение.</p><figure><img style=\"width:100%;height:auto\" alt=\"Опорни понятия: Проверка за всяка стойност; Въвеждаме n цели числа. Търсим само тези от затворения интервал [10, 20]. Всички n числа трябва да бъдат прочетени, дори когато част от тях не отговар…\" src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/programming/assets/77cf7429b6ad30d53534.svg\"><figcaption>Свържи опорните понятия с обяснението.</figcaption></figure></main></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true
+        }
+      },
+      {
+        "id": "step-3",
+        "step_content": {
+          "type": "information",
+          "title": "Изведи и преброй стойности в интервал",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><style>*{box-sizing:border-box}html{color-scheme:light}body{font-family:Arial,sans-serif;line-height:1.6;color:#202b33;background:#fff;margin:0}main{max-width:980px;margin:auto;padding:20px}p,li{overflow-wrap:anywhere}h2,h3{color:#183b56}h3{font-size:1.05rem}pre{padding:14px;background:#eef3f7;border:1px solid #d5e0e9;white-space:pre;overflow:auto;line-height:1.5;tab-size:4}code{font-family:Consolas,monospace}p code,li code{background:#edf2f5;padding:2px 4px}table{border-collapse:collapse;width:100%;margin:16px 0}th,td{border:1px solid #aebfca;padding:8px;text-align:left}th{background:#edf3f7}.table-scroll{overflow:auto}figure{margin:20px 0}figure img{display:block;width:100%;height:auto;min-width:0}figcaption{font-size:.92rem;color:#536576;margin-top:8px}details{border:1px solid #bbcbd5;padding:12px 15px;margin:18px 0}summary{cursor:pointer;color:#174c79}.python-alternative{background:#fafcfd}.code-grid{display:block}.note,.example,.core,.online-input,.contract{padding:12px 16px;background:#f3f7fa;border-left:4px solid #52738a;margin:16px 0}.sample-input,.output{background:#f8fafb}a{color:#174c79;text-underline-offset:3px}li{margin:7px 0}@media(max-width:700px){main{padding:14px}pre{padding:10px}th,td{padding:6px}}</style></head><body><main><p>Входът започва с неотрицателен брой. Границите 10 и 20 се включват. Последното извеждане е извън цикъла.</p><div class=\"online-input\"><p><strong>Вход за този тест — по един ред:</strong></p><pre class=\"sample-input\">4\n9\n10\n20\n21</pre><p>След Run въведи редовете последователно в конзолата и натискай Enter. Ако програмата чака без съобщение, щракни след знака &gt; в .NET Fiddle; за Python използвай Output на Programiz. Показаните по-долу изходни редове не включват въведения от теб текст.</p></div><div class=\"code-grid main-language\"><div><h3>C#</h3><pre><code data-language=\"csharp\">using System;\n\nint n = int.Parse(Console.ReadLine() ?? \"\");\nint selectedCount = 0;\nfor (int i = 0; i &lt; n; i = i + 1)\n{\n    int value = int.Parse(Console.ReadLine() ?? \"\");\n    if ((value &gt;= 10) &amp;&amp; (value &lt;= 20))\n    {\n        Console.WriteLine(value);\n        selectedCount = selectedCount + 1;\n    }\n}\nConsole.Write(\"Брой: \");\nConsole.WriteLine(selectedCount);</code></pre></div></div><details class=\"python-alternative\"><summary>Алтернатива: Python</summary><pre><code data-language=\"python\">n = int(input())\nselected_count = 0\nfor i in range(n):\n    value = int(input())\n    if (value &gt;= 10) and (value &lt;= 20):\n        print(value)\n        selected_count = selected_count + 1\nprint(\"Брой:\", selected_count)</code></pre></details><p><strong>Изход на програмата (Python и C#):</strong></p><pre class=\"output\">10\n20\nБрой: 2</pre><figure><img style=\"width:100%;height:auto\" alt=\"Вход: 4, 9, 10, 20, 21 → Изведи и преброй стойности в интервал → Изход: 10 20 Брой: 2\" src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/programming/assets/ef2fd771dd77b09d3cfc.svg\"><figcaption>Входът преминава през действията в програмата до показания изход.</figcaption></figure></main></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true
+        }
+      },
+      {
+        "id": "step-4",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Проследи конкретния вариант",
+          "instruction": "<p>Проследи този вариант, преди да го изпълниш. Запиши точните изходни редове и обясни кои промени или проверки ги получават.</p><p><strong>C#:</strong></p><pre><code data-language=\"csharp\">using System;\n\nint n = int.Parse(Console.ReadLine() ?? &quot;&quot;);\nint selectedCount = 0;\nfor (int i = 0; i &lt; n; i = i + 1)\n{\n    int value = int.Parse(Console.ReadLine() ?? &quot;&quot;);\n    if ((value &gt;= 10) &amp;&amp; (value &lt;= 20))\n    {\n        Console.WriteLine(value);\n        selectedCount = selectedCount + 1;\n    }\n}\nConsole.Write(&quot;Брой: &quot;);\nConsole.WriteLine(selectedCount);</code></pre><details><summary>Алтернатива: Python</summary><pre><code data-language=\"python\">n = int(input())\nselected_count = 0\nfor i in range(n):\n    value = int(input())\n    if (value &gt;= 10) and (value &lt;= 20):\n        print(value)\n        selected_count = selected_count + 1\nprint(&quot;Брой:&quot;, selected_count)</code></pre></details><p><strong>Вход — всеки ред отделно:</strong></p><pre>0</pre>",
+          "instruction_format": "html",
+          "reference_answer": "<p><strong>Очакван изход:</strong></p><pre>Брой: 0</pre><p>При n = 0 не се въвеждат стойности. Извеждането на крайния брой е след цикъла и показва 0.</p>"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true,
+          "ai_feedback": false,
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "step-5",
+        "step_content": {
+          "type": "information",
+          "title": "Две нива на принадлежност",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><style>*{box-sizing:border-box}html{color-scheme:light}body{font-family:Arial,sans-serif;line-height:1.6;color:#202b33;background:#fff;margin:0}main{max-width:980px;margin:auto;padding:20px}p,li{overflow-wrap:anywhere}h2,h3{color:#183b56}h3{font-size:1.05rem}pre{padding:14px;background:#eef3f7;border:1px solid #d5e0e9;white-space:pre;overflow:auto;line-height:1.5;tab-size:4}code{font-family:Consolas,monospace}p code,li code{background:#edf2f5;padding:2px 4px}table{border-collapse:collapse;width:100%;margin:16px 0}th,td{border:1px solid #aebfca;padding:8px;text-align:left}th{background:#edf3f7}.table-scroll{overflow:auto}figure{margin:20px 0}figure img{display:block;width:100%;height:auto;min-width:0}figcaption{font-size:.92rem;color:#536576;margin-top:8px}details{border:1px solid #bbcbd5;padding:12px 15px;margin:18px 0}summary{cursor:pointer;color:#174c79}.python-alternative{background:#fafcfd}.code-grid{display:block}.note,.example,.core,.online-input,.contract{padding:12px 16px;background:#f3f7fa;border-left:4px solid #52738a;margin:16px 0}.sample-input,.output{background:#f8fafb}a{color:#174c79;text-underline-offset:3px}li{margin:7px 0}@media(max-width:700px){main{padding:14px}pre{padding:10px}th,td{padding:6px}}</style></head><body><main><p>Прочитането на value е в цикъла, но извън if: то трябва да се изпълнява всяка итерация. Извеждането на избрана стойност е едновременно в цикъла и в условния блок. Извеждането на общия брой е след цикъла.</p><p>В Python това са три различни нива на отстъп. В C# ги показват вложените фигурни скоби. Ако преместим крайния брой в тялото, ще виждаме междинни броячи, а при n = 0 няма да видим резултат.</p><figure><img style=\"width:100%;height:auto\" alt=\"Опорни понятия: Две нива на принадлежност; Прочитането на value е в цикъла, но извън if: то трябва да се изпълнява всяка итерация. Извеждането на избрана стойност е едновременно в цикъла и в ус…\" src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/programming/assets/026501a09da4ad526870.svg\"><figcaption>Свържи опорните понятия с обяснението.</figcaption></figure></main></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true
+        }
+      },
+      {
+        "id": "step-6",
+        "step_content": {
+          "type": "multiple_choice",
+          "title": "Къде принадлежи действието?",
+          "instruction": "<p>Кои твърдения описват условие в цикъл?</p><p>Избери всички верни твърдения.</p>",
+          "instruction_format": "html",
+          "options": [
+            {
+              "id": "option-1",
+              "text": "Прочитането е в цикъла, но извън условния клон."
+            },
+            {
+              "id": "option-2",
+              "text": "Извеждането на избрана стойност е и в цикъла, и в if."
+            },
+            {
+              "id": "option-3",
+              "text": "Крайният брой се показва след цикъла."
+            },
+            {
+              "id": "option-4",
+              "text": "Извеждане на броя в тялото би показвало междинни стойности."
+            },
+            {
+              "id": "option-5",
+              "text": "Неподходяща стойност позволява да пропуснем останалите входове."
+            },
+            {
+              "id": "option-6",
+              "text": "При n = 0 крайният брой трябва да остане скрит в неизпълненото тяло."
+            }
+          ],
+          "correct_option_ids": [
+            "option-1",
+            "option-2",
+            "option-3",
+            "option-4"
+          ],
+          "feedback": "Всички входове се прочитат; условието избира допълнителната обработка. Окончателният резултат се показва след цялото обхождане, включително при нула повторения."
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true
+        }
+      },
+      {
+        "id": "step-7",
+        "step_content": {
+          "type": "information",
+          "title": "Избрани стойности и повторения",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><style>*{box-sizing:border-box}html{color-scheme:light}body{font-family:Arial,sans-serif;line-height:1.6;color:#202b33;background:#fff;margin:0}main{max-width:980px;margin:auto;padding:20px}p,li{overflow-wrap:anywhere}h2,h3{color:#183b56}h3{font-size:1.05rem}pre{padding:14px;background:#eef3f7;border:1px solid #d5e0e9;white-space:pre;overflow:auto;line-height:1.5;tab-size:4}code{font-family:Consolas,monospace}p code,li code{background:#edf2f5;padding:2px 4px}table{border-collapse:collapse;width:100%;margin:16px 0}th,td{border:1px solid #aebfca;padding:8px;text-align:left}th{background:#edf3f7}.table-scroll{overflow:auto}figure{margin:20px 0}figure img{display:block;width:100%;height:auto;min-width:0}figcaption{font-size:.92rem;color:#536576;margin-top:8px}details{border:1px solid #bbcbd5;padding:12px 15px;margin:18px 0}summary{cursor:pointer;color:#174c79}.python-alternative{background:#fafcfd}.code-grid{display:block}.note,.example,.core,.online-input,.contract{padding:12px 16px;background:#f3f7fa;border-left:4px solid #52738a;margin:16px 0}.sample-input,.output{background:#f8fafb}a{color:#174c79;text-underline-offset:3px}li{margin:7px 0}@media(max-width:700px){main{padding:14px}pre{padding:10px}th,td{padding:6px}}</style></head><body><main><p>Повторени стойности се обработват при всяко срещане. За 15, 15, 10 броят е 3, а не 2 различни числа. Ако задачата изисква различни стойности, това е друго условие и не се решава с този прост брояч.</p><p>За сума на избраните добави начална сума 0 преди цикъла и увеличавай сумата с value само във верния клон. Не използвай брояча вместо сумата.</p><figure><img style=\"width:100%;height:auto\" alt=\"Опорни понятия: Избрани стойности и повторения; Повторени стойности се обработват при всяко срещане. За 15, 15, 10 броят е 3, а не 2 различни числа. Ако задачата изисква различни стойности, това е д…\" src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/programming/assets/8bb3dc06e22a35f53f87.svg\"><figcaption>Свържи опорните понятия с обяснението.</figcaption></figure><details><summary>Справка за конструкциите</summary><p><a href=\"https://docs.python.org/3/tutorial/controlflow.html\">Python: официална документация</a> · <a href=\"https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/statements/iteration-statements\">C#: официална документация</a></p></details></main></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true
+        }
+      },
+      {
+        "id": "step-8",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Повторенията са отделни входове",
+          "instruction": "<p>Избираме стойностите от 10 до 20 включително. За входовете 10, 10, 9, 20 намери броя избрани стойности и сумата им. Защо двете срещания на 10 не трябва да се слеят в едно?</p>",
+          "instruction_format": "html",
+          "reference_answer": "<p>Избират се 10, второто 10 и 20: брой 3 и сума 40. Броим обработени позиции/входове, а не различни числови стойности. Всяко от двете срещания на 10 удовлетворява условието и участва отделно.</p>"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true,
+          "ai_feedback": false,
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "step-9",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Самостоятелни задачи — задача 1",
+          "instruction": "<p>В програмата за избор на интервала [10, 20] замени критерия с „числото е четно“. Запиши новото условие и избраните от 10, 9, 20, 20.</p>",
+          "instruction_format": "html",
+          "reference_answer": "<p>Условието е value % 2 == 0. Избират се 10, 20 и второто 20: броят е 3. Четенето остава в цикъла и се изпълнява и за нечетното 9.</p>"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true,
+          "ai_feedback": false,
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "step-10",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Самостоятелни задачи — задача 2",
+          "instruction": "<p>Към избора на стойностите от 10 до 20 включително добави тяхна сума. За 10, 9, 20, 20 посочи началото на сумата, мястото на добавянето и резултата.</p>",
+          "instruction_format": "html",
+          "reference_answer": "<p>Задаваме selectedTotal = 0 преди цикъла. Във верния клон за 10 &lt;= value &lt;= 20 добавяме value. Сумата е 10 + 20 + 20 = 50; броят е 3. Не добавяме 9.</p>"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true,
+          "ai_feedback": false,
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "step-11",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Самостоятелни задачи — задача 3",
+          "instruction": "<p>Защо входът трябва да остане извън условния клон?</p>",
+          "instruction_format": "html",
+          "reference_answer": "<p>Всяка от n стойности трябва да бъде прочетена.</p>"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true,
+          "ai_feedback": false,
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "step-12",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Самостоятелни задачи — задача 4",
+          "instruction": "<p>При n = 4 следват 10, 9, 20, 20. Програмата показва всяка стойност в [10, 20] и накрая „Брой: “ с броя. Запиши точните четири изходни реда.</p>",
+          "instruction_format": "html",
+          "reference_answer": "<p>Редовете са: 10; 20; 20; Брой: 3. Двете срещания на 20 се показват и броят поотделно.</p>"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true,
+          "ai_feedback": false,
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "step-13",
+        "step_content": {
+          "type": "information",
+          "title": "Какво да запомниш",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><style>*{box-sizing:border-box}html{color-scheme:light}body{font-family:Arial,sans-serif;line-height:1.6;color:#202b33;background:#fff;margin:0}main{max-width:980px;margin:auto;padding:20px}p,li{overflow-wrap:anywhere}h2,h3{color:#183b56}h3{font-size:1.05rem}pre{padding:14px;background:#eef3f7;border:1px solid #d5e0e9;white-space:pre;overflow:auto;line-height:1.5;tab-size:4}code{font-family:Consolas,monospace}p code,li code{background:#edf2f5;padding:2px 4px}table{border-collapse:collapse;width:100%;margin:16px 0}th,td{border:1px solid #aebfca;padding:8px;text-align:left}th{background:#edf3f7}.table-scroll{overflow:auto}figure{margin:20px 0}figure img{display:block;width:100%;height:auto;min-width:0}figcaption{font-size:.92rem;color:#536576;margin-top:8px}details{border:1px solid #bbcbd5;padding:12px 15px;margin:18px 0}summary{cursor:pointer;color:#174c79}.python-alternative{background:#fafcfd}.code-grid{display:block}.note,.example,.core,.online-input,.contract{padding:12px 16px;background:#f3f7fa;border-left:4px solid #52738a;margin:16px 0}.sample-input,.output{background:#f8fafb}a{color:#174c79;text-underline-offset:3px}li{margin:7px 0}@media(max-width:700px){main{padding:14px}pre{padding:10px}th,td{padding:6px}}</style></head><body><main><ol><li>Цикълът посещава всички данни.</li><li>Условието избира обработката.</li><li>Входът не зависи от предишния успех.</li><li>Окончателният брой е след цикъла.</li></ol><figure><img style=\"width:100%;height:auto\" alt=\"Всеки вход → Проверка → Избрана обработка → Краен резултат\" src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/programming/assets/08ea07877fced7f175b2.svg\"><figcaption>Свържи наученото в една обща картина.</figcaption></figure></main></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true
+        }
+      }
+    ]
+  },
+  "mission_rules": {
+    "allow_back_navigation": true,
+    "show_progress_panel": true
+  }
+}

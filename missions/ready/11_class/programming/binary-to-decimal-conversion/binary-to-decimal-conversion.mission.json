@@ -1,0 +1,263 @@
+{
+  "mission_version": 4,
+  "mission_id": "b2209962-780b-462b-8f2b-7bc265a0410c",
+  "next_mission_id": "c2bd79ea-430e-48e3-bcd0-b0d759a398d4",
+  "mission_content": {
+    "title": "Преобразуване от двоична към десетична бройна система",
+    "description": "Учебна мисия с обяснения, конкретни проверки и предварително зададена обратна връзка. C# е основен език, Python е алтернатива.",
+    "class_name": "11. клас",
+    "subject": "Програмиране",
+    "category": "Бройни системи",
+    "lesson": "9. Преобразуване от двоична към десетична бройна система",
+    "content_format": "html",
+    "steps": [
+      {
+        "id": "step-1",
+        "step_content": {
+          "type": "information",
+          "title": "За какво е този урок?",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><style>*{box-sizing:border-box}html{color-scheme:light}body{font-family:Arial,sans-serif;line-height:1.6;color:#202b33;background:#fff;margin:0}main{max-width:980px;margin:auto;padding:20px}p,li{overflow-wrap:anywhere}h2,h3{color:#183b56}h3{font-size:1.05rem}pre{padding:14px;background:#eef3f7;border:1px solid #d5e0e9;white-space:pre;overflow:auto;line-height:1.5;tab-size:4}code{font-family:Consolas,monospace}p code,li code{background:#edf2f5;padding:2px 4px}table{border-collapse:collapse;width:100%;margin:16px 0}th,td{border:1px solid #aebfca;padding:8px;text-align:left}th{background:#edf3f7}.table-scroll{overflow:auto}figure{margin:20px 0}figure img{display:block;width:100%;height:auto;min-width:0}figcaption{font-size:.92rem;color:#536576;margin-top:8px}details{border:1px solid #bbcbd5;padding:12px 15px;margin:18px 0}summary{cursor:pointer;color:#174c79}.python-alternative{background:#fafcfd}.code-grid{display:block}.note,.example,.core,.online-input,.contract{padding:12px 16px;background:#f3f7fa;border-left:4px solid #52738a;margin:16px 0}.sample-input,.output{background:#f8fafb}a{color:#174c79;text-underline-offset:3px}li{margin:7px 0}@media(max-width:700px){main{padding:14px}pre{padding:10px}th,td{padding:6px}}</style></head><body><main><p class=\"lead\">Разчитането на двоично число започва с разрядните стойности. Сега ще възстановиш познат пример, ще подредиш метода и ще провериш дали отговорът е правдоподобен.</p><p><strong>Цел:</strong> Да възстановиш разрядите, да пресметнеш стойността и да провериш очаквания диапазон.</p><figure><img style=\"width:100%;height:auto\" alt=\"Разрядни тежести → Избрани стойности → Сбор → Диапазон\" src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/programming/assets/e9b0ba4f97ff6185f8da.svg\"><figcaption>Проследи основната връзка в темата.</figcaption></figure></main></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true
+        }
+      },
+      {
+        "id": "step-2",
+        "step_content": {
+          "type": "information",
+          "title": "Какво преобразуваме?",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><style>*{box-sizing:border-box}html{color-scheme:light}body{font-family:Arial,sans-serif;line-height:1.6;color:#202b33;background:#fff;margin:0}main{max-width:980px;margin:auto;padding:20px}p,li{overflow-wrap:anywhere}h2,h3{color:#183b56}h3{font-size:1.05rem}pre{padding:14px;background:#eef3f7;border:1px solid #d5e0e9;white-space:pre;overflow:auto;line-height:1.5;tab-size:4}code{font-family:Consolas,monospace}p code,li code{background:#edf2f5;padding:2px 4px}table{border-collapse:collapse;width:100%;margin:16px 0}th,td{border:1px solid #aebfca;padding:8px;text-align:left}th{background:#edf3f7}.table-scroll{overflow:auto}figure{margin:20px 0}figure img{display:block;width:100%;height:auto;min-width:0}figcaption{font-size:.92rem;color:#536576;margin-top:8px}details{border:1px solid #bbcbd5;padding:12px 15px;margin:18px 0}summary{cursor:pointer;color:#174c79}.python-alternative{background:#fafcfd}.code-grid{display:block}.note,.example,.core,.online-input,.contract{padding:12px 16px;background:#f3f7fa;border-left:4px solid #52738a;margin:16px 0}.sample-input,.output{background:#f8fafb}a{color:#174c79;text-underline-offset:3px}li{margin:7px 0}@media(max-width:700px){main{padding:14px}pre{padding:10px}th,td{padding:6px}}</style></head><body><main><p>При преобразуване числото запазва стойността си, но променя начина си на записване. Например 101₂ и 5₁₀ означават една и съща стойност. Индексът показва основата на бройната система.</p><p>В двоичната система използваме само 0 и 1. В десетичната използваме цифрите от 0 до 9. В този урок работим с неотрицателни цели числа.</p><figure><img style=\"width:100%;height:auto\" alt=\"Опорни понятия: Какво преобразуваме?; При преобразуване числото запазва стойността си, но променя начина си на записване. Например 101₂ и 5₁₀ означават една и съща стойност. Индексът показ…\" src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/programming/assets/9a8e344c1a6b3466a616.svg\"><figcaption>Свържи опорните понятия с обяснението.</figcaption></figure></main></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true
+        }
+      },
+      {
+        "id": "step-3",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Стойността остава същата",
+          "instruction": "<p>Защо 1011₂ и 11₁₀ могат да обозначават едно и също количество? Покажи кратка разрядна проверка и посочи какво се променя при преобразуването.</p>",
+          "instruction_format": "html",
+          "reference_answer": "<p>1011₂=8+2+1=11₁₀. Променят се цифрите и основата на записа, а числовата стойност остава 11. Преобразуването не е събиране или друга промяна на количеството.</p>"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true,
+          "ai_feedback": false,
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "step-4",
+        "step_content": {
+          "type": "information",
+          "title": "Стойност на позициите",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><style>*{box-sizing:border-box}html{color-scheme:light}body{font-family:Arial,sans-serif;line-height:1.6;color:#202b33;background:#fff;margin:0}main{max-width:980px;margin:auto;padding:20px}p,li{overflow-wrap:anywhere}h2,h3{color:#183b56}h3{font-size:1.05rem}pre{padding:14px;background:#eef3f7;border:1px solid #d5e0e9;white-space:pre;overflow:auto;line-height:1.5;tab-size:4}code{font-family:Consolas,monospace}p code,li code{background:#edf2f5;padding:2px 4px}table{border-collapse:collapse;width:100%;margin:16px 0}th,td{border:1px solid #aebfca;padding:8px;text-align:left}th{background:#edf3f7}.table-scroll{overflow:auto}figure{margin:20px 0}figure img{display:block;width:100%;height:auto;min-width:0}figcaption{font-size:.92rem;color:#536576;margin-top:8px}details{border:1px solid #bbcbd5;padding:12px 15px;margin:18px 0}summary{cursor:pointer;color:#174c79}.python-alternative{background:#fafcfd}.code-grid{display:block}.note,.example,.core,.online-input,.contract{padding:12px 16px;background:#f3f7fa;border-left:4px solid #52738a;margin:16px 0}.sample-input,.output{background:#f8fafb}a{color:#174c79;text-underline-offset:3px}li{margin:7px 0}@media(max-width:700px){main{padding:14px}pre{padding:10px}th,td{padding:6px}}</style></head><body><main><p>Номерираме позициите отдясно наляво, започвайки от 0. Всяка позиция има стойност 2 на степен номера на позицията. Най-дясната позиция има стойност 2⁰ = 1.</p><div class=\"table-scroll\"><table><tr><th>Позиция</th><td>7</td><td>6</td><td>5</td><td>4</td><td>3</td><td>2</td><td>1</td><td>0</td></tr><tr><th>Стойност</th><td>128</td><td>64</td><td>32</td><td>16</td><td>8</td><td>4</td><td>2</td><td>1</td></tr></table></div><figure><img style=\"width:100%;height:auto\" alt=\"Опорни понятия: Стойност на позициите; Номерираме позициите отдясно наляво, започвайки от 0. Всяка позиция има стойност 2 на степен номера на позицията. Най-дясната позиция има стойност 2⁰ …\" src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/programming/assets/ccda5d0cbaa76e340a74.svg\"><figcaption>Свържи опорните понятия с обяснението.</figcaption></figure></main></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true
+        }
+      },
+      {
+        "id": "step-5",
+        "step_content": {
+          "type": "information",
+          "title": "Алгоритъм за преобразуване",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><style>*{box-sizing:border-box}html{color-scheme:light}body{font-family:Arial,sans-serif;line-height:1.6;color:#202b33;background:#fff;margin:0}main{max-width:980px;margin:auto;padding:20px}p,li{overflow-wrap:anywhere}h2,h3{color:#183b56}h3{font-size:1.05rem}pre{padding:14px;background:#eef3f7;border:1px solid #d5e0e9;white-space:pre;overflow:auto;line-height:1.5;tab-size:4}code{font-family:Consolas,monospace}p code,li code{background:#edf2f5;padding:2px 4px}table{border-collapse:collapse;width:100%;margin:16px 0}th,td{border:1px solid #aebfca;padding:8px;text-align:left}th{background:#edf3f7}.table-scroll{overflow:auto}figure{margin:20px 0}figure img{display:block;width:100%;height:auto;min-width:0}figcaption{font-size:.92rem;color:#536576;margin-top:8px}details{border:1px solid #bbcbd5;padding:12px 15px;margin:18px 0}summary{cursor:pointer;color:#174c79}.python-alternative{background:#fafcfd}.code-grid{display:block}.note,.example,.core,.online-input,.contract{padding:12px 16px;background:#f3f7fa;border-left:4px solid #52738a;margin:16px 0}.sample-input,.output{background:#f8fafb}a{color:#174c79;text-underline-offset:3px}li{margin:7px 0}@media(max-width:700px){main{padding:14px}pre{padding:10px}th,td{padding:6px}}</style></head><body><main><ol><li>Запиши стойността на всяка позиция под нейната цифра.</li><li>Умножи всяка цифра по стойността на позицията.</li><li>Събери произведенията. Получаваш десетичната стойност.</li></ol><p class=\"note\">Можеш просто да събереш стойностите на позициите, в които има 1. Позициите с 0 не добавят нищо.</p><figure><img style=\"width:100%;height:auto\" alt=\"Опорни понятия: Алгоритъм за преобразуване; Можеш просто да събереш стойностите на позициите, в които има 1. Позициите с 0 не добавят нищо.\" src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/programming/assets/e6d39577fbd5948f403c.svg\"><figcaption>Свържи опорните понятия с обяснението.</figcaption></figure></main></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true
+        }
+      },
+      {
+        "id": "step-6",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Възстанови таблицата на 101101₂",
+          "instruction": "<p>Попълни липсващите две тежести. Посочи кои тежести участват в сбора, пресметни десетичната стойност и обоснови дали тя е между 0 и 31 или между 32 и 63.</p><table><tr><th>Цифра</th><th>1</th><th>0</th><th>1</th><th>1</th><th>0</th><th>1</th></tr><tr><th>Тежест</th><td>32</td><td>…</td><td>8</td><td>4</td><td>…</td><td>1</td></tr></table><p>За сравнение разчети 10000000₂: каква е тежестта на единствената включена позиция?</p>",
+          "instruction_format": "html",
+          "reference_answer": "<p>Липсват 16 и 2. Участват 32,8,4 и 1, така че сборът е 45₁₀. Най-лявата единица включва 32; шестте разряда дават максимум 63. Затова правилният диапазон е 32–63. В 10000000₂ единствената единица е на позиция 7 с тежест 128, следователно стойността е 128₁₀.</p>"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true,
+          "ai_feedback": false,
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "step-7",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Разграничи стойност от брой единици",
+          "instruction": "<p>За 110010₂ ученик събира цифрите и получава 3. Намери правилната десетична стойност и провери дали е в диапазона за шестцифрен двоичен запис, започващ с 1.</p>",
+          "instruction_format": "html",
+          "reference_answer": "<p>Правилно е 32+16+2=50₁₀. Шестцифрен запис, започващ с 1, е между 32 и 63, а 50 е в този диапазон. Сборът 3 брои единиците и не отчита разрядните им тежести.</p>"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true,
+          "ai_feedback": false,
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "step-8",
+        "step_content": {
+          "type": "information",
+          "title": "Чести грешки и проверка",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><style>*{box-sizing:border-box}html{color-scheme:light}body{font-family:Arial,sans-serif;line-height:1.6;color:#202b33;background:#fff;margin:0}main{max-width:980px;margin:auto;padding:20px}p,li{overflow-wrap:anywhere}h2,h3{color:#183b56}h3{font-size:1.05rem}pre{padding:14px;background:#eef3f7;border:1px solid #d5e0e9;white-space:pre;overflow:auto;line-height:1.5;tab-size:4}code{font-family:Consolas,monospace}p code,li code{background:#edf2f5;padding:2px 4px}table{border-collapse:collapse;width:100%;margin:16px 0}th,td{border:1px solid #aebfca;padding:8px;text-align:left}th{background:#edf3f7}.table-scroll{overflow:auto}figure{margin:20px 0}figure img{display:block;width:100%;height:auto;min-width:0}figcaption{font-size:.92rem;color:#536576;margin-top:8px}details{border:1px solid #bbcbd5;padding:12px 15px;margin:18px 0}summary{cursor:pointer;color:#174c79}.python-alternative{background:#fafcfd}.code-grid{display:block}.note,.example,.core,.online-input,.contract{padding:12px 16px;background:#f3f7fa;border-left:4px solid #52738a;margin:16px 0}.sample-input,.output{background:#f8fafb}a{color:#174c79;text-underline-offset:3px}li{margin:7px 0}@media(max-width:700px){main{padding:14px}pre{padding:10px}th,td{padding:6px}}</style></head><body><main><ul><li>Не започвай позициите отляво — най-дясната винаги е единици.</li><li>Не събирай самите цифри. Събирай стойностите на позициите с 1.</li><li>Водещите нули не променят стойността: 00101₂ = 101₂ = 5₁₀.</li></ul><p>Проверка: ако записът има n цифри и започва с 1, стойността е между 2ⁿ⁻¹ и 2ⁿ − 1. Например шестцифреното 101101₂ трябва да е между 32 и 63.</p><figure><img style=\"width:100%;height:auto\" alt=\"Опорни понятия: Чести грешки и проверка; Проверка: ако записът има n цифри и започва с 1, стойността е между 2ⁿ⁻¹ и 2ⁿ − 1. Например шестцифреното 101101₂ трябва да е между 32 и 63.\" src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/programming/assets/94b092e9ce5725d9d837.svg\"><figcaption>Свържи опорните понятия с обяснението.</figcaption></figure></main></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true
+        }
+      },
+      {
+        "id": "step-9",
+        "step_content": {
+          "type": "multiple_choice",
+          "title": "Провери разчитането",
+          "instruction": "<p>Кои проверки на двоичен запис са правилни?</p><p>Избери всички верни твърдения.</p>",
+          "instruction_format": "html",
+          "options": [
+            {
+              "id": "option-1",
+              "text": "Най-дясната позиция е единици."
+            },
+            {
+              "id": "option-2",
+              "text": "Водещите нули променят стойността на числото."
+            },
+            {
+              "id": "option-3",
+              "text": "Събираме тежестите на позициите с 1."
+            },
+            {
+              "id": "option-4",
+              "text": "Шестцифрен запис, започващ с 1, е между 32 и 63."
+            },
+            {
+              "id": "option-5",
+              "text": "Сборът на самите двоични цифри дава десетичната стойност."
+            },
+            {
+              "id": "option-6",
+              "text": "Позициите трябва да се броят отляво, независимо от дължината."
+            }
+          ],
+          "correct_option_ids": [
+            "option-1",
+            "option-3",
+            "option-4"
+          ],
+          "feedback": "Най-вдясно е 2⁰ = 1. При включен най-ляв от шест разряда получаваме поне 32, а максимумът е 63. Водещите нули добавят нулеви произведения и не променят стойността."
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true
+        }
+      },
+      {
+        "id": "step-10",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Упражнения — задача 1",
+          "instruction": "<p>Преобразувай 1010₂ в десетична система чрез разрядните тежести.</p>",
+          "instruction_format": "html",
+          "reference_answer": "<p>1010₂=1×8+0×4+1×2+0×1=10₁₀.</p>"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true,
+          "ai_feedback": false,
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "step-11",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Упражнения — задача 2",
+          "instruction": "<p>Преобразувай 11001₂ в десетична система чрез разрядните тежести.</p>",
+          "instruction_format": "html",
+          "reference_answer": "<p>11001₂=16+8+1=25₁₀.</p>"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true,
+          "ai_feedback": false,
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "step-12",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Упражнения — задача 3",
+          "instruction": "<p>Преобразувай 10010110₂.</p>",
+          "instruction_format": "html",
+          "reference_answer": "<p>10010110₂=128+16+4+2=150₁₀. Включени са разрядите с тежести 128,16,4 и 2.</p>"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true,
+          "ai_feedback": false,
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "step-13",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Упражнения — задача 4",
+          "instruction": "<p>Обясни защо 00001111₂ и 1111₂ имат еднаква стойност.</p>",
+          "instruction_format": "html",
+          "reference_answer": "<p>Водещите нули добавят само нулеви произведения; и двата записа са 15₁₀.</p>"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true,
+          "ai_feedback": false,
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "step-14",
+        "step_content": {
+          "type": "information",
+          "title": "Какво да запомниш",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><style>*{box-sizing:border-box}html{color-scheme:light}body{font-family:Arial,sans-serif;line-height:1.6;color:#202b33;background:#fff;margin:0}main{max-width:980px;margin:auto;padding:20px}p,li{overflow-wrap:anywhere}h2,h3{color:#183b56}h3{font-size:1.05rem}pre{padding:14px;background:#eef3f7;border:1px solid #d5e0e9;white-space:pre;overflow:auto;line-height:1.5;tab-size:4}code{font-family:Consolas,monospace}p code,li code{background:#edf2f5;padding:2px 4px}table{border-collapse:collapse;width:100%;margin:16px 0}th,td{border:1px solid #aebfca;padding:8px;text-align:left}th{background:#edf3f7}.table-scroll{overflow:auto}figure{margin:20px 0}figure img{display:block;width:100%;height:auto;min-width:0}figcaption{font-size:.92rem;color:#536576;margin-top:8px}details{border:1px solid #bbcbd5;padding:12px 15px;margin:18px 0}summary{cursor:pointer;color:#174c79}.python-alternative{background:#fafcfd}.code-grid{display:block}.note,.example,.core,.online-input,.contract{padding:12px 16px;background:#f3f7fa;border-left:4px solid #52738a;margin:16px 0}.sample-input,.output{background:#f8fafb}a{color:#174c79;text-underline-offset:3px}li{margin:7px 0}@media(max-width:700px){main{padding:14px}pre{padding:10px}th,td{padding:6px}}</style></head><body><main><ol><li>Позициите се броят отдясно наляво.</li><li>Умножаваме всяка цифра по разрядната тежест.</li><li>Сборът на цифрите не е стойността на числото.</li><li>Водещите нули не променят стойността.</li><li>Диапазонът по броя цифри дава проверка за правдоподобност.</li></ol><figure><img style=\"width:100%;height:auto\" alt=\"Разрядни тежести → Избрани стойности → Сбор → Диапазон\" src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/programming/assets/e9b0ba4f97ff6185f8da.svg\"><figcaption>Свържи наученото в една обща картина.</figcaption></figure></main></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true
+        }
+      }
+    ]
+  },
+  "mission_rules": {
+    "allow_back_navigation": true,
+    "show_progress_panel": true
+  }
+}

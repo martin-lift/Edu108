@@ -1,0 +1,354 @@
+{
+  "mission_version": 4,
+  "mission_id": "ce3b5ac9-6c39-4b45-81c4-c5c165356351",
+  "next_mission_id": "f92283fa-83b5-47fc-b2d2-941add9fddb9",
+  "mission_content": {
+    "title": "Линейни програми за изчисляване на цени, количества и отстъпки. Упражнение",
+    "description": "Учебна мисия с обяснения, конкретни проверки и предварително зададена обратна връзка. C# е основен език, Python е алтернатива.",
+    "class_name": "11. клас",
+    "subject": "Програмиране",
+    "category": "Основи на програмирането",
+    "lesson": "28. Линейни програми за изчисляване на цени, количества и отстъпки. Упражнение",
+    "content_format": "html",
+    "steps": [
+      {
+        "id": "step-1",
+        "step_content": {
+          "type": "information",
+          "title": "За какво е този урок?",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><style>*{box-sizing:border-box}html{color-scheme:light}body{font-family:Arial,sans-serif;line-height:1.6;color:#202b33;background:#fff;margin:0}main{max-width:980px;margin:auto;padding:20px}p,li{overflow-wrap:anywhere}h2,h3{color:#183b56}h3{font-size:1.05rem}pre{padding:14px;background:#eef3f7;border:1px solid #d5e0e9;white-space:pre;overflow:auto;line-height:1.5;tab-size:4}code{font-family:Consolas,monospace}p code,li code{background:#edf2f5;padding:2px 4px}table{border-collapse:collapse;width:100%;margin:16px 0}th,td{border:1px solid #aebfca;padding:8px;text-align:left}th{background:#edf3f7}.table-scroll{overflow:auto}figure{margin:20px 0}figure img{display:block;width:100%;height:auto;min-width:0}figcaption{font-size:.92rem;color:#536576;margin-top:8px}details{border:1px solid #bbcbd5;padding:12px 15px;margin:18px 0}summary{cursor:pointer;color:#174c79}.python-alternative{background:#fafcfd}.code-grid{display:block}.note,.example,.core,.online-input,.contract{padding:12px 16px;background:#f3f7fa;border-left:4px solid #52738a;margin:16px 0}.sample-input,.output{background:#f8fafb}a{color:#174c79;text-underline-offset:3px}li{margin:7px 0}@media(max-width:700px){main{padding:14px}pre{padding:10px}th,td{padding:6px}}</style></head><body><main><p class=\"lead\">Ще развием познатото пресмятане на покупка: намираме началната сума, частта за отстъпката и сумата за плащане.</p><aside class=\"online-lab\" aria-label=\"Работа онлайн\"><p><strong>Основна работа:</strong> <a href=\"https://dotnetfiddle.net/\">C# — .NET Fiddle</a>. <strong>Алтернатива:</strong> <a href=\"https://www.programiz.com/python-programming/online-compiler/\">Python — Programiz</a>.</p><details><summary>Как да изпълниш пример</summary><p>Замени целия код в съответния редактор с примера за избрания език и натисни Run. В .NET Fiddle избери Language: C#, Project Type: Console, съвременна .NET версия и Auto Run: No. Примерите използват кратък C# запис; не ги вмъквай в предварителния Main. В Programiz използвай main.py и Output. При вход въвеждай всяка стойност в конзолата на отделен ред с Enter.</p></details></aside><p><strong>Опитай първо:</strong> Покупката е 37.50 лв. Каква част от нея са 20% и как намираме оставащата сума?</p><figure><img style=\"width:100%;height:auto\" alt=\"Начална сума 37.50 → 20% = 7.50 → За плащане 30.00\" src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/programming/assets/d5f0957523df75c9781d.svg\"><figcaption>Проследи основната връзка в темата.</figcaption></figure></main></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true
+        }
+      },
+      {
+        "id": "step-2",
+        "step_content": {
+          "type": "information",
+          "title": "От условие към формула",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><style>*{box-sizing:border-box}html{color-scheme:light}body{font-family:Arial,sans-serif;line-height:1.6;color:#202b33;background:#fff;margin:0}main{max-width:980px;margin:auto;padding:20px}p,li{overflow-wrap:anywhere}h2,h3{color:#183b56}h3{font-size:1.05rem}pre{padding:14px;background:#eef3f7;border:1px solid #d5e0e9;white-space:pre;overflow:auto;line-height:1.5;tab-size:4}code{font-family:Consolas,monospace}p code,li code{background:#edf2f5;padding:2px 4px}table{border-collapse:collapse;width:100%;margin:16px 0}th,td{border:1px solid #aebfca;padding:8px;text-align:left}th{background:#edf3f7}.table-scroll{overflow:auto}figure{margin:20px 0}figure img{display:block;width:100%;height:auto;min-width:0}figcaption{font-size:.92rem;color:#536576;margin-top:8px}details{border:1px solid #bbcbd5;padding:12px 15px;margin:18px 0}summary{cursor:pointer;color:#174c79}.python-alternative{background:#fafcfd}.code-grid{display:block}.note,.example,.core,.online-input,.contract{padding:12px 16px;background:#f3f7fa;border-left:4px solid #52738a;margin:16px 0}.sample-input,.output{background:#f8fafb}a{color:#174c79;text-underline-offset:3px}li{margin:7px 0}@media(max-width:700px){main{padding:14px}pre{padding:10px}th,td{padding:6px}}</style></head><body><main><p>Нека quantity е броят артикули, unitPrice — единичната цена, а discountPercent — процентът отстъпка в C# примера. Началната сума е произведението на броя и единичната цена. Един процент означава една стотна част.</p><div class=\"example\"><p><strong>Начална сума = брой × единична цена</strong></p><p><strong>Отстъпка = начална сума × процент / 100</strong></p><p><strong>Крайна сума = начална сума − отстъпка</strong></p><p>За 3 артикула по 12.50 и 20% отстъпка: началната сума е 37.50, отстъпката е 7.50, крайната сума е 30.00.</p></div><p>В програмния код % не означава процент — то задава остатък от деление. Процент изчисляваме чрез умножение и деление на 100. В C# използваме дробни стойности и 100.0, за да избегнем нежелано целочислено деление.</p><figure><img style=\"width:100%;height:auto\" alt=\"Опорни понятия: Начална сума = брой × единична цена; Отстъпка = начална сума × процент / 100; Крайна сума = начална сума − отстъпка\" src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/programming/assets/66bd22918e693585ecab.svg\"><figcaption>Свържи опорните понятия с обяснението.</figcaption></figure></main></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true
+        }
+      },
+      {
+        "id": "step-3",
+        "step_content": {
+          "type": "multiple_choice",
+          "title": "Разграничи процент и сума",
+          "instruction": "<p>Началната сума е 37.50, а отстъпката е 20%. Кои твърдения са верни?</p><p>Избери всички верни твърдения.</p>",
+          "instruction_format": "html",
+          "options": [
+            {
+              "id": "option-1",
+              "text": "Размерът на отстъпката се намира чрез 37.50 * 20 / 100."
+            },
+            {
+              "id": "option-2",
+              "text": "Процентът 20 трябва да се извади като парична сума от 37.50."
+            },
+            {
+              "id": "option-3",
+              "text": "Крайната сума е началната сума минус размера на отстъпката."
+            },
+            {
+              "id": "option-4",
+              "text": "В C# делител 100.0 помага да избегнем целочислено деление."
+            },
+            {
+              "id": "option-5",
+              "text": "Операторът % изчислява тази процентна отстъпка."
+            },
+            {
+              "id": "option-6",
+              "text": "Размерът на отстъпката е 7.50."
+            }
+          ],
+          "correct_option_ids": [
+            "option-1",
+            "option-3",
+            "option-4",
+            "option-6"
+          ],
+          "feedback": "20% е една пета от сумата: 7.50. За плащане остават 30.00. Програмният оператор % е остатък от деление; процентът се изразява чрез умножение и деление на 100."
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true
+        }
+      },
+      {
+        "id": "step-4",
+        "step_content": {
+          "type": "information",
+          "title": "Покажи два знака след точката",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><style>*{box-sizing:border-box}html{color-scheme:light}body{font-family:Arial,sans-serif;line-height:1.6;color:#202b33;background:#fff;margin:0}main{max-width:980px;margin:auto;padding:20px}p,li{overflow-wrap:anywhere}h2,h3{color:#183b56}h3{font-size:1.05rem}pre{padding:14px;background:#eef3f7;border:1px solid #d5e0e9;white-space:pre;overflow:auto;line-height:1.5;tab-size:4}code{font-family:Consolas,monospace}p code,li code{background:#edf2f5;padding:2px 4px}table{border-collapse:collapse;width:100%;margin:16px 0}th,td{border:1px solid #aebfca;padding:8px;text-align:left}th{background:#edf3f7}.table-scroll{overflow:auto}figure{margin:20px 0}figure img{display:block;width:100%;height:auto;min-width:0}figcaption{font-size:.92rem;color:#536576;margin-top:8px}details{border:1px solid #bbcbd5;padding:12px 15px;margin:18px 0}summary{cursor:pointer;color:#174c79}.python-alternative{background:#fafcfd}.code-grid{display:block}.note,.example,.core,.online-input,.contract{padding:12px 16px;background:#f3f7fa;border-left:4px solid #52738a;margin:16px 0}.sample-input,.output{background:#f8fafb}a{color:#174c79;text-underline-offset:3px}li{margin:7px 0}@media(max-width:700px){main{padding:14px}pre{padding:10px}th,td{padding:6px}}</style></head><body><main><p>В Python <code>format(value, \".2f\")</code> създава текстов запис с два знака след десетичната точка. <code>.2</code> задава броя дробни знаци, а f избира фиксиран дробен запис. В C# използваме <code>value.ToString(\"F2\", CultureInfo.InvariantCulture)</code>. Използваме готовия запис с InvariantCulture и ToString; F2 е правилото за два дробни знака.</p><p><strong>Форматирането</strong> определя показания текст. То може да закръгли показването, но не променя автоматично стойността, пазена в променливата. Междинните пресмятания запазваме като числа и форматираме при извеждане.</p><figure><img style=\"width:100%;height:auto\" alt=\"Опорни понятия: Покажи два знака след точката; В Python format(value, &quot;.2f&quot;) създава текстов запис с два знака след десетичната точка. .2 задава броя дробни знаци, а f избира фиксиран дробен запис.…\" src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/programming/assets/a9f630aa5b1ef17af457.svg\"><figcaption>Свържи опорните понятия с обяснението.</figcaption></figure></main></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true
+        }
+      },
+      {
+        "id": "step-5",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Формат на изхода и запазена стойност",
+          "instruction": "<p>Променливата value пази числото 12.5. Какъв текст трябва да се покаже при формат с два дробни знака? Превръща ли това автоматично запазеното число в нова стойност? Посочи изучения запис за избрания език.</p>",
+          "instruction_format": "html",
+          "reference_answer": "<p>Показва се <code>12.50</code>. Форматирането създава текста за извеждане, без автоматично да променя value. C#: <code>value.ToString(\"F2\", CultureInfo.InvariantCulture)</code>. Python: <code>format(value, \".2f\")</code>.</p>"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true,
+          "ai_feedback": false,
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "step-6",
+        "step_content": {
+          "type": "information",
+          "title": "Изчисли крайна цена с отстъпка",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><style>*{box-sizing:border-box}html{color-scheme:light}body{font-family:Arial,sans-serif;line-height:1.6;color:#202b33;background:#fff;margin:0}main{max-width:980px;margin:auto;padding:20px}p,li{overflow-wrap:anywhere}h2,h3{color:#183b56}h3{font-size:1.05rem}pre{padding:14px;background:#eef3f7;border:1px solid #d5e0e9;white-space:pre;overflow:auto;line-height:1.5;tab-size:4}code{font-family:Consolas,monospace}p code,li code{background:#edf2f5;padding:2px 4px}table{border-collapse:collapse;width:100%;margin:16px 0}th,td{border:1px solid #aebfca;padding:8px;text-align:left}th{background:#edf3f7}.table-scroll{overflow:auto}figure{margin:20px 0}figure img{display:block;width:100%;height:auto;min-width:0}figcaption{font-size:.92rem;color:#536576;margin-top:8px}details{border:1px solid #bbcbd5;padding:12px 15px;margin:18px 0}summary{cursor:pointer;color:#174c79}.python-alternative{background:#fafcfd}.code-grid{display:block}.note,.example,.core,.online-input,.contract{padding:12px 16px;background:#f3f7fa;border-left:4px solid #52738a;margin:16px 0}.sample-input,.output{background:#f8fafb}a{color:#174c79;text-underline-offset:3px}li{margin:7px 0}@media(max-width:700px){main{padding:14px}pre{padding:10px}th,td{padding:6px}}</style></head><body><main><p>Въведи последователно брой, единична цена и процент. Броят е неотрицателно цяло число, цената е неотрицателна, а процентът е от 0 до 100. При дробна част използвай точка. Тук използваме float и double като упражнение с изучените числови типове.</p><div class=\"online-input\"><p><strong>Вход за този тест — по един ред:</strong></p><pre class=\"sample-input\">3\n12.5\n20</pre><p>След Run въведи редовете последователно в конзолата и натискай Enter. Ако програмата чака без съобщение, щракни след знака &gt; в .NET Fiddle; за Python използвай Output на Programiz. Показаните по-долу изходни редове не включват въведения от теб текст.</p></div><div class=\"code-grid main-language\"><div><h3>C#</h3><pre><code data-language=\"csharp\">using System;\nusing System.Globalization;\n\nint quantity = int.Parse(Console.ReadLine() ?? \"\");\ndouble unitPrice = double.Parse(\n    Console.ReadLine() ?? \"\",\n    NumberStyles.Float,\n    CultureInfo.InvariantCulture);\ndouble discountPercent = double.Parse(\n    Console.ReadLine() ?? \"\",\n    NumberStyles.Float,\n    CultureInfo.InvariantCulture);\ndouble subtotal = quantity * unitPrice;\ndouble discount = subtotal * discountPercent / 100.0;\ndouble finalTotal = subtotal - discount;\nConsole.Write(\"Преди: \");\nConsole.WriteLine(subtotal.ToString(\n    \"F2\", CultureInfo.InvariantCulture));\nConsole.Write(\"Отстъпка: \");\nConsole.WriteLine(discount.ToString(\n    \"F2\", CultureInfo.InvariantCulture));\nConsole.Write(\"За плащане: \");\nConsole.WriteLine(finalTotal.ToString(\n    \"F2\", CultureInfo.InvariantCulture));</code></pre></div></div><details class=\"python-alternative\"><summary>Алтернатива: Python</summary><pre><code data-language=\"python\">quantity = int(input())\nunit_price = float(input())\ndiscount_percent = float(input())\nsubtotal = quantity * unit_price\ndiscount = subtotal * discount_percent / 100\nfinal_total = subtotal - discount\nprint(\"Преди:\", format(subtotal, \".2f\"))\nprint(\"Отстъпка:\", format(discount, \".2f\"))\nprint(\"За плащане:\", format(final_total, \".2f\"))</code></pre></details><p><strong>Изход на програмата (Python и C#):</strong></p><pre class=\"output\">Преди: 37.50\nОтстъпка: 7.50\nЗа плащане: 30.00</pre><figure><img style=\"width:100%;height:auto\" alt=\"Вход: 3, 12.5, 20 → Изчисли крайна цена с отстъпка → Изход: Преди: 37.50 Отстъпка: 7.50 За плащане: 30.00\" src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/programming/assets/e42f0aee153c58f6df82.svg\"><figcaption>Входът преминава през действията в програмата до показания изход.</figcaption></figure></main></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true
+        }
+      },
+      {
+        "id": "step-7",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Проследи новия тест",
+          "instruction": "<h3>C#</h3><pre><code data-language=\"csharp\">using System;\nusing System.Globalization;\n\nint quantity = int.Parse(Console.ReadLine() ?? &quot;&quot;);\ndouble unitPrice = double.Parse(\n    Console.ReadLine() ?? &quot;&quot;,\n    NumberStyles.Float,\n    CultureInfo.InvariantCulture);\ndouble discountPercent = double.Parse(\n    Console.ReadLine() ?? &quot;&quot;,\n    NumberStyles.Float,\n    CultureInfo.InvariantCulture);\ndouble subtotal = quantity * unitPrice;\ndouble discount = subtotal * discountPercent / 100.0;\ndouble finalTotal = subtotal - discount;\nConsole.Write(&quot;Преди: &quot;);\nConsole.WriteLine(subtotal.ToString(\n    &quot;F2&quot;, CultureInfo.InvariantCulture));\nConsole.Write(&quot;Отстъпка: &quot;);\nConsole.WriteLine(discount.ToString(\n    &quot;F2&quot;, CultureInfo.InvariantCulture));\nConsole.Write(&quot;За плащане: &quot;);\nConsole.WriteLine(finalTotal.ToString(\n    &quot;F2&quot;, CultureInfo.InvariantCulture));</code></pre><details class=\"python-alternative\"><summary>Алтернатива: Python</summary><pre><code data-language=\"python\">quantity = int(input())\nunit_price = float(input())\ndiscount_percent = float(input())\nsubtotal = quantity * unit_price\ndiscount = subtotal * discount_percent / 100\nfinal_total = subtotal - discount\nprint(&quot;Преди:&quot;, format(subtotal, &quot;.2f&quot;))\nprint(&quot;Отстъпка:&quot;, format(discount, &quot;.2f&quot;))\nprint(&quot;За плащане:&quot;, format(final_total, &quot;.2f&quot;))</code></pre></details><p>Проследи показаната програма при този вход, подаван по един ред:</p><pre>3\n12.5\n0</pre><p>Запиши очаквания изход и обясни кои изчисления или проверки водят до него.</p>",
+          "instruction_format": "html",
+          "reference_answer": "<p><strong>Очакван изход:</strong></p><pre>Преди: 37.50\nОтстъпка: 0.00\nЗа плащане: 37.50</pre><p>3×12.5=37.5. При 0% отстъпката е 0, затова крайната сума остава 37.5. Форматът F2/.2f показва 37.50 и 0.00.</p>"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true,
+          "ai_feedback": false,
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "step-8",
+        "step_content": {
+          "type": "information",
+          "title": "Проследи пресмятането",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><style>*{box-sizing:border-box}html{color-scheme:light}body{font-family:Arial,sans-serif;line-height:1.6;color:#202b33;background:#fff;margin:0}main{max-width:980px;margin:auto;padding:20px}p,li{overflow-wrap:anywhere}h2,h3{color:#183b56}h3{font-size:1.05rem}pre{padding:14px;background:#eef3f7;border:1px solid #d5e0e9;white-space:pre;overflow:auto;line-height:1.5;tab-size:4}code{font-family:Consolas,monospace}p code,li code{background:#edf2f5;padding:2px 4px}table{border-collapse:collapse;width:100%;margin:16px 0}th,td{border:1px solid #aebfca;padding:8px;text-align:left}th{background:#edf3f7}.table-scroll{overflow:auto}figure{margin:20px 0}figure img{display:block;width:100%;height:auto;min-width:0}figcaption{font-size:.92rem;color:#536576;margin-top:8px}details{border:1px solid #bbcbd5;padding:12px 15px;margin:18px 0}summary{cursor:pointer;color:#174c79}.python-alternative{background:#fafcfd}.code-grid{display:block}.note,.example,.core,.online-input,.contract{padding:12px 16px;background:#f3f7fa;border-left:4px solid #52738a;margin:16px 0}.sample-input,.output{background:#f8fafb}a{color:#174c79;text-underline-offset:3px}li{margin:7px 0}@media(max-width:700px){main{padding:14px}pre{padding:10px}th,td{padding:6px}}</style></head><body><main><div class=\"table-scroll\"><figure><img style=\"width:100%;height:auto\" alt=\"Таблица: Стъпка | Получена стойност | Смисъл; 3 × 12.5 | 37.5 | Начална сума; 37.5 × 20 / 100 | 7.5 | Размер на отстъпката; 37.5 − 7.5 | 30 | Крайна сума; Форматиране до два знака | 30.00 | Текст за показване\" src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/programming/assets/7f1b3028abdcbea9018b.svg\"><figcaption>Сравни данните по редове и колони.</figcaption></figure></div><p>Първо пресметни очакваното на ръка, после провери програмата. При 0% крайната сума трябва да съвпадне с началната; при 100% трябва да стане 0; при нулев брой началната и крайната сума са 0.</p></main></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true
+        }
+      },
+      {
+        "id": "step-9",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Провери крайните проценти",
+          "instruction": "<p>Купуваме 4 артикула по 7.50. Намери крайната сума при 0% отстъпка и при 100% отстъпка, без доставка. Обясни защо тези два теста проверяват смисъла на процента.</p>",
+          "instruction_format": "html",
+          "reference_answer": "<p>Началната сума е 4×7.50=30.00. При 0% отстъпката е 0.00 и за плащане остават 30.00. При 100% се приспадат всички 30.00 и резултатът е 0.00.</p>"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true,
+          "ai_feedback": false,
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "step-10",
+        "step_content": {
+          "type": "information",
+          "title": "Два вида артикули",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><style>*{box-sizing:border-box}html{color-scheme:light}body{font-family:Arial,sans-serif;line-height:1.6;color:#202b33;background:#fff;margin:0}main{max-width:980px;margin:auto;padding:20px}p,li{overflow-wrap:anywhere}h2,h3{color:#183b56}h3{font-size:1.05rem}pre{padding:14px;background:#eef3f7;border:1px solid #d5e0e9;white-space:pre;overflow:auto;line-height:1.5;tab-size:4}code{font-family:Consolas,monospace}p code,li code{background:#edf2f5;padding:2px 4px}table{border-collapse:collapse;width:100%;margin:16px 0}th,td{border:1px solid #aebfca;padding:8px;text-align:left}th{background:#edf3f7}.table-scroll{overflow:auto}figure{margin:20px 0}figure img{display:block;width:100%;height:auto;min-width:0}figcaption{font-size:.92rem;color:#536576;margin-top:8px}details{border:1px solid #bbcbd5;padding:12px 15px;margin:18px 0}summary{cursor:pointer;color:#174c79}.python-alternative{background:#fafcfd}.code-grid{display:block}.note,.example,.core,.online-input,.contract{padding:12px 16px;background:#f3f7fa;border-left:4px solid #52738a;margin:16px 0}.sample-input,.output{background:#f8fafb}a{color:#174c79;text-underline-offset:3px}li{margin:7px 0}@media(max-width:700px){main{padding:14px}pre{padding:10px}th,td{padding:6px}}</style></head><body><main><p>Ако купуваме различни артикули, намираме отделните стойности и ги събираме. Формулата е quantity1 × price1 + quantity2 × price2. Първо пресмятаме двете произведения, после събираме стойностите.</p><figure><img style=\"width:100%;height:auto\" alt=\"Опорни понятия: Два вида артикули; Ако купуваме различни артикули, намираме отделните стойности и ги събираме. Формулата е quantity1 × price1 + quantity2 × price2. Първо пресмятаме двет…\" src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/programming/assets/b9fd593cea4ff57c178e.svg\"><figcaption>Свържи опорните понятия с обяснението.</figcaption></figure></main></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true
+        }
+      },
+      {
+        "id": "step-11",
+        "step_content": {
+          "type": "information",
+          "title": "Събери стойностите на две покупки",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><style>*{box-sizing:border-box}html{color-scheme:light}body{font-family:Arial,sans-serif;line-height:1.6;color:#202b33;background:#fff;margin:0}main{max-width:980px;margin:auto;padding:20px}p,li{overflow-wrap:anywhere}h2,h3{color:#183b56}h3{font-size:1.05rem}pre{padding:14px;background:#eef3f7;border:1px solid #d5e0e9;white-space:pre;overflow:auto;line-height:1.5;tab-size:4}code{font-family:Consolas,monospace}p code,li code{background:#edf2f5;padding:2px 4px}table{border-collapse:collapse;width:100%;margin:16px 0}th,td{border:1px solid #aebfca;padding:8px;text-align:left}th{background:#edf3f7}.table-scroll{overflow:auto}figure{margin:20px 0}figure img{display:block;width:100%;height:auto;min-width:0}figcaption{font-size:.92rem;color:#536576;margin-top:8px}details{border:1px solid #bbcbd5;padding:12px 15px;margin:18px 0}summary{cursor:pointer;color:#174c79}.python-alternative{background:#fafcfd}.code-grid{display:block}.note,.example,.core,.online-input,.contract{padding:12px 16px;background:#f3f7fa;border-left:4px solid #52738a;margin:16px 0}.sample-input,.output{background:#f8fafb}a{color:#174c79;text-underline-offset:3px}li{margin:7px 0}@media(max-width:700px){main{padding:14px}pre{padding:10px}th,td{padding:6px}}</style></head><body><main><p>Първата покупка струва 11.00, втората — 6.00. В C# изразът е пренесен на два реда, но инструкцията завършва при ;.</p><div class=\"code-grid main-language\"><div><h3>C#</h3><pre><code data-language=\"csharp\">using System;\nusing System.Globalization;\n\nint quantity1 = 2;\ndouble price1 = 5.5;\nint quantity2 = 3;\ndouble price2 = 2.0;\ndouble total = quantity1 * price1\n    + quantity2 * price2;\nConsole.WriteLine(total.ToString(\n    \"F2\", CultureInfo.InvariantCulture));</code></pre></div></div><details class=\"python-alternative\"><summary>Алтернатива: Python</summary><pre><code data-language=\"python\">quantity1 = 2\nprice1 = 5.5\nquantity2 = 3\nprice2 = 2.0\ntotal = quantity1 * price1 + quantity2 * price2\nprint(format(total, \".2f\"))</code></pre></details><p><strong>Изход на програмата (Python и C#):</strong></p><pre class=\"output\">17.00</pre><figure><img style=\"width:100%;height:auto\" alt=\"Стойности в кода → Събери стойностите на две покупки → Изход: 17.00\" src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/programming/assets/88c7c5aa74b03578c0be.svg\"><figcaption>Входът преминава през действията в програмата до показания изход.</figcaption></figure></main></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true
+        }
+      },
+      {
+        "id": "step-13",
+        "step_content": {
+          "type": "information",
+          "title": "Чести грешки",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><style>*{box-sizing:border-box}html{color-scheme:light}body{font-family:Arial,sans-serif;line-height:1.6;color:#202b33;background:#fff;margin:0}main{max-width:980px;margin:auto;padding:20px}p,li{overflow-wrap:anywhere}h2,h3{color:#183b56}h3{font-size:1.05rem}pre{padding:14px;background:#eef3f7;border:1px solid #d5e0e9;white-space:pre;overflow:auto;line-height:1.5;tab-size:4}code{font-family:Consolas,monospace}p code,li code{background:#edf2f5;padding:2px 4px}table{border-collapse:collapse;width:100%;margin:16px 0}th,td{border:1px solid #aebfca;padding:8px;text-align:left}th{background:#edf3f7}.table-scroll{overflow:auto}figure{margin:20px 0}figure img{display:block;width:100%;height:auto;min-width:0}figcaption{font-size:.92rem;color:#536576;margin-top:8px}details{border:1px solid #bbcbd5;padding:12px 15px;margin:18px 0}summary{cursor:pointer;color:#174c79}.python-alternative{background:#fafcfd}.code-grid{display:block}.note,.example,.core,.online-input,.contract{padding:12px 16px;background:#f3f7fa;border-left:4px solid #52738a;margin:16px 0}.sample-input,.output{background:#f8fafb}a{color:#174c79;text-underline-offset:3px}li{margin:7px 0}@media(max-width:700px){main{padding:14px}pre{padding:10px}th,td{padding:6px}}</style></head><body><main><ul><li>Да извадим 20 като сума вместо да пресметнем 20% от началната сума.</li><li>Да използваме % вместо деление на 100.</li><li>Да пресметнем discount_percent / 100 с два цели операнда в C# и да получим 0 при процент под 100.</li><li>Да форматираме междинна стойност в текст и после да се опитаме да я използваме като число.</li><li>Да променим входна променлива, без отново да пресметнем зависимите резултати.</li></ul><p>Типовете float и double могат да пазят дроби приблизително. Двата знака в изхода са учебно оформление на резултата; те не превръщат типа в точна десетична аритметика.</p><figure><img style=\"width:100%;height:auto\" alt=\"Опорни понятия: Чести грешки; Типовете float и double могат да пазят дроби приблизително. Двата знака в изхода са учебно оформление на резултата; те не превръщат типа в точна десет…\" src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/programming/assets/bd6295953bdeacba5440.svg\"><figcaption>Свържи опорните понятия с обяснението.</figcaption></figure><details><summary>Справка</summary><p><a href=\"https://docs.python.org/3/library/functions.html#format\">Python: format</a> · <a href=\"https://learn.microsoft.com/en-us/dotnet/standard/base-types/standard-numeric-format-strings\">C#: числови формати</a></p></details></main></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true
+        }
+      },
+      {
+        "id": "step-14",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Открий целочисленото деление",
+          "instruction": "<p>За начална сума 80 и отстъпка 15% C# фрагментът по-долу дава нулева отстъпка. Кое действие причинява това? Запиши правилния израз и очаквания размер на отстъпката.</p><pre><code data-language=\"csharp\">int percent = 15;\ndouble discount = 80 * (percent / 100);</code></pre>",
+          "instruction_format": "html",
+          "reference_answer": "<p><code>percent / 100</code> се пресмята с два int и дава 0. Например <code>double discount = 80 * (percent / 100.0);</code> запазва дробното деление. Отстъпката е 80×0.15=12.00. Знакът % не означава процент.</p>"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true,
+          "ai_feedback": false,
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "step-15",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Предвиди резултата",
+          "instruction": "<p>Работи на C#; ако избираш Python, използвай неговия вариант. Първо запиши очакването си, после провери.</p><p>За 2 артикула по 9 и 10% отстъпка предвиди началната сума, отстъпката и сумата преди доставка.</p>",
+          "instruction_format": "html",
+          "reference_answer": "<p>Началната сума е 2 × 9 = 18. Отстъпката е 18 × 10 / 100 = 1.80. Преди доставка остават 16.20.</p>"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true,
+          "ai_feedback": false,
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "step-16",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Поправи решението",
+          "instruction": "<p>Работи на C#; ако избираш Python, използвай неговия вариант. Първо запиши очакването си, после провери.</p><p>Разгледай умишлено грешния фрагмент:</p><pre><code>double subtotal = 18;\ndouble discountPercent = 10;\nConsole.WriteLine(subtotal - discountPercent);</code></pre><p>При 10% отстъпка от 18 очакваме 16.20 преди доставката. Обясни какво всъщност изважда фрагментът и запиши правилното пресмятане.</p>",
+          "instruction_format": "html",
+          "reference_answer": "<p>Фрагментът изважда числото 10 като парична сума и показва 8. Трябва да извадим 10% от 18.</p><h3>Пример на C#</h3><pre><code data-language=\"csharp\">using System;\nusing System.Globalization;\ndouble subtotal = 18;\ndouble discountPercent = 10;\ndouble finalTotal = subtotal - subtotal * discountPercent / 100.0;\nConsole.WriteLine(finalTotal.ToString(&quot;F2&quot;, CultureInfo.InvariantCulture));</code></pre><h3>Python алтернатива</h3><pre><code data-language=\"python\">subtotal = 18\ndiscount_percent = 10\nfinal_total = subtotal - subtotal * discount_percent / 100\nprint(format(final_total, &quot;.2f&quot;))</code></pre><p><strong>Самопроверка:</strong> Резултатът преди доставка е 16.20; процентът и паричната отстъпка имат различен смисъл.</p>"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true,
+          "ai_feedback": false,
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "step-17",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Създай самостоятелно решение",
+          "instruction": "<p>Работи на C#; ако избираш Python, използвай неговия вариант. Първо запиши очакването си, после провери.</p><p>Прочети брой 0–100, цена 0–1000, процент 0–100 и доставка 0–1000 на четири реда. Изведи крайната сума с два дробни знака след приспадане на процента и прибавяне на доставката.</p><div class=\"contract\"><p><strong>Вход за проверка:</strong></p><pre>2\n9\n10\n3</pre><p><strong>Очакван изход:</strong></p><pre>19.20</pre></div><p><strong>Самопроверка:</strong> обясни защо избраните действия решават задачата, сравни точния изход и добави поне един различен допустим случай. В задачите с конзолен вход извеждай само поисканите резултати.</p><p>Предай целия код в полето за отговор — основно на C# или на Python, ако избираш алтернативата. Добави резултата от проверката.</p>",
+          "instruction_format": "html",
+          "reference_answer": "<p>За вход 2, 9, 10, 3 очакваме 19.20.</p><h3>Пример на C#</h3><pre><code data-language=\"csharp\">using System;\nusing System.Globalization;\nint quantity = int.Parse(Console.ReadLine() ?? &quot;&quot;);\ndouble unitPrice = double.Parse(Console.ReadLine() ?? &quot;&quot;, NumberStyles.Float, CultureInfo.InvariantCulture);\ndouble percent = double.Parse(Console.ReadLine() ?? &quot;&quot;, NumberStyles.Float, CultureInfo.InvariantCulture);\ndouble delivery = double.Parse(Console.ReadLine() ?? &quot;&quot;, NumberStyles.Float, CultureInfo.InvariantCulture);\ndouble subtotal = quantity * unitPrice;\ndouble discount = subtotal * percent / 100.0;\ndouble total = subtotal - discount + delivery;\nConsole.WriteLine(total.ToString(&quot;F2&quot;, CultureInfo.InvariantCulture));</code></pre><h3>Python алтернатива</h3><pre><code data-language=\"python\">quantity = int(input())\nunit_price = float(input())\npercent = float(input())\ndelivery = float(input())\nsubtotal = quantity * unit_price\ndiscount = subtotal * percent / 100\ntotal = subtotal - discount + delivery\nprint(format(total, &quot;.2f&quot;))</code></pre><p><strong>Самопроверка:</strong> При 0% не приспадаш сума; при 100% остава доставката. Всяка входна величина е на отделен ред.</p>"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true,
+          "ai_feedback": false,
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "step-18",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Приложи в още ситуации — задача 1",
+          "instruction": "<p>Намери крайната сума за 4 артикула по 7.50 с 10% отстъпка.</p>",
+          "instruction_format": "html",
+          "reference_answer": "<p>Начална сума 30.00, отстъпка 3.00, крайна сума 27.00.</p>"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true,
+          "ai_feedback": false,
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "step-19",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Приложи в още ситуации — задача 2",
+          "instruction": "<p>За две покупки — 2 броя по 5.50 и 3 броя по 2.00 — приложи обща отстъпка 10%.</p>",
+          "instruction_format": "html",
+          "reference_answer": "<p>Общо 17.00, отстъпка 1.70, за плащане 15.30.</p>"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true,
+          "ai_feedback": false,
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "step-20",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Приложи в още ситуации — задача 3",
+          "instruction": "<p>Обясни защо отрицателна цена и 150% отстъпка са извън зададената област.</p>",
+          "instruction_format": "html",
+          "reference_answer": "<p>В тази задача цената е неотрицателна, а процентът е от 0 до 100.</p>"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true,
+          "ai_feedback": false,
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "step-21",
+        "step_content": {
+          "type": "information",
+          "title": "Какво да запомниш",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><style>*{box-sizing:border-box}html{color-scheme:light}body{font-family:Arial,sans-serif;line-height:1.6;color:#202b33;background:#fff;margin:0}main{max-width:980px;margin:auto;padding:20px}p,li{overflow-wrap:anywhere}h2,h3{color:#183b56}h3{font-size:1.05rem}pre{padding:14px;background:#eef3f7;border:1px solid #d5e0e9;white-space:pre;overflow:auto;line-height:1.5;tab-size:4}code{font-family:Consolas,monospace}p code,li code{background:#edf2f5;padding:2px 4px}table{border-collapse:collapse;width:100%;margin:16px 0}th,td{border:1px solid #aebfca;padding:8px;text-align:left}th{background:#edf3f7}.table-scroll{overflow:auto}figure{margin:20px 0}figure img{display:block;width:100%;height:auto;min-width:0}figcaption{font-size:.92rem;color:#536576;margin-top:8px}details{border:1px solid #bbcbd5;padding:12px 15px;margin:18px 0}summary{cursor:pointer;color:#174c79}.python-alternative{background:#fafcfd}.code-grid{display:block}.note,.example,.core,.online-input,.contract{padding:12px 16px;background:#f3f7fa;border-left:4px solid #52738a;margin:16px 0}.sample-input,.output{background:#f8fafb}a{color:#174c79;text-underline-offset:3px}li{margin:7px 0}@media(max-width:700px){main{padding:14px}pre{padding:10px}th,td{padding:6px}}</style></head><body><main><ol><li>Началната сума е брой по единична цена.</li><li>Процентна отстъпка се намира чрез умножение и деление на 100.</li><li>Крайната сума е началната минус отстъпката, плюс зададена доставка.</li><li>Форматирай при извеждане, като пазиш междинните стойности числови.</li></ol><figure><img style=\"width:100%;height:auto\" alt=\"Начална сума 37.50 → 20% = 7.50 → За плащане 30.00\" src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/programming/assets/d5f0957523df75c9781d.svg\"><figcaption>Свържи наученото в една обща картина.</figcaption></figure></main></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true
+        }
+      }
+    ]
+  },
+  "mission_rules": {
+    "allow_back_navigation": true,
+    "show_progress_panel": true
+  }
+}

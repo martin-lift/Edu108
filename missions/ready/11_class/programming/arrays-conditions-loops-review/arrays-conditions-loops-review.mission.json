@@ -1,0 +1,280 @@
+{
+  "mission_version": 4,
+  "mission_id": "40541c94-cc13-4363-b5d7-d8acd9e713a3",
+  "next_mission_id": "e04d5d5d-cf14-4d43-824b-0a9b9fab162f",
+  "mission_content": {
+    "title": "Масиви, условни конструкции и цикли. Обобщение и упражнение",
+    "description": "Учебна мисия с обяснения, конкретни проверки и предварително зададена обратна връзка. C# е основен език, Python е алтернатива.",
+    "class_name": "11. клас",
+    "subject": "Програмиране",
+    "category": "Основи на програмирането",
+    "lesson": "68. Масиви, условни конструкции и цикли. Обобщение и упражнение",
+    "content_format": "html",
+    "steps": [
+      {
+        "id": "step-1",
+        "step_content": {
+          "type": "information",
+          "title": "За какво е този урок?",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><style>*{box-sizing:border-box}html{color-scheme:light}body{font-family:Arial,sans-serif;line-height:1.6;color:#202b33;background:#fff;margin:0}main{max-width:980px;margin:auto;padding:20px}p,li{overflow-wrap:anywhere}h2,h3{color:#183b56}h3{font-size:1.05rem}pre{padding:14px;background:#eef3f7;border:1px solid #d5e0e9;white-space:pre;overflow:auto;line-height:1.5;tab-size:4}code{font-family:Consolas,monospace}p code,li code{background:#edf2f5;padding:2px 4px}table{border-collapse:collapse;width:100%;margin:16px 0}th,td{border:1px solid #aebfca;padding:8px;text-align:left}th{background:#edf3f7}.table-scroll{overflow:auto}figure{margin:20px 0}figure img{display:block;width:100%;height:auto;min-width:0}figcaption{font-size:.92rem;color:#536576;margin-top:8px}details{border:1px solid #bbcbd5;padding:12px 15px;margin:18px 0}summary{cursor:pointer;color:#174c79}.python-alternative{background:#fafcfd}.code-grid{display:block}.note,.example,.core,.online-input,.contract{padding:12px 16px;background:#f3f7fa;border-left:4px solid #52738a;margin:16px 0}.sample-input,.output{background:#f8fafb}a{color:#174c79;text-underline-offset:3px}li{margin:7px 0}@media(max-width:700px){main{padding:14px}pre{padding:10px}th,td{padding:6px}}</style></head><body><main><p class=\"lead\">Ще съчетаем обхождане, условие, промяна на елемент, брояч и сума в един алгоритъм.</p><aside class=\"online-lab\" aria-label=\"Работа онлайн\"><p><strong>Основна работа:</strong> <a href=\"https://dotnetfiddle.net/\">C# — .NET Fiddle</a>. <strong>Алтернатива:</strong> <a href=\"https://www.programiz.com/python-programming/online-compiler/\">Python — Programiz</a>.</p><details><summary>Как да изпълниш пример</summary><p>Замени целия код в съответния редактор с примера за избрания език и натисни Run. В .NET Fiddle избери Language: C#, Project Type: Console, съвременна .NET версия и Auto Run: No. Примерите използват кратък C# запис; не ги вмъквай в предварителния Main. В Programiz използвай main.py и Output. При вход въвеждай всяка стойност в конзолата на отделен ред с Enter.</p></details></aside><p><strong>Цел:</strong> Да планираш реда на промяната, броенето и сумирането.</p><figure><img style=\"width:100%;height:auto\" alt=\"Начална стойност → Проверка → Промяна → Обобщение\" src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/programming/assets/d981c2b9479067924f08.svg\"><figcaption>Проследи основната връзка в темата.</figcaption></figure></main></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true
+        }
+      },
+      {
+        "id": "step-2",
+        "step_content": {
+          "type": "information",
+          "title": "План преди кода",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><style>*{box-sizing:border-box}html{color-scheme:light}body{font-family:Arial,sans-serif;line-height:1.6;color:#202b33;background:#fff;margin:0}main{max-width:980px;margin:auto;padding:20px}p,li{overflow-wrap:anywhere}h2,h3{color:#183b56}h3{font-size:1.05rem}pre{padding:14px;background:#eef3f7;border:1px solid #d5e0e9;white-space:pre;overflow:auto;line-height:1.5;tab-size:4}code{font-family:Consolas,monospace}p code,li code{background:#edf2f5;padding:2px 4px}table{border-collapse:collapse;width:100%;margin:16px 0}th,td{border:1px solid #aebfca;padding:8px;text-align:left}th{background:#edf3f7}.table-scroll{overflow:auto}figure{margin:20px 0}figure img{display:block;width:100%;height:auto;min-width:0}figcaption{font-size:.92rem;color:#536576;margin-top:8px}details{border:1px solid #bbcbd5;padding:12px 15px;margin:18px 0}summary{cursor:pointer;color:#174c79}.python-alternative{background:#fafcfd}.code-grid{display:block}.note,.example,.core,.online-input,.contract{padding:12px 16px;background:#f3f7fa;border-left:4px solid #52738a;margin:16px 0}.sample-input,.output{background:#f8fafb}a{color:#174c79;text-underline-offset:3px}li{margin:7px 0}@media(max-width:700px){main{padding:14px}pre{padding:10px}th,td{padding:6px}}</style></head><body><main><p>Дадени са цели числа. Заменяме отрицателните с 0, преброяваме положителните и намираме сумата им. Първо уточняваме кои стойности проверяваме: в тази задача замяната на отрицателните с нула не променя положителните, затова броят и сумата им остават същите.</p><p>Нужен е индексен цикъл за замяната. Броячът и сумата се задават преди цикъла. Окончателните резултати се извеждат след него.</p><figure><img style=\"width:100%;height:auto\" alt=\"Опорни понятия: План преди кода; Дадени са цели числа. Заменяме отрицателните с 0, преброяваме положителните и намираме сумата им. Първо уточняваме кои стойности проверяваме: в тази з…\" src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/programming/assets/8929dd7aa6b50e48b803.svg\"><figcaption>Свържи опорните понятия с обяснението.</figcaption></figure></main></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true
+        }
+      },
+      {
+        "id": "step-3",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Планирай реда преди натрупването",
+          "instruction": "<p>В [-2, 5, 0, 8] заменяме отрицателните с 0 и търсим сумата на крайните стойности. Можем ли да прибавим −2 към тази сума преди замяната му? Запиши реда на двете действия и крайната сума.</p>",
+          "instruction_format": "html",
+          "reference_answer": "<p>Първо заменяме отрицателната стойност с 0, после прибавяме текущия елемент към сумата. Крайните данни са [0, 5, 0, 8] и сумата е 13. Ако натрупаме −2 предварително, ще получим 11 — сумата на началните, а не на крайните данни.</p>"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true,
+          "ai_feedback": false,
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "step-4",
+        "step_content": {
+          "type": "information",
+          "title": "Обработи и провери резултата",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><style>*{box-sizing:border-box}html{color-scheme:light}body{font-family:Arial,sans-serif;line-height:1.6;color:#202b33;background:#fff;margin:0}main{max-width:980px;margin:auto;padding:20px}p,li{overflow-wrap:anywhere}h2,h3{color:#183b56}h3{font-size:1.05rem}pre{padding:14px;background:#eef3f7;border:1px solid #d5e0e9;white-space:pre;overflow:auto;line-height:1.5;tab-size:4}code{font-family:Consolas,monospace}p code,li code{background:#edf2f5;padding:2px 4px}table{border-collapse:collapse;width:100%;margin:16px 0}th,td{border:1px solid #aebfca;padding:8px;text-align:left}th{background:#edf3f7}.table-scroll{overflow:auto}figure{margin:20px 0}figure img{display:block;width:100%;height:auto;min-width:0}figcaption{font-size:.92rem;color:#536576;margin-top:8px}details{border:1px solid #bbcbd5;padding:12px 15px;margin:18px 0}summary{cursor:pointer;color:#174c79}.python-alternative{background:#fafcfd}.code-grid{display:block}.note,.example,.core,.online-input,.contract{padding:12px 16px;background:#f3f7fa;border-left:4px solid #52738a;margin:16px 0}.sample-input,.output{background:#f8fafb}a{color:#174c79;text-underline-offset:3px}li{margin:7px 0}@media(max-width:700px){main{padding:14px}pre{padding:10px}th,td{padding:6px}}</style></head><body><main><p>Първите четири реда показват променените елементи. C# използва Length и индексен for, а Python — len и range. Действията и редът им са еднакви.</p><div class=\"code-grid main-language\"><div><h3>C#</h3><pre><code data-language=\"csharp\">using System;\n\nint[] values = new int[] { -2, 5, 0, 8 };\nint count = 0;\nint total = 0;\nfor (int i = 0; i &lt; values.Length; i = i + 1)\n{\n    if (values[i] &lt; 0)\n    {\n        values[i] = 0;\n    }\n    if (values[i] &gt; 0)\n    {\n        count = count + 1;\n        total = total + values[i];\n    }\n}\nforeach (int value in values)\n{\n    Console.WriteLine(value);\n}\nConsole.Write(\"Брой: \");\nConsole.WriteLine(count);\nConsole.Write(\"Сума: \");\nConsole.WriteLine(total);</code></pre></div></div><details class=\"python-alternative\"><summary>Алтернатива: Python</summary><pre><code data-language=\"python\">values = [-2, 5, 0, 8]\ncount = 0\ntotal = 0\nfor i in range(len(values)):\n    if values[i] &lt; 0:\n        values[i] = 0\n    if values[i] &gt; 0:\n        count = count + 1\n        total = total + values[i]\nfor value in values:\n    print(value)\nprint(\"Брой:\", count)\nprint(\"Сума:\", total)</code></pre></details><p><strong>Изход на програмата (Python и C#):</strong></p><pre class=\"output\">0\n5\n0\n8\nБрой: 2\nСума: 13</pre><figure><img style=\"width:100%;height:auto\" alt=\"Стойности в кода → Обработи и провери резултата → Изход: 0 5 0 8 Брой: 2 Сума: 13\" src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/programming/assets/5d67674b979611457126.svg\"><figcaption>Входът преминава през действията в програмата до показания изход.</figcaption></figure></main></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true
+        }
+      },
+      {
+        "id": "step-5",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Проследи конкретния вариант",
+          "instruction": "<p>Проследи този вариант, преди да го изпълниш. Запиши точните изходни редове и обясни кои промени или проверки ги получават.</p><p><strong>C#:</strong></p><pre><code data-language=\"csharp\">using System;\n\nint[] values = new int[] { -2, 5, 0, 0 };\nint count = 0;\nint total = 0;\nfor (int i = 0; i &lt; values.Length; i = i + 1)\n{\n    if (values[i] &lt; 0)\n    {\n        values[i] = 0;\n    }\n    if (values[i] &gt; 0)\n    {\n        count = count + 1;\n        total = total + values[i];\n    }\n}\nforeach (int value in values)\n{\n    Console.WriteLine(value);\n}\nConsole.Write(&quot;Брой: &quot;);\nConsole.WriteLine(count);\nConsole.Write(&quot;Сума: &quot;);\nConsole.WriteLine(total);</code></pre><details><summary>Алтернатива: Python</summary><pre><code data-language=\"python\">values = [-2, 5, 0, 0]\ncount = 0\ntotal = 0\nfor i in range(len(values)):\n    if values[i] &lt; 0:\n        values[i] = 0\n    if values[i] &gt; 0:\n        count = count + 1\n        total = total + values[i]\nfor value in values:\n    print(value)\nprint(&quot;Брой:&quot;, count)\nprint(&quot;Сума:&quot;, total)</code></pre></details><p>Няма вход от клавиатурата.</p>",
+          "instruction_format": "html",
+          "reference_answer": "<p><strong>Очакван изход:</strong></p><pre>0\n5\n0\n0\nБрой: 1\nСума: 5</pre><p>−2 става 0, а другите стойности остават 5, 0, 0. Единствената положителна е 5: брой 1 и сума 5.</p>"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true,
+          "ai_feedback": false,
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "step-6",
+        "step_content": {
+          "type": "information",
+          "title": "Проследяване",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><style>*{box-sizing:border-box}html{color-scheme:light}body{font-family:Arial,sans-serif;line-height:1.6;color:#202b33;background:#fff;margin:0}main{max-width:980px;margin:auto;padding:20px}p,li{overflow-wrap:anywhere}h2,h3{color:#183b56}h3{font-size:1.05rem}pre{padding:14px;background:#eef3f7;border:1px solid #d5e0e9;white-space:pre;overflow:auto;line-height:1.5;tab-size:4}code{font-family:Consolas,monospace}p code,li code{background:#edf2f5;padding:2px 4px}table{border-collapse:collapse;width:100%;margin:16px 0}th,td{border:1px solid #aebfca;padding:8px;text-align:left}th{background:#edf3f7}.table-scroll{overflow:auto}figure{margin:20px 0}figure img{display:block;width:100%;height:auto;min-width:0}figcaption{font-size:.92rem;color:#536576;margin-top:8px}details{border:1px solid #bbcbd5;padding:12px 15px;margin:18px 0}summary{cursor:pointer;color:#174c79}.python-alternative{background:#fafcfd}.code-grid{display:block}.note,.example,.core,.online-input,.contract{padding:12px 16px;background:#f3f7fa;border-left:4px solid #52738a;margin:16px 0}.sample-input,.output{background:#f8fafb}a{color:#174c79;text-underline-offset:3px}li{margin:7px 0}@media(max-width:700px){main{padding:14px}pre{padding:10px}th,td{padding:6px}}</style></head><body><main><div class=\"table-scroll\"><figure><img style=\"width:100%;height:auto\" alt=\"Таблица: Индекс | Преди → след | Брой след стъпката | Сума след стъпката; 0 | −2 → 0 | 0 | 0; 1 | 5 → 5 | 1 | 5; 2 | 0 → 0 | 1 | 5; 3 | 8 → 8 | 2 | 13\" src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/programming/assets/7d657514593f8bd56a9c.svg\"><figcaption>Сравни данните по редове и колони.</figcaption></figure></div></main></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true
+        }
+      },
+      {
+        "id": "step-7",
+        "step_content": {
+          "type": "information",
+          "title": "Редът има значение",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><style>*{box-sizing:border-box}html{color-scheme:light}body{font-family:Arial,sans-serif;line-height:1.6;color:#202b33;background:#fff;margin:0}main{max-width:980px;margin:auto;padding:20px}p,li{overflow-wrap:anywhere}h2,h3{color:#183b56}h3{font-size:1.05rem}pre{padding:14px;background:#eef3f7;border:1px solid #d5e0e9;white-space:pre;overflow:auto;line-height:1.5;tab-size:4}code{font-family:Consolas,monospace}p code,li code{background:#edf2f5;padding:2px 4px}table{border-collapse:collapse;width:100%;margin:16px 0}th,td{border:1px solid #aebfca;padding:8px;text-align:left}th{background:#edf3f7}.table-scroll{overflow:auto}figure{margin:20px 0}figure img{display:block;width:100%;height:auto;min-width:0}figcaption{font-size:.92rem;color:#536576;margin-top:8px}details{border:1px solid #bbcbd5;padding:12px 15px;margin:18px 0}summary{cursor:pointer;color:#174c79}.python-alternative{background:#fafcfd}.code-grid{display:block}.note,.example,.core,.online-input,.contract{padding:12px 16px;background:#f3f7fa;border-left:4px solid #52738a;margin:16px 0}.sample-input,.output{background:#f8fafb}a{color:#174c79;text-underline-offset:3px}li{margin:7px 0}@media(max-width:700px){main{padding:14px}pre{padding:10px}th,td{padding:6px}}</style></head><body><main><p>Ако вместо отрицателните заменяме положителните с 0, проверката след замяната вече няма да ги преброи. За брой на първоначалните положителни трябва да броим преди промяната или да запазим старата стойност в променлива. Винаги уточнявай дали резултатът се отнася за началните или за променените данни.</p><h3>Контролни случаи</h3><div class=\"table-scroll\"><figure><img style=\"width:100%;height:auto\" alt=\"Таблица: Начални данни | Променени данни | Брой и сума; Празна структура | Празна структура | брой 0; сума 0; −4, −1 | 0, 0 | брой 0; сума 0; 0 | 0 | брой 0; сума 0; 2, 3 | 2, 3 | брой 2; сума 5\" src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/programming/assets/c719112d69785643271a.svg\"><figcaption>Сравни данните по редове и колони.</figcaption></figure></div><details><summary>Справка за конструкциите</summary><p><a href=\"https://docs.python.org/3/tutorial/datastructures.html\">Python: официална документация</a> · <a href=\"https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/builtin-types/arrays\">C#: официална документация</a></p></details></main></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true
+        }
+      },
+      {
+        "id": "step-8",
+        "step_content": {
+          "type": "multiple_choice",
+          "title": "Преди или след замяната?",
+          "instruction": "<p>Искаме броя на първоначалните положителни, а после ги заменяме с 0. Кои решения са правилни?</p><p>Избери всички верни твърдения.</p>",
+          "instruction_format": "html",
+          "options": [
+            {
+              "id": "option-1",
+              "text": "Преброяваме положителната стойност преди замяната."
+            },
+            {
+              "id": "option-2",
+              "text": "Можем да пазим старата стойност и да проверим нея."
+            },
+            {
+              "id": "option-3",
+              "text": "Уточняваме дали резултатът се отнася за началните или крайните данни."
+            },
+            {
+              "id": "option-4",
+              "text": "След зануляването проверката > 0 ще преброи старите положителни."
+            },
+            {
+              "id": "option-5",
+              "text": "Редът на двете действия не влияе на използваните стойности."
+            },
+            {
+              "id": "option-6",
+              "text": "Зануляването на всички положителни запазва положителния им знак."
+            }
+          ],
+          "correct_option_ids": [
+            "option-1",
+            "option-2",
+            "option-3"
+          ],
+          "feedback": "След замяната старата положителна стойност вече не е в клетката. За резултат за началните данни броим преди промяната или пазим старата стойност."
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true
+        }
+      },
+      {
+        "id": "step-9",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Упражнение с няколко условия",
+          "instruction": "<p>За зададените оценки [2, 6, 4, 5, 2] напиши програма на избрания език. Изведи първо броя и сумата на оценките поне 5 на два реда. После изведи индексите на всички двойки, по един на ред. Провери и случай без подходящи оценки. Данните са зададени в програмата, без вход от клавиатурата.</p>",
+          "instruction_format": "html",
+          "reference_answer": "<p>Това е конкретно решение за познатите оценки [2, 6, 4, 5, 2]. Броят и сумата използват критерия >= 5; индексите използват отделния критерий == 2. Може да се използва и един общ индексен цикъл.</p><p><strong>C#:</strong></p><pre><code data-language=\"csharp\">using System;\nint[] grades = new int[] { 2, 6, 4, 5, 2 };\nint count = 0;\nint total = 0;\nforeach (int grade in grades)\n{\n    if (grade &gt;= 5)\n    {\n        count = count + 1;\n        total = total + grade;\n    }\n}\nConsole.WriteLine(count);\nConsole.WriteLine(total);\nfor (int i = 0; i &lt; grades.Length; i = i + 1)\n{\n    if (grades[i] == 2)\n    {\n        Console.WriteLine(i);\n    }\n}</code></pre><details><summary>Алтернатива: Python</summary><pre><code data-language=\"python\">grades = [2, 6, 4, 5, 2]\ncount = 0\ntotal = 0\nfor grade in grades:\n    if grade &gt;= 5:\n        count = count + 1\n        total = total + grade\nprint(count)\nprint(total)\nfor i in range(len(grades)):\n    if grades[i] == 2:\n        print(i)</code></pre></details><p><strong>Самопроверка:</strong> Изходът е 2, 11, 0, 4 на отделни редове. При [3, 4] изходът е само 0 и 0; няма индекси на двойки. При празна структура отново са само 0 и 0.</p>"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true,
+          "ai_feedback": false,
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "step-10",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Предвиди резултата",
+          "instruction": "<p>В началните [-2, 5, 0, 8] първо замени отрицателните с 0, после преброй неотрицателните. Запиши крайните данни и броя.</p>",
+          "instruction_format": "html",
+          "reference_answer": "<p>Крайните данни са [0, 5, 0, 8]. Всичките четири стойности удовлетворяват &gt;= 0, затова броят е 4. Това е брой за състоянието след замяната.</p>"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true,
+          "ai_feedback": false,
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "step-11",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Поправи решението",
+          "instruction": "<p>Работи на C#; ако избираш Python, използвай неговия вариант. Първо запиши очакването си, после провери.</p><p>Искаме броя на първоначалните положителни. За елемент 5 фрагментът не увеличава count. Промени реда на действията или запази старата стойност.</p><p><strong>Фрагмент с грешка — за поправяне:</strong></p><pre><code data-language=\"csharp\" data-example-intent=\"broken\">if (values[i] &gt; 0)\n{\n    values[i] = 0;\n}\nif (values[i] &gt; 0)\n{\n    count = count + 1;\n}</code></pre><details class=\"python-alternative\"><summary>Алтернатива: Python</summary><pre><code data-language=\"python\" data-example-intent=\"broken\">if values[i] &gt; 0:\n    values[i] = 0\nif values[i] &gt; 0:\n    count = count + 1</code></pre></details>",
+          "instruction_format": "html",
+          "reference_answer": "<p>Броим старата положителна стойност преди зануляването. За 5 броячът нараства с 1, после клетката става 0. Равностойно решение може първо да запази старата стойност и да проверява нея.</p><p><strong>C# — поправеният фрагмент:</strong></p><pre><code data-language=\"csharp\">if (values[i] &gt; 0)\n{\n    count = count + 1;\n    values[i] = 0;\n}</code></pre><details><summary>Алтернатива: Python</summary><pre><code data-language=\"python\">if values[i] &gt; 0:\n    count = count + 1\n    values[i] = 0</code></pre></details>"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true,
+          "ai_feedback": false,
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "step-12",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Създай самостоятелно решение",
+          "instruction": "<p>Работи на C#; ако избираш Python, използвай неговия вариант. Първо запиши очакването си, после провери.</p><p>За [-5,3,-2,7] замени отрицателните с 0. Покажи всеки елемент на нов ред, после броя замени и сумата на крайните стойности.</p><div class=\"contract\"><p><strong>Вход за проверка:</strong></p><pre>Няма вход</pre><p><strong>Очакван изход:</strong></p><pre>0\n3\n0\n7\n2\n10</pre></div><p><strong>Самопроверка:</strong> обясни защо избраните действия решават задачата, сравни точния изход и добави поне един различен допустим случай. В задачите с конзолен вход извеждай само поисканите резултати.</p><p>Предай целия код в полето за отговор — основно на C# или на Python, ако избираш алтернативата. Добави резултата от проверката.</p>",
+          "instruction_format": "html",
+          "reference_answer": "<p>Замяната и броячът са в условния блок. Сумата се увеличава след възможната замяна и затова е за крайните стойности.</p><p><strong>C#:</strong></p><pre><code data-language=\"csharp\">using System;\nint[] values = new int[] { -5, 3, -2, 7 };\nint replacements = 0;\nint total = 0;\nfor (int i = 0; i &lt; values.Length; i = i + 1)\n{\n    if (values[i] &lt; 0)\n    {\n        values[i] = 0;\n        replacements = replacements + 1;\n    }\n    total = total + values[i];\n}\nforeach (int value in values) { Console.WriteLine(value); }\nConsole.WriteLine(replacements);\nConsole.WriteLine(total);</code></pre><details><summary>Алтернатива: Python</summary><pre><code data-language=\"python\">values = [-5, 3, -2, 7]\nreplacements = 0\ntotal = 0\nfor i in range(len(values)):\n    if values[i] &lt; 0:\n        values[i] = 0\n        replacements = replacements + 1\n    total = total + values[i]\nfor value in values:\n    print(value)\nprint(replacements)\nprint(total)</code></pre></details><p><strong>Самопроверка:</strong> Поредицата е 0, 3, 0, 7; броят замени е 2; сумата е 10. Извеждаме шест реда без надписи.</p>"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true,
+          "ai_feedback": false,
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "step-13",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Разшири и провери — задача 1",
+          "instruction": "<p>За началните [-2, 5, 0, 8] добави отделен брояч за заменените отрицателни. Къде го увеличаваш и какъв е резултатът?</p>",
+          "instruction_format": "html",
+          "reference_answer": "<p>Започваме от 0 преди цикъла. В клона values[i] &lt; 0 увеличаваме брояча с 1 и заменяме елемента с 0. За тези данни има една замяна — на индекс 0, затова резултатът е 1.</p>"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true,
+          "ai_feedback": false,
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "step-15",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Разшири и провери — задача 3",
+          "instruction": "<p>Кога обхождането по стойност е достатъчно?</p>",
+          "instruction_format": "html",
+          "reference_answer": "<p>Когато само четем стойности и не ни трябва позиция за промяна или извеждане.</p>"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true,
+          "ai_feedback": false,
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "step-16",
+        "step_content": {
+          "type": "information",
+          "title": "Какво да запомниш",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><style>*{box-sizing:border-box}html{color-scheme:light}body{font-family:Arial,sans-serif;line-height:1.6;color:#202b33;background:#fff;margin:0}main{max-width:980px;margin:auto;padding:20px}p,li{overflow-wrap:anywhere}h2,h3{color:#183b56}h3{font-size:1.05rem}pre{padding:14px;background:#eef3f7;border:1px solid #d5e0e9;white-space:pre;overflow:auto;line-height:1.5;tab-size:4}code{font-family:Consolas,monospace}p code,li code{background:#edf2f5;padding:2px 4px}table{border-collapse:collapse;width:100%;margin:16px 0}th,td{border:1px solid #aebfca;padding:8px;text-align:left}th{background:#edf3f7}.table-scroll{overflow:auto}figure{margin:20px 0}figure img{display:block;width:100%;height:auto;min-width:0}figcaption{font-size:.92rem;color:#536576;margin-top:8px}details{border:1px solid #bbcbd5;padding:12px 15px;margin:18px 0}summary{cursor:pointer;color:#174c79}.python-alternative{background:#fafcfd}.code-grid{display:block}.note,.example,.core,.online-input,.contract{padding:12px 16px;background:#f3f7fa;border-left:4px solid #52738a;margin:16px 0}.sample-input,.output{background:#f8fafb}a{color:#174c79;text-underline-offset:3px}li{margin:7px 0}@media(max-width:700px){main{padding:14px}pre{padding:10px}th,td{padding:6px}}</style></head><body><main><ol><li>Уточни за кои данни е резултатът.</li><li>Планирай реда на действията.</li><li>Нужен е индекс за замяна.</li><li>Провери начални и крайни стойности.</li></ol><figure><img style=\"width:100%;height:auto\" alt=\"Начална стойност → Проверка → Промяна → Обобщение\" src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/programming/assets/d981c2b9479067924f08.svg\"><figcaption>Свържи наученото в една обща картина.</figcaption></figure></main></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true
+        }
+      }
+    ]
+  },
+  "mission_rules": {
+    "allow_back_navigation": true,
+    "show_progress_panel": true
+  }
+}

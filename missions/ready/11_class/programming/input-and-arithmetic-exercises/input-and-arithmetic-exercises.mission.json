@@ -1,0 +1,268 @@
+{
+  "mission_version": 4,
+  "mission_id": "f92283fa-83b5-47fc-b2d2-941add9fddb9",
+  "next_mission_id": "7ab27dba-cf12-4964-974c-afc899ddaf6d",
+  "mission_content": {
+    "title": "Въвеждане на данни и аритметични изрази. Упражнение",
+    "description": "Учебна мисия с обяснения, конкретни проверки и предварително зададена обратна връзка. C# е основен език, Python е алтернатива.",
+    "class_name": "11. клас",
+    "subject": "Програмиране",
+    "category": "Основи на програмирането",
+    "lesson": "29. Въвеждане на данни и аритметични изрази. Упражнение",
+    "content_format": "html",
+    "steps": [
+      {
+        "id": "step-1",
+        "step_content": {
+          "type": "information",
+          "title": "За какво е този урок?",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><style>*{box-sizing:border-box}html{color-scheme:light}body{font-family:Arial,sans-serif;line-height:1.6;color:#202b33;background:#fff;margin:0}main{max-width:980px;margin:auto;padding:20px}p,li{overflow-wrap:anywhere}h2,h3{color:#183b56}h3{font-size:1.05rem}pre{padding:14px;background:#eef3f7;border:1px solid #d5e0e9;white-space:pre;overflow:auto;line-height:1.5;tab-size:4}code{font-family:Consolas,monospace}p code,li code{background:#edf2f5;padding:2px 4px}table{border-collapse:collapse;width:100%;margin:16px 0}th,td{border:1px solid #aebfca;padding:8px;text-align:left}th{background:#edf3f7}.table-scroll{overflow:auto}figure{margin:20px 0}figure img{display:block;width:100%;height:auto;min-width:0}figcaption{font-size:.92rem;color:#536576;margin-top:8px}details{border:1px solid #bbcbd5;padding:12px 15px;margin:18px 0}summary{cursor:pointer;color:#174c79}.python-alternative{background:#fafcfd}.code-grid{display:block}.note,.example,.core,.online-input,.contract{padding:12px 16px;background:#f3f7fa;border-left:4px solid #52738a;margin:16px 0}.sample-input,.output{background:#f8fafb}a{color:#174c79;text-underline-offset:3px}li{margin:7px 0}@media(max-width:700px){main{padding:14px}pre{padding:10px}th,td{padding:6px}}</style></head><body><main><p class=\"lead\">Ще изграждаме решение по условие: данни → формула → типове → вход → резултат → проверка.</p><aside class=\"online-lab\" aria-label=\"Работа онлайн\"><p><strong>Основна работа:</strong> <a href=\"https://dotnetfiddle.net/\">C# — .NET Fiddle</a>. <strong>Алтернатива:</strong> <a href=\"https://www.programiz.com/python-programming/online-compiler/\">Python — Programiz</a>.</p><details><summary>Как да изпълниш пример</summary><p>Замени целия код в съответния редактор с примера за избрания език и натисни Run. В .NET Fiddle избери Language: C#, Project Type: Console, съвременна .NET версия и Auto Run: No. Примерите използват кратък C# запис; не ги вмъквай в предварителния Main. В Programiz използвай main.py и Output. При вход въвеждай всяка стойност в конзолата на отделен ред с Enter.</p></details></aside><p><strong>Опитай първо:</strong> Правоъгълник има страни 3 и 7 метра. Кои данни са нужни, за да намериш лицето и обиколката му?</p><figure><img style=\"width:100%;height:auto\" alt=\"Страни 2.5 и 4 → S = a × b; P = 2 × (a + b) → 10.00 кв. м; 13.00 м\" src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/programming/assets/f39eac0e0f931e666429.svg\"><figcaption>Проследи основната връзка в темата.</figcaption></figure></main></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true
+        }
+      },
+      {
+        "id": "step-2",
+        "step_content": {
+          "type": "information",
+          "title": "План за решение",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><style>*{box-sizing:border-box}html{color-scheme:light}body{font-family:Arial,sans-serif;line-height:1.6;color:#202b33;background:#fff;margin:0}main{max-width:980px;margin:auto;padding:20px}p,li{overflow-wrap:anywhere}h2,h3{color:#183b56}h3{font-size:1.05rem}pre{padding:14px;background:#eef3f7;border:1px solid #d5e0e9;white-space:pre;overflow:auto;line-height:1.5;tab-size:4}code{font-family:Consolas,monospace}p code,li code{background:#edf2f5;padding:2px 4px}table{border-collapse:collapse;width:100%;margin:16px 0}th,td{border:1px solid #aebfca;padding:8px;text-align:left}th{background:#edf3f7}.table-scroll{overflow:auto}figure{margin:20px 0}figure img{display:block;width:100%;height:auto;min-width:0}figcaption{font-size:.92rem;color:#536576;margin-top:8px}details{border:1px solid #bbcbd5;padding:12px 15px;margin:18px 0}summary{cursor:pointer;color:#174c79}.python-alternative{background:#fafcfd}.code-grid{display:block}.note,.example,.core,.online-input,.contract{padding:12px 16px;background:#f3f7fa;border-left:4px solid #52738a;margin:16px 0}.sample-input,.output{background:#f8fafb}a{color:#174c79;text-underline-offset:3px}li{margin:7px 0}@media(max-width:700px){main{padding:14px}pre{padding:10px}th,td{padding:6px}}</style></head><body><main><ol><li>Запиши входните величини и мерните им единици.</li><li>Определи допустимите стойности: цели или дробни, положителни или неотрицателни.</li><li>Състави математическа формула и я запиши с програмни оператори.</li><li>Прочети данните като текст и ги преобразувай към нужните типове.</li><li>Пресметни резултата и го изведи с ясен надпис.</li><li>Провери поне един обикновен и един граничен случай, който е допустим за задачата.</li></ol><p><strong>Мерна единица</strong> уточнява какво измерва числото: метри, секунди, литри и т.н. Ако едната дължина е в сантиметри, а другата в метри, първо ги приведи към една и съща единица.</p><figure><img style=\"width:100%;height:auto\" alt=\"Опорни понятия: План за решение; Мерна единица уточнява какво измерва числото: метри, секунди, литри и т.н. Ако едната дължина е в сантиметри, а другата в метри, първо ги приведи към …\" src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/programming/assets/e3995118ef8136ae6a57.svg\"><figcaption>Свържи опорните понятия с обяснението.</figcaption></figure></main></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true
+        }
+      },
+      {
+        "id": "step-3",
+        "step_content": {
+          "type": "multiple_choice",
+          "title": "От условие до проверка",
+          "instruction": "<p>Кои действия принадлежат на плана за решение на задача с входни числа?</p><p>Избери всички верни твърдения.</p>",
+          "instruction_format": "html",
+          "options": [
+            {
+              "id": "option-1",
+              "text": "Уточняваме входните величини и мерните им единици."
+            },
+            {
+              "id": "option-2",
+              "text": "Записваме формулата преди програмните изрази."
+            },
+            {
+              "id": "option-3",
+              "text": "Избираме типовете според допустимите данни."
+            },
+            {
+              "id": "option-4",
+              "text": "Подменяме очаквания резултат с получения, ако се различават."
+            },
+            {
+              "id": "option-5",
+              "text": "Проверяваме само формата на надписите, без да проверяваме сметката."
+            },
+            {
+              "id": "option-6",
+              "text": "Подбираме обикновен и подходящ граничен случай."
+            }
+          ],
+          "correct_option_ids": [
+            "option-1",
+            "option-2",
+            "option-3",
+            "option-6"
+          ],
+          "feedback": "Планът свързва смисъла на данните, формулата, типовете и тестовете. Различието с очаквания резултат е причина за проверка, а не за автоматично приемане на програмния отговор."
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true
+        }
+      },
+      {
+        "id": "step-4",
+        "step_content": {
+          "type": "information",
+          "title": "Решена задача: лице и обиколка",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><style>*{box-sizing:border-box}html{color-scheme:light}body{font-family:Arial,sans-serif;line-height:1.6;color:#202b33;background:#fff;margin:0}main{max-width:980px;margin:auto;padding:20px}p,li{overflow-wrap:anywhere}h2,h3{color:#183b56}h3{font-size:1.05rem}pre{padding:14px;background:#eef3f7;border:1px solid #d5e0e9;white-space:pre;overflow:auto;line-height:1.5;tab-size:4}code{font-family:Consolas,monospace}p code,li code{background:#edf2f5;padding:2px 4px}table{border-collapse:collapse;width:100%;margin:16px 0}th,td{border:1px solid #aebfca;padding:8px;text-align:left}th{background:#edf3f7}.table-scroll{overflow:auto}figure{margin:20px 0}figure img{display:block;width:100%;height:auto;min-width:0}figcaption{font-size:.92rem;color:#536576;margin-top:8px}details{border:1px solid #bbcbd5;padding:12px 15px;margin:18px 0}summary{cursor:pointer;color:#174c79}.python-alternative{background:#fafcfd}.code-grid{display:block}.note,.example,.core,.online-input,.contract{padding:12px 16px;background:#f3f7fa;border-left:4px solid #52738a;margin:16px 0}.sample-input,.output{background:#f8fafb}a{color:#174c79;text-underline-offset:3px}li{margin:7px 0}@media(max-width:700px){main{padding:14px}pre{padding:10px}th,td{padding:6px}}</style></head><body><main><p>Дадени са положителните страни a и b на правоъгълник в метри. Търсим лице S = a × b и обиколка P = 2 × (a + b). Входът може да е дробен. Ще изведем два знака след точката, чрез готовия запис за форматиране.</p><figure><img style=\"width:100%;height:auto\" alt=\"Опорни понятия: Решена задача: лице и обиколка; Дадени са положителните страни a и b на правоъгълник в метри. Търсим лице S = a × b и обиколка P = 2 × (a + b). Входът може да е дробен. Ще изведем дв…\" src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/programming/assets/4ee3ca79c5a1e72f8618.svg\"><figcaption>Свържи опорните понятия с обяснението.</figcaption></figure></main></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true
+        }
+      },
+      {
+        "id": "step-5",
+        "step_content": {
+          "type": "information",
+          "title": "Прочети страните и изчисли резултатите",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><style>*{box-sizing:border-box}html{color-scheme:light}body{font-family:Arial,sans-serif;line-height:1.6;color:#202b33;background:#fff;margin:0}main{max-width:980px;margin:auto;padding:20px}p,li{overflow-wrap:anywhere}h2,h3{color:#183b56}h3{font-size:1.05rem}pre{padding:14px;background:#eef3f7;border:1px solid #d5e0e9;white-space:pre;overflow:auto;line-height:1.5;tab-size:4}code{font-family:Consolas,monospace}p code,li code{background:#edf2f5;padding:2px 4px}table{border-collapse:collapse;width:100%;margin:16px 0}th,td{border:1px solid #aebfca;padding:8px;text-align:left}th{background:#edf3f7}.table-scroll{overflow:auto}figure{margin:20px 0}figure img{display:block;width:100%;height:auto;min-width:0}figcaption{font-size:.92rem;color:#536576;margin-top:8px}details{border:1px solid #bbcbd5;padding:12px 15px;margin:18px 0}summary{cursor:pointer;color:#174c79}.python-alternative{background:#fafcfd}.code-grid{display:block}.note,.example,.core,.online-input,.contract{padding:12px 16px;background:#f3f7fa;border-left:4px solid #52738a;margin:16px 0}.sample-input,.output{background:#f8fafb}a{color:#174c79;text-underline-offset:3px}li{margin:7px 0}@media(max-width:700px){main{padding:14px}pre{padding:10px}th,td{padding:6px}}</style></head><body><main><p>Въведи страните в метри, с точка при дробна част. При a = 2.5 и b = 4 лицето е 10 кв. м, а обиколката — 13 м. Първо отбележи входа, двете формули и мерните единици.</p><div class=\"online-input\"><p><strong>Вход за този тест — по един ред:</strong></p><pre class=\"sample-input\">2.5\n4</pre><p>След Run въведи редовете последователно в конзолата и натискай Enter. Ако програмата чака без съобщение, щракни след знака &gt; в .NET Fiddle; за Python използвай Output на Programiz. Показаните по-долу изходни редове не включват въведения от теб текст.</p></div><div class=\"code-grid main-language\"><div><h3>C#</h3><pre><code data-language=\"csharp\">using System;\nusing System.Globalization;\n\ndouble a = double.Parse(\n    Console.ReadLine() ?? \"\",\n    NumberStyles.Float,\n    CultureInfo.InvariantCulture);\ndouble b = double.Parse(\n    Console.ReadLine() ?? \"\",\n    NumberStyles.Float,\n    CultureInfo.InvariantCulture);\ndouble area = a * b;\ndouble perimeter = 2 * (a + b);\nConsole.Write(\"Лице: \");\nConsole.Write(area.ToString(\n    \"F2\", CultureInfo.InvariantCulture));\nConsole.WriteLine(\" кв. м\");\nConsole.Write(\"Обиколка: \");\nConsole.Write(perimeter.ToString(\n    \"F2\", CultureInfo.InvariantCulture));\nConsole.WriteLine(\" м\");</code></pre></div></div><details class=\"python-alternative\"><summary>Алтернатива: Python</summary><pre><code data-language=\"python\">a = float(input())\nb = float(input())\narea = a * b\nperimeter = 2 * (a + b)\nprint(\"Лице:\", format(area, \".2f\"), \"кв. м\")\nprint(\"Обиколка:\", format(perimeter, \".2f\"), \"м\")</code></pre></details><p><strong>Изход на програмата (Python и C#):</strong></p><pre class=\"output\">Лице: 10.00 кв. м\nОбиколка: 13.00 м</pre><figure><img style=\"width:100%;height:auto\" alt=\"Вход: 2.5, 4 → Прочети страните и изчисли резултатите → Изход: Лице: 10.00 кв. м Обиколка: 13.00 м\" src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/programming/assets/784770e3173f7138ddf5.svg\"><figcaption>Входът преминава през действията в програмата до показания изход.</figcaption></figure></main></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true
+        }
+      },
+      {
+        "id": "step-6",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Проследи новия тест",
+          "instruction": "<h3>C#</h3><pre><code data-language=\"csharp\">using System;\nusing System.Globalization;\n\ndouble a = double.Parse(\n    Console.ReadLine() ?? &quot;&quot;,\n    NumberStyles.Float,\n    CultureInfo.InvariantCulture);\ndouble b = double.Parse(\n    Console.ReadLine() ?? &quot;&quot;,\n    NumberStyles.Float,\n    CultureInfo.InvariantCulture);\ndouble area = a * b;\ndouble perimeter = 2 * (a + b);\nConsole.Write(&quot;Лице: &quot;);\nConsole.Write(area.ToString(\n    &quot;F2&quot;, CultureInfo.InvariantCulture));\nConsole.WriteLine(&quot; кв. м&quot;);\nConsole.Write(&quot;Обиколка: &quot;);\nConsole.Write(perimeter.ToString(\n    &quot;F2&quot;, CultureInfo.InvariantCulture));\nConsole.WriteLine(&quot; м&quot;);</code></pre><details class=\"python-alternative\"><summary>Алтернатива: Python</summary><pre><code data-language=\"python\">a = float(input())\nb = float(input())\narea = a * b\nperimeter = 2 * (a + b)\nprint(&quot;Лице:&quot;, format(area, &quot;.2f&quot;), &quot;кв. м&quot;)\nprint(&quot;Обиколка:&quot;, format(perimeter, &quot;.2f&quot;), &quot;м&quot;)</code></pre></details><p>Проследи показаната програма при този вход, подаван по един ред:</p><pre>1\n1</pre><p>Запиши очаквания изход и обясни кои изчисления или проверки водят до него.</p>",
+          "instruction_format": "html",
+          "reference_answer": "<p><strong>Очакван изход:</strong></p><pre>Лице: 1.00 кв. м\nОбиколка: 4.00 м</pre><p>При a=b=1 лицето е 1×1=1, а обиколката е 2×(1+1)=4. Надписите и мерните единици са част от изхода.</p>"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true,
+          "ai_feedback": false,
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "step-7",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Предвиди резултата",
+          "instruction": "<p>Автомобил изминава 200 км с разход 5 литра на 100 км. Един литър струва 3 парични единици. Намери нужните литри и общата цена. Запиши двете пресмятания.</p>",
+          "instruction_format": "html",
+          "reference_answer": "<p>За 200 км и разход 5 литра на 100 км са нужни 200 × 5 / 100 = 10 литра. При цена 3 общата цена е 30.</p>"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true,
+          "ai_feedback": false,
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "step-8",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Поправи решението",
+          "instruction": "<p>Работи на C#; ако избираш Python, използвай неговия вариант. Първо запиши очакването си, после провери.</p><p>Разгледай умишлено грешния фрагмент:</p><pre><code>int a = 4;\nint b = 4;\nint c = 5;\ndouble average = (a + b + c) / 3;</code></pre><p>Очакваме средно 4.33 при показване с два дробни знака. Кое действие губи дробната част? Поправи израза и провери отново.</p>",
+          "instruction_format": "html",
+          "reference_answer": "<p>Сборът 4 + 4 + 5 е 13. В C# делението на два int първо дава 4; присвояването към double не връща дробната част.</p><h3>Пример на C#</h3><pre><code data-language=\"csharp\">using System;\nusing System.Globalization;\nint a = 4;\nint b = 4;\nint c = 5;\ndouble average = (a + b + c) / 3.0;\nConsole.WriteLine(average.ToString(&quot;F2&quot;, CultureInfo.InvariantCulture));</code></pre><h3>Python алтернатива</h3><pre><code data-language=\"python\">a = 4\nb = 4\nc = 5\naverage = (a + b + c) / 3\nprint(format(average, &quot;.2f&quot;))</code></pre><p><strong>Самопроверка:</strong> Очакваният изход е 4.33. В C# поне един операнд на делението трябва да е дробен.</p>"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true,
+          "ai_feedback": false,
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "step-9",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Създай самостоятелно решение",
+          "instruction": "<p>Работи на C#; ако избираш Python, използвай неговия вариант. Първо запиши очакването си, после провери.</p><p>Прочети положителни страни на правоъгълник до 1000. Изведи лице и обиколка с по два дробни знака, на два реда.</p><div class=\"contract\"><p><strong>Вход за проверка:</strong></p><pre>3\n7</pre><p><strong>Очакван изход:</strong></p><pre>21.00\n20.00</pre></div><p><strong>Самопроверка:</strong> обясни защо избраните действия решават задачата, сравни точния изход и добави поне един различен допустим случай. В задачите с конзолен вход извеждай само поисканите резултати.</p><p>Предай целия код в полето за отговор — основно на C# или на Python, ако избираш алтернативата. Добави резултата от проверката.</p>",
+          "instruction_format": "html",
+          "reference_answer": "<p>За страни 3 и 7: лице 21.00, обиколка 20.00. Извеждаме само числата на два реда.</p><h3>Пример на C#</h3><pre><code data-language=\"csharp\">using System;\nusing System.Globalization;\ndouble a = double.Parse(Console.ReadLine() ?? &quot;&quot;, NumberStyles.Float, CultureInfo.InvariantCulture);\ndouble b = double.Parse(Console.ReadLine() ?? &quot;&quot;, NumberStyles.Float, CultureInfo.InvariantCulture);\ndouble area = a * b;\ndouble perimeter = 2 * (a + b);\nConsole.WriteLine(area.ToString(&quot;F2&quot;, CultureInfo.InvariantCulture));\nConsole.WriteLine(perimeter.ToString(&quot;F2&quot;, CultureInfo.InvariantCulture));</code></pre><h3>Python алтернатива</h3><pre><code data-language=\"python\">a = float(input())\nb = float(input())\narea = a * b\nperimeter = 2 * (a + b)\nprint(format(area, &quot;.2f&quot;))\nprint(format(perimeter, &quot;.2f&quot;))</code></pre><p><strong>Самопроверка:</strong> За 2.5 и 4 очакваме 10.00 и 13.00. Мерните единици на входа са еднакви.</p>"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true,
+          "ai_feedback": false,
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "step-10",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Открий логическата грешка — задача 1",
+          "instruction": "<p>За средното на a и b е използвано a + b / 2. Какви скоби липсват и какво трябва да променим в C#, ако a и b са int?</p>",
+          "instruction_format": "html",
+          "reference_answer": "<p>Средното е (a + b) / 2; в C# използвай 2.0. Иначе или делим само b, или губим дробната част.</p>"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true,
+          "ai_feedback": false,
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "step-11",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Открий логическата грешка — задача 2",
+          "instruction": "<p>При лице на правоъгълник е изведен сборът a + b. Каква е правилната операция?</p>",
+          "instruction_format": "html",
+          "reference_answer": "<p>a * b.</p>"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true,
+          "ai_feedback": false,
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "step-12",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Открий логическата грешка — задача 3",
+          "instruction": "<p>След промяна на броя артикули програмата извежда старата обща цена. Кое действие липсва?</p>",
+          "instruction_format": "html",
+          "reference_answer": "<p>Ново присвояване чрез пресмятане на общата цена.</p>"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true,
+          "ai_feedback": false,
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "step-13",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Открий логическата грешка — задача 4",
+          "instruction": "<p>Входът „2.5“ е подаден на int вместо на float или double. Защо това не е подходящото преобразуване от текст?</p>",
+          "instruction_format": "html",
+          "reference_answer": "<p>Текстът описва число с дробна част; int(text) и int.Parse не го разчитат като цяло число.</p>"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true,
+          "ai_feedback": false,
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "step-14",
+        "step_content": {
+          "type": "information",
+          "title": "Какво да запомниш",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><style>*{box-sizing:border-box}html{color-scheme:light}body{font-family:Arial,sans-serif;line-height:1.6;color:#202b33;background:#fff;margin:0}main{max-width:980px;margin:auto;padding:20px}p,li{overflow-wrap:anywhere}h2,h3{color:#183b56}h3{font-size:1.05rem}pre{padding:14px;background:#eef3f7;border:1px solid #d5e0e9;white-space:pre;overflow:auto;line-height:1.5;tab-size:4}code{font-family:Consolas,monospace}p code,li code{background:#edf2f5;padding:2px 4px}table{border-collapse:collapse;width:100%;margin:16px 0}th,td{border:1px solid #aebfca;padding:8px;text-align:left}th{background:#edf3f7}.table-scroll{overflow:auto}figure{margin:20px 0}figure img{display:block;width:100%;height:auto;min-width:0}figcaption{font-size:.92rem;color:#536576;margin-top:8px}details{border:1px solid #bbcbd5;padding:12px 15px;margin:18px 0}summary{cursor:pointer;color:#174c79}.python-alternative{background:#fafcfd}.code-grid{display:block}.note,.example,.core,.online-input,.contract{padding:12px 16px;background:#f3f7fa;border-left:4px solid #52738a;margin:16px 0}.sample-input,.output{background:#f8fafb}a{color:#174c79;text-underline-offset:3px}li{margin:7px 0}@media(max-width:700px){main{padding:14px}pre{padding:10px}th,td{padding:6px}}</style></head><body><main><ol><li>Уточни величините, мерните единици и допустимите стойности.</li><li>Запиши формулата преди кода.</li><li>Избери подходящи типове и преобразуване.</li><li>Предвиди резултат и провери обикновен и граничен случай.</li></ol><figure><img style=\"width:100%;height:auto\" alt=\"Страни 2.5 и 4 → S = a × b; P = 2 × (a + b) → 10.00 кв. м; 13.00 м\" src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/programming/assets/f39eac0e0f931e666429.svg\"><figcaption>Свържи наученото в една обща картина.</figcaption></figure></main></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true
+        }
+      }
+    ]
+  },
+  "mission_rules": {
+    "allow_back_navigation": true,
+    "show_progress_panel": true
+  }
+}

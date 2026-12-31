@@ -1,0 +1,245 @@
+{
+  "mission_version": 4,
+  "mission_id": "38c575bd-6090-420c-832a-61759c3175bf",
+  "next_mission_id": "b99039fa-e435-4b06-bc7e-b031ce4369c1",
+  "mission_content": {
+    "title": "Намиране на най-малка и най-голяма стойност сред последователно въведени числа",
+    "description": "Учебна мисия с обяснения, конкретни проверки и предварително зададена обратна връзка. C# е основен език, Python е алтернатива.",
+    "class_name": "11. клас",
+    "subject": "Програмиране",
+    "category": "Основи на програмирането",
+    "lesson": "51. Намиране на най-малка и най-голяма стойност сред последователно въведени числа",
+    "content_format": "html",
+    "steps": [
+      {
+        "id": "step-1",
+        "step_content": {
+          "type": "information",
+          "title": "За какво е този урок?",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><style>*{box-sizing:border-box}html{color-scheme:light}body{font-family:Arial,sans-serif;line-height:1.6;color:#202b33;background:#fff;margin:0}main{max-width:980px;margin:auto;padding:20px}p,li{overflow-wrap:anywhere}h2,h3{color:#183b56}h3{font-size:1.05rem}pre{padding:14px;background:#eef3f7;border:1px solid #d5e0e9;white-space:pre;overflow:auto;line-height:1.5;tab-size:4}code{font-family:Consolas,monospace}p code,li code{background:#edf2f5;padding:2px 4px}table{border-collapse:collapse;width:100%;margin:16px 0}th,td{border:1px solid #aebfca;padding:8px;text-align:left}th{background:#edf3f7}.table-scroll{overflow:auto}figure{margin:20px 0}figure img{display:block;width:100%;height:auto;min-width:0}figcaption{font-size:.92rem;color:#536576;margin-top:8px}details{border:1px solid #bbcbd5;padding:12px 15px;margin:18px 0}summary{cursor:pointer;color:#174c79}.python-alternative{background:#fafcfd}.code-grid{display:block}.note,.example,.core,.online-input,.contract{padding:12px 16px;background:#f3f7fa;border-left:4px solid #52738a;margin:16px 0}.sample-input,.output{background:#f8fafb}a{color:#174c79;text-underline-offset:3px}li{margin:7px 0}@media(max-width:700px){main{padding:14px}pre{padding:10px}th,td{padding:6px}}</style></head><body><main><p class=\"lead\">За най-малката и най-голямата стойност не е нужно да пазим цялата поредица. Достатъчни са текущ минимум и максимум.</p><aside class=\"online-lab\" aria-label=\"Работа онлайн\"><p><strong>Основна работа:</strong> <a href=\"https://dotnetfiddle.net/\">C# — .NET Fiddle</a>. <strong>Алтернатива:</strong> <a href=\"https://www.programiz.com/python-programming/online-compiler/\">Python — Programiz</a>.</p><details><summary>Как да изпълниш пример</summary><p>Замени целия код в съответния редактор с примера за избрания език и натисни Run. В .NET Fiddle избери Language: C#, Project Type: Console, съвременна .NET версия и Auto Run: No. Примерите използват кратък C# запис; не ги вмъквай в предварителния Main. В Programiz използвай main.py и Output. При вход въвеждай всяка стойност в конзолата на отделен ред с Enter.</p></details></aside><p><strong>Цел:</strong> Да запазваш текущ минимум и максимум след всяко ново измерване.</p><figure><img style=\"width:100%;height:auto\" alt=\"Първа стойност → Сравнение → Текущи крайности → Резултат\" src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/programming/assets/97a0510499224255e774.svg\"><figcaption>Проследи основната връзка в темата.</figcaption></figure></main></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true
+        }
+      },
+      {
+        "id": "step-2",
+        "step_content": {
+          "type": "information",
+          "title": "Правилно начално задаване",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><style>*{box-sizing:border-box}html{color-scheme:light}body{font-family:Arial,sans-serif;line-height:1.6;color:#202b33;background:#fff;margin:0}main{max-width:980px;margin:auto;padding:20px}p,li{overflow-wrap:anywhere}h2,h3{color:#183b56}h3{font-size:1.05rem}pre{padding:14px;background:#eef3f7;border:1px solid #d5e0e9;white-space:pre;overflow:auto;line-height:1.5;tab-size:4}code{font-family:Consolas,monospace}p code,li code{background:#edf2f5;padding:2px 4px}table{border-collapse:collapse;width:100%;margin:16px 0}th,td{border:1px solid #aebfca;padding:8px;text-align:left}th{background:#edf3f7}.table-scroll{overflow:auto}figure{margin:20px 0}figure img{display:block;width:100%;height:auto;min-width:0}figcaption{font-size:.92rem;color:#536576;margin-top:8px}details{border:1px solid #bbcbd5;padding:12px 15px;margin:18px 0}summary{cursor:pointer;color:#174c79}.python-alternative{background:#fafcfd}.code-grid{display:block}.note,.example,.core,.online-input,.contract{padding:12px 16px;background:#f3f7fa;border-left:4px solid #52738a;margin:16px 0}.sample-input,.output{background:#f8fafb}a{color:#174c79;text-underline-offset:3px}li{margin:7px 0}@media(max-width:700px){main{padding:14px}pre{padding:10px}th,td{padding:6px}}</style></head><body><main><p><strong>Текущ минимум</strong> е най-малката стойност сред вече прочетените. Аналогично текущият максимум е най-голямата. При непразна поредица започваме и двата с първото число.</p><p>Не започвай автоматично от 0. При само отрицателни числа 0 не е правилен максимум, защото изобщо не присъства. Първата действителна стойност дава коректно начало без специални огромни граници.</p><figure><img style=\"width:100%;height:auto\" alt=\"Опорни понятия: Правилно начално задаване; Текущ минимум е най-малката стойност сред вече прочетените. Аналогично текущият максимум е най-голямата. При непразна поредица започваме и двата с пър…\" src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/programming/assets/6722e896d14acf044949.svg\"><figcaption>Свържи опорните понятия с обяснението.</figcaption></figure></main></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true
+        }
+      },
+      {
+        "id": "step-3",
+        "step_content": {
+          "type": "information",
+          "title": "Минимум и максимум при последователно четене",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><style>*{box-sizing:border-box}html{color-scheme:light}body{font-family:Arial,sans-serif;line-height:1.6;color:#202b33;background:#fff;margin:0}main{max-width:980px;margin:auto;padding:20px}p,li{overflow-wrap:anywhere}h2,h3{color:#183b56}h3{font-size:1.05rem}pre{padding:14px;background:#eef3f7;border:1px solid #d5e0e9;white-space:pre;overflow:auto;line-height:1.5;tab-size:4}code{font-family:Consolas,monospace}p code,li code{background:#edf2f5;padding:2px 4px}table{border-collapse:collapse;width:100%;margin:16px 0}th,td{border:1px solid #aebfca;padding:8px;text-align:left}th{background:#edf3f7}.table-scroll{overflow:auto}figure{margin:20px 0}figure img{display:block;width:100%;height:auto;min-width:0}figcaption{font-size:.92rem;color:#536576;margin-top:8px}details{border:1px solid #bbcbd5;padding:12px 15px;margin:18px 0}summary{cursor:pointer;color:#174c79}.python-alternative{background:#fafcfd}.code-grid{display:block}.note,.example,.core,.online-input,.contract{padding:12px 16px;background:#f3f7fa;border-left:4px solid #52738a;margin:16px 0}.sample-input,.output{background:#f8fafb}a{color:#174c79;text-underline-offset:3px}li{margin:7px 0}@media(max-width:700px){main{padding:14px}pre{padding:10px}th,td{padding:6px}}</style></head><body><main><p>След първия вход остават n - 1 числа, затова броячът започва от 1 и е под n. При n = 1 цикълът е празен.</p><div class=\"online-input\"><p><strong>Вход за този тест — по един ред:</strong></p><pre class=\"sample-input\">4\n3\n-2\n0\n3</pre><p>След Run въведи редовете последователно в конзолата и натискай Enter. Ако програмата чака без съобщение, щракни след знака &gt; в .NET Fiddle; за Python използвай Output на Programiz. Показаните по-долу изходни редове не включват въведения от теб текст.</p></div><div class=\"code-grid main-language\"><div><h3>C#</h3><pre><code data-language=\"csharp\">using System;\n\nint n = int.Parse(Console.ReadLine() ?? \"\");\nif (n &lt;= 0)\n{\n    Console.WriteLine(\"Няма данни\");\n}\nelse\n{\n    int first = int.Parse(Console.ReadLine() ?? \"\");\n    int minimum = first;\n    int maximum = first;\n    for (int i = 1; i &lt; n; i = i + 1)\n    {\n        int value = int.Parse(Console.ReadLine() ?? \"\");\n        if (value &lt; minimum)\n        {\n            minimum = value;\n        }\n        if (value &gt; maximum)\n        {\n            maximum = value;\n        }\n    }\n    Console.WriteLine(minimum);\n    Console.WriteLine(maximum);\n}</code></pre></div></div><details class=\"python-alternative\"><summary>Алтернатива: Python</summary><pre><code data-language=\"python\">n = int(input())\nif n &lt;= 0:\n    print(\"Няма данни\")\nelse:\n    first = int(input())\n    minimum = first\n    maximum = first\n    for i in range(1, n):\n        value = int(input())\n        if value &lt; minimum:\n            minimum = value\n        if value &gt; maximum:\n            maximum = value\n    print(minimum)\n    print(maximum)</code></pre></details><p><strong>Изход на програмата (Python и C#):</strong></p><pre class=\"output\">-2\n3</pre><figure><img style=\"width:100%;height:auto\" alt=\"Вход: 4, 3, -2, 0, 3 → Минимум и максимум при последователно четене → Изход: -2 3\" src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/programming/assets/ab5e1a4bc0a239abdfe3.svg\"><figcaption>Входът преминава през действията в програмата до показания изход.</figcaption></figure></main></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true
+        }
+      },
+      {
+        "id": "step-4",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Проследи конкретния вариант",
+          "instruction": "<p>Проследи този вариант, преди да го изпълниш. Запиши точните изходни редове и обясни кои промени или проверки ги получават.</p><p><strong>C#:</strong></p><pre><code data-language=\"csharp\">using System;\n\nint n = int.Parse(Console.ReadLine() ?? &quot;&quot;);\nif (n &lt;= 0)\n{\n    Console.WriteLine(&quot;Няма данни&quot;);\n}\nelse\n{\n    int first = int.Parse(Console.ReadLine() ?? &quot;&quot;);\n    int minimum = first;\n    int maximum = first;\n    for (int i = 1; i &lt; n; i = i + 1)\n    {\n        int value = int.Parse(Console.ReadLine() ?? &quot;&quot;);\n        if (value &lt; minimum)\n        {\n            minimum = value;\n        }\n        if (value &gt; maximum)\n        {\n            maximum = value;\n        }\n    }\n    Console.WriteLine(minimum);\n    Console.WriteLine(maximum);\n}</code></pre><details><summary>Алтернатива: Python</summary><pre><code data-language=\"python\">n = int(input())\nif n &lt;= 0:\n    print(&quot;Няма данни&quot;)\nelse:\n    first = int(input())\n    minimum = first\n    maximum = first\n    for i in range(1, n):\n        value = int(input())\n        if value &lt; minimum:\n            minimum = value\n        if value &gt; maximum:\n            maximum = value\n    print(minimum)\n    print(maximum)</code></pre></details><p><strong>Вход — всеки ред отделно:</strong></p><pre>0</pre>",
+          "instruction_format": "html",
+          "reference_answer": "<p><strong>Очакван изход:</strong></p><pre>Няма данни</pre><p>При n = 0 няма първа стойност за начални minimum/maximum. Програмата показва съобщение и не влиза в клона за обработка.</p>"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true,
+          "ai_feedback": false,
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "step-5",
+        "step_content": {
+          "type": "information",
+          "title": "Проследяване",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><style>*{box-sizing:border-box}html{color-scheme:light}body{font-family:Arial,sans-serif;line-height:1.6;color:#202b33;background:#fff;margin:0}main{max-width:980px;margin:auto;padding:20px}p,li{overflow-wrap:anywhere}h2,h3{color:#183b56}h3{font-size:1.05rem}pre{padding:14px;background:#eef3f7;border:1px solid #d5e0e9;white-space:pre;overflow:auto;line-height:1.5;tab-size:4}code{font-family:Consolas,monospace}p code,li code{background:#edf2f5;padding:2px 4px}table{border-collapse:collapse;width:100%;margin:16px 0}th,td{border:1px solid #aebfca;padding:8px;text-align:left}th{background:#edf3f7}.table-scroll{overflow:auto}figure{margin:20px 0}figure img{display:block;width:100%;height:auto;min-width:0}figcaption{font-size:.92rem;color:#536576;margin-top:8px}details{border:1px solid #bbcbd5;padding:12px 15px;margin:18px 0}summary{cursor:pointer;color:#174c79}.python-alternative{background:#fafcfd}.code-grid{display:block}.note,.example,.core,.online-input,.contract{padding:12px 16px;background:#f3f7fa;border-left:4px solid #52738a;margin:16px 0}.sample-input,.output{background:#f8fafb}a{color:#174c79;text-underline-offset:3px}li{margin:7px 0}@media(max-width:700px){main{padding:14px}pre{padding:10px}th,td{padding:6px}}</style></head><body><main><div class=\"table-scroll\"><figure><img style=\"width:100%;height:auto\" alt=\"Таблица: Нов вход | minimum | maximum; 3 | 3 | 3; −2 | −2 | 3; 0 | −2 | 3; 3 | −2 | 3\" src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/programming/assets/666a53fd6c1fd5263c1e.svg\"><figcaption>Сравни данните по редове и колони.</figcaption></figure></div><details><summary>Допълнителна проверка само с отрицателни стойности</summary><p>За −9, −2, −5 очакваме минимум −9 и максимум −2. Така проверяваме защо началното 0 е неподходящо.</p><div class=\"table-scroll\"><figure><img style=\"width:100%;height:auto\" alt=\"Таблица: Нов вход | minimum | maximum; -9 | -9 | -9; -2 | -9 | -2; -5 | -9 | -2\" src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/programming/assets/e04d1dd65f527cd5e2f3.svg\"><figcaption>Сравни данните по редове и колони.</figcaption></figure></div></details><p>След всяка итерация двете променливи обобщават всички прочетени до момента числа. Равна стойност не изисква промяна. Това не променя коректността, когато една и съща крайна стойност се среща повече от веднъж.</p></main></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true
+        }
+      },
+      {
+        "id": "step-6",
+        "step_content": {
+          "type": "multiple_choice",
+          "title": "Избери началните крайни стойности",
+          "instruction": "<p>Кои твърдения са верни за текущите минимум и максимум?</p><p>Избери всички верни твърдения.</p>",
+          "instruction_format": "html",
+          "options": [
+            {
+              "id": "option-1",
+              "text": "Текущият минимум е най-малката вече прочетена стойност."
+            },
+            {
+              "id": "option-2",
+              "text": "При непразна поредица първата стойност може да зададе и минимума, и максимума."
+            },
+            {
+              "id": "option-3",
+              "text": "За −9, −2, −5 началният максимум 0 дава правилния резултат."
+            },
+            {
+              "id": "option-4",
+              "text": "Минимумът показва броя на прочетените стойности."
+            },
+            {
+              "id": "option-5",
+              "text": "Първата стойност служи като сигнал за край и не се обработва."
+            },
+            {
+              "id": "option-6",
+              "text": "Стойността 0 трябва да замени първия вход независимо от неговия знак."
+            }
+          ],
+          "correct_option_ids": [
+            "option-1",
+            "option-2"
+          ],
+          "feedback": "Започването от действителна стойност работи и при отрицателни числа. При само отрицателни данни 0 не е техен максимум, защото не присъства."
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true
+        }
+      },
+      {
+        "id": "step-7",
+        "step_content": {
+          "type": "information",
+          "title": "Не обърквай стойност с брой",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><style>*{box-sizing:border-box}html{color-scheme:light}body{font-family:Arial,sans-serif;line-height:1.6;color:#202b33;background:#fff;margin:0}main{max-width:980px;margin:auto;padding:20px}p,li{overflow-wrap:anywhere}h2,h3{color:#183b56}h3{font-size:1.05rem}pre{padding:14px;background:#eef3f7;border:1px solid #d5e0e9;white-space:pre;overflow:auto;line-height:1.5;tab-size:4}code{font-family:Consolas,monospace}p code,li code{background:#edf2f5;padding:2px 4px}table{border-collapse:collapse;width:100%;margin:16px 0}th,td{border:1px solid #aebfca;padding:8px;text-align:left}th{background:#edf3f7}.table-scroll{overflow:auto}figure{margin:20px 0}figure img{display:block;width:100%;height:auto;min-width:0}figcaption{font-size:.92rem;color:#536576;margin-top:8px}details{border:1px solid #bbcbd5;padding:12px 15px;margin:18px 0}summary{cursor:pointer;color:#174c79}.python-alternative{background:#fafcfd}.code-grid{display:block}.note,.example,.core,.online-input,.contract{padding:12px 16px;background:#f3f7fa;border-left:4px solid #52738a;margin:16px 0}.sample-input,.output{background:#f8fafb}a{color:#174c79;text-underline-offset:3px}li{margin:7px 0}@media(max-width:700px){main{padding:14px}pre{padding:10px}th,td{padding:6px}}</style></head><body><main><p>Минимумът е стойност, а не позиция или брой елементи. В този алгоритъм не пазим местата на числата. Ако задачата иска колко пъти се среща максимумът, ще са нужни допълнителни правила и брояч.</p><p>При неположителен брой не прочитаме „първа стойност“, защото няма такава. Проверяваме броя, преди да използваме този начин за начално задаване.</p><figure><img style=\"width:100%;height:auto\" alt=\"Опорни понятия: Не обърквай стойност с брой; Минимумът е стойност, а не позиция или брой елементи. В този алгоритъм не пазим местата на числата. Ако задачата иска колко пъти се среща максимумът, …\" src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/programming/assets/b3257a8310e4b2aefd65.svg\"><figcaption>Свържи опорните понятия с обяснението.</figcaption></figure><details><summary>Справка за конструкциите</summary><p><a href=\"https://docs.python.org/3/tutorial/controlflow.html\">Python: официална документация</a> · <a href=\"https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/statements/iteration-statements\">C#: официална документация</a></p></details></main></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true
+        }
+      },
+      {
+        "id": "step-8",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Стойност или брой срещания",
+          "instruction": "<p>За 4, −1, −1 текущият minimum е −1. Можем ли само от minimum да разберем, че −1 се среща два пъти? Какъв допълнителен резултат трябва да пазим, ако условието го изисква?</p>",
+          "instruction_format": "html",
+          "reference_answer": "<p>minimum пази най-малката стойност, не броя на срещанията ѝ. За тези данни минимумът е −1, а броят му е 2. За да отговорим и на втория въпрос, трябва отделен брояч и правила за обновяването му; само minimum не е достатъчен.</p>"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true,
+          "ai_feedback": false,
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "step-9",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Самостоятелни задачи — задача 1",
+          "instruction": "<p>Защо начално maximum = 0 е грешно при −8, −3, −7?</p>",
+          "instruction_format": "html",
+          "reference_answer": "<p>Ще запази несъществуващата 0 вместо −3.</p>"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true,
+          "ai_feedback": false,
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "step-10",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Самостоятелни задачи — задача 2",
+          "instruction": "<p>Започни минимум и максимум от първото число в 5, 2, 9, 1. Запиши двойката (minimum, maximum) след всяко прочетено число.</p>",
+          "instruction_format": "html",
+          "reference_answer": "<p>След 5: (5, 5). След 2: (2, 5). След 9: (2, 9). След 1: (1, 9). Крайният минимум е 1, максимумът 9.</p>"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true,
+          "ai_feedback": false,
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "step-11",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Самостоятелни задачи — задача 3",
+          "instruction": "<p>Колко числа се прочитат в цикъла при n = 4?</p>",
+          "instruction_format": "html",
+          "reference_answer": "<p>Три; първото е прочетено преди цикъла.</p>"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true,
+          "ai_feedback": false,
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "step-12",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Самостоятелни задачи — задача 4",
+          "instruction": "<p>Какви са резултатите при една стойност −6?</p>",
+          "instruction_format": "html",
+          "reference_answer": "<p>И минимумът, и максимумът са −6.</p>"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true,
+          "ai_feedback": false,
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "step-13",
+        "step_content": {
+          "type": "information",
+          "title": "Какво да запомниш",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><style>*{box-sizing:border-box}html{color-scheme:light}body{font-family:Arial,sans-serif;line-height:1.6;color:#202b33;background:#fff;margin:0}main{max-width:980px;margin:auto;padding:20px}p,li{overflow-wrap:anywhere}h2,h3{color:#183b56}h3{font-size:1.05rem}pre{padding:14px;background:#eef3f7;border:1px solid #d5e0e9;white-space:pre;overflow:auto;line-height:1.5;tab-size:4}code{font-family:Consolas,monospace}p code,li code{background:#edf2f5;padding:2px 4px}table{border-collapse:collapse;width:100%;margin:16px 0}th,td{border:1px solid #aebfca;padding:8px;text-align:left}th{background:#edf3f7}.table-scroll{overflow:auto}figure{margin:20px 0}figure img{display:block;width:100%;height:auto;min-width:0}figcaption{font-size:.92rem;color:#536576;margin-top:8px}details{border:1px solid #bbcbd5;padding:12px 15px;margin:18px 0}summary{cursor:pointer;color:#174c79}.python-alternative{background:#fafcfd}.code-grid{display:block}.note,.example,.core,.online-input,.contract{padding:12px 16px;background:#f3f7fa;border-left:4px solid #52738a;margin:16px 0}.sample-input,.output{background:#f8fafb}a{color:#174c79;text-underline-offset:3px}li{margin:7px 0}@media(max-width:700px){main{padding:14px}pre{padding:10px}th,td{padding:6px}}</style></head><body><main><ol><li>Началото е първата действителна стойност.</li><li>Следващите стойности се сравняват.</li><li>Равенството не изисква промяна.</li><li>При липса на данни няма първи елемент.</li></ol><figure><img style=\"width:100%;height:auto\" alt=\"Първа стойност → Сравнение → Текущи крайности → Резултат\" src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/programming/assets/97a0510499224255e774.svg\"><figcaption>Свържи наученото в една обща картина.</figcaption></figure></main></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true
+        }
+      }
+    ]
+  },
+  "mission_rules": {
+    "allow_back_navigation": true,
+    "show_progress_panel": true
+  }
+}

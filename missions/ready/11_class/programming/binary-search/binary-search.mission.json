@@ -1,0 +1,298 @@
+{
+  "mission_version": 4,
+  "mission_id": "5ffb3620-126c-4887-9152-46e34d46b8bd",
+  "next_mission_id": "133e8f08-3997-43e6-ad78-d3d882fcc04f",
+  "mission_content": {
+    "title": "Търсене в подреден списък",
+    "description": "Учебна мисия с обяснения, конкретни проверки и предварително зададена обратна връзка. C# е основен език, Python е алтернатива.",
+    "class_name": "11. клас",
+    "subject": "Програмиране",
+    "category": "Основи на програмирането",
+    "lesson": "70. Търсене в подреден списък",
+    "content_format": "html",
+    "steps": [
+      {
+        "id": "step-1",
+        "step_content": {
+          "type": "information",
+          "title": "За какво е този урок?",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><style>*{box-sizing:border-box}html{color-scheme:light}body{font-family:Arial,sans-serif;line-height:1.6;color:#202b33;background:#fff;margin:0}main{max-width:980px;margin:auto;padding:20px}p,li{overflow-wrap:anywhere}h2,h3{color:#183b56}h3{font-size:1.05rem}pre{padding:14px;background:#eef3f7;border:1px solid #d5e0e9;white-space:pre;overflow:auto;line-height:1.5;tab-size:4}code{font-family:Consolas,monospace}p code,li code{background:#edf2f5;padding:2px 4px}table{border-collapse:collapse;width:100%;margin:16px 0}th,td{border:1px solid #aebfca;padding:8px;text-align:left}th{background:#edf3f7}.table-scroll{overflow:auto}figure{margin:20px 0}figure img{display:block;width:100%;height:auto;min-width:0}figcaption{font-size:.92rem;color:#536576;margin-top:8px}details{border:1px solid #bbcbd5;padding:12px 15px;margin:18px 0}summary{cursor:pointer;color:#174c79}.python-alternative{background:#fafcfd}.code-grid{display:block}.note,.example,.core,.online-input,.contract{padding:12px 16px;background:#f3f7fa;border-left:4px solid #52738a;margin:16px 0}.sample-input,.output{background:#f8fafb}a{color:#174c79;text-underline-offset:3px}li{margin:7px 0}@media(max-width:700px){main{padding:14px}pre{padding:10px}th,td{padding:6px}}</style></head><body><main><p class=\"lead\">В подредени данни можем да отхвърляме големи части от възможните позиции. Ще въведем двоично търсене.</p><aside class=\"online-lab\" aria-label=\"Работа онлайн\"><p><strong>Основна работа:</strong> <a href=\"https://dotnetfiddle.net/\">C# — .NET Fiddle</a>. <strong>Алтернатива:</strong> <a href=\"https://www.programiz.com/python-programming/online-compiler/\">Python — Programiz</a>.</p><details><summary>Как да изпълниш пример</summary><p>Замени целия код в съответния редактор с примера за избрания език и натисни Run. В .NET Fiddle избери Language: C#, Project Type: Console, съвременна .NET версия и Auto Run: No. Примерите използват кратък C# запис; не ги вмъквай в предварителния Main. В Programiz използвай main.py и Output. При вход въвеждай всяка стойност в конзолата на отделен ред с Enter.</p></details></aside><p><strong>Цел:</strong> Да откриеш защо подредбата позволява отхвърляне на половината позиции.</p><figure><img style=\"width:100%;height:auto\" alt=\"Подредени данни → Средна позиция → Избор на половина → По-малък участък\" src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/programming/assets/b05f36434b2b2483eda0.svg\"><figcaption>Проследи основната връзка в темата.</figcaption></figure></main></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true
+        }
+      },
+      {
+        "id": "step-2",
+        "step_content": {
+          "type": "information",
+          "title": "Необходимо условие: възходящ ред",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><style>*{box-sizing:border-box}html{color-scheme:light}body{font-family:Arial,sans-serif;line-height:1.6;color:#202b33;background:#fff;margin:0}main{max-width:980px;margin:auto;padding:20px}p,li{overflow-wrap:anywhere}h2,h3{color:#183b56}h3{font-size:1.05rem}pre{padding:14px;background:#eef3f7;border:1px solid #d5e0e9;white-space:pre;overflow:auto;line-height:1.5;tab-size:4}code{font-family:Consolas,monospace}p code,li code{background:#edf2f5;padding:2px 4px}table{border-collapse:collapse;width:100%;margin:16px 0}th,td{border:1px solid #aebfca;padding:8px;text-align:left}th{background:#edf3f7}.table-scroll{overflow:auto}figure{margin:20px 0}figure img{display:block;width:100%;height:auto;min-width:0}figcaption{font-size:.92rem;color:#536576;margin-top:8px}details{border:1px solid #bbcbd5;padding:12px 15px;margin:18px 0}summary{cursor:pointer;color:#174c79}.python-alternative{background:#fafcfd}.code-grid{display:block}.note,.example,.core,.online-input,.contract{padding:12px 16px;background:#f3f7fa;border-left:4px solid #52738a;margin:16px 0}.sample-input,.output{background:#f8fafb}a{color:#174c79;text-underline-offset:3px}li{margin:7px 0}@media(max-width:700px){main{padding:14px}pre{padding:10px}th,td{padding:6px}}</style></head><body><main><p><strong>Възходящо подредена</strong> поредица има всеки следващ елемент по-голям или равен на предишния. <strong>Двоично търсене</strong> сравнява търсената стойност със средния елемент на оставащия участък. Ако тя е по-голяма, търсим вдясно; ако е по-малка — вляво.</p><p>Този извод е верен заради подредбата. В неподредена структура използвай линейно търсене. Двоичното търсене само по себе си не подрежда данните.</p><figure><img style=\"width:100%;height:auto\" alt=\"Опорни понятия: Възходящо подредена; Двоично търсене\" src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/programming/assets/c8d3361d0fd3b47e7036.svg\"><figcaption>Свържи опорните понятия с обяснението.</figcaption></figure></main></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true
+        }
+      },
+      {
+        "id": "step-3",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Защо подредбата е необходима",
+          "instruction": "<p>В неподредените [8, 2, 5] средният елемент е 2. При цел 8 механично избираме дясната половина, защото 8 &gt; 2. Защо така можем да изгубим търсената стойност? Кое търсене е безопасно за тези данни?</p>",
+          "instruction_format": "html",
+          "reference_answer": "<p>8 всъщност е вляво на индекс 0, а неправилно избраната дясна част съдържа само 5. Само при възходяща подредба по-голямата цел не може да е в отхвърлената лява част. За тези неподредени данни използваме линейно търсене или първо осигуряваме подредба.</p>"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true,
+          "ai_feedback": false,
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "step-4",
+        "step_content": {
+          "type": "information",
+          "title": "Граници на оставащия участък",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><style>*{box-sizing:border-box}html{color-scheme:light}body{font-family:Arial,sans-serif;line-height:1.6;color:#202b33;background:#fff;margin:0}main{max-width:980px;margin:auto;padding:20px}p,li{overflow-wrap:anywhere}h2,h3{color:#183b56}h3{font-size:1.05rem}pre{padding:14px;background:#eef3f7;border:1px solid #d5e0e9;white-space:pre;overflow:auto;line-height:1.5;tab-size:4}code{font-family:Consolas,monospace}p code,li code{background:#edf2f5;padding:2px 4px}table{border-collapse:collapse;width:100%;margin:16px 0}th,td{border:1px solid #aebfca;padding:8px;text-align:left}th{background:#edf3f7}.table-scroll{overflow:auto}figure{margin:20px 0}figure img{display:block;width:100%;height:auto;min-width:0}figcaption{font-size:.92rem;color:#536576;margin-top:8px}details{border:1px solid #bbcbd5;padding:12px 15px;margin:18px 0}summary{cursor:pointer;color:#174c79}.python-alternative{background:#fafcfd}.code-grid{display:block}.note,.example,.core,.online-input,.contract{padding:12px 16px;background:#f3f7fa;border-left:4px solid #52738a;margin:16px 0}.sample-input,.output{background:#f8fafb}a{color:#174c79;text-underline-offset:3px}li{margin:7px 0}@media(max-width:700px){main{padding:14px}pre{padding:10px}th,td{padding:6px}}</style></head><body><main><p>low и high са включени крайни индекси. В началото low е 0, а high е дължината минус 1. Докато low ≤ high, участъкът не е празен. Средният индекс е low + половината от разликата high − low, взета като цяло число.</p><p>В Python целочисленото деление тук се записва с //, а в C# делението на две int стойности дава цял резултат с /. Разликата в този алгоритъм е неотрицателна. След неуспешно сравнение изключваме и средната позиция: low = middle + 1 или high = middle − 1.</p><figure><img style=\"width:100%;height:auto\" alt=\"Опорни понятия: Граници на оставащия участък; low и high са включени крайни индекси. В началото low е 0, а high е дължината минус 1. Докато low ≤ high, участъкът не е празен. Средният индекс е low…\" src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/programming/assets/c96cb7c486b9add9017d.svg\"><figcaption>Свържи опорните понятия с обяснението.</figcaption></figure></main></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true
+        }
+      },
+      {
+        "id": "step-5",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Следващата половина по индекси",
+          "instruction": "<p>За [2, 5, 8, 12, 16, 23] остават low = 3 и high = 5, а целта е 12. Намери middle, стойността там и следващата граница при неуспех. Коя единствена позиция остава след промяната?</p>",
+          "instruction_format": "html",
+          "reference_answer": "<p>middle = 3 + (5 − 3) / 2 = 4 при целочислено деление. values[4] е 16. Целта 12 е по-малка, затова high = middle − 1 = 3. low остава 3: остава една позиция с индекс 3, която също трябва да проверим.</p>"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true,
+          "ai_feedback": false,
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "step-6",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Довърши стесняването на участъка",
+          "instruction": "<p>В [2, 5, 8, 12, 16, 23] търсим 12 с включени граници. Първият ред е решен. Попълни липсващите клетки в останалите два реда. Не е нужно да пишеш програма.</p><table><thead><tr><th>low</th><th>high</th><th>middle</th><th>Стойност</th><th>Следващо действие</th></tr></thead><tbody><tr><td>0</td><td>5</td><td>2</td><td>8</td><td>low = 3</td></tr><tr><td>3</td><td>5</td><td>4</td><td>16</td><td>…</td></tr><tr><td>3</td><td>3</td><td>…</td><td>…</td><td>…</td></tr></tbody></table>",
+          "instruction_format": "html",
+          "reference_answer": "<p>Вторият ред завършва с high = 3, защото 12 &lt; 16 и изключваме средния индекс 4. В третия ред middle = 3, стойността е 12 и действието е „Намерен индекс 3“.</p>"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true,
+          "ai_feedback": false,
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "step-7",
+        "step_content": {
+          "type": "information",
+          "title": "Търсене чрез стесняване на участъка",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><style>*{box-sizing:border-box}html{color-scheme:light}body{font-family:Arial,sans-serif;line-height:1.6;color:#202b33;background:#fff;margin:0}main{max-width:980px;margin:auto;padding:20px}p,li{overflow-wrap:anywhere}h2,h3{color:#183b56}h3{font-size:1.05rem}pre{padding:14px;background:#eef3f7;border:1px solid #d5e0e9;white-space:pre;overflow:auto;line-height:1.5;tab-size:4}code{font-family:Consolas,monospace}p code,li code{background:#edf2f5;padding:2px 4px}table{border-collapse:collapse;width:100%;margin:16px 0}th,td{border:1px solid #aebfca;padding:8px;text-align:left}th{background:#edf3f7}.table-scroll{overflow:auto}figure{margin:20px 0}figure img{display:block;width:100%;height:auto;min-width:0}figcaption{font-size:.92rem;color:#536576;margin-top:8px}details{border:1px solid #bbcbd5;padding:12px 15px;margin:18px 0}summary{cursor:pointer;color:#174c79}.python-alternative{background:#fafcfd}.code-grid{display:block}.note,.example,.core,.online-input,.contract{padding:12px 16px;background:#f3f7fa;border-left:4px solid #52738a;margin:16px 0}.sample-input,.output{background:#f8fafb}a{color:#174c79;text-underline-offset:3px}li{margin:7px 0}@media(max-width:700px){main{padding:14px}pre{padding:10px}th,td{padding:6px}}</style></head><body><main><p>Всеки неуспешен опит оставя приблизително половината позиции. При празна структура high е −1 и цикълът изобщо не започва.</p><div class=\"online-input\"><p><strong>Вход за този тест — по един ред:</strong></p><pre class=\"sample-input\">12</pre><p>След Run въведи редовете последователно в конзолата и натискай Enter. Ако програмата чака без съобщение, щракни след знака &gt; в .NET Fiddle; за Python използвай Output на Programiz. Показаните по-долу изходни редове не включват въведения от теб текст.</p></div><div class=\"code-grid main-language\"><div><h3>C#</h3><pre><code data-language=\"csharp\">using System;\n\nint[] values = new int[] { 2, 5, 8, 12, 16, 23 };\nint target = int.Parse(Console.ReadLine() ?? \"\");\nint low = 0;\nint high = values.Length - 1;\nint position = -1;\nwhile (low &lt;= high)\n{\n    int middle = low + (high - low) / 2;\n    if (values[middle] == target)\n    {\n        position = middle;\n        break;\n    }\n    else if (values[middle] &lt; target)\n    {\n        low = middle + 1;\n    }\n    else\n    {\n        high = middle - 1;\n    }\n}\nif (position == -1)\n{\n    Console.WriteLine(\"Не е намерено\");\n}\nelse\n{\n    Console.WriteLine(position);\n}</code></pre></div></div><details class=\"python-alternative\"><summary>Алтернатива: Python</summary><pre><code data-language=\"python\">values = [2, 5, 8, 12, 16, 23]\ntarget = int(input())\nlow = 0\nhigh = len(values) - 1\nposition = -1\nwhile low &lt;= high:\n    middle = low + (high - low) // 2\n    if values[middle] == target:\n        position = middle\n        break\n    elif values[middle] &lt; target:\n        low = middle + 1\n    else:\n        high = middle - 1\nif position == -1:\n    print(\"Не е намерено\")\nelse:\n    print(position)</code></pre></details><p><strong>Изход на програмата (Python и C#):</strong></p><pre class=\"output\">3</pre><figure class=\"teaching-figure\"><img src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/programming/assets/75962e494723e02ae40d.svg\" alt=\"Сравнения с 8,16,12 стесняват участъка до индекс 3.\" loading=\"lazy\" width=\"880\"><figcaption>Отхвърлените позиции не се посещават отново. Подредбата обосновава избора на половина.</figcaption></figure></main></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true
+        }
+      },
+      {
+        "id": "step-8",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Проследи конкретния вариант",
+          "instruction": "<p>Проследи този вариант, преди да го изпълниш. Запиши точните изходни редове и обясни кои промени или проверки ги получават.</p><p><strong>C#:</strong></p><pre><code data-language=\"csharp\">using System;\n\nint[] values = new int[] { 2, 5, 8, 12, 16, 23 };\nint target = int.Parse(Console.ReadLine() ?? &quot;&quot;);\nint low = 0;\nint high = values.Length - 1;\nint position = -1;\nwhile (low &lt;= high)\n{\n    int middle = low + (high - low) / 2;\n    if (values[middle] == target)\n    {\n        position = middle;\n        break;\n    }\n    else if (values[middle] &lt; target)\n    {\n        low = middle + 1;\n    }\n    else\n    {\n        high = middle - 1;\n    }\n}\nif (position == -1)\n{\n    Console.WriteLine(&quot;Не е намерено&quot;);\n}\nelse\n{\n    Console.WriteLine(position);\n}</code></pre><details><summary>Алтернатива: Python</summary><pre><code data-language=\"python\">values = [2, 5, 8, 12, 16, 23]\ntarget = int(input())\nlow = 0\nhigh = len(values) - 1\nposition = -1\nwhile low &lt;= high:\n    middle = low + (high - low) // 2\n    if values[middle] == target:\n        position = middle\n        break\n    elif values[middle] &lt; target:\n        low = middle + 1\n    else:\n        high = middle - 1\nif position == -1:\n    print(&quot;Не е намерено&quot;)\nelse:\n    print(position)</code></pre></details><p><strong>Вход — всеки ред отделно:</strong></p><pre>2</pre>",
+          "instruction_format": "html",
+          "reference_answer": "<p><strong>Очакван изход:</strong></p><pre>0</pre><p>Търсенето сравнява целта 2 последователно с 8 и 2. Намира я на индекс 0.</p>"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true,
+          "ai_feedback": false,
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "step-9",
+        "step_content": {
+          "type": "information",
+          "title": "Граници и повторения",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><style>*{box-sizing:border-box}html{color-scheme:light}body{font-family:Arial,sans-serif;line-height:1.6;color:#202b33;background:#fff;margin:0}main{max-width:980px;margin:auto;padding:20px}p,li{overflow-wrap:anywhere}h2,h3{color:#183b56}h3{font-size:1.05rem}pre{padding:14px;background:#eef3f7;border:1px solid #d5e0e9;white-space:pre;overflow:auto;line-height:1.5;tab-size:4}code{font-family:Consolas,monospace}p code,li code{background:#edf2f5;padding:2px 4px}table{border-collapse:collapse;width:100%;margin:16px 0}th,td{border:1px solid #aebfca;padding:8px;text-align:left}th{background:#edf3f7}.table-scroll{overflow:auto}figure{margin:20px 0}figure img{display:block;width:100%;height:auto;min-width:0}figcaption{font-size:.92rem;color:#536576;margin-top:8px}details{border:1px solid #bbcbd5;padding:12px 15px;margin:18px 0}summary{cursor:pointer;color:#174c79}.python-alternative{background:#fafcfd}.code-grid{display:block}.note,.example,.core,.online-input,.contract{padding:12px 16px;background:#f3f7fa;border-left:4px solid #52738a;margin:16px 0}.sample-input,.output{background:#f8fafb}a{color:#174c79;text-underline-offset:3px}li{margin:7px 0}@media(max-width:700px){main{padding:14px}pre{padding:10px}th,td{padding:6px}}</style></head><body><main><p>Условието трябва да допуска low == high: и една останала позиция заслужава проверка. При липса границите се разминават. Преместване само до middle, без +1 или −1, може да остави същия участък и цикълът да не завърши.</p><p>Ако има повторени стойности, този вариант намира някое срещане, не непременно първото. За [4, 4, 4] и цел 4 той връща индекс 1. Не го заменяй без промяна в задача, изискваща първия индекс.</p><p>Линейното търсене може да провери всички n позиции. Двоичното многократно дели участъка приблизително на две: при 8 подредени елемента са достатъчни най-много 4 сравнения със среден елемент. Предимството се заплаща с изискването за подредени данни.</p><p><strong>Поправи една граница:</strong> ако е останал само индекс 0 със стойност 5 и търсим 6, какво става при следния ред? Проследи на хартия, преди да стартираш.</p><p><strong>Фрагмент с грешка — за поправяне:</strong></p><pre><code data-language=\"csharp\" data-example-intent=\"broken\">low = middle;</code></pre><details class=\"python-alternative\"><summary>Алтернатива: Python</summary><pre><code data-language=\"python\" data-example-intent=\"broken\">low = middle</code></pre></details><figure><img style=\"width:100%;height:auto\" alt=\"Опорни понятия: Граници и повторения; Условието трябва да допуска low == high: и една останала позиция заслужава проверка. При липса границите се разминават. Преместване само до middle, бе…\" src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/programming/assets/1fa00ea759dd170266ff.svg\"><figcaption>Свържи опорните понятия с обяснението.</figcaption></figure><details><summary>Справка за конструкциите</summary><p><a href=\"https://docs.python.org/3/tutorial/datastructures.html\">Python: официална документация</a> · <a href=\"https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/builtin-types/arrays\">C#: официална документация</a></p></details></main></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true
+        }
+      },
+      {
+        "id": "step-10",
+        "step_content": {
+          "type": "multiple_choice",
+          "title": "Намалява ли участъкът?",
+          "instruction": "<p>Кои твърдения описват показания вариант на двоично търсене?</p><p>Избери всички верни твърдения.</p>",
+          "instruction_format": "html",
+          "options": [
+            {
+              "id": "option-1",
+              "text": "Една останала позиция също трябва да бъде проверена."
+            },
+            {
+              "id": "option-2",
+              "text": "След неуспех изключваме средната позиция чрез +1 или −1."
+            },
+            {
+              "id": "option-3",
+              "text": "При low > high участъкът е празен."
+            },
+            {
+              "id": "option-4",
+              "text": "При повторения може да намери срещане, което не е първото."
+            },
+            {
+              "id": "option-5",
+              "text": "Low = middle е достатъчно, дори ако така границата не се променя."
+            },
+            {
+              "id": "option-6",
+              "text": "При три еднакви елемента основният вариант гарантира индекс 0."
+            }
+          ],
+          "correct_option_ids": [
+            "option-1",
+            "option-2",
+            "option-3",
+            "option-4"
+          ],
+          "feedback": "Границите са включени. Промяната трябва строго да намалява оставащия участък. Основният вариант намира някое срещане; първото изисква друго правило."
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true
+        }
+      },
+      {
+        "id": "step-10-extra",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Поправи неподвижната граница",
+          "instruction": "<p>Останала е само позиция low = high = 0 със стойност 5. Целта е 6. След неуспешното сравнение се изпълнява грешният ред по-долу. Проследи две проверки на хартия, после поправи реда така, че участъкът да намалее.</p><p><strong>C#:</strong></p><pre><code data-language=\"csharp\">low = middle;</code></pre><details><summary>Алтернатива: Python</summary><pre><code data-language=\"python\">low = middle</code></pre></details>",
+          "instruction_format": "html",
+          "reference_answer": "<p>middle е 0 и грешното low = middle оставя low = high = 0 отново. Следващата проверка повтаря същия участък. Поправката е low = middle + 1 (в C# със завършваща точка и запетая). Тогава low става 1, high остава 0 и участъкът е празен.</p>"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true,
+          "ai_feedback": false,
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "step-11",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Самостоятелни задачи — задача 1",
+          "instruction": "<p>Проследи двоичното търсене на 9 в [2, 5, 8, 12, 16, 23]. Запиши средните стойности по ред и крайните low и high.</p>",
+          "instruction_format": "html",
+          "reference_answer": "<p>Средните стойности са 8, 16 и 12. След 8 low = 3; след 16 high = 3; след 12 high = 2. Накрая low = 3 &gt; high = 2 и резултатът е „Не е намерено“.</p>"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true,
+          "ai_feedback": false,
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "step-12",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Самостоятелни задачи — задача 2",
+          "instruction": "<p>Провери едноелементна поредица [5] при цели 5 и 6.</p>",
+          "instruction_format": "html",
+          "reference_answer": "<p>За 5 получаваме индекс 0; за 6 — липса след едно сравнение.</p>"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true,
+          "ai_feedback": false,
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "step-13",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Самостоятелни задачи — задача 3",
+          "instruction": "<p>Защо алгоритъмът не е подходящ за [8, 2, 5]?</p>",
+          "instruction_format": "html",
+          "reference_answer": "<p>Подредбата е нарушена и отхвърлянето на половина не е обосновано.</p>"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true,
+          "ai_feedback": false,
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "step-14",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Самостоятелни задачи — задача 4",
+          "instruction": "<p>След произволна замяна на елемент може ли веднага да продължим с двоично търсене?</p>",
+          "instruction_format": "html",
+          "reference_answer": "<p>Само ако възходящият ред е запазен. Иначе използвай линейно търсене.</p>"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true,
+          "ai_feedback": false,
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "step-15",
+        "step_content": {
+          "type": "information",
+          "title": "Какво да запомниш",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><style>*{box-sizing:border-box}html{color-scheme:light}body{font-family:Arial,sans-serif;line-height:1.6;color:#202b33;background:#fff;margin:0}main{max-width:980px;margin:auto;padding:20px}p,li{overflow-wrap:anywhere}h2,h3{color:#183b56}h3{font-size:1.05rem}pre{padding:14px;background:#eef3f7;border:1px solid #d5e0e9;white-space:pre;overflow:auto;line-height:1.5;tab-size:4}code{font-family:Consolas,monospace}p code,li code{background:#edf2f5;padding:2px 4px}table{border-collapse:collapse;width:100%;margin:16px 0}th,td{border:1px solid #aebfca;padding:8px;text-align:left}th{background:#edf3f7}.table-scroll{overflow:auto}figure{margin:20px 0}figure img{display:block;width:100%;height:auto;min-width:0}figcaption{font-size:.92rem;color:#536576;margin-top:8px}details{border:1px solid #bbcbd5;padding:12px 15px;margin:18px 0}summary{cursor:pointer;color:#174c79}.python-alternative{background:#fafcfd}.code-grid{display:block}.note,.example,.core,.online-input,.contract{padding:12px 16px;background:#f3f7fa;border-left:4px solid #52738a;margin:16px 0}.sample-input,.output{background:#f8fafb}a{color:#174c79;text-underline-offset:3px}li{margin:7px 0}@media(max-width:700px){main{padding:14px}pre{padding:10px}th,td{padding:6px}}</style></head><body><main><ol><li>Данните трябва да са подредени.</li><li>Изборът на половина следва сравнението.</li><li>Изключи проверената средна позиция.</li><li>Провери единичен и празен участък.</li></ol><figure><img style=\"width:100%;height:auto\" alt=\"Подредени данни → Средна позиция → Избор на половина → По-малък участък\" src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/programming/assets/b05f36434b2b2483eda0.svg\"><figcaption>Свържи наученото в една обща картина.</figcaption></figure></main></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true
+        }
+      }
+    ]
+  },
+  "mission_rules": {
+    "allow_back_navigation": true,
+    "show_progress_panel": true
+  }
+}

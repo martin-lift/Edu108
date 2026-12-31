@@ -1,0 +1,341 @@
+{
+  "mission_version": 4,
+  "mission_id": "e261d7b7-936e-49dd-8e24-ca387259ef07",
+  "next_mission_id": null,
+  "mission_content": {
+    "title": "Годишен преговор и обобщение",
+    "description": "Учебна мисия с обяснения, конкретни проверки и предварително зададена обратна връзка. C# е основен език, Python е алтернатива.",
+    "class_name": "11. клас",
+    "subject": "Програмиране",
+    "category": "Основи на програмирането",
+    "lesson": "72. Годишен преговор и обобщение",
+    "content_format": "html",
+    "steps": [
+      {
+        "id": "step-1",
+        "step_content": {
+          "type": "information",
+          "title": "За какво е този урок?",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><style>*{box-sizing:border-box}html{color-scheme:light}body{font-family:Arial,sans-serif;line-height:1.6;color:#202b33;background:#fff;margin:0}main{max-width:980px;margin:auto;padding:20px}p,li{overflow-wrap:anywhere}h2,h3{color:#183b56}h3{font-size:1.05rem}pre{padding:14px;background:#eef3f7;border:1px solid #d5e0e9;white-space:pre;overflow:auto;line-height:1.5;tab-size:4}code{font-family:Consolas,monospace}p code,li code{background:#edf2f5;padding:2px 4px}table{border-collapse:collapse;width:100%;margin:16px 0}th,td{border:1px solid #aebfca;padding:8px;text-align:left}th{background:#edf3f7}.table-scroll{overflow:auto}figure{margin:20px 0}figure img{display:block;width:100%;height:auto;min-width:0}figcaption{font-size:.92rem;color:#536576;margin-top:8px}details{border:1px solid #bbcbd5;padding:12px 15px;margin:18px 0}summary{cursor:pointer;color:#174c79}.python-alternative{background:#fafcfd}.code-grid{display:block}.note,.example,.core,.online-input,.contract{padding:12px 16px;background:#f3f7fa;border-left:4px solid #52738a;margin:16px 0}.sample-input,.output{background:#f8fafb}a{color:#174c79;text-underline-offset:3px}li{margin:7px 0}@media(max-width:700px){main{padding:14px}pre{padding:10px}th,td{padding:6px}}</style></head><body><main><p class=\"lead\">Ще свържем представянето на информацията, алгоритмите и програмите. Целта е да избираш подходящи действия и да проверяваш с тестове какъв резултат получаваш.</p><aside class=\"online-lab\" aria-label=\"Работа онлайн\"><p><strong>Основна работа:</strong> <a href=\"https://dotnetfiddle.net/\">C# — .NET Fiddle</a>. <strong>Алтернатива:</strong> <a href=\"https://www.programiz.com/python-programming/online-compiler/\">Python — Programiz</a>.</p><details><summary>Как да изпълниш пример</summary><p>Замени целия код в съответния редактор с примера за избрания език и натисни Run. В .NET Fiddle избери Language: C#, Project Type: Console, съвременна .NET версия и Auto Run: No. Примерите използват кратък C# запис; не ги вмъквай в предварителния Main. В Programiz използвай main.py и Output. При вход въвеждай всяка стойност в конзолата на отделен ред с Enter.</p></details></aside><p><strong>Цел:</strong> Да съчетаеш познатите средства в проверимо цялостно решение.</p><figure><img style=\"width:100%;height:auto\" alt=\"Условие → План → Код → Проверка\" src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/programming/assets/7b6c5aac02db7e38ded7.svg\"><figcaption>Проследи основната връзка в темата.</figcaption></figure></main></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true
+        }
+      },
+      {
+        "id": "step-2",
+        "step_content": {
+          "type": "information",
+          "title": "От число до представяне",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><style>*{box-sizing:border-box}html{color-scheme:light}body{font-family:Arial,sans-serif;line-height:1.6;color:#202b33;background:#fff;margin:0}main{max-width:980px;margin:auto;padding:20px}p,li{overflow-wrap:anywhere}h2,h3{color:#183b56}h3{font-size:1.05rem}pre{padding:14px;background:#eef3f7;border:1px solid #d5e0e9;white-space:pre;overflow:auto;line-height:1.5;tab-size:4}code{font-family:Consolas,monospace}p code,li code{background:#edf2f5;padding:2px 4px}table{border-collapse:collapse;width:100%;margin:16px 0}th,td{border:1px solid #aebfca;padding:8px;text-align:left}th{background:#edf3f7}.table-scroll{overflow:auto}figure{margin:20px 0}figure img{display:block;width:100%;height:auto;min-width:0}figcaption{font-size:.92rem;color:#536576;margin-top:8px}details{border:1px solid #bbcbd5;padding:12px 15px;margin:18px 0}summary{cursor:pointer;color:#174c79}.python-alternative{background:#fafcfd}.code-grid{display:block}.note,.example,.core,.online-input,.contract{padding:12px 16px;background:#f3f7fa;border-left:4px solid #52738a;margin:16px 0}.sample-input,.output{background:#f8fafb}a{color:#174c79;text-underline-offset:3px}li{margin:7px 0}@media(max-width:700px){main{padding:14px}pre{padding:10px}th,td{padding:6px}}</style></head><body><main><p>Една числова стойност може да се запише в различни бройни системи. Например десетичното 10 е 1010 в двоична система и A в шестнадесетична. При позиционния запис стойността на цифрата зависи от мястото: 1010 в основа 2 означава 1·2³ + 0·2² + 1·2¹ + 0·2⁰ = 10.</p><p>За преобразуване от десетична към друга основа делим последователно на основата и четем остатъците отзад напред. За обратното преобразуване събираме цифрите, умножени по съответните степени на основата. Не смесвай стойността с нейния запис.</p><figure><img style=\"width:100%;height:auto\" alt=\"Опорни понятия: От число до представяне; Една числова стойност може да се запише в различни бройни системи. Например десетичното 10 е 1010 в двоична система и A в шестнадесетична. При позицио…\" src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/programming/assets/b35814f94d24aebe1842.svg\"><figcaption>Свържи опорните понятия с обяснението.</figcaption></figure></main></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true
+        }
+      },
+      {
+        "id": "step-3",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Една стойност в три записа",
+          "instruction": "<p>Запиши десетичното 14 в двоична и шестнадесетична система. Покажи как позиционните стойности възстановяват 14 от двоичния запис. Променя ли се числовата стойност при смяна на записа?</p>",
+          "instruction_format": "html",
+          "reference_answer": "<p>14₁₀ = 1110₂ = E₁₆. Двоичният запис дава 1 × 8 + 1 × 4 + 1 × 2 + 0 × 1 = 14. Променя се представянето, а не числовата стойност.</p>"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true,
+          "ai_feedback": false,
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "step-4",
+        "step_content": {
+          "type": "information",
+          "title": "От условие до алгоритъм",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><style>*{box-sizing:border-box}html{color-scheme:light}body{font-family:Arial,sans-serif;line-height:1.6;color:#202b33;background:#fff;margin:0}main{max-width:980px;margin:auto;padding:20px}p,li{overflow-wrap:anywhere}h2,h3{color:#183b56}h3{font-size:1.05rem}pre{padding:14px;background:#eef3f7;border:1px solid #d5e0e9;white-space:pre;overflow:auto;line-height:1.5;tab-size:4}code{font-family:Consolas,monospace}p code,li code{background:#edf2f5;padding:2px 4px}table{border-collapse:collapse;width:100%;margin:16px 0}th,td{border:1px solid #aebfca;padding:8px;text-align:left}th{background:#edf3f7}.table-scroll{overflow:auto}figure{margin:20px 0}figure img{display:block;width:100%;height:auto;min-width:0}figcaption{font-size:.92rem;color:#536576;margin-top:8px}details{border:1px solid #bbcbd5;padding:12px 15px;margin:18px 0}summary{cursor:pointer;color:#174c79}.python-alternative{background:#fafcfd}.code-grid{display:block}.note,.example,.core,.online-input,.contract{padding:12px 16px;background:#f3f7fa;border-left:4px solid #52738a;margin:16px 0}.sample-input,.output{background:#f8fafb}a{color:#174c79;text-underline-offset:3px}li{margin:7px 0}@media(max-width:700px){main{padding:14px}pre{padding:10px}th,td{padding:6px}}</style></head><body><main><p>Определи входа, допустимите стойности и търсения изход. Раздели решението на крайни, ясни стъпки. Последователността изпълнява действия по ред; разклонението избира според условие; цикълът повтаря. Преди да пишеш код, проследи малък пример на хартия.</p><h3>Избор на средство</h3><div class=\"table-scroll\"><figure><img style=\"width:100%;height:auto\" alt=\"Таблица: Нужда | Подход | Какво проверяваме; Една стойност | Променлива с подходящ тип | Число, текст или логическа стойност; Избор между случаи | if / else if / else в C#; if / elif / else в Python | Граници и застъпване на условията; Известен брой повторения | for | Начало, край и стъпка; Повторение според условие | while | Променя ли се условието към край; Много запазени стойности | Масив в C# / списък в Python | Дължина и допустими индекси; Позиция в произволни данни | Линейно търсене | Първо, последно или всички срещания; Търсене чрез половини | Двоично търсене | Възходяща подредба\" src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/programming/assets/cec70d679cd86ddd976f.svg\"><figcaption>Сравни данните по редове и колони.</figcaption></figure></div></main></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true
+        }
+      },
+      {
+        "id": "step-5",
+        "step_content": {
+          "type": "multiple_choice",
+          "title": "Изгради план преди кода",
+          "instruction": "<p>Кои действия са част от добрия план?</p><p>Избери всички верни твърдения.</p>",
+          "instruction_format": "html",
+          "options": [
+            {
+              "id": "option-1",
+              "text": "Определяме входа и допустимите стойности."
+            },
+            {
+              "id": "option-2",
+              "text": "Определяме търсения изход."
+            },
+            {
+              "id": "option-3",
+              "text": "Разделяме решението на ясни крайни стъпки."
+            },
+            {
+              "id": "option-4",
+              "text": "Проследяваме малък пример на хартия."
+            },
+            {
+              "id": "option-5",
+              "text": "Избираме случайни променливи, без да уточним резултата."
+            },
+            {
+              "id": "option-6",
+              "text": "Писането на синтактично правилен код заменя разбирането на условието."
+            }
+          ],
+          "correct_option_ids": [
+            "option-1",
+            "option-2",
+            "option-3",
+            "option-4"
+          ],
+          "feedback": "Планът свързва условието, входа, действията и изхода. Малкият пример позволява да проверим смисъла преди писането на кода."
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true
+        }
+      },
+      {
+        "id": "step-6",
+        "step_content": {
+          "type": "information",
+          "title": "Обща практическа задача",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><style>*{box-sizing:border-box}html{color-scheme:light}body{font-family:Arial,sans-serif;line-height:1.6;color:#202b33;background:#fff;margin:0}main{max-width:980px;margin:auto;padding:20px}p,li{overflow-wrap:anywhere}h2,h3{color:#183b56}h3{font-size:1.05rem}pre{padding:14px;background:#eef3f7;border:1px solid #d5e0e9;white-space:pre;overflow:auto;line-height:1.5;tab-size:4}code{font-family:Consolas,monospace}p code,li code{background:#edf2f5;padding:2px 4px}table{border-collapse:collapse;width:100%;margin:16px 0}th,td{border:1px solid #aebfca;padding:8px;text-align:left}th{background:#edf3f7}.table-scroll{overflow:auto}figure{margin:20px 0}figure img{display:block;width:100%;height:auto;min-width:0}figcaption{font-size:.92rem;color:#536576;margin-top:8px}details{border:1px solid #bbcbd5;padding:12px 15px;margin:18px 0}summary{cursor:pointer;color:#174c79}.python-alternative{background:#fafcfd}.code-grid{display:block}.note,.example,.core,.online-input,.contract{padding:12px 16px;background:#f3f7fa;border-left:4px solid #52738a;margin:16px 0}.sample-input,.output{background:#f8fafb}a{color:#174c79;text-underline-offset:3px}li{margin:7px 0}@media(max-width:700px){main{padding:14px}pre{padding:10px}th,td{padding:6px}}</style></head><body><main><p>Дадени са четири неотрицателни цели стойности. Въвеждаме праг. Намираме броя и сумата на стойностите, които са поне равни на прага. Равенството е част от условието; нулата също може да се брои. Изходът е първо броят, после сумата, всеки на отделен ред.</p><figure><img style=\"width:100%;height:auto\" alt=\"Опорни понятия: Обща практическа задача; Дадени са четири неотрицателни цели стойности. Въвеждаме праг. Намираме броя и сумата на стойностите, които са поне равни на прага. Равенството е част…\" src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/programming/assets/9ee58b7bdf0fbc917d8a.svg\"><figcaption>Свържи опорните понятия с обяснението.</figcaption></figure></main></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true
+        }
+      },
+      {
+        "id": "step-7",
+        "step_content": {
+          "type": "information",
+          "title": "Избери, преброй и събери",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><style>*{box-sizing:border-box}html{color-scheme:light}body{font-family:Arial,sans-serif;line-height:1.6;color:#202b33;background:#fff;margin:0}main{max-width:980px;margin:auto;padding:20px}p,li{overflow-wrap:anywhere}h2,h3{color:#183b56}h3{font-size:1.05rem}pre{padding:14px;background:#eef3f7;border:1px solid #d5e0e9;white-space:pre;overflow:auto;line-height:1.5;tab-size:4}code{font-family:Consolas,monospace}p code,li code{background:#edf2f5;padding:2px 4px}table{border-collapse:collapse;width:100%;margin:16px 0}th,td{border:1px solid #aebfca;padding:8px;text-align:left}th{background:#edf3f7}.table-scroll{overflow:auto}figure{margin:20px 0}figure img{display:block;width:100%;height:auto;min-width:0}figcaption{font-size:.92rem;color:#536576;margin-top:8px}details{border:1px solid #bbcbd5;padding:12px 15px;margin:18px 0}summary{cursor:pointer;color:#174c79}.python-alternative{background:#fafcfd}.code-grid{display:block}.note,.example,.core,.online-input,.contract{padding:12px 16px;background:#f3f7fa;border-left:4px solid #52738a;margin:16px 0}.sample-input,.output{background:#f8fafb}a{color:#174c79;text-underline-offset:3px}li{margin:7px 0}@media(max-width:700px){main{padding:14px}pre{padding:10px}th,td{padding:6px}}</style></head><body><main><p>За праг 10 избираме 12 и 20. Алгоритъмът е еднакъв: начални резултати, обхождане, условно натрупване и изход.</p><div class=\"online-input\"><p><strong>Вход за този тест — по един ред:</strong></p><pre class=\"sample-input\">10</pre><p>След Run въведи редовете последователно в конзолата и натискай Enter. Ако програмата чака без съобщение, щракни след знака &gt; в .NET Fiddle; за Python използвай Output на Programiz. Показаните по-долу изходни редове не включват въведения от теб текст.</p></div><div class=\"code-grid main-language\"><div><h3>C#</h3><pre><code data-language=\"csharp\">using System;\n\nint[] values = new int[] { 12, 0, 7, 20 };\nint threshold = int.Parse(Console.ReadLine() ?? \"\");\nint count = 0;\nint total = 0;\nforeach (int value in values)\n{\n    if (value &gt;= threshold)\n    {\n        count = count + 1;\n        total = total + value;\n    }\n}\nConsole.WriteLine(count);\nConsole.WriteLine(total);</code></pre></div></div><details class=\"python-alternative\"><summary>Алтернатива: Python</summary><pre><code data-language=\"python\">values = [12, 0, 7, 20]\nthreshold = int(input())\ncount = 0\ntotal = 0\nfor value in values:\n    if value &gt;= threshold:\n        count = count + 1\n        total = total + value\nprint(count)\nprint(total)</code></pre></details><p><strong>Изход на програмата (Python и C#):</strong></p><pre class=\"output\">2\n32</pre><figure><img style=\"width:100%;height:auto\" alt=\"Вход: 10 → Избери, преброй и събери → Изход: 2 32\" src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/programming/assets/25732c3ba67dcccf5309.svg\"><figcaption>Входът преминава през действията в програмата до показания изход.</figcaption></figure></main></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true
+        }
+      },
+      {
+        "id": "step-8",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Проследи конкретния вариант",
+          "instruction": "<p>Проследи този вариант, преди да го изпълниш. Запиши точните изходни редове и обясни кои промени или проверки ги получават.</p><p><strong>C#:</strong></p><pre><code data-language=\"csharp\">using System;\n\nint[] values = new int[] { 12, 0, 7, 20 };\nint threshold = int.Parse(Console.ReadLine() ?? &quot;&quot;);\nint count = 0;\nint total = 0;\nforeach (int value in values)\n{\n    if (value &gt;= threshold)\n    {\n        count = count + 1;\n        total = total + value;\n    }\n}\nConsole.WriteLine(count);\nConsole.WriteLine(total);</code></pre><details><summary>Алтернатива: Python</summary><pre><code data-language=\"python\">values = [12, 0, 7, 20]\nthreshold = int(input())\ncount = 0\ntotal = 0\nfor value in values:\n    if value &gt;= threshold:\n        count = count + 1\n        total = total + value\nprint(count)\nprint(total)</code></pre></details><p><strong>Вход — всеки ред отделно:</strong></p><pre>20</pre>",
+          "instruction_format": "html",
+          "reference_answer": "<p><strong>Очакван изход:</strong></p><pre>1\n20</pre><p>При праг 20 условието &gt;= избира само 20. Броят е 1, а сумата е 20; нулата не е избрана.</p>"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true,
+          "ai_feedback": false,
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "step-9",
+        "step_content": {
+          "type": "information",
+          "title": "Сравни езиците",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><style>*{box-sizing:border-box}html{color-scheme:light}body{font-family:Arial,sans-serif;line-height:1.6;color:#202b33;background:#fff;margin:0}main{max-width:980px;margin:auto;padding:20px}p,li{overflow-wrap:anywhere}h2,h3{color:#183b56}h3{font-size:1.05rem}pre{padding:14px;background:#eef3f7;border:1px solid #d5e0e9;white-space:pre;overflow:auto;line-height:1.5;tab-size:4}code{font-family:Consolas,monospace}p code,li code{background:#edf2f5;padding:2px 4px}table{border-collapse:collapse;width:100%;margin:16px 0}th,td{border:1px solid #aebfca;padding:8px;text-align:left}th{background:#edf3f7}.table-scroll{overflow:auto}figure{margin:20px 0}figure img{display:block;width:100%;height:auto;min-width:0}figcaption{font-size:.92rem;color:#536576;margin-top:8px}details{border:1px solid #bbcbd5;padding:12px 15px;margin:18px 0}summary{cursor:pointer;color:#174c79}.python-alternative{background:#fafcfd}.code-grid{display:block}.note,.example,.core,.online-input,.contract{padding:12px 16px;background:#f3f7fa;border-left:4px solid #52738a;margin:16px 0}.sample-input,.output{background:#f8fafb}a{color:#174c79;text-underline-offset:3px}li{margin:7px 0}@media(max-width:700px){main{padding:14px}pre{padding:10px}th,td{padding:6px}}</style></head><body><main><p>Python определя блоковете чрез отстъпите и свързва имената със стойности. В C# декларираме типа на променливите и ограждаме блоковете с фигурни скоби. Python списъкът може да променя дължината си, а C# масивът има фиксирана дължина след създаването. В този пример само четем елементите, така че не ни е нужен индекс.</p><p>Синтаксисът е различен, но правилността идва от същия алгоритъм. Входът в примерите трябва да е валидно цяло число в допустимите за C# int граници, а сумата трябва също да се побира в int.</p><figure><img style=\"width:100%;height:auto\" alt=\"Опорни понятия: Сравни езиците; Python определя блоковете чрез отстъпите и свързва имената със стойности. В C# декларираме типа на променливите и ограждаме блоковете с фигурни скоби.…\" src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/programming/assets/f67838036dd9f2d19f61.svg\"><figcaption>Свържи опорните понятия с обяснението.</figcaption></figure></main></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true
+        }
+      },
+      {
+        "id": "step-10",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Същият избор, различен синтаксис",
+          "instruction": "<p>Алгоритъмът започва с count = 0 и за всяка от стойностите 3, −1 увеличава count при value &gt; 0. Какъв е крайният резултат и в двата езика? Посочи как в C# и Python се отделя условният блок и как се задава началният брояч.</p>",
+          "instruction_format": "html",
+          "reference_answer": "<p>Крайният count е 1 и в двата езика. В C# декларираме int count = 0; и използваме фигурни скоби за блока. В Python пишем count = 0, двоеточие след if и отстъп за тялото. Еднаквият критерий и обновяване дават еднакъв резултат независимо от синтаксиса.</p>"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true,
+          "ai_feedback": false,
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "step-11",
+        "step_content": {
+          "type": "information",
+          "title": "Провери и обясни",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><style>*{box-sizing:border-box}html{color-scheme:light}body{font-family:Arial,sans-serif;line-height:1.6;color:#202b33;background:#fff;margin:0}main{max-width:980px;margin:auto;padding:20px}p,li{overflow-wrap:anywhere}h2,h3{color:#183b56}h3{font-size:1.05rem}pre{padding:14px;background:#eef3f7;border:1px solid #d5e0e9;white-space:pre;overflow:auto;line-height:1.5;tab-size:4}code{font-family:Consolas,monospace}p code,li code{background:#edf2f5;padding:2px 4px}table{border-collapse:collapse;width:100%;margin:16px 0}th,td{border:1px solid #aebfca;padding:8px;text-align:left}th{background:#edf3f7}.table-scroll{overflow:auto}figure{margin:20px 0}figure img{display:block;width:100%;height:auto;min-width:0}figcaption{font-size:.92rem;color:#536576;margin-top:8px}details{border:1px solid #bbcbd5;padding:12px 15px;margin:18px 0}summary{cursor:pointer;color:#174c79}.python-alternative{background:#fafcfd}.code-grid{display:block}.note,.example,.core,.online-input,.contract{padding:12px 16px;background:#f3f7fa;border-left:4px solid #52738a;margin:16px 0}.sample-input,.output{background:#f8fafb}a{color:#174c79;text-underline-offset:3px}li{margin:7px 0}@media(max-width:700px){main{padding:14px}pre{padding:10px}th,td{padding:6px}}</style></head><body><main><p>Изпълнение без съобщение за грешка не доказва верен резултат. Изчисли очаквания изход самостоятелно. Провери границата на условието, липсата на съвпадения, всички съвпадения, повторените стойности и празната структура, ако е допустима. При разлика проследи променливите стъпка по стъпка.</p><p>За самоподготовка разшири задачата: намери първия индекс над прага и замени само този елемент с 0. Изведи началните и крайните данни и обясни защо броят и сумата, пресметнати преди замяната, не се обновяват сами.</p><figure><img style=\"width:100%;height:auto\" alt=\"Опорни понятия: Провери и обясни; Изпълнение без съобщение за грешка не доказва верен резултат. Изчисли очаквания изход самостоятелно. Провери границата на условието, липсата на съвпад…\" src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/programming/assets/e22886cc7f7b1ab311c5.svg\"><figcaption>Свържи опорните понятия с обяснението.</figcaption></figure><details><summary>Справка за конструкциите</summary><p><a href=\"https://docs.python.org/3/tutorial/datastructures.html\">Python: официална документация</a> · <a href=\"https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/builtin-types/arrays\">C#: официална документация</a></p></details></main></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true
+        }
+      },
+      {
+        "id": "step-12",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Тест, който различава два оператора",
+          "instruction": "<p>В [12, 0, 7, 20] сравняваме две решения: едното избира value &gt;= threshold, а другото value &gt; threshold. Използвай threshold = 7 и запиши броя и сумата за всяко. Защо този тест открива объркването на границата?</p>",
+          "instruction_format": "html",
+          "reference_answer": "<p>При &gt;= 7 избираме 12, 7 и 20: брой 3, сума 39. При &gt; 7 избираме 12 и 20: брой 2, сума 32. Стойността 7 е точно на прага и участва само в първото решение, затова тестът различава операторите.</p>"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true,
+          "ai_feedback": false,
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "step-13",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Самостоятелни задачи — задача 1",
+          "instruction": "<p>Запиши десетичното 13 в двоична и шестнадесетична система.</p>",
+          "instruction_format": "html",
+          "reference_answer": "<p>1101 в двоична, D в шестнадесетична.</p>"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true,
+          "ai_feedback": false,
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "step-14",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Самостоятелни задачи — задача 2",
+          "instruction": "<p>В [12, 0, 7, 20] прагът е 20. Замени критерия value &gt;= threshold с value &gt; threshold. Запиши броя и сумата след промяната.</p>",
+          "instruction_format": "html",
+          "reference_answer": "<p>След промяната няма стойност строго над 20. Броят е 0 и сумата е 0, на отделни редове. Предишният критерий е включвал 20 и е давал 1 и 20.</p>"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true,
+          "ai_feedback": false,
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "step-15",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Самостоятелни задачи — задача 3",
+          "instruction": "<p>За [12, 0, 7, 20] и критерий value &gt;= 0 защо броят е 4? Каква е сумата и защо броят и сумата реагират различно на нулата?</p>",
+          "instruction_format": "html",
+          "reference_answer": "<p>И четирите позиции удовлетворяват критерия, включително 0. Затова count = 4. Сумата е 39; добавянето на 0 не я променя. Броячът добавя 1 за подходяща позиция, а сумата — стойността.</p>"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true,
+          "ai_feedback": false,
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "step-16",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Самостоятелни задачи — задача 4",
+          "instruction": "<p>Може ли веднага да приложим двоично търсене върху [12, 0, 7, 20]? Посочи необходимото условие и безопасната алтернатива за тези начални данни.</p>",
+          "instruction_format": "html",
+          "reference_answer": "<p>Не, данните не са възходящо подредени. Двоичното търсене изисква такава подредба, за да отхвърля половина. За началните данни можем да използваме линейно търсене; ако ги подредим, трябва да отчетем, че индексите вече описват новия ред.</p>"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true,
+          "ai_feedback": false,
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "step-17",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Самостоятелни задачи — задача 5",
+          "instruction": "<p>Кои два различни смисъла имат count и total?</p>",
+          "instruction_format": "html",
+          "reference_answer": "<p>count брои подходящите позиции; total събира стойностите им.</p>"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true,
+          "ai_feedback": false,
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "step-18",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Изгради и предай проекта",
+          "instruction": "<p>Създай решение на C# или, ако избираш Python, на Python. Запазвай данните в списък или масив, за да можеш да ги използваш след приключване на входа. За средното използвай изучените правила за дробно деление и извеждане с два знака.</p><h3>Вход и допустими стойности</h3><p>Първият ред е цял брой n от 0 до 7. Следват n цели измервания от −50 до 50 и накрая цял праг от −50 до 50. Всички записи са коректни цели числа. Ако броят или някое измерване/праг е извън областта, изведи <code>Невалидни данни</code> и не извършвай обобщението.</p><h3>Изгради решението на части</h3><ol><li>Провери броя, прочети и съхрани измерванията. Провери техните стойности и прага.<p class=\"checkpoint\"><strong>Провери тази част:</strong> За общия пример съхранените данни са −2, 5, 0, 9, прагът е 5. При измерване 51 получаваш „Невалидни данни“.</p></li><li>Изведи <code>Брой:</code> и броя измервания. При празна поредица изведи <code>Няма измервания</code> и пропусни средното и крайните стойности.<p class=\"checkpoint\"><strong>Провери тази част:</strong> За общия пример вече виждаш „Брой: 4“. Провери отделно n = 0, преди да продължиш.</p></li><li>При непразна поредица изведи на отделни редове <code>Сума:</code>, <code>Средно:</code>, <code>Минимум:</code> и <code>Максимум:</code> със съответните резултати.<p class=\"checkpoint\"><strong>Провери тази част:</strong> За същите данни сумата е 12, средното 3.00, минимумът −2, максимумът 9.</p></li><li>Намери първия индекс на измерване поне равно на прага. Изведи <code>Индекс:</code> и резултата, като −1 означава липса.<p class=\"checkpoint\"><strong>Провери тази част:</strong> Първата стойност поне 5 е на индекс 1. При праг 10 резултатът е −1.</p></li><li>При намерен индекс замени само този елемент с 0. Изведи <code>След промяната:</code> и всички крайни стойности, всяка на отделен ред. При празна поредица след надписа няма редове за елементи.<p class=\"checkpoint\"><strong>Провери тази част:</strong> При праг 5 крайната поредица е −2, 0, 0, 9; променена е само намерената позиция.</p></li></ol><p>Между всеки надпис с двоеточие и неговата стойност оставяй един интервал. Не използвай двоично търсене: данните не са задължително подредени. Изведените обобщения се отнасят за <strong>началните</strong> измервания, преди замяната.</p><div class=\"contract\"><p><strong>Вход за проверка:</strong></p><pre>4\n-2\n5\n0\n9\n5</pre><p><strong>Очакван изход:</strong></p><pre>Брой: 4\nСума: 12\nСредно: 3.00\nМинимум: -2\nМаксимум: 9\nИндекс: 1\nСлед промяната:\n-2\n0\n0\n9</pre></div><h3>Провери всяко изискване</h3><ul><li>Празен случай: вход 0 и праг 5 → Брой: 0; Няма измервания; Индекс: -1; След промяната: без елементи.</li><li>Един елемент, равен на прага: вход 1, 7, 7 → сума 7; средно 7.00; минимум и максимум 7; индекс 0; краен елемент 0.</li><li>Без съвпадение: вход 2, −3, 1, 5 → индекс −1; стойностите остават −3 и 1.</li><li>Повторения: вход 3, 5, 5, 5, 5 → променя се само индекс 0.</li><li>Недопустим брой 8 или измерване 51 → Невалидни данни.</li></ul><p>Предай целия код в полето за отговор — основно на C# или на Python, ако избираш алтернативата. Добави резултата от проверката.</p>",
+          "instruction_format": "html",
+          "reference_answer": "<p>Проверяваме броя и допустимите стойности, пазим измерванията и пресмятаме обобщенията преди замяната. Търсим първото измерване поне равно на прага и променяме само него.</p><p><strong>C#:</strong></p><pre><code data-language=\"csharp\">using System;\nusing System.Globalization;\nint n = int.Parse(Console.ReadLine() ?? &quot;&quot;);\nif (n &lt; 0 || n &gt; 7) { Console.WriteLine(&quot;Невалидни данни&quot;); }\nelse\n{\n    int[] values = new int[n];\n    bool valid = true;\n    for (int i = 0; i &lt; n; i = i + 1)\n    {\n        values[i] = int.Parse(Console.ReadLine() ?? &quot;&quot;);\n        if (values[i] &lt; -50 || values[i] &gt; 50) { valid = false; }\n    }\n    int threshold = int.Parse(Console.ReadLine() ?? &quot;&quot;);\n    if (threshold &lt; -50 || threshold &gt; 50) { valid = false; }\n    if (!valid) { Console.WriteLine(&quot;Невалидни данни&quot;); }\n    else\n    {\n        Console.WriteLine(&quot;Брой: &quot; + n);\n        if (n == 0) { Console.WriteLine(&quot;Няма измервания&quot;); }\n        else\n        {\n            int total = 0;\n            int minimum = values[0];\n            int maximum = values[0];\n            foreach (int value in values)\n            {\n                total = total + value;\n                if (value &lt; minimum) { minimum = value; }\n                if (value &gt; maximum) { maximum = value; }\n            }\n            Console.WriteLine(&quot;Сума: &quot; + total);\n            Console.WriteLine(&quot;Средно: &quot; + (total * 1.0 / n).ToString(&quot;F2&quot;, CultureInfo.InvariantCulture));\n            Console.WriteLine(&quot;Минимум: &quot; + minimum);\n            Console.WriteLine(&quot;Максимум: &quot; + maximum);\n        }\n        int position = -1;\n        for (int i = 0; i &lt; values.Length; i = i + 1)\n        {\n            if (values[i] &gt;= threshold) { position = i; break; }\n        }\n        Console.WriteLine(&quot;Индекс: &quot; + position);\n        if (position != -1) { values[position] = 0; }\n        Console.WriteLine(&quot;След промяната:&quot;);\n        foreach (int value in values) { Console.WriteLine(value); }\n    }\n}</code></pre><details><summary>Алтернатива: Python</summary><pre><code data-language=\"python\">n = int(input())\nif n &lt; 0 or n &gt; 7:\n    print(&quot;Невалидни данни&quot;)\nelse:\n    values = []\n    valid = True\n    for i in range(n):\n        value = int(input())\n        values.append(value)\n        if value &lt; -50 or value &gt; 50:\n            valid = False\n    threshold = int(input())\n    if threshold &lt; -50 or threshold &gt; 50:\n        valid = False\n    if not valid:\n        print(&quot;Невалидни данни&quot;)\n    else:\n        print(&quot;Брой:&quot;, n)\n        if n == 0:\n            print(&quot;Няма измервания&quot;)\n        else:\n            total = 0\n            minimum = values[0]\n            maximum = values[0]\n            for value in values:\n                total = total + value\n                if value &lt; minimum:\n                    minimum = value\n                if value &gt; maximum:\n                    maximum = value\n            print(&quot;Сума:&quot;, total)\n            print(&quot;Средно:&quot;, format(total / n, &quot;.2f&quot;))\n            print(&quot;Минимум:&quot;, minimum)\n            print(&quot;Максимум:&quot;, maximum)\n        position = -1\n        for i in range(len(values)):\n            if values[i] &gt;= threshold:\n                position = i\n                break\n        print(&quot;Индекс:&quot;, position)\n        if position != -1:\n            values[position] = 0\n        print(&quot;След промяната:&quot;)\n        for value in values:\n            print(value)</code></pre></details><p><strong>Самопроверка:</strong> За 4, −2, 5, 0, 9, 5 изходът е Брой: 4; Сума: 12; Средно: 3.00; Минимум: −2; Максимум: 9; Индекс: 1; След промяната: −2, 0, 0, 9. При n = 0 няма деление и достъп до първи елемент. При невалидни данни има само „Невалидни данни“.</p>"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true,
+          "ai_feedback": false,
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "step-19",
+        "step_content": {
+          "type": "information",
+          "title": "Какво да запомниш",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><style>*{box-sizing:border-box}html{color-scheme:light}body{font-family:Arial,sans-serif;line-height:1.6;color:#202b33;background:#fff;margin:0}main{max-width:980px;margin:auto;padding:20px}p,li{overflow-wrap:anywhere}h2,h3{color:#183b56}h3{font-size:1.05rem}pre{padding:14px;background:#eef3f7;border:1px solid #d5e0e9;white-space:pre;overflow:auto;line-height:1.5;tab-size:4}code{font-family:Consolas,monospace}p code,li code{background:#edf2f5;padding:2px 4px}table{border-collapse:collapse;width:100%;margin:16px 0}th,td{border:1px solid #aebfca;padding:8px;text-align:left}th{background:#edf3f7}.table-scroll{overflow:auto}figure{margin:20px 0}figure img{display:block;width:100%;height:auto;min-width:0}figcaption{font-size:.92rem;color:#536576;margin-top:8px}details{border:1px solid #bbcbd5;padding:12px 15px;margin:18px 0}summary{cursor:pointer;color:#174c79}.python-alternative{background:#fafcfd}.code-grid{display:block}.note,.example,.core,.online-input,.contract{padding:12px 16px;background:#f3f7fa;border-left:4px solid #52738a;margin:16px 0}.sample-input,.output{background:#f8fafb}a{color:#174c79;text-underline-offset:3px}li{margin:7px 0}@media(max-width:700px){main{padding:14px}pre{padding:10px}th,td{padding:6px}}</style></head><body><main><ol><li>Различавай стойност и запис.</li><li>Избирай средство според задачата.</li><li>Пази безопасни граници и начални стойности.</li><li>Проверявай на части и с различни тестове.</li><li>Обяснявай защо действията решават условието.</li></ol><figure><img style=\"width:100%;height:auto\" alt=\"Условие → План → Код → Проверка\" src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/programming/assets/7b6c5aac02db7e38ded7.svg\"><figcaption>Свържи наученото в една обща картина.</figcaption></figure></main></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true
+        }
+      }
+    ]
+  },
+  "mission_rules": {
+    "allow_back_navigation": true,
+    "show_progress_panel": true
+  }
+}

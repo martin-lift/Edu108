@@ -1,24 +1,13 @@
 # Езици за програмиране. Компилатори и интерпретатори
 
-Мисия по [урок 20](https://martin-lift.github.io/108/Programming/20-Programming-Languages-Compilers-Interpreters.html) за 11. клас.
+Мисия за 11. клас по [урок 20](https://martin-lift.github.io/108/Programming/20-Programming-Languages-Compilers-Interpreters.html).
 
-- [Готова мисия — JSON v4](programming-languages-compilers-interpreters.mission.json)
+- [Готов JSON v4](programming-languages-compilers-interpreters.mission.json)
+- [Директен JSON за Student108](https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/programming/programming-languages-compilers-interpreters/programming-languages-compilers-interpreters.mission.json)
 - [Проверка на съдържанието](content-review.md)
 
-31 стъпки: 18 информационни, 8 въпроса с шест варианта и 5 отворени задачи. C# е основният език. Python е алтернатива в отделни разгъваеми раздели; практическите задачи и примерните отговори позволяват и двата избора.
+31 стъпки: 18 information, 5 open_answer, 8 multiple_choice.
 
-## Учебен път
+C# е основният език, Python е алтернатива. Кратките решения и кодът се предават в отворени отговори с предварително зададена обратна връзка. AI обратната връзка и AI подсказките са изключени. Връщането назад е разрешено, без времеви лимит. Последната стъпка обобщава до пет основни идеи.
 
-Позната покупка → алгоритъм и код → кратка C# програма → езици и различни записи → машинни действия → инструменти и изпълнение → грешки → поправка и полезни тестове → финална проверка → пет основни извода.
-
-Кратките илюстрации с Prolog и Luau са запазени: „врабче → птица → животно“ и преместване на подготвен дракон в Roblox. Те и краткото указание за работа онлайн са под 50 думи и нямат отделни въпроси.
-
-Пълният проверен x86-64/Linux/NASM пример и машинните байтове са запазени в разгъваеми подробности. Задължителните въпроси проверяват основните разграничения и не изискват запомняне на регистри, байтове или системни интерфейси.
-
-Въпросите с избор имат по 2, 3 или 4 верни отговора според смисъла. Обратната връзка обяснява отговорите. Отворените задачи имат предварително подготвен примерен отговор и критерии за самопроверка; AI обратната връзка и AI подсказките са изключени.
-
-Няма времеви лимит; връщането назад е разрешено. Не се изисква предаване на файл. Последната стъпка е информационно обобщение с пет извода. В ученическия текст няма указания към автори или учители.
-
-Новото учебно съдържание има UUID v4: `2a69b47b-50d2-4721-862c-6ec7362ab27b`.
-
-Източници: [.NET — изпълнение](https://learn.microsoft.com/en-us/dotnet/standard/managed-execution-process), [Python — байткод](https://docs.python.org/3/glossary.html#term-bytecode), [SWI-Prolog](https://www.swi-prolog.org/pldoc/man?section=quickstart), [Roblox — Luau](https://create.roblox.com/docs/luau), [Roblox — PivotTo](https://create.roblox.com/docs/reference/engine/classes/PVInstance#PivotTo).
+Идентификатор: `2a69b47b-50d2-4721-862c-6ec7362ab27b`.

@@ -1,0 +1,246 @@
+{
+  "mission_version": 4,
+  "mission_id": "2d488710-c7bb-438d-b972-84278f169865",
+  "next_mission_id": "c5f78e7d-387f-4288-875d-4fa3e4cb104c",
+  "mission_content": {
+    "title": "Условна конструкция с едно разклонение",
+    "description": "Учебна мисия с обяснения, конкретни проверки и предварително зададена обратна връзка. C# е основен език, Python е алтернатива.",
+    "class_name": "11. клас",
+    "subject": "Програмиране",
+    "category": "Основи на програмирането",
+    "lesson": "33. Условна конструкция с едно разклонение",
+    "content_format": "html",
+    "steps": [
+      {
+        "id": "step-1",
+        "step_content": {
+          "type": "information",
+          "title": "За какво е този урок?",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><style>*{box-sizing:border-box}html{color-scheme:light}body{font-family:Arial,sans-serif;line-height:1.6;color:#202b33;background:#fff;margin:0}main{max-width:980px;margin:auto;padding:20px}p,li{overflow-wrap:anywhere}h2,h3{color:#183b56}h3{font-size:1.05rem}pre{padding:14px;background:#eef3f7;border:1px solid #d5e0e9;white-space:pre;overflow:auto;line-height:1.5;tab-size:4}code{font-family:Consolas,monospace}p code,li code{background:#edf2f5;padding:2px 4px}table{border-collapse:collapse;width:100%;margin:16px 0}th,td{border:1px solid #aebfca;padding:8px;text-align:left}th{background:#edf3f7}.table-scroll{overflow:auto}figure{margin:20px 0}figure img{display:block;width:100%;height:auto;min-width:0}figcaption{font-size:.92rem;color:#536576;margin-top:8px}details{border:1px solid #bbcbd5;padding:12px 15px;margin:18px 0}summary{cursor:pointer;color:#174c79}.python-alternative{background:#fafcfd}.code-grid{display:block}.note,.example,.core,.online-input,.contract{padding:12px 16px;background:#f3f7fa;border-left:4px solid #52738a;margin:16px 0}.sample-input,.output{background:#f8fafb}a{color:#174c79;text-underline-offset:3px}li{margin:7px 0}@media(max-width:700px){main{padding:14px}pre{padding:10px}th,td{padding:6px}}</style></head><body><main><p class=\"lead\">Знаем как да проверим дали запасът е малък. Сега ще накараме програмата да покаже предупреждение само когато това е нужно.</p><aside class=\"online-lab\" aria-label=\"Работа онлайн\"><p><strong>Основна работа:</strong> <a href=\"https://dotnetfiddle.net/\">C# — .NET Fiddle</a>. <strong>Алтернатива:</strong> <a href=\"https://www.programiz.com/python-programming/online-compiler/\">Python — Programiz</a>.</p><details><summary>Как да изпълниш пример</summary><p>Замени целия код в съответния редактор с примера за избрания език и натисни Run. В .NET Fiddle избери Language: C#, Project Type: Console, съвременна .NET версия и Auto Run: No. Примерите използват кратък C# запис; не ги вмъквай в предварителния Main. В Programiz използвай main.py и Output. При вход въвеждай всяка стойност в конзолата на отделен ред с Enter.</p></details></aside><p><strong>Опитай първо:</strong> При запас 4 проверката <code>stock &lt; 5</code> е вярна. Какво трябва да се промени в действията при запас 8?</p><figure><img style=\"width:100%;height:auto\" alt=\"Запас 4 → 4 &lt; 5 е True → Нисък запас\" src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/programming/assets/e843207f43dd496a6c2d.svg\"><figcaption>Проследи основната връзка в темата.</figcaption></figure></main></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true
+        }
+      },
+      {
+        "id": "step-2",
+        "step_content": {
+          "type": "information",
+          "title": "Едно условно действие",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><style>*{box-sizing:border-box}html{color-scheme:light}body{font-family:Arial,sans-serif;line-height:1.6;color:#202b33;background:#fff;margin:0}main{max-width:980px;margin:auto;padding:20px}p,li{overflow-wrap:anywhere}h2,h3{color:#183b56}h3{font-size:1.05rem}pre{padding:14px;background:#eef3f7;border:1px solid #d5e0e9;white-space:pre;overflow:auto;line-height:1.5;tab-size:4}code{font-family:Consolas,monospace}p code,li code{background:#edf2f5;padding:2px 4px}table{border-collapse:collapse;width:100%;margin:16px 0}th,td{border:1px solid #aebfca;padding:8px;text-align:left}th{background:#edf3f7}.table-scroll{overflow:auto}figure{margin:20px 0}figure img{display:block;width:100%;height:auto;min-width:0}figcaption{font-size:.92rem;color:#536576;margin-top:8px}details{border:1px solid #bbcbd5;padding:12px 15px;margin:18px 0}summary{cursor:pointer;color:#174c79}.python-alternative{background:#fafcfd}.code-grid{display:block}.note,.example,.core,.online-input,.contract{padding:12px 16px;background:#f3f7fa;border-left:4px solid #52738a;margin:16px 0}.sample-input,.output{background:#f8fafb}a{color:#174c79;text-underline-offset:3px}li{margin:7px 0}@media(max-width:700px){main{padding:14px}pre{padding:10px}th,td{padding:6px}}</style></head><body><main><p><strong>Условна конструкция</strong> изпълнява блок само когато условието е вярно. <strong>Блок</strong> е група инструкции, които принадлежат на конструкцията. Ако проверката е невярна, блокът се пропуска и изпълнението продължава след него.</p><p>В Python пишем <code>if условие:</code> и отстъп от четири интервала за всяка инструкция в блока. Двоеточието е задължително. В C# пишем <code>if (условие)</code>, а блокът е между фигурни скоби <code>{ }</code>. Няма точка и запетая непосредствено след if.</p><figure><img style=\"width:100%;height:auto\" alt=\"Опорни понятия: Условна конструкция; Блок\" src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/programming/assets/bf6d279c7ce5203c5f8a.svg\"><figcaption>Свържи опорните понятия с обяснението.</figcaption></figure></main></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true
+        }
+      },
+      {
+        "id": "step-3",
+        "step_content": {
+          "type": "multiple_choice",
+          "title": "Кой блок се изпълнява?",
+          "instruction": "<p>Условният блок се изпълнява при вярно условие. Кои твърдения са верни?</p><p>Избери всички верни твърдения.</p>",
+          "instruction_format": "html",
+          "options": [
+            {
+              "id": "option-1",
+              "text": "При невярно условие блокът се пропуска."
+            },
+            {
+              "id": "option-2",
+              "text": "След условния блок програмата може да продължи с общи инструкции."
+            },
+            {
+              "id": "option-3",
+              "text": "Всеки следващ ред автоматично принадлежи на if независимо от скобите."
+            },
+            {
+              "id": "option-4",
+              "text": "В C# блокът се огражда с фигурни скоби."
+            },
+            {
+              "id": "option-5",
+              "text": "Непосредствено след if е задължително да поставим ; преди блока."
+            },
+            {
+              "id": "option-6",
+              "text": "Условието е само надпис и не влияе на изпълнението."
+            }
+          ],
+          "correct_option_ids": [
+            "option-1",
+            "option-2",
+            "option-4"
+          ],
+          "feedback": "Условието управлява своя блок. Скобите в C# и отстъпите в Python показват принадлежността на инструкциите. Общите инструкции след блока се изпълняват след избрания път."
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true
+        }
+      },
+      {
+        "id": "step-4",
+        "step_content": {
+          "type": "information",
+          "title": "Покажи предупреждение при малък запас",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><style>*{box-sizing:border-box}html{color-scheme:light}body{font-family:Arial,sans-serif;line-height:1.6;color:#202b33;background:#fff;margin:0}main{max-width:980px;margin:auto;padding:20px}p,li{overflow-wrap:anywhere}h2,h3{color:#183b56}h3{font-size:1.05rem}pre{padding:14px;background:#eef3f7;border:1px solid #d5e0e9;white-space:pre;overflow:auto;line-height:1.5;tab-size:4}code{font-family:Consolas,monospace}p code,li code{background:#edf2f5;padding:2px 4px}table{border-collapse:collapse;width:100%;margin:16px 0}th,td{border:1px solid #aebfca;padding:8px;text-align:left}th{background:#edf3f7}.table-scroll{overflow:auto}figure{margin:20px 0}figure img{display:block;width:100%;height:auto;min-width:0}figcaption{font-size:.92rem;color:#536576;margin-top:8px}details{border:1px solid #bbcbd5;padding:12px 15px;margin:18px 0}summary{cursor:pointer;color:#174c79}.python-alternative{background:#fafcfd}.code-grid{display:block}.note,.example,.core,.online-input,.contract{padding:12px 16px;background:#f3f7fa;border-left:4px solid #52738a;margin:16px 0}.sample-input,.output{background:#f8fafb}a{color:#174c79;text-underline-offset:3px}li{margin:7px 0}@media(max-width:700px){main{padding:14px}pre{padding:10px}th,td{padding:6px}}</style></head><body><main><p>Входът е неотрицателен цял брой. Последното извеждане е извън блока и се изпълнява независимо от резултата на проверката.</p><div class=\"online-input\"><p><strong>Вход за този тест — по един ред:</strong></p><pre class=\"sample-input\">4</pre><p>След Run въведи редовете последователно в конзолата и натискай Enter. Ако програмата чака без съобщение, щракни след знака &gt; в .NET Fiddle; за Python използвай Output на Programiz. Показаните по-долу изходни редове не включват въведения от теб текст.</p></div><div class=\"code-grid main-language\"><div><h3>C#</h3><pre><code data-language=\"csharp\">using System;\n\nint stock = int.Parse(Console.ReadLine() ?? \"\");\nif (stock &lt; 5)\n{\n    Console.WriteLine(\"Нисък запас\");\n}\nConsole.WriteLine(\"Проверено\");</code></pre></div></div><details class=\"python-alternative\"><summary>Алтернатива: Python</summary><pre><code data-language=\"python\">stock = int(input())\nif stock &lt; 5:\n    print(\"Нисък запас\")\nprint(\"Проверено\")</code></pre></details><p><strong>Изход на програмата (Python и C#):</strong></p><pre class=\"output\">Нисък запас\nПроверено</pre><figure><img style=\"width:100%;height:auto\" alt=\"Вход: 4 → Покажи предупреждение при малък запас → Изход: Нисък запас Проверено\" src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/programming/assets/21f32db9b587aab20620.svg\"><figcaption>Входът преминава през действията в програмата до показания изход.</figcaption></figure></main></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true
+        }
+      },
+      {
+        "id": "step-5",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Проследи новия тест",
+          "instruction": "<h3>C#</h3><pre><code data-language=\"csharp\">using System;\n\nint stock = int.Parse(Console.ReadLine() ?? &quot;&quot;);\nif (stock &lt; 5)\n{\n    Console.WriteLine(&quot;Нисък запас&quot;);\n}\nConsole.WriteLine(&quot;Проверено&quot;);</code></pre><details class=\"python-alternative\"><summary>Алтернатива: Python</summary><pre><code data-language=\"python\">stock = int(input())\nif stock &lt; 5:\n    print(&quot;Нисък запас&quot;)\nprint(&quot;Проверено&quot;)</code></pre></details><p>Проследи показаната програма при този вход, подаван по един ред:</p><pre>5</pre><p>Запиши очаквания изход и обясни кои изчисления или проверки водят до него.</p>",
+          "instruction_format": "html",
+          "reference_answer": "<p><strong>Очакван изход:</strong></p><pre>Проверено</pre><p>При stock=5 условието stock&lt;5 е невярно. Предупреждението се пропуска, но общото извеждане Проверено е след блока и се изпълнява.</p>"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true,
+          "ai_feedback": false,
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "step-6",
+        "step_content": {
+          "type": "information",
+          "title": "Проследяване на двата пътя",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><style>*{box-sizing:border-box}html{color-scheme:light}body{font-family:Arial,sans-serif;line-height:1.6;color:#202b33;background:#fff;margin:0}main{max-width:980px;margin:auto;padding:20px}p,li{overflow-wrap:anywhere}h2,h3{color:#183b56}h3{font-size:1.05rem}pre{padding:14px;background:#eef3f7;border:1px solid #d5e0e9;white-space:pre;overflow:auto;line-height:1.5;tab-size:4}code{font-family:Consolas,monospace}p code,li code{background:#edf2f5;padding:2px 4px}table{border-collapse:collapse;width:100%;margin:16px 0}th,td{border:1px solid #aebfca;padding:8px;text-align:left}th{background:#edf3f7}.table-scroll{overflow:auto}figure{margin:20px 0}figure img{display:block;width:100%;height:auto;min-width:0}figcaption{font-size:.92rem;color:#536576;margin-top:8px}details{border:1px solid #bbcbd5;padding:12px 15px;margin:18px 0}summary{cursor:pointer;color:#174c79}.python-alternative{background:#fafcfd}.code-grid{display:block}.note,.example,.core,.online-input,.contract{padding:12px 16px;background:#f3f7fa;border-left:4px solid #52738a;margin:16px 0}.sample-input,.output{background:#f8fafb}a{color:#174c79;text-underline-offset:3px}li{margin:7px 0}@media(max-width:700px){main{padding:14px}pre{padding:10px}th,td{padding:6px}}</style></head><body><main><div class=\"table-scroll\"><figure><img style=\"width:100%;height:auto\" alt=\"Таблица: stock | stock &lt; 5 | Изпълнява ли се блокът?; 4 | True | Да; 5 | False | Не; 8 | False | Не\" src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/programming/assets/71f7642c3ccfa69d3ea4.svg\"><figcaption>Сравни данните по редове и колони.</figcaption></figure></div><p>Границата 5 не се включва. Ако задачата е „най-много 5“, условието трябва да е stock &lt;= 5. Резултатът не се избира по това дали сме написали текст, а по стойността на логическия израз.</p></main></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true
+        }
+      },
+      {
+        "id": "step-7",
+        "step_content": {
+          "type": "information",
+          "title": "Няколко действия в един блок",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><style>*{box-sizing:border-box}html{color-scheme:light}body{font-family:Arial,sans-serif;line-height:1.6;color:#202b33;background:#fff;margin:0}main{max-width:980px;margin:auto;padding:20px}p,li{overflow-wrap:anywhere}h2,h3{color:#183b56}h3{font-size:1.05rem}pre{padding:14px;background:#eef3f7;border:1px solid #d5e0e9;white-space:pre;overflow:auto;line-height:1.5;tab-size:4}code{font-family:Consolas,monospace}p code,li code{background:#edf2f5;padding:2px 4px}table{border-collapse:collapse;width:100%;margin:16px 0}th,td{border:1px solid #aebfca;padding:8px;text-align:left}th{background:#edf3f7}.table-scroll{overflow:auto}figure{margin:20px 0}figure img{display:block;width:100%;height:auto;min-width:0}figcaption{font-size:.92rem;color:#536576;margin-top:8px}details{border:1px solid #bbcbd5;padding:12px 15px;margin:18px 0}summary{cursor:pointer;color:#174c79}.python-alternative{background:#fafcfd}.code-grid{display:block}.note,.example,.core,.online-input,.contract{padding:12px 16px;background:#f3f7fa;border-left:4px solid #52738a;margin:16px 0}.sample-input,.output{background:#f8fafb}a{color:#174c79;text-underline-offset:3px}li{margin:7px 0}@media(max-width:700px){main{padding:14px}pre{padding:10px}th,td{padding:6px}}</style></head><body><main><p>Можем да присвоим нова стойност и след това да изведем съобщение. Всички инструкции, които трябва да зависят от условието, остават в един и същ блок. В Python еднаквият отстъп показва принадлежността. В C# тя се определя от фигурните скоби, а отстъпите улесняват четенето.</p><p>Не смесвай табулации и интервали в Python. В C# винаги използвай фигурни скоби в тези упражнения, включително за едно действие. Така добавянето на втора инструкция няма да промени неочаквано обхвата.</p><figure><img style=\"width:100%;height:auto\" alt=\"Опорни понятия: Няколко действия в един блок; Можем да присвоим нова стойност и след това да изведем съобщение. Всички инструкции, които трябва да зависят от условието, остават в един и същ блок. …\" src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/programming/assets/b5cd935fe765257e161d.svg\"><figcaption>Свържи опорните понятия с обяснението.</figcaption></figure><details><summary>Справка за конструкциите</summary><p><a href=\"https://docs.python.org/3/tutorial/controlflow.html\">Python: официална документация</a> · <a href=\"https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/statements/selection-statements\">C#: официална документация</a></p></details></main></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true
+        }
+      },
+      {
+        "id": "step-8",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Две действия в условния блок",
+          "instruction": "<p>Трябва и двата надписа да се показват само при stock&lt;5. В този C# фрагмент вторият е извън блока. Поправи принадлежността му. Какво трябва да се изведе при stock=4 и при stock=6?</p><pre><code data-language=\"csharp\">if (stock &lt; 5)\n{\n    Console.WriteLine(&quot;Нисък запас&quot;);\n}\nConsole.WriteLine(&quot;Поръчай още&quot;);</code></pre>",
+          "instruction_format": "html",
+          "reference_answer": "<p>Преместваме второто WriteLine преди затварящата фигурна скоба:</p><pre><code data-language=\"csharp\">if (stock &lt; 5)\n{\n    Console.WriteLine(&quot;Нисък запас&quot;);\n    Console.WriteLine(&quot;Поръчай още&quot;);\n}</code></pre><p>При 4 се показват двата надписа на отделни редове; при 6 няма изход от този фрагмент. В Python същата принадлежност се задава с еднакъв отстъп.</p>"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true,
+          "ai_feedback": false,
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "step-9",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Самостоятелни задачи — задача 1",
+          "instruction": "<h3>C#</h3><pre><code data-language=\"csharp\">using System;\n\nint stock = int.Parse(Console.ReadLine() ?? &quot;&quot;);\nif (stock &lt; 5)\n{\n    Console.WriteLine(&quot;Нисък запас&quot;);\n}\nConsole.WriteLine(&quot;Проверено&quot;);</code></pre><details class=\"python-alternative\"><summary>Алтернатива: Python</summary><pre><code data-language=\"python\">stock = int(input())\nif stock &lt; 5:\n    print(&quot;Нисък запас&quot;)\nprint(&quot;Проверено&quot;)</code></pre></details><p>Промени само условието, така че Нисък запас да се показва и при stock=5. Запиши поправеното условие и очаквания изход при 4, 5 и 6.</p>",
+          "instruction_format": "html",
+          "reference_answer": "<p>Условието става <code>stock &lt;= 5</code>. При 4 и 5 изходът е Нисък запас и Проверено на два реда; при 6 има само Проверено.</p>"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true,
+          "ai_feedback": false,
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "step-10",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Самостоятелни задачи — задача 2",
+          "instruction": "<p>Покажи „Отрицателна стойност“ само при въведено число под нула.</p>",
+          "instruction_format": "html",
+          "reference_answer": "<p>Проверяваме строго под нулата.</p><h3>Пример на C#</h3><pre><code data-language=\"csharp\">using System;\nint number = int.Parse(Console.ReadLine() ?? &quot;&quot;);\nif (number &lt; 0)\n{\n    Console.WriteLine(&quot;Отрицателна стойност&quot;);\n}</code></pre><h3>Python алтернатива</h3><pre><code data-language=\"python\">number = int(input())\nif number &lt; 0:\n    print(&quot;Отрицателна стойност&quot;)</code></pre><p><strong>Самопроверка:</strong> −1 показва съобщението; 0 и 1 не показват ред.</p>"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true,
+          "ai_feedback": false,
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "step-11",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Самостоятелни задачи — задача 3",
+          "instruction": "<h3>C#</h3><pre><code data-language=\"csharp\">using System;\n\nint stock = int.Parse(Console.ReadLine() ?? &quot;&quot;);\nif (stock &lt; 5)\n{\n    Console.WriteLine(&quot;Нисък запас&quot;);\n}\nConsole.WriteLine(&quot;Проверено&quot;);</code></pre><details class=\"python-alternative\"><summary>Алтернатива: Python</summary><pre><code data-language=\"python\">stock = int(input())\nif stock &lt; 5:\n    print(&quot;Нисък запас&quot;)\nprint(&quot;Проверено&quot;)</code></pre></details><p>Проследи тази програма при stock=8. Защо се показва Проверено, въпреки че условието е невярно?</p>",
+          "instruction_format": "html",
+          "reference_answer": "<p>Инструкцията е след условния блок.</p>"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true,
+          "ai_feedback": false,
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "step-12",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Самостоятелни задачи — задача 4",
+          "instruction": "<h3>C#</h3><pre><code data-language=\"csharp\">using System;\n\nint stock = int.Parse(Console.ReadLine() ?? &quot;&quot;);\nif (stock &lt; 5)\n{\n    Console.WriteLine(&quot;Нисък запас&quot;);\n}\nConsole.WriteLine(&quot;Проверено&quot;);</code></pre><details class=\"python-alternative\"><summary>Алтернатива: Python</summary><pre><code data-language=\"python\">stock = int(input())\nif stock &lt; 5:\n    print(&quot;Нисък запас&quot;)\nprint(&quot;Проверено&quot;)</code></pre></details><p>Премести последното извеждане Проверено вътре в условния блок. В Python използвай отстъп, а в C# — фигурните скоби. Какъв е изходът при 3 и при 8 след промяната?</p>",
+          "instruction_format": "html",
+          "reference_answer": "<p>При 3 се показват Нисък запас и Проверено на два реда. При 8 няма изход. След преместването и двете инструкции принадлежат на условния блок и се изпълняват само при stock&lt;5.</p>"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true,
+          "ai_feedback": false,
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "step-13",
+        "step_content": {
+          "type": "information",
+          "title": "Какво да запомниш",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><style>*{box-sizing:border-box}html{color-scheme:light}body{font-family:Arial,sans-serif;line-height:1.6;color:#202b33;background:#fff;margin:0}main{max-width:980px;margin:auto;padding:20px}p,li{overflow-wrap:anywhere}h2,h3{color:#183b56}h3{font-size:1.05rem}pre{padding:14px;background:#eef3f7;border:1px solid #d5e0e9;white-space:pre;overflow:auto;line-height:1.5;tab-size:4}code{font-family:Consolas,monospace}p code,li code{background:#edf2f5;padding:2px 4px}table{border-collapse:collapse;width:100%;margin:16px 0}th,td{border:1px solid #aebfca;padding:8px;text-align:left}th{background:#edf3f7}.table-scroll{overflow:auto}figure{margin:20px 0}figure img{display:block;width:100%;height:auto;min-width:0}figcaption{font-size:.92rem;color:#536576;margin-top:8px}details{border:1px solid #bbcbd5;padding:12px 15px;margin:18px 0}summary{cursor:pointer;color:#174c79}.python-alternative{background:#fafcfd}.code-grid{display:block}.note,.example,.core,.online-input,.contract{padding:12px 16px;background:#f3f7fa;border-left:4px solid #52738a;margin:16px 0}.sample-input,.output{background:#f8fafb}a{color:#174c79;text-underline-offset:3px}li{margin:7px 0}@media(max-width:700px){main{padding:14px}pre{padding:10px}th,td{padding:6px}}</style></head><body><main><ol><li>if управлява само своя блок.</li><li>При невярно условие блокът се пропуска.</li><li>След блока се изпълняват общите инструкции.</li><li>Скобите или отстъпите показват принадлежността.</li></ol><figure><img style=\"width:100%;height:auto\" alt=\"Запас 4 → 4 &lt; 5 е True → Нисък запас\" src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/programming/assets/e843207f43dd496a6c2d.svg\"><figcaption>Свържи наученото в една обща картина.</figcaption></figure></main></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true
+        }
+      }
+    ]
+  },
+  "mission_rules": {
+    "allow_back_navigation": true,
+    "show_progress_panel": true
+  }
+}

@@ -1,0 +1,315 @@
+{
+  "mission_version": 4,
+  "mission_id": "447c29d8-74a7-48a0-8bd1-9affd66c228d",
+  "next_mission_id": "ce3b5ac9-6c39-4b45-81c4-c5c165356351",
+  "mission_content": {
+    "title": "Целочислено деление и остатък от деление. Упражнение",
+    "description": "Учебна мисия с обяснения, конкретни проверки и предварително зададена обратна връзка. C# е основен език, Python е алтернатива.",
+    "class_name": "11. клас",
+    "subject": "Програмиране",
+    "category": "Основи на програмирането",
+    "lesson": "27. Целочислено деление и остатък от деление. Упражнение",
+    "content_format": "html",
+    "steps": [
+      {
+        "id": "step-1",
+        "step_content": {
+          "type": "information",
+          "title": "За какво е този урок?",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><style>*{box-sizing:border-box}html{color-scheme:light}body{font-family:Arial,sans-serif;line-height:1.6;color:#202b33;background:#fff;margin:0}main{max-width:980px;margin:auto;padding:20px}p,li{overflow-wrap:anywhere}h2,h3{color:#183b56}h3{font-size:1.05rem}pre{padding:14px;background:#eef3f7;border:1px solid #d5e0e9;white-space:pre;overflow:auto;line-height:1.5;tab-size:4}code{font-family:Consolas,monospace}p code,li code{background:#edf2f5;padding:2px 4px}table{border-collapse:collapse;width:100%;margin:16px 0}th,td{border:1px solid #aebfca;padding:8px;text-align:left}th{background:#edf3f7}.table-scroll{overflow:auto}figure{margin:20px 0}figure img{display:block;width:100%;height:auto;min-width:0}figcaption{font-size:.92rem;color:#536576;margin-top:8px}details{border:1px solid #bbcbd5;padding:12px 15px;margin:18px 0}summary{cursor:pointer;color:#174c79}.python-alternative{background:#fafcfd}.code-grid{display:block}.note,.example,.core,.online-input,.contract{padding:12px 16px;background:#f3f7fa;border-left:4px solid #52738a;margin:16px 0}.sample-input,.output{background:#f8fafb}a{color:#174c79;text-underline-offset:3px}li{margin:7px 0}@media(max-width:700px){main{padding:14px}pre{padding:10px}th,td{padding:6px}}</style></head><body><main><p class=\"lead\">Ще разделяме количество на пълни групи и остатък, а после ще приложим същото действие към време и цифри на число.</p><aside class=\"online-lab\" aria-label=\"Работа онлайн\"><p><strong>Основна работа:</strong> <a href=\"https://dotnetfiddle.net/\">C# — .NET Fiddle</a>. <strong>Алтернатива:</strong> <a href=\"https://www.programiz.com/python-programming/online-compiler/\">Python — Programiz</a>.</p><details><summary>Как да изпълниш пример</summary><p>Замени целия код в съответния редактор с примера за избрания език и натисни Run. В .NET Fiddle избери Language: C#, Project Type: Console, съвременна .NET версия и Auto Run: No. Примерите използват кратък C# запис; не ги вмъквай в предварителния Main. В Programiz използвай main.py и Output. При вход въвеждай всяка стойност в конзолата на отделен ред с Enter.</p></details></aside><figure class=\"teaching-figure\"><div class=\"table-scroll\"><table class=\"index-cells\"><thead><tr><th>Група 1</th><th>Група 2</th><th>Група 3</th><th>Група 4</th><th>Остават</th></tr></thead><tbody><tr><td>● ● ● ● ● ●</td><td>● ● ● ● ● ●</td><td>● ● ● ● ● ●</td><td>● ● ● ● ● ●</td><td>● ● ● ● ●</td></tr><tr><td>6</td><td>6</td><td>6</td><td>6</td><td>5</td></tr></tbody></table></div><figcaption>29 предмета = 4 пълни групи по 6 + 5 останали предмета.</figcaption></figure><p><strong>Опитай първо:</strong> Имаш 29 предмета и кутии за по 6. Колко пълни кутии можеш да направиш и какво остава?</p><figure><img style=\"width:100%;height:auto\" alt=\"29 предмета → 4 групи по 6 → Остават 5\" src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/programming/assets/3a1a6ff12b0031787ab3.svg\"><figcaption>Проследи основната връзка в темата.</figcaption></figure></main></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true
+        }
+      },
+      {
+        "id": "step-2",
+        "step_content": {
+          "type": "information",
+          "title": "Частно и остатък",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><style>*{box-sizing:border-box}html{color-scheme:light}body{font-family:Arial,sans-serif;line-height:1.6;color:#202b33;background:#fff;margin:0}main{max-width:980px;margin:auto;padding:20px}p,li{overflow-wrap:anywhere}h2,h3{color:#183b56}h3{font-size:1.05rem}pre{padding:14px;background:#eef3f7;border:1px solid #d5e0e9;white-space:pre;overflow:auto;line-height:1.5;tab-size:4}code{font-family:Consolas,monospace}p code,li code{background:#edf2f5;padding:2px 4px}table{border-collapse:collapse;width:100%;margin:16px 0}th,td{border:1px solid #aebfca;padding:8px;text-align:left}th{background:#edf3f7}.table-scroll{overflow:auto}figure{margin:20px 0}figure img{display:block;width:100%;height:auto;min-width:0}figcaption{font-size:.92rem;color:#536576;margin-top:8px}details{border:1px solid #bbcbd5;padding:12px 15px;margin:18px 0}summary{cursor:pointer;color:#174c79}.python-alternative{background:#fafcfd}.code-grid{display:block}.note,.example,.core,.online-input,.contract{padding:12px 16px;background:#f3f7fa;border-left:4px solid #52738a;margin:16px 0}.sample-input,.output{background:#f8fafb}a{color:#174c79;text-underline-offset:3px}li{margin:7px 0}@media(max-width:700px){main{padding:14px}pre{padding:10px}th,td{padding:6px}}</style></head><body><main><p>При неотрицателно цяло число n и положителен цял делител d можем да запишем <strong>n = q × d + r</strong>, където q е цялото частно, а остатъкът r е от 0 до d - 1. Например 29 = 4 × 6 + 5.</p><div class=\"table-scroll\"><figure><img style=\"width:100%;height:auto\" alt=\"Таблица: Резултат | C# за int | Python; Цяло частно | n / d | n // d; Остатък | n % d | n % d\" src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/programming/assets/f05f5cb5eba84d20df31.svg\"><figcaption>Сравни данните по редове и колони.</figcaption></figure></div><p><code>//</code> в Python е оператор за деление със закръгляне към по-малкото цяло число. За неотрицателните числа тук той дава цялото частно. В C# целочисленото / отхвърля дробната част към нулата. <code>%</code> означава остатък, а не процент.</p></main></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true
+        }
+      },
+      {
+        "id": "step-3",
+        "step_content": {
+          "type": "multiple_choice",
+          "title": "Пълни групи и останало",
+          "instruction": "<p>За 29 предмета в групи по 6 имаме 29 = 4 × 6 + 5. Кои изводи са верни?</p><p>Избери всички верни твърдения.</p>",
+          "instruction_format": "html",
+          "options": [
+            {
+              "id": "option-1",
+              "text": "Има 4 изцяло запълнени групи."
+            },
+            {
+              "id": "option-2",
+              "text": "Остатъкът е 5."
+            },
+            {
+              "id": "option-3",
+              "text": "За пълните групи използваме остатъка от деление."
+            },
+            {
+              "id": "option-4",
+              "text": "Частното и остатъкът означават една и съща величина."
+            },
+            {
+              "id": "option-5",
+              "text": "Остатъкът 5 е по-малък от размера на групата 6."
+            },
+            {
+              "id": "option-6",
+              "text": "Знакът % в програмния израз означава процентна отстъпка."
+            }
+          ],
+          "correct_option_ids": [
+            "option-1",
+            "option-2",
+            "option-5"
+          ],
+          "feedback": "Цялото частно брои пълните групи. Остатъкът показва неприбраните предмети и е по-малък от положителния делител. % е остатък, а не процент."
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true
+        }
+      },
+      {
+        "id": "step-4",
+        "step_content": {
+          "type": "information",
+          "title": "Разпредели 29 предмета в групи по 6",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><style>*{box-sizing:border-box}html{color-scheme:light}body{font-family:Arial,sans-serif;line-height:1.6;color:#202b33;background:#fff;margin:0}main{max-width:980px;margin:auto;padding:20px}p,li{overflow-wrap:anywhere}h2,h3{color:#183b56}h3{font-size:1.05rem}pre{padding:14px;background:#eef3f7;border:1px solid #d5e0e9;white-space:pre;overflow:auto;line-height:1.5;tab-size:4}code{font-family:Consolas,monospace}p code,li code{background:#edf2f5;padding:2px 4px}table{border-collapse:collapse;width:100%;margin:16px 0}th,td{border:1px solid #aebfca;padding:8px;text-align:left}th{background:#edf3f7}.table-scroll{overflow:auto}figure{margin:20px 0}figure img{display:block;width:100%;height:auto;min-width:0}figcaption{font-size:.92rem;color:#536576;margin-top:8px}details{border:1px solid #bbcbd5;padding:12px 15px;margin:18px 0}summary{cursor:pointer;color:#174c79}.python-alternative{background:#fafcfd}.code-grid{display:block}.note,.example,.core,.online-input,.contract{padding:12px 16px;background:#f3f7fa;border-left:4px solid #52738a;margin:16px 0}.sample-input,.output{background:#f8fafb}a{color:#174c79;text-underline-offset:3px}li{margin:7px 0}@media(max-width:700px){main{padding:14px}pre{padding:10px}th,td{padding:6px}}</style></head><body><main><p>Получаваме 4 пълни групи и 5 останали предмета. Проверка: 4 * 6 + 5 = 29. Делителят е положителен и не е нула.</p><div class=\"code-grid main-language\"><div><h3>C#</h3><pre><code data-language=\"csharp\">using System;\n\nint n = 29;\nint d = 6;\nint quotient = n / d;\nint remainder = n % d;\nConsole.WriteLine(quotient);\nConsole.WriteLine(remainder);</code></pre></div></div><details class=\"python-alternative\"><summary>Алтернатива: Python</summary><pre><code data-language=\"python\">n = 29\nd = 6\nquotient = n // d\nremainder = n % d\nprint(quotient)\nprint(remainder)</code></pre></details><p><strong>Изход на програмата (Python и C#):</strong></p><pre class=\"output\">4\n5</pre><figure><img style=\"width:100%;height:auto\" alt=\"Стойности в кода → Разпредели 29 предмета в групи по 6 → Изход: 4 5\" src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/programming/assets/0b0f898e9a3406820baf.svg\"><figcaption>Входът преминава през действията в програмата до показания изход.</figcaption></figure></main></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true
+        }
+      },
+      {
+        "id": "step-6",
+        "step_content": {
+          "type": "information",
+          "title": "Четност и делимост",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><style>*{box-sizing:border-box}html{color-scheme:light}body{font-family:Arial,sans-serif;line-height:1.6;color:#202b33;background:#fff;margin:0}main{max-width:980px;margin:auto;padding:20px}p,li{overflow-wrap:anywhere}h2,h3{color:#183b56}h3{font-size:1.05rem}pre{padding:14px;background:#eef3f7;border:1px solid #d5e0e9;white-space:pre;overflow:auto;line-height:1.5;tab-size:4}code{font-family:Consolas,monospace}p code,li code{background:#edf2f5;padding:2px 4px}table{border-collapse:collapse;width:100%;margin:16px 0}th,td{border:1px solid #aebfca;padding:8px;text-align:left}th{background:#edf3f7}.table-scroll{overflow:auto}figure{margin:20px 0}figure img{display:block;width:100%;height:auto;min-width:0}figcaption{font-size:.92rem;color:#536576;margin-top:8px}details{border:1px solid #bbcbd5;padding:12px 15px;margin:18px 0}summary{cursor:pointer;color:#174c79}.python-alternative{background:#fafcfd}.code-grid{display:block}.note,.example,.core,.online-input,.contract{padding:12px 16px;background:#f3f7fa;border-left:4px solid #52738a;margin:16px 0}.sample-input,.output{background:#f8fafb}a{color:#174c79;text-underline-offset:3px}li{margin:7px 0}@media(max-width:700px){main{padding:14px}pre{padding:10px}th,td{padding:6px}}</style></head><body><main><p><strong>Четно</strong> е цяло число, което се дели на 2 без остатък. За нечетно неотрицателно число остатъкът при деление на 2 е 1. Сравнението <code>n % 2 == 0</code> дава логическа стойност; == сравнява стойности за равенство.</p><figure><img style=\"width:100%;height:auto\" alt=\"Опорни понятия: Четност и делимост; Четно е цяло число, което се дели на 2 без остатък. За нечетно неотрицателно число остатъкът при деление на 2 е 1. Сравнението n % 2 == 0 дава логичес…\" src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/programming/assets/a15a2fc18dd09c14d407.svg\"><figcaption>Свържи опорните понятия с обяснението.</figcaption></figure></main></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true
+        }
+      },
+      {
+        "id": "step-7",
+        "step_content": {
+          "type": "information",
+          "title": "Провери дали число е четно",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><style>*{box-sizing:border-box}html{color-scheme:light}body{font-family:Arial,sans-serif;line-height:1.6;color:#202b33;background:#fff;margin:0}main{max-width:980px;margin:auto;padding:20px}p,li{overflow-wrap:anywhere}h2,h3{color:#183b56}h3{font-size:1.05rem}pre{padding:14px;background:#eef3f7;border:1px solid #d5e0e9;white-space:pre;overflow:auto;line-height:1.5;tab-size:4}code{font-family:Consolas,monospace}p code,li code{background:#edf2f5;padding:2px 4px}table{border-collapse:collapse;width:100%;margin:16px 0}th,td{border:1px solid #aebfca;padding:8px;text-align:left}th{background:#edf3f7}.table-scroll{overflow:auto}figure{margin:20px 0}figure img{display:block;width:100%;height:auto;min-width:0}figcaption{font-size:.92rem;color:#536576;margin-top:8px}details{border:1px solid #bbcbd5;padding:12px 15px;margin:18px 0}summary{cursor:pointer;color:#174c79}.python-alternative{background:#fafcfd}.code-grid{display:block}.note,.example,.core,.online-input,.contract{padding:12px 16px;background:#f3f7fa;border-left:4px solid #52738a;margin:16px 0}.sample-input,.output{background:#f8fafb}a{color:#174c79;text-underline-offset:3px}li{margin:7px 0}@media(max-width:700px){main{padding:14px}pre{padding:10px}th,td{padding:6px}}</style></head><body><main><p>14 = 7 * 2 + 0, затова условието е вярно. Нулата също е четна. Извеждаме резултата от проверката, без да използваме условна конструкция.</p><div class=\"code-grid main-language\"><div><h3>C#</h3><pre><code data-language=\"csharp\">using System;\n\nint n = 14;\nbool isEven = n % 2 == 0;\nConsole.WriteLine(isEven);</code></pre></div></div><details class=\"python-alternative\"><summary>Алтернатива: Python</summary><pre><code data-language=\"python\">n = 14\nis_even = n % 2 == 0\nprint(is_even)</code></pre></details><p><strong>Изход на програмата (Python и C#):</strong></p><pre class=\"output\">True</pre><figure><img style=\"width:100%;height:auto\" alt=\"Стойности в кода → Провери дали число е четно → Изход: True\" src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/programming/assets/2365659c22e06603771c.svg\"><figcaption>Входът преминава през действията в програмата до показания изход.</figcaption></figure></main></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true
+        }
+      },
+      {
+        "id": "step-9",
+        "step_content": {
+          "type": "information",
+          "title": "От секунди към часове, минути и секунди",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><style>*{box-sizing:border-box}html{color-scheme:light}body{font-family:Arial,sans-serif;line-height:1.6;color:#202b33;background:#fff;margin:0}main{max-width:980px;margin:auto;padding:20px}p,li{overflow-wrap:anywhere}h2,h3{color:#183b56}h3{font-size:1.05rem}pre{padding:14px;background:#eef3f7;border:1px solid #d5e0e9;white-space:pre;overflow:auto;line-height:1.5;tab-size:4}code{font-family:Consolas,monospace}p code,li code{background:#edf2f5;padding:2px 4px}table{border-collapse:collapse;width:100%;margin:16px 0}th,td{border:1px solid #aebfca;padding:8px;text-align:left}th{background:#edf3f7}.table-scroll{overflow:auto}figure{margin:20px 0}figure img{display:block;width:100%;height:auto;min-width:0}figcaption{font-size:.92rem;color:#536576;margin-top:8px}details{border:1px solid #bbcbd5;padding:12px 15px;margin:18px 0}summary{cursor:pointer;color:#174c79}.python-alternative{background:#fafcfd}.code-grid{display:block}.note,.example,.core,.online-input,.contract{padding:12px 16px;background:#f3f7fa;border-left:4px solid #52738a;margin:16px 0}.sample-input,.output{background:#f8fafb}a{color:#174c79;text-underline-offset:3px}li{margin:7px 0}@media(max-width:700px){main{padding:14px}pre{padding:10px}th,td{padding:6px}}</style></head><body><main><p>В един час има 3600 секунди, а в минута — 60. Пълните часове са цялото частно при деление на 3600. В останалите секунди намираме пълните минути, а последният остатък е броят секунди под 60.</p><figure><img style=\"width:100%;height:auto\" alt=\"Опорни понятия: От секунди към часове, минути и секунди; В един час има 3600 секунди, а в минута — 60. Пълните часове са цялото частно при деление на 3600. В останалите секунди намираме пълните минути, а пос…\" src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/programming/assets/7e3a0591f947acf02179.svg\"><figcaption>Свържи опорните понятия с обяснението.</figcaption></figure></main></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true
+        }
+      },
+      {
+        "id": "step-10",
+        "step_content": {
+          "type": "information",
+          "title": "Разложи продължителност",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><style>*{box-sizing:border-box}html{color-scheme:light}body{font-family:Arial,sans-serif;line-height:1.6;color:#202b33;background:#fff;margin:0}main{max-width:980px;margin:auto;padding:20px}p,li{overflow-wrap:anywhere}h2,h3{color:#183b56}h3{font-size:1.05rem}pre{padding:14px;background:#eef3f7;border:1px solid #d5e0e9;white-space:pre;overflow:auto;line-height:1.5;tab-size:4}code{font-family:Consolas,monospace}p code,li code{background:#edf2f5;padding:2px 4px}table{border-collapse:collapse;width:100%;margin:16px 0}th,td{border:1px solid #aebfca;padding:8px;text-align:left}th{background:#edf3f7}.table-scroll{overflow:auto}figure{margin:20px 0}figure img{display:block;width:100%;height:auto;min-width:0}figcaption{font-size:.92rem;color:#536576;margin-top:8px}details{border:1px solid #bbcbd5;padding:12px 15px;margin:18px 0}summary{cursor:pointer;color:#174c79}.python-alternative{background:#fafcfd}.code-grid{display:block}.note,.example,.core,.online-input,.contract{padding:12px 16px;background:#f3f7fa;border-left:4px solid #52738a;margin:16px 0}.sample-input,.output{background:#f8fafb}a{color:#174c79;text-underline-offset:3px}li{margin:7px 0}@media(max-width:700px){main{padding:14px}pre{padding:10px}th,td{padding:6px}}</style></head><body><main><p>Въведи неотрицателен общ брой секунди. Трите изходни реда означават часове, минути и секунди. При 3665 проверката е 1 * 3600 + 1 * 60 + 5 = 3665.</p><div class=\"online-input\"><p><strong>Вход за този тест — по един ред:</strong></p><pre class=\"sample-input\">3665</pre><p>След Run въведи редовете последователно в конзолата и натискай Enter. Ако програмата чака без съобщение, щракни след знака &gt; в .NET Fiddle; за Python използвай Output на Programiz. Показаните по-долу изходни редове не включват въведения от теб текст.</p></div><div class=\"code-grid main-language\"><div><h3>C#</h3><pre><code data-language=\"csharp\">using System;\n\nint totalSeconds = int.Parse(Console.ReadLine() ?? \"\");\nint hours = totalSeconds / 3600;\nint remaining = totalSeconds % 3600;\nint minutes = remaining / 60;\nint seconds = remaining % 60;\nConsole.WriteLine(hours);\nConsole.WriteLine(minutes);\nConsole.WriteLine(seconds);</code></pre></div></div><details class=\"python-alternative\"><summary>Алтернатива: Python</summary><pre><code data-language=\"python\">total_seconds = int(input())\nhours = total_seconds // 3600\nremaining = total_seconds % 3600\nminutes = remaining // 60\nseconds = remaining % 60\nprint(hours)\nprint(minutes)\nprint(seconds)</code></pre></details><p><strong>Изход на програмата (Python и C#):</strong></p><pre class=\"output\">1\n1\n5</pre><figure><img style=\"width:100%;height:auto\" alt=\"Вход: 3665 → Разложи продължителност → Изход: 1 1 5\" src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/programming/assets/56cd0e764aa2686ae01a.svg\"><figcaption>Входът преминава през действията в програмата до показания изход.</figcaption></figure></main></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true
+        }
+      },
+      {
+        "id": "step-11",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Проследи новия тест",
+          "instruction": "<h3>C#</h3><pre><code data-language=\"csharp\">using System;\n\nint totalSeconds = int.Parse(Console.ReadLine() ?? &quot;&quot;);\nint hours = totalSeconds / 3600;\nint remaining = totalSeconds % 3600;\nint minutes = remaining / 60;\nint seconds = remaining % 60;\nConsole.WriteLine(hours);\nConsole.WriteLine(minutes);\nConsole.WriteLine(seconds);</code></pre><details class=\"python-alternative\"><summary>Алтернатива: Python</summary><pre><code data-language=\"python\">total_seconds = int(input())\nhours = total_seconds // 3600\nremaining = total_seconds % 3600\nminutes = remaining // 60\nseconds = remaining % 60\nprint(hours)\nprint(minutes)\nprint(seconds)</code></pre></details><p>Проследи показаната програма при този вход, подаван по един ред:</p><pre>0</pre><p>Запиши очаквания изход и обясни кои изчисления или проверки водят до него.</p>",
+          "instruction_format": "html",
+          "reference_answer": "<p><strong>Очакван изход:</strong></p><pre>0\n0\n0</pre><p>0/3600 дава 0 часа; остатъкът е 0. Минутите и секундите също са 0.</p>"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true,
+          "ai_feedback": false,
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "step-12",
+        "step_content": {
+          "type": "information",
+          "title": "Отделяне на десетични цифри",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><style>*{box-sizing:border-box}html{color-scheme:light}body{font-family:Arial,sans-serif;line-height:1.6;color:#202b33;background:#fff;margin:0}main{max-width:980px;margin:auto;padding:20px}p,li{overflow-wrap:anywhere}h2,h3{color:#183b56}h3{font-size:1.05rem}pre{padding:14px;background:#eef3f7;border:1px solid #d5e0e9;white-space:pre;overflow:auto;line-height:1.5;tab-size:4}code{font-family:Consolas,monospace}p code,li code{background:#edf2f5;padding:2px 4px}table{border-collapse:collapse;width:100%;margin:16px 0}th,td{border:1px solid #aebfca;padding:8px;text-align:left}th{background:#edf3f7}.table-scroll{overflow:auto}figure{margin:20px 0}figure img{display:block;width:100%;height:auto;min-width:0}figcaption{font-size:.92rem;color:#536576;margin-top:8px}details{border:1px solid #bbcbd5;padding:12px 15px;margin:18px 0}summary{cursor:pointer;color:#174c79}.python-alternative{background:#fafcfd}.code-grid{display:block}.note,.example,.core,.online-input,.contract{padding:12px 16px;background:#f3f7fa;border-left:4px solid #52738a;margin:16px 0}.sample-input,.output{background:#f8fafb}a{color:#174c79;text-underline-offset:3px}li{margin:7px 0}@media(max-width:700px){main{padding:14px}pre{padding:10px}th,td{padding:6px}}</style></head><body><main><p>За неотрицателно цяло n последната цифра е n % 10. Целочисленото деление на 10 премахва последната цифра. Ако искаме цифрата на десетиците, първо премахваме единиците, а после вземаме остатъка при деление на 10.</p><figure><img style=\"width:100%;height:auto\" alt=\"Опорни понятия: Отделяне на десетични цифри; За неотрицателно цяло n последната цифра е n % 10. Целочисленото деление на 10 премахва последната цифра. Ако искаме цифрата на десетиците, първо прем…\" src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/programming/assets/5737304f318e15dbd6a6.svg\"><figcaption>Свържи опорните понятия с обяснението.</figcaption></figure></main></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true
+        }
+      },
+      {
+        "id": "step-13",
+        "step_content": {
+          "type": "information",
+          "title": "Намери цифрите на 473",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><style>*{box-sizing:border-box}html{color-scheme:light}body{font-family:Arial,sans-serif;line-height:1.6;color:#202b33;background:#fff;margin:0}main{max-width:980px;margin:auto;padding:20px}p,li{overflow-wrap:anywhere}h2,h3{color:#183b56}h3{font-size:1.05rem}pre{padding:14px;background:#eef3f7;border:1px solid #d5e0e9;white-space:pre;overflow:auto;line-height:1.5;tab-size:4}code{font-family:Consolas,monospace}p code,li code{background:#edf2f5;padding:2px 4px}table{border-collapse:collapse;width:100%;margin:16px 0}th,td{border:1px solid #aebfca;padding:8px;text-align:left}th{background:#edf3f7}.table-scroll{overflow:auto}figure{margin:20px 0}figure img{display:block;width:100%;height:auto;min-width:0}figcaption{font-size:.92rem;color:#536576;margin-top:8px}details{border:1px solid #bbcbd5;padding:12px 15px;margin:18px 0}summary{cursor:pointer;color:#174c79}.python-alternative{background:#fafcfd}.code-grid{display:block}.note,.example,.core,.online-input,.contract{padding:12px 16px;background:#f3f7fa;border-left:4px solid #52738a;margin:16px 0}.sample-input,.output{background:#f8fafb}a{color:#174c79;text-underline-offset:3px}li{margin:7px 0}@media(max-width:700px){main{padding:14px}pre{padding:10px}th,td{padding:6px}}</style></head><body><main><p>Примерът е за число от 0 до 999. Изходът е в ред единици, десетици, стотици. За по-дълго число n / 100 в C# или n // 100 в Python няма непременно да е една цифра.</p><div class=\"code-grid main-language\"><div><h3>C#</h3><pre><code data-language=\"csharp\">using System;\n\nint n = 473;\nint ones = n % 10;\nint tens = (n / 10) % 10;\nint hundreds = n / 100;\nConsole.WriteLine(ones);\nConsole.WriteLine(tens);\nConsole.WriteLine(hundreds);</code></pre></div></div><details class=\"python-alternative\"><summary>Алтернатива: Python</summary><pre><code data-language=\"python\">n = 473\nones = n % 10\ntens = (n // 10) % 10\nhundreds = n // 100\nprint(ones)\nprint(tens)\nprint(hundreds)</code></pre></details><p><strong>Изход на програмата (Python и C#):</strong></p><pre class=\"output\">3\n7\n4</pre><figure><img style=\"width:100%;height:auto\" alt=\"Стойности в кода → Намери цифрите на 473 → Изход: 3 7 4\" src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/programming/assets/ef40a60fd3bb64558331.svg\"><figcaption>Входът преминава през действията в програмата до показания изход.</figcaption></figure><details><summary>Справка</summary><p><a href=\"https://docs.python.org/3/reference/expressions.html#binary-arithmetic-operations\">Python: деление и остатък</a> · <a href=\"https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/operators/arithmetic-operators\">C#: целочислени операции</a></p></details></main></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true
+        }
+      },
+      {
+        "id": "step-15",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Предвиди резултата",
+          "instruction": "<p>Работи на C#; ако избираш Python, използвай неговия вариант. Първо запиши очакването си, после провери.</p><p>За 47 // 8 в Python и 47 / 8 с int в C# предвиди частното и остатъка.</p>",
+          "instruction_format": "html",
+          "reference_answer": "<p>47 / 8 с цели числа дава частно 5; остатъкът е 7. Проверка: 5 × 8 + 7 = 47.</p>"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true,
+          "ai_feedback": false,
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "step-16",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Поправи решението",
+          "instruction": "<p>Работи на C#; ако избираш Python, използвай неговия вариант. Първо запиши очакването си, после провери.</p><p>Разгледай умишлено грешния фрагмент:</p><pre><code>int totalSeconds = 3665;\nint hours = totalSeconds / 3600;\nint minutes = totalSeconds / 60;</code></pre><p>За 3665 секунди очакваме 1 час, 1 оставаща минута и 5 секунди. Коя стойност в този фрагмент не отговаря на очакването? Поправи формулата за оставащите минути.</p>",
+          "instruction_format": "html",
+          "reference_answer": "<p>Във фрагмента minutes става 61, но търсим само минутите след отделяне на часовете. За 3665 секунди остават 65 секунди след първия час.</p><h3>Пример на C#</h3><pre><code data-language=\"csharp\">using System;\nint totalSeconds = 3665;\nint hours = totalSeconds / 3600;\nint minutes = (totalSeconds % 3600) / 60;\nConsole.WriteLine(minutes);</code></pre><h3>Python алтернатива</h3><pre><code data-language=\"python\">total_seconds = 3665\nhours = total_seconds // 3600\nminutes = (total_seconds % 3600) // 60\nprint(minutes)</code></pre><p><strong>Самопроверка:</strong> Поправеният фрагмент показва 1. Първо отделяш часовете, после делиш останалото на 60.</p>"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true,
+          "ai_feedback": false,
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "step-17",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Създай самостоятелно решение",
+          "instruction": "<p>Работи на C#; ако избираш Python, използвай неговия вариант. Първо запиши очакването си, после провери.</p><p>Прочети неотрицателна продължителност до 100000 секунди. Изведи часове, оставащи минути и оставащи секунди, всяко на отделен ред.</p><div class=\"contract\"><p><strong>Вход за проверка:</strong></p><pre>125</pre><p><strong>Очакван изход:</strong></p><pre>0\n2\n5</pre></div><p><strong>Самопроверка:</strong> обясни защо избраните действия решават задачата, сравни точния изход и добави поне един различен допустим случай. В задачите с конзолен вход извеждай само поисканите резултати.</p><p>Предай целия код в полето за отговор — основно на C# или на Python, ако избираш алтернативата. Добави резултата от проверката.</p>",
+          "instruction_format": "html",
+          "reference_answer": "<p>За 125 секунди резултатът е 0, 2, 5 на отделни редове.</p><h3>Пример на C#</h3><pre><code data-language=\"csharp\">using System;\nint totalSeconds = int.Parse(Console.ReadLine() ?? &quot;&quot;);\nint hours = totalSeconds / 3600;\nint minutes = (totalSeconds % 3600) / 60;\nint seconds = totalSeconds % 60;\nConsole.WriteLine(hours);\nConsole.WriteLine(minutes);\nConsole.WriteLine(seconds);</code></pre><h3>Python алтернатива</h3><pre><code data-language=\"python\">total_seconds = int(input())\nhours = total_seconds // 3600\nminutes = (total_seconds % 3600) // 60\nseconds = total_seconds % 60\nprint(hours)\nprint(minutes)\nprint(seconds)</code></pre><p><strong>Самопроверка:</strong> Провери 0 → 0,0,0; 3600 → 1,0,0; 3665 → 1,1,5. Минутите и секундите са под 60.</p>"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true,
+          "ai_feedback": false,
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "step-18",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Приложи в още ситуации — задача 1",
+          "instruction": "<p>Провери четността на 0, 9 и 20 чрез остатък.</p>",
+          "instruction_format": "html",
+          "reference_answer": "<p>Остатъците са 0, 1, 0: четно, нечетно, четно.</p>"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true,
+          "ai_feedback": false,
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "step-19",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Приложи в още ситуации — задача 2",
+          "instruction": "<p>Намери сбора на цифрите на 508, като първо ги отделиш.</p>",
+          "instruction_format": "html",
+          "reference_answer": "<p>5 + 0 + 8 = 13.</p>"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true,
+          "ai_feedback": false,
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "step-20",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Приложи в още ситуации — задача 3",
+          "instruction": "<p>Кое е грешно в твърдението „% 10 връща първата цифра“?</p>",
+          "instruction_format": "html",
+          "reference_answer": "<p>За неотрицателно число % 10 дава най-дясната десетична цифра.</p>"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true,
+          "ai_feedback": false,
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "step-21",
+        "step_content": {
+          "type": "information",
+          "title": "Какво да запомниш",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><style>*{box-sizing:border-box}html{color-scheme:light}body{font-family:Arial,sans-serif;line-height:1.6;color:#202b33;background:#fff;margin:0}main{max-width:980px;margin:auto;padding:20px}p,li{overflow-wrap:anywhere}h2,h3{color:#183b56}h3{font-size:1.05rem}pre{padding:14px;background:#eef3f7;border:1px solid #d5e0e9;white-space:pre;overflow:auto;line-height:1.5;tab-size:4}code{font-family:Consolas,monospace}p code,li code{background:#edf2f5;padding:2px 4px}table{border-collapse:collapse;width:100%;margin:16px 0}th,td{border:1px solid #aebfca;padding:8px;text-align:left}th{background:#edf3f7}.table-scroll{overflow:auto}figure{margin:20px 0}figure img{display:block;width:100%;height:auto;min-width:0}figcaption{font-size:.92rem;color:#536576;margin-top:8px}details{border:1px solid #bbcbd5;padding:12px 15px;margin:18px 0}summary{cursor:pointer;color:#174c79}.python-alternative{background:#fafcfd}.code-grid{display:block}.note,.example,.core,.online-input,.contract{padding:12px 16px;background:#f3f7fa;border-left:4px solid #52738a;margin:16px 0}.sample-input,.output{background:#f8fafb}a{color:#174c79;text-underline-offset:3px}li{margin:7px 0}@media(max-width:700px){main{padding:14px}pre{padding:10px}th,td{padding:6px}}</style></head><body><main><ol><li>Цялото частно брои пълните групи.</li><li>Остатъкът показва останалото и е по-малък от положителния делител.</li><li>Проверявай n = q × d + r.</li><li>За оставащи минути използвай остатъка след отделяне на часовете.</li><li>При отрицателни числа правилата на C# и Python се различават.</li></ol><figure><img style=\"width:100%;height:auto\" alt=\"29 предмета → 4 групи по 6 → Остават 5\" src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/programming/assets/3a1a6ff12b0031787ab3.svg\"><figcaption>Свържи наученото в една обща картина.</figcaption></figure></main></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true
+        }
+      }
+    ]
+  },
+  "mission_rules": {
+    "allow_back_navigation": true,
+    "show_progress_panel": true
+  }
+}

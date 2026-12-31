@@ -1,0 +1,131 @@
+{
+  "mission_version": 4,
+  "mission_id": "9d14f4cb-80cf-41dc-b3c3-ed8d02bf444a",
+  "next_mission_id": "2a4f7d06-f1e5-405a-9aa6-8a3d5addc8d3",
+  "mission_content": {
+    "title": "Контролна работа върху условни конструкции",
+    "description": "Учебна мисия с обяснения, конкретни проверки и предварително зададена обратна връзка. C# е основен език, Python е алтернатива.",
+    "class_name": "11. клас",
+    "subject": "Програмиране",
+    "category": "Основи на програмирането",
+    "lesson": "44. Контролна работа върху условни конструкции",
+    "content_format": "html",
+    "steps": [
+      {
+        "id": "step-1",
+        "step_content": {
+          "type": "information",
+          "title": "За какво е този урок?",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><style>*{box-sizing:border-box}html{color-scheme:light}body{font-family:Arial,sans-serif;line-height:1.6;color:#202b33;background:#fff;margin:0}main{max-width:980px;margin:auto;padding:20px}p,li{overflow-wrap:anywhere}h2,h3{color:#183b56}h3{font-size:1.05rem}pre{padding:14px;background:#eef3f7;border:1px solid #d5e0e9;white-space:pre;overflow:auto;line-height:1.5;tab-size:4}code{font-family:Consolas,monospace}p code,li code{background:#edf2f5;padding:2px 4px}table{border-collapse:collapse;width:100%;margin:16px 0}th,td{border:1px solid #aebfca;padding:8px;text-align:left}th{background:#edf3f7}.table-scroll{overflow:auto}figure{margin:20px 0}figure img{display:block;width:100%;height:auto;min-width:0}figcaption{font-size:.92rem;color:#536576;margin-top:8px}details{border:1px solid #bbcbd5;padding:12px 15px;margin:18px 0}summary{cursor:pointer;color:#174c79}.python-alternative{background:#fafcfd}.code-grid{display:block}.note,.example,.core,.online-input,.contract{padding:12px 16px;background:#f3f7fa;border-left:4px solid #52738a;margin:16px 0}.sample-input,.output{background:#f8fafb}a{color:#174c79;text-underline-offset:3px}li{margin:7px 0}@media(max-width:700px){main{padding:14px}pre{padding:10px}th,td{padding:6px}}</style></head><body><main><p class=\"note\"><strong>Време: 80 минути.</strong> Първите 25 минути решавай теоретичните задачи и проследяването писмено, без стартиране на кода. Останалите 55 минути използвай компютър за задача 3 и за тестовете. Разрешени са изучените справочни страници, без готови решения или генериране на отговори. Работи на C# в .NET Fiddle или избери Python в Programiz. Не се изискват две реализации на една задача. Всеки пример заменя предишния код в съответния редактор. Съхрани решенията и тестовите резултати в определеното място за предаване, преди да затвориш страниците.</p><p>Точките за общите теоретични задачи се дават веднъж за съответното умение. Програмната задача се оценява в избрания език по едни и същи критерии. Правилният алгоритъм получава съответните точки и при единична синтактична грешка; различни коректни решения са равностойни. Обяснена последваща сметка с по-ранна грешна стойност не губи повторно точки за същата причина.</p><p class=\"lead\">Контролна работа върху сравнения, логически оператори, if, вложени условия и многовариантен избор. Работи самостоятелно и показвай причината за всеки избран клон.</p><aside class=\"online-lab\" aria-label=\"Работа онлайн\"><p><strong>Основна работа:</strong> <a href=\"https://dotnetfiddle.net/\">C# — .NET Fiddle</a>. <strong>Алтернатива:</strong> <a href=\"https://www.programiz.com/python-programming/online-compiler/\">Python — Programiz</a>.</p><details><summary>Как да изпълниш пример</summary><p>Замени целия код в съответния редактор с примера за избрания език и натисни Run. В .NET Fiddle избери Language: C#, Project Type: Console, съвременна .NET версия и Auto Run: No. Примерите използват кратък C# запис; не ги вмъквай в предварителния Main. В Programiz използвай main.py и Output. При вход въвеждай всяка стойност в конзолата на отделен ред с Enter.</p></details></aside><p><strong>Общо: 30 точки.</strong> Покажи проследяването и обоснови избраните конструкции. При четене на код предвиди резултата, преди да го изпълниш. За задачите за съставяне дай решения на избрания език — C# или Python.</p><figure><img style=\"width:100%;height:auto\" alt=\"Вход → Допустимост и избор → Очакван изход\" src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/programming/assets/ce4551747c6f4c4aaf37.svg\"><figcaption>Проследи основната връзка в темата.</figcaption></figure></main></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true
+        }
+      },
+      {
+        "id": "step-2",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Логически изрази — 4 точки",
+          "instruction": "<p>За x = 10 намери стойността на (x &gt;= 10) И (x &lt; 20) и на (x &lt; 10) ИЛИ (x &gt; 20). Запиши двата израза в избрания език. За всеки израз: правилен синтаксис — 1 т.; резултат с обяснение — 1 т.</p>",
+          "instruction_format": "html",
+          "reference_answer": "<p>За x=10: първият израз е True, защото 10>=10 и 10<20. Вторият е False, защото нито 10<10, нито 10>20. C#: (x >= 10) && (x < 20); (x < 10) || (x > 20). Python: (x >= 10) and (x < 20); (x < 10) or (x > 20).</p>"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true,
+          "ai_feedback": false,
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "step-3",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Проследяване — 6 точки",
+          "instruction": "<div class=\"code-grid main-language\"><div><h3>C#</h3><pre><code data-language=\"csharp\">using System;\n\nint n = 15;\nif (n &gt;= 12)\n{\n    Console.WriteLine(\"A\");\n}\nif (n % 3 == 0)\n{\n    Console.WriteLine(\"B\");\n}\nelse\n{\n    Console.WriteLine(\"C\");\n}</code></pre></div></div><details class=\"python-alternative\"><summary>Алтернатива: Python</summary><pre><code data-language=\"python\">n = 15\nif n &gt;= 12:\n    print(\"A\")\nif n % 3 == 0:\n    print(\"B\")\nelse:\n    print(\"C\")</code></pre></details><p>За показания код запиши всички изходни редове, стойността на всяка извършена проверка и обясни дали двете if са независими. Изход — 2 т.; проверки — 2 т.; обяснение — 2 т.</p>",
+          "instruction_format": "html",
+          "reference_answer": "<p>При n=15 първото независимо if n>=12 е вярно и показва A. Второто if n%3==0 също е вярно и показва B. Неговото else не се изпълнява. Двете проверки са независими; изходът е A и B на два реда.</p>"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true,
+          "ai_feedback": false,
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "step-4",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Състави програма — 12 точки",
+          "instruction": "<p>Прочети цяло количество от −100 до 100. Отрицателно количество е недопустимо. При брой под 8 цената за брой е 6, при 8–15 — 5, а при поне 16 — 4. Цената се прилага върху всички бройки. Дай една програма на C# или Python, която показва общата цена или съобщение за невалидност. За избраната реализация: вход — 2 т.; допустимост — 2 т.; правилни диапазони — 4 т.; пресмятане — 2 т.; изход — 2 т.</p>",
+          "instruction_format": "html",
+          "reference_answer": "<p>Първо се отхвърля отрицателният брой. За допустимия вход се избира цена за всички бройки. Оценява се един избран език: вход2т, допустимост2т, диапазони4т, пресмятане2т, изход2т.</p><h3>Пример на C#</h3><pre><code data-language=\"csharp\">using System;\nusing System.Globalization;\n\nint n = int.Parse(Console.ReadLine() ?? &quot;&quot;);\nif (n &lt; 0) { Console.WriteLine(&quot;Невалиден брой&quot;); }\nelse if (n &lt; 8) { Console.WriteLine(n * 6); }\nelse if (n &lt; 16) { Console.WriteLine(n * 5); }\nelse { Console.WriteLine(n * 4); }</code></pre><h3>Python алтернатива</h3><pre><code data-language=\"python\">n = int(input())\nif n &lt; 0:\n    print(&#x27;Невалиден брой&#x27;)\nelif n &lt; 8:\n    print(n * 6)\nelif n &lt; 16:\n    print(n * 5)\nelse:\n    print(n * 4)</code></pre><p><strong>Самопроверка:</strong> Тестове: −1 → Невалиден брой; 7 → 42; 8 → 40; 15 → 75; 16 → 64. Нулата е допустима и дава0.</p>"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true,
+          "ai_feedback": false,
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "step-5",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Меню — 4 точки",
+          "instruction": "<p>Опиши меню с избор 1 за проверка на четност, 2 за проверка на знак и 0 за край. Посочи случая по подразбиране в избрания език и защо е нужен. Меню и случаи — 2 т.; обработка на непознат номер — 2 т.</p>",
+          "instruction_format": "html",
+          "reference_answer": "<p>Показваме 1 — четност, 2 — знак, 0 — край. При 1 се проверява остатъкът при деление на2; при2 се различават отрицателно, нула и положително. В C# default обработва непознат номер, в Python това е case _. Той е нужен за разбираемо съобщение при избор извън0,1,2. Не замества преобразуването на нечислов текст.</p>"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true,
+          "ai_feedback": false,
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "step-6",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Тестови случаи — 4 точки",
+          "instruction": "<p>За програмата за количество избери четири входа, които проверяват различни граници или невалидност. За всеки запиши очакван резултат и кратко обяснение. По 1 т. за смислен тест с правилно очакване.</p>",
+          "instruction_format": "html",
+          "reference_answer": "<p>Възможен набор от четири смислени теста: −1 → Невалиден брой (недопустимост); 7 → 42 (последна стойност преди8); 8 → 40 (нов диапазон); 16 → 64 (нов диапазон при16). Приема се и друг набор, ако проверява различни граници/невалидност с правилни очаквания и обяснения.</p>"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true,
+          "ai_feedback": false,
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "step-7",
+        "step_content": {
+          "type": "information",
+          "title": "Какво да запомниш",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><style>*{box-sizing:border-box}html{color-scheme:light}body{font-family:Arial,sans-serif;line-height:1.6;color:#202b33;background:#fff;margin:0}main{max-width:980px;margin:auto;padding:20px}p,li{overflow-wrap:anywhere}h2,h3{color:#183b56}h3{font-size:1.05rem}pre{padding:14px;background:#eef3f7;border:1px solid #d5e0e9;white-space:pre;overflow:auto;line-height:1.5;tab-size:4}code{font-family:Consolas,monospace}p code,li code{background:#edf2f5;padding:2px 4px}table{border-collapse:collapse;width:100%;margin:16px 0}th,td{border:1px solid #aebfca;padding:8px;text-align:left}th{background:#edf3f7}.table-scroll{overflow:auto}figure{margin:20px 0}figure img{display:block;width:100%;height:auto;min-width:0}figcaption{font-size:.92rem;color:#536576;margin-top:8px}details{border:1px solid #bbcbd5;padding:12px 15px;margin:18px 0}summary{cursor:pointer;color:#174c79}.python-alternative{background:#fafcfd}.code-grid{display:block}.note,.example,.core,.online-input,.contract{padding:12px 16px;background:#f3f7fa;border-left:4px solid #52738a;margin:16px 0}.sample-input,.output{background:#f8fafb}a{color:#174c79;text-underline-offset:3px}li{margin:7px 0}@media(max-width:700px){main{padding:14px}pre{padding:10px}th,td{padding:6px}}</style></head><body><main><ol><li>Разграничай независимите проверки от една верига.</li><li>Обосновавай избраната конструкция и път.</li><li>Проверявай допустимостта преди пресмятане.</li><li>Избирай тестове, които достигат различни граници и клонове.</li></ol><figure><img style=\"width:100%;height:auto\" alt=\"Вход → Допустимост и избор → Очакван изход\" src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/programming/assets/ce4551747c6f4c4aaf37.svg\"><figcaption>Свържи наученото в една обща картина.</figcaption></figure></main></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true
+        }
+      }
+    ]
+  },
+  "mission_rules": {
+    "allow_back_navigation": true,
+    "show_progress_panel": true
+  }
+}

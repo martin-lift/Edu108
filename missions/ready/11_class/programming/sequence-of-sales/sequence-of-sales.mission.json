@@ -1,0 +1,264 @@
+{
+  "mission_version": 4,
+  "mission_id": "d5f7adc4-470e-4e90-aace-1888eae587db",
+  "next_mission_id": "d3d0d624-56e5-4aa8-a350-f5de7e8a1126",
+  "mission_content": {
+    "title": "Обработка на поредица от продажби чрез цикъл. Упражнение",
+    "description": "Учебна мисия с обяснения, конкретни проверки и предварително зададена обратна връзка. C# е основен език, Python е алтернатива.",
+    "class_name": "11. клас",
+    "subject": "Програмиране",
+    "category": "Основи на програмирането",
+    "lesson": "55. Обработка на поредица от продажби чрез цикъл. Упражнение",
+    "content_format": "html",
+    "steps": [
+      {
+        "id": "step-1",
+        "step_content": {
+          "type": "information",
+          "title": "За какво е този урок?",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><style>*{box-sizing:border-box}html{color-scheme:light}body{font-family:Arial,sans-serif;line-height:1.6;color:#202b33;background:#fff;margin:0}main{max-width:980px;margin:auto;padding:20px}p,li{overflow-wrap:anywhere}h2,h3{color:#183b56}h3{font-size:1.05rem}pre{padding:14px;background:#eef3f7;border:1px solid #d5e0e9;white-space:pre;overflow:auto;line-height:1.5;tab-size:4}code{font-family:Consolas,monospace}p code,li code{background:#edf2f5;padding:2px 4px}table{border-collapse:collapse;width:100%;margin:16px 0}th,td{border:1px solid #aebfca;padding:8px;text-align:left}th{background:#edf3f7}.table-scroll{overflow:auto}figure{margin:20px 0}figure img{display:block;width:100%;height:auto;min-width:0}figcaption{font-size:.92rem;color:#536576;margin-top:8px}details{border:1px solid #bbcbd5;padding:12px 15px;margin:18px 0}summary{cursor:pointer;color:#174c79}.python-alternative{background:#fafcfd}.code-grid{display:block}.note,.example,.core,.online-input,.contract{padding:12px 16px;background:#f3f7fa;border-left:4px solid #52738a;margin:16px 0}.sample-input,.output{background:#f8fafb}a{color:#174c79;text-underline-offset:3px}li{margin:7px 0}@media(max-width:700px){main{padding:14px}pre{padding:10px}th,td{padding:6px}}</style></head><body><main><p class=\"lead\"><strong>Оборот</strong> в тази задача е сборът от сумите на допустимите продажби. Ще обединим сигнал за край, натрупване на оборот и условно броене. За упражнението сумите са цели парични единици.</p><aside class=\"online-lab\" aria-label=\"Работа онлайн\"><p><strong>Основна работа:</strong> <a href=\"https://dotnetfiddle.net/\">C# — .NET Fiddle</a>. <strong>Алтернатива:</strong> <a href=\"https://www.programiz.com/python-programming/online-compiler/\">Python — Programiz</a>.</p><details><summary>Как да изпълниш пример</summary><p>Замени целия код в съответния редактор с примера за избрания език и натисни Run. В .NET Fiddle избери Language: C#, Project Type: Console, съвременна .NET версия и Auto Run: No. Примерите използват кратък C# запис; не ги вмъквай в предварителния Main. В Programiz използвай main.py и Output. При вход въвеждай всяка стойност в конзолата на отделен ред с Enter.</p></details></aside><p><strong>Цел:</strong> Да разграничиш край, невалидна сума и допустима продажба.</p><figure><img style=\"width:100%;height:auto\" alt=\"Ред от входа → Край или проверка → Оборот и брой → Нов ред\" src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/programming/assets/a736fcee65c19249b874.svg\"><figcaption>Проследи основната връзка в темата.</figcaption></figure></main></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true
+        }
+      },
+      {
+        "id": "step-2",
+        "step_content": {
+          "type": "information",
+          "title": "Ясен договор за вход",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><style>*{box-sizing:border-box}html{color-scheme:light}body{font-family:Arial,sans-serif;line-height:1.6;color:#202b33;background:#fff;margin:0}main{max-width:980px;margin:auto;padding:20px}p,li{overflow-wrap:anywhere}h2,h3{color:#183b56}h3{font-size:1.05rem}pre{padding:14px;background:#eef3f7;border:1px solid #d5e0e9;white-space:pre;overflow:auto;line-height:1.5;tab-size:4}code{font-family:Consolas,monospace}p code,li code{background:#edf2f5;padding:2px 4px}table{border-collapse:collapse;width:100%;margin:16px 0}th,td{border:1px solid #aebfca;padding:8px;text-align:left}th{background:#edf3f7}.table-scroll{overflow:auto}figure{margin:20px 0}figure img{display:block;width:100%;height:auto;min-width:0}figcaption{font-size:.92rem;color:#536576;margin-top:8px}details{border:1px solid #bbcbd5;padding:12px 15px;margin:18px 0}summary{cursor:pointer;color:#174c79}.python-alternative{background:#fafcfd}.code-grid{display:block}.note,.example,.core,.online-input,.contract{padding:12px 16px;background:#f3f7fa;border-left:4px solid #52738a;margin:16px 0}.sample-input,.output{background:#f8fafb}a{color:#174c79;text-underline-offset:3px}li{margin:7px 0}@media(max-width:700px){main{padding:14px}pre{padding:10px}th,td{padding:6px}}</style></head><body><main><p>Въвеждат се неотрицателни суми на продажби. −1 означава край и не е продажба. Друга отрицателна стойност е невалидна и не участва в резултатите. Нулата е допустима продажба с нулева стойност и увеличава броя.</p><p>Търсим общ оборот, брой допустими продажби и брой продажби над 100. Използвай до 100 суми от 0 до 100000, така че натрупването да се побира в C# int.</p><figure><img style=\"width:100%;height:auto\" alt=\"Опорни понятия: Ясен договор за вход; Въвеждат се неотрицателни суми на продажби. −1 означава край и не е продажба. Друга отрицателна стойност е невалидна и не участва в резултатите. Нулат…\" src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/programming/assets/331a53710f6524bd01e7.svg\"><figcaption>Свържи опорните понятия с обяснението.</figcaption></figure></main></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true
+        }
+      },
+      {
+        "id": "step-3",
+        "step_content": {
+          "type": "multiple_choice",
+          "title": "Различи трите случая",
+          "instruction": "<p>При сигнал −1 кои твърдения са верни?</p><p>Избери всички верни твърдения.</p>",
+          "instruction_format": "html",
+          "options": [
+            {
+              "id": "option-1",
+              "text": "−1 приключва входа и не е продажба."
+            },
+            {
+              "id": "option-2",
+              "text": "Друга отрицателна стойност е невалидна."
+            },
+            {
+              "id": "option-3",
+              "text": "0 е допустима продажба с нулева стойност."
+            },
+            {
+              "id": "option-4",
+              "text": "Броят включва допустимите продажби, включително нулевата."
+            },
+            {
+              "id": "option-5",
+              "text": "Сигналът увеличава броя продажби с 1."
+            },
+            {
+              "id": "option-6",
+              "text": "Отрицателната невалидна сума намалява оборота."
+            }
+          ],
+          "correct_option_ids": [
+            "option-1",
+            "option-2",
+            "option-3",
+            "option-4"
+          ],
+          "feedback": "Сигналът, невалидната сума и допустимата продажба са различни случаи. Натрупването се отнася само за допустимите продажби."
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true
+        }
+      },
+      {
+        "id": "step-4",
+        "step_content": {
+          "type": "information",
+          "title": "Натрупай оборот и броячи",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><style>*{box-sizing:border-box}html{color-scheme:light}body{font-family:Arial,sans-serif;line-height:1.6;color:#202b33;background:#fff;margin:0}main{max-width:980px;margin:auto;padding:20px}p,li{overflow-wrap:anywhere}h2,h3{color:#183b56}h3{font-size:1.05rem}pre{padding:14px;background:#eef3f7;border:1px solid #d5e0e9;white-space:pre;overflow:auto;line-height:1.5;tab-size:4}code{font-family:Consolas,monospace}p code,li code{background:#edf2f5;padding:2px 4px}table{border-collapse:collapse;width:100%;margin:16px 0}th,td{border:1px solid #aebfca;padding:8px;text-align:left}th{background:#edf3f7}.table-scroll{overflow:auto}figure{margin:20px 0}figure img{display:block;width:100%;height:auto;min-width:0}figcaption{font-size:.92rem;color:#536576;margin-top:8px}details{border:1px solid #bbcbd5;padding:12px 15px;margin:18px 0}summary{cursor:pointer;color:#174c79}.python-alternative{background:#fafcfd}.code-grid{display:block}.note,.example,.core,.online-input,.contract{padding:12px 16px;background:#f3f7fa;border-left:4px solid #52738a;margin:16px 0}.sample-input,.output{background:#f8fafb}a{color:#174c79;text-underline-offset:3px}li{margin:7px 0}@media(max-width:700px){main{padding:14px}pre{padding:10px}th,td{padding:6px}}</style></head><body><main><p>Стойността −1 се проверява преди обработката. Новият вход е след двата клона, затова след невалидна сума също се придвижваме напред.</p><div class=\"online-input\"><p><strong>Вход за този тест — по един ред:</strong></p><pre class=\"sample-input\">100\n150\n0\n-2\n50\n-1</pre><p>След Run въведи редовете последователно в конзолата и натискай Enter. Ако програмата чака без съобщение, щракни след знака &gt; в .NET Fiddle; за Python използвай Output на Programiz. Показаните по-долу изходни редове не включват въведения от теб текст.</p></div><div class=\"code-grid main-language\"><div><h3>C#</h3><pre><code data-language=\"csharp\">using System;\n\nint total = 0;\nint count = 0;\nint largeCount = 0;\nint amount = int.Parse(Console.ReadLine() ?? \"\");\nwhile (amount != -1)\n{\n    if (amount &lt; 0)\n    {\n        Console.WriteLine(\"Невалидна сума\");\n    }\n    else\n    {\n        total = total + amount;\n        count = count + 1;\n        if (amount &gt; 100)\n        {\n            largeCount = largeCount + 1;\n        }\n    }\n    amount = int.Parse(Console.ReadLine() ?? \"\");\n}\nConsole.WriteLine(total);\nConsole.WriteLine(count);\nConsole.WriteLine(largeCount);</code></pre></div></div><details class=\"python-alternative\"><summary>Алтернатива: Python</summary><pre><code data-language=\"python\">total = 0\ncount = 0\nlarge_count = 0\namount = int(input())\nwhile amount != -1:\n    if amount &lt; 0:\n        print(\"Невалидна сума\")\n    else:\n        total = total + amount\n        count = count + 1\n        if amount &gt; 100:\n            large_count = large_count + 1\n    amount = int(input())\nprint(total)\nprint(count)\nprint(large_count)</code></pre></details><p><strong>Изход на програмата (Python и C#):</strong></p><pre class=\"output\">Невалидна сума\n300\n4\n1</pre><figure><img style=\"width:100%;height:auto\" alt=\"Вход: 100, 150, 0, -2, 50, -1 → Натрупай оборот и броячи → Изход: Невалидна сума 300 4 1\" src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/programming/assets/89ae5c429a12098ad8b7.svg\"><figcaption>Входът преминава през действията в програмата до показания изход.</figcaption></figure></main></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true
+        }
+      },
+      {
+        "id": "step-5",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Проследи конкретния вариант",
+          "instruction": "<p>Проследи този вариант, преди да го изпълниш. Запиши точните изходни редове и обясни кои промени или проверки ги получават.</p><p><strong>C#:</strong></p><pre><code data-language=\"csharp\">using System;\n\nint total = 0;\nint count = 0;\nint largeCount = 0;\nint amount = int.Parse(Console.ReadLine() ?? &quot;&quot;);\nwhile (amount != -1)\n{\n    if (amount &lt; 0)\n    {\n        Console.WriteLine(&quot;Невалидна сума&quot;);\n    }\n    else\n    {\n        total = total + amount;\n        count = count + 1;\n        if (amount &gt; 100)\n        {\n            largeCount = largeCount + 1;\n        }\n    }\n    amount = int.Parse(Console.ReadLine() ?? &quot;&quot;);\n}\nConsole.WriteLine(total);\nConsole.WriteLine(count);\nConsole.WriteLine(largeCount);</code></pre><details><summary>Алтернатива: Python</summary><pre><code data-language=\"python\">total = 0\ncount = 0\nlarge_count = 0\namount = int(input())\nwhile amount != -1:\n    if amount &lt; 0:\n        print(&quot;Невалидна сума&quot;)\n    else:\n        total = total + amount\n        count = count + 1\n        if amount &gt; 100:\n            large_count = large_count + 1\n    amount = int(input())\nprint(total)\nprint(count)\nprint(large_count)</code></pre></details><p><strong>Вход — всеки ред отделно:</strong></p><pre>-1</pre>",
+          "instruction_format": "html",
+          "reference_answer": "<p><strong>Очакван изход:</strong></p><pre>0\n0\n0</pre><p>Първият вход е сигналът −1. Няма допустими продажби и трите начални обобщения остават 0.</p>"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true,
+          "ai_feedback": false,
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "step-6",
+        "step_content": {
+          "type": "information",
+          "title": "Проследи какво участва",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><style>*{box-sizing:border-box}html{color-scheme:light}body{font-family:Arial,sans-serif;line-height:1.6;color:#202b33;background:#fff;margin:0}main{max-width:980px;margin:auto;padding:20px}p,li{overflow-wrap:anywhere}h2,h3{color:#183b56}h3{font-size:1.05rem}pre{padding:14px;background:#eef3f7;border:1px solid #d5e0e9;white-space:pre;overflow:auto;line-height:1.5;tab-size:4}code{font-family:Consolas,monospace}p code,li code{background:#edf2f5;padding:2px 4px}table{border-collapse:collapse;width:100%;margin:16px 0}th,td{border:1px solid #aebfca;padding:8px;text-align:left}th{background:#edf3f7}.table-scroll{overflow:auto}figure{margin:20px 0}figure img{display:block;width:100%;height:auto;min-width:0}figcaption{font-size:.92rem;color:#536576;margin-top:8px}details{border:1px solid #bbcbd5;padding:12px 15px;margin:18px 0}summary{cursor:pointer;color:#174c79}.python-alternative{background:#fafcfd}.code-grid{display:block}.note,.example,.core,.online-input,.contract{padding:12px 16px;background:#f3f7fa;border-left:4px solid #52738a;margin:16px 0}.sample-input,.output{background:#f8fafb}a{color:#174c79;text-underline-offset:3px}li{margin:7px 0}@media(max-width:700px){main{padding:14px}pre{padding:10px}th,td{padding:6px}}</style></head><body><main><p>В примера 100, 150, 0 и 50 са четири продажби с обща стойност 300. Само 150 е строго над 100. −2 води до съобщение, но не увеличава нито оборота, нито броя. −1 приключва четенето и не достига условието за невалидна сума.</p><figure><img style=\"width:100%;height:auto\" alt=\"Опорни понятия: Проследи какво участва; В примера 100, 150, 0 и 50 са четири продажби с обща стойност 300. Само 150 е строго над 100. −2 води до съобщение, но не увеличава нито оборота, нито…\" src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/programming/assets/7b3616b2e4703acabcd0.svg\"><figcaption>Свържи опорните понятия с обяснението.</figcaption></figure></main></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true
+        }
+      },
+      {
+        "id": "step-7",
+        "step_content": {
+          "type": "information",
+          "title": "Разширяване със средна продажба",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><style>*{box-sizing:border-box}html{color-scheme:light}body{font-family:Arial,sans-serif;line-height:1.6;color:#202b33;background:#fff;margin:0}main{max-width:980px;margin:auto;padding:20px}p,li{overflow-wrap:anywhere}h2,h3{color:#183b56}h3{font-size:1.05rem}pre{padding:14px;background:#eef3f7;border:1px solid #d5e0e9;white-space:pre;overflow:auto;line-height:1.5;tab-size:4}code{font-family:Consolas,monospace}p code,li code{background:#edf2f5;padding:2px 4px}table{border-collapse:collapse;width:100%;margin:16px 0}th,td{border:1px solid #aebfca;padding:8px;text-align:left}th{background:#edf3f7}.table-scroll{overflow:auto}figure{margin:20px 0}figure img{display:block;width:100%;height:auto;min-width:0}figcaption{font-size:.92rem;color:#536576;margin-top:8px}details{border:1px solid #bbcbd5;padding:12px 15px;margin:18px 0}summary{cursor:pointer;color:#174c79}.python-alternative{background:#fafcfd}.code-grid{display:block}.note,.example,.core,.online-input,.contract{padding:12px 16px;background:#f3f7fa;border-left:4px solid #52738a;margin:16px 0}.sample-input,.output{background:#f8fafb}a{color:#174c79;text-underline-offset:3px}li{margin:7px 0}@media(max-width:700px){main{padding:14px}pre{padding:10px}th,td{padding:6px}}</style></head><body><main><p>Можем да използваме total и count за средна продажба, но само когато count &gt; 0. При първи вход −1 показваме „Няма продажби“, ако задачата иска средно. Не делим на броя въведени редове, защото той включва невалидните суми и сигнала за край.</p><p>Отдели въпроса за запис на число от въпроса за допустима сума. Този пример предполага коректни целочислени записи; за нечислов текст са нужни и проверка на преобразуването, и повторно въвеждане.</p><figure><img style=\"width:100%;height:auto\" alt=\"Опорни понятия: Разширяване със средна продажба; Можем да използваме total и count за средна продажба, но само когато count &gt; 0. При първи вход −1 показваме „Няма продажби“, ако задачата иска средно.…\" src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/programming/assets/821ed5a80a6809042a1d.svg\"><figcaption>Свържи опорните понятия с обяснението.</figcaption></figure><details><summary>Справка за конструкциите</summary><p><a href=\"https://docs.python.org/3/tutorial/controlflow.html\">Python: официална документация</a> · <a href=\"https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/statements/iteration-statements\">C#: официална документация</a></p></details></main></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true
+        }
+      },
+      {
+        "id": "step-8",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Кои редове участват в средното",
+          "instruction": "<p>Постъпват продажби 10, −2, 0, 20, −1. Допустими са сумите от 0 до 1000, а −1 е сигнал. Кои стойности влизат в средната продажба, какъв е делителят и какво е средното с два знака?</p>",
+          "instruction_format": "html",
+          "reference_answer": "<p>Участват 10, 0 и 20: сума 30, допустим брой 3, средно 10.00. −2 е невалидна продажба, а −1 е сигнал; те не участват нито в сумата, нито в делителя. Делението е дробно и се извършва само при count &gt; 0.</p>"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true,
+          "ai_feedback": false,
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "step-9",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Предвиди резултата",
+          "instruction": "<p>Работи на C#; ако избираш Python, използвай неговия вариант. Първо запиши очакването си, после провери.</p><p>За продажби 0,0,−1 предвиди оборота и броя допустими продажби.</p>",
+          "instruction_format": "html",
+          "reference_answer": "<p>0 и 0 са две допустими продажби. Оборотът е 0, броят е 2. −1 е сигнал и не участва. Броят над 100 е 0.</p>"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true,
+          "ai_feedback": false,
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "step-10",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Поправи решението",
+          "instruction": "<p>Работи на C#; ако избираш Python, използвай неговия вариант. Първо запиши очакването си, после провери.</p><p>При amount = −2 следният фрагмент остава върху същата стойност. Проследи го на хартия и премести новото четене така, че да се достига след всеки обработен ред.</p><p><strong>Фрагмент с грешка — за поправяне:</strong></p><pre><code data-language=\"csharp\" data-example-intent=\"broken\">while (amount != -1)\n{\n    if (amount &gt;= 0)\n    {\n        total = total + amount;\n        count = count + 1;\n        amount = int.Parse(Console.ReadLine() ?? \"\");\n    }\n}</code></pre><details class=\"python-alternative\"><summary>Алтернатива: Python</summary><pre><code data-language=\"python\" data-example-intent=\"broken\">while amount != -1:\n    if amount &gt;= 0:\n        total = total + amount\n        count = count + 1\n        amount = int(input())</code></pre></details>",
+          "instruction_format": "html",
+          "reference_answer": "<p>Четенето остава в цикъла, но се премества извън допустимия клон. При −2 не натрупваме нищо, но прочитаме следващ ред. Така отрицателната стойност не блокира изпълнението.</p><p><strong>C# — поправеният фрагмент:</strong></p><pre><code data-language=\"csharp\">while (amount != -1)\n{\n    if (amount &gt;= 0)\n    {\n        total = total + amount;\n        count = count + 1;\n    }\n    amount = int.Parse(Console.ReadLine() ?? &quot;&quot;);\n}</code></pre><details><summary>Алтернатива: Python</summary><pre><code data-language=\"python\">while amount != -1:\n    if amount &gt;= 0:\n        total = total + amount\n        count = count + 1\n    amount = int(input())</code></pre></details>"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true,
+          "ai_feedback": false,
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "step-11",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Създай самостоятелно решение",
+          "instruction": "<p>Работи на C#; ако избираш Python, използвай неговия вариант. Първо запиши очакването си, после провери.</p><p>Чети до −1. Допустими суми са 0–1000, до 100 продажби. Други стойности се пропускат без съобщение. Изведи сбор и брой допустими продажби на два реда.</p><div class=\"contract\"><p><strong>Вход за проверка:</strong></p><pre>10\n-2\n0\n25\n-1</pre><p><strong>Очакван изход:</strong></p><pre>35\n3</pre></div><p><strong>Самопроверка:</strong> обясни защо избраните действия решават задачата, сравни точния изход и добави поне един различен допустим случай. В задачите с конзолен вход извеждай само поисканите резултати.</p><p>Предай целия код в полето за отговор — основно на C# или на Python, ако избираш алтернативата. Добави резултата от проверката.</p>",
+          "instruction_format": "html",
+          "reference_answer": "<p>Проверяваме −1 преди обработката. Натрупваме само стойностите от 0 до 1000 и четем нов ред независимо от допустимостта.</p><p><strong>C#:</strong></p><pre><code data-language=\"csharp\">using System;\nint total = 0;\nint count = 0;\nint amount = int.Parse(Console.ReadLine() ?? &quot;&quot;);\nwhile (amount != -1)\n{\n    if ((amount &gt;= 0) &amp;&amp; (amount &lt;= 1000))\n    {\n        total = total + amount;\n        count = count + 1;\n    }\n    amount = int.Parse(Console.ReadLine() ?? &quot;&quot;);\n}\nConsole.WriteLine(total);\nConsole.WriteLine(count);</code></pre><details><summary>Алтернатива: Python</summary><pre><code data-language=\"python\">total = 0\ncount = 0\namount = int(input())\nwhile amount != -1:\n    if (amount &gt;= 0) and (amount &lt;= 1000):\n        total = total + amount\n        count = count + 1\n    amount = int(input())\nprint(total)\nprint(count)</code></pre></details><p><strong>Самопроверка:</strong> 10, −2, 0, 25, −1 → сбор 35, брой 3. За 1001, −1 няма допустима продажба: 0 и 0. Не извеждаме съобщения за пропуснатите стойности.</p>"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true,
+          "ai_feedback": false,
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "step-12",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Разшири и провери — задача 1",
+          "instruction": "<p>Към оборота и броя допустими продажби добави средна продажба с два дробни знака. Запиши двата клона за count = 0 и count &gt; 0. Какъв е резултатът за 10, 0, 20, −1?</p>",
+          "instruction_format": "html",
+          "reference_answer": "<p>При count = 0 показваме „Няма продажби“ и не делим. Иначе средното е total * 1.0 / count в C# или total / count в Python, форматирано до два знака. За 10, 0, 20, −1 сумата е 30, броят 3, средното 10.00.</p>"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true,
+          "ai_feedback": false,
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "step-13",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Разшири и провери — задача 2",
+          "instruction": "<p>Броячът largeCount досега избира продажбите строго над 100. Промени го за „поне 100“ и запиши броя за допустимите 99, 100, 101.</p>",
+          "instruction_format": "html",
+          "reference_answer": "<p>Условието става amount &gt;= 100. Избират се 100 и 101, затова largeCount = 2. 99 не участва.</p>"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true,
+          "ai_feedback": false,
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "step-14",
+        "step_content": {
+          "type": "information",
+          "title": "Какво да запомниш",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><style>*{box-sizing:border-box}html{color-scheme:light}body{font-family:Arial,sans-serif;line-height:1.6;color:#202b33;background:#fff;margin:0}main{max-width:980px;margin:auto;padding:20px}p,li{overflow-wrap:anywhere}h2,h3{color:#183b56}h3{font-size:1.05rem}pre{padding:14px;background:#eef3f7;border:1px solid #d5e0e9;white-space:pre;overflow:auto;line-height:1.5;tab-size:4}code{font-family:Consolas,monospace}p code,li code{background:#edf2f5;padding:2px 4px}table{border-collapse:collapse;width:100%;margin:16px 0}th,td{border:1px solid #aebfca;padding:8px;text-align:left}th{background:#edf3f7}.table-scroll{overflow:auto}figure{margin:20px 0}figure img{display:block;width:100%;height:auto;min-width:0}figcaption{font-size:.92rem;color:#536576;margin-top:8px}details{border:1px solid #bbcbd5;padding:12px 15px;margin:18px 0}summary{cursor:pointer;color:#174c79}.python-alternative{background:#fafcfd}.code-grid{display:block}.note,.example,.core,.online-input,.contract{padding:12px 16px;background:#f3f7fa;border-left:4px solid #52738a;margin:16px 0}.sample-input,.output{background:#f8fafb}a{color:#174c79;text-underline-offset:3px}li{margin:7px 0}@media(max-width:700px){main{padding:14px}pre{padding:10px}th,td{padding:6px}}</style></head><body><main><ol><li>Сигналът не се обработва.</li><li>Невалидните суми се пропускат.</li><li>Нулева продажба е допустима.</li><li>Новият вход се чете след всеки случай.</li></ol><figure><img style=\"width:100%;height:auto\" alt=\"Ред от входа → Край или проверка → Оборот и брой → Нов ред\" src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/programming/assets/a736fcee65c19249b874.svg\"><figcaption>Свържи наученото в една обща картина.</figcaption></figure></main></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true
+        }
+      }
+    ]
+  },
+  "mission_rules": {
+    "allow_back_navigation": true,
+    "show_progress_panel": true
+  }
+}

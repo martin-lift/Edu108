@@ -1,0 +1,264 @@
+{
+  "mission_version": 4,
+  "mission_id": "fa0a7a40-32d8-4ed4-b980-4d3e002961da",
+  "next_mission_id": "9d14f4cb-80cf-41dc-b3c3-ed8d02bf444a",
+  "mission_content": {
+    "title": "Изчисляване на отстъпки според стойността на покупката. Упражнение",
+    "description": "Учебна мисия с обяснения, конкретни проверки и предварително зададена обратна връзка. C# е основен език, Python е алтернатива.",
+    "class_name": "11. клас",
+    "subject": "Програмиране",
+    "category": "Основи на програмирането",
+    "lesson": "43. Изчисляване на отстъпки според стойността на покупката. Упражнение",
+    "content_format": "html",
+    "steps": [
+      {
+        "id": "step-1",
+        "step_content": {
+          "type": "information",
+          "title": "За какво е този урок?",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><style>*{box-sizing:border-box}html{color-scheme:light}body{font-family:Arial,sans-serif;line-height:1.6;color:#202b33;background:#fff;margin:0}main{max-width:980px;margin:auto;padding:20px}p,li{overflow-wrap:anywhere}h2,h3{color:#183b56}h3{font-size:1.05rem}pre{padding:14px;background:#eef3f7;border:1px solid #d5e0e9;white-space:pre;overflow:auto;line-height:1.5;tab-size:4}code{font-family:Consolas,monospace}p code,li code{background:#edf2f5;padding:2px 4px}table{border-collapse:collapse;width:100%;margin:16px 0}th,td{border:1px solid #aebfca;padding:8px;text-align:left}th{background:#edf3f7}.table-scroll{overflow:auto}figure{margin:20px 0}figure img{display:block;width:100%;height:auto;min-width:0}figcaption{font-size:.92rem;color:#536576;margin-top:8px}details{border:1px solid #bbcbd5;padding:12px 15px;margin:18px 0}summary{cursor:pointer;color:#174c79}.python-alternative{background:#fafcfd}.code-grid{display:block}.note,.example,.core,.online-input,.contract{padding:12px 16px;background:#f3f7fa;border-left:4px solid #52738a;margin:16px 0}.sample-input,.output{background:#f8fafb}a{color:#174c79;text-underline-offset:3px}li{margin:7px 0}@media(max-width:700px){main{padding:14px}pre{padding:10px}th,td{padding:6px}}</style></head><body><main><p class=\"lead\">Ще съчетаем познатата формула за отстъпка с избор на процент според сумата на покупката.</p><aside class=\"online-lab\" aria-label=\"Работа онлайн\"><p><strong>Основна работа:</strong> <a href=\"https://dotnetfiddle.net/\">C# — .NET Fiddle</a>. <strong>Алтернатива:</strong> <a href=\"https://www.programiz.com/python-programming/online-compiler/\">Python — Programiz</a>.</p><details><summary>Как да изпълниш пример</summary><p>Замени целия код в съответния редактор с примера за избрания език и натисни Run. В .NET Fiddle избери Language: C#, Project Type: Console, съвременна .NET версия и Auto Run: No. Примерите използват кратък C# запис; не ги вмъквай в предварителния Main. В Programiz използвай main.py и Output. При вход въвеждай всяка стойност в конзолата на отделен ред с Enter.</p></details></aside><p><strong>Опитай първо:</strong> Сумата 500 е и поне 100. Какъв проблем може да възникне, ако първо приемем всяка сума поне 100 в по-ниската отстъпка?</p><figure><img style=\"width:100%;height:auto\" alt=\"Сума 500 → Праг &gt;= 500 → 10% отстъпка\" src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/programming/assets/728e1c2c0f6d2f0db48d.svg\"><figcaption>Проследи основната връзка в темата.</figcaption></figure></main></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true
+        }
+      },
+      {
+        "id": "step-2",
+        "step_content": {
+          "type": "information",
+          "title": "Опиши диапазоните без празнини",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><style>*{box-sizing:border-box}html{color-scheme:light}body{font-family:Arial,sans-serif;line-height:1.6;color:#202b33;background:#fff;margin:0}main{max-width:980px;margin:auto;padding:20px}p,li{overflow-wrap:anywhere}h2,h3{color:#183b56}h3{font-size:1.05rem}pre{padding:14px;background:#eef3f7;border:1px solid #d5e0e9;white-space:pre;overflow:auto;line-height:1.5;tab-size:4}code{font-family:Consolas,monospace}p code,li code{background:#edf2f5;padding:2px 4px}table{border-collapse:collapse;width:100%;margin:16px 0}th,td{border:1px solid #aebfca;padding:8px;text-align:left}th{background:#edf3f7}.table-scroll{overflow:auto}figure{margin:20px 0}figure img{display:block;width:100%;height:auto;min-width:0}figcaption{font-size:.92rem;color:#536576;margin-top:8px}details{border:1px solid #bbcbd5;padding:12px 15px;margin:18px 0}summary{cursor:pointer;color:#174c79}.python-alternative{background:#fafcfd}.code-grid{display:block}.note,.example,.core,.online-input,.contract{padding:12px 16px;background:#f3f7fa;border-left:4px solid #52738a;margin:16px 0}.sample-input,.output{background:#f8fafb}a{color:#174c79;text-underline-offset:3px}li{margin:7px 0}@media(max-width:700px){main{padding:14px}pre{padding:10px}th,td{padding:6px}}</style></head><body><main><p>Нека сумата е неотрицателно цяло число. Под 100 няма отстъпка; от 100 до под 500 отстъпката е 5%; при поне 500 е 10%. Границите 100 и 500 принадлежат на по-високия процент. Първо отхвърляме отрицателната стойност, после проверяваме праговете в ясен ред.</p><p>Процентът определяме чрез условия, а крайната сума изчисляваме с една обща формула. Така не повтаряме изчислението в три клона и намаляваме риска от различни формули.</p><figure><img style=\"width:100%;height:auto\" alt=\"Опорни понятия: Опиши диапазоните без празнини; Нека сумата е неотрицателно цяло число. Под 100 няма отстъпка; от 100 до под 500 отстъпката е 5%; при поне 500 е 10%. Границите 100 и 500 принадлежат …\" src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/programming/assets/34f18a7cc3d4bbf15ef2.svg\"><figcaption>Свържи опорните понятия с обяснението.</figcaption></figure></main></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true
+        }
+      },
+      {
+        "id": "step-3",
+        "step_content": {
+          "type": "multiple_choice",
+          "title": "Към кой процент принадлежи границата?",
+          "instruction": "<p>Под 100 няма отстъпка; от 100 до под 500 тя е 5%; при поне 500 е 10%. Кои твърдения са верни?</p><p>Избери всички верни твърдения.</p>",
+          "instruction_format": "html",
+          "options": [
+            {
+              "id": "option-1",
+              "text": "Сума 100 получава 5%."
+            },
+            {
+              "id": "option-2",
+              "text": "Сума 500 получава 10%."
+            },
+            {
+              "id": "option-3",
+              "text": "Сума 499 получава 10%."
+            },
+            {
+              "id": "option-4",
+              "text": "Процентът се прилага върху цялата покупка."
+            },
+            {
+              "id": "option-5",
+              "text": "При отрицателна сума първо трябва да се установи недопустимостта."
+            },
+            {
+              "id": "option-6",
+              "text": "След избора на процент трябва да използваме различна математическа формула за всеки процент."
+            }
+          ],
+          "correct_option_ids": [
+            "option-1",
+            "option-2",
+            "option-4",
+            "option-5"
+          ],
+          "feedback": "Границите 100 и 500 принадлежат на по-високия процент. Избираме процента чрез проверки, а пресмятането може да използва една обща формула върху цялата сума."
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true
+        }
+      },
+      {
+        "id": "step-4",
+        "step_content": {
+          "type": "information",
+          "title": "Избери процент и пресметни",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><style>*{box-sizing:border-box}html{color-scheme:light}body{font-family:Arial,sans-serif;line-height:1.6;color:#202b33;background:#fff;margin:0}main{max-width:980px;margin:auto;padding:20px}p,li{overflow-wrap:anywhere}h2,h3{color:#183b56}h3{font-size:1.05rem}pre{padding:14px;background:#eef3f7;border:1px solid #d5e0e9;white-space:pre;overflow:auto;line-height:1.5;tab-size:4}code{font-family:Consolas,monospace}p code,li code{background:#edf2f5;padding:2px 4px}table{border-collapse:collapse;width:100%;margin:16px 0}th,td{border:1px solid #aebfca;padding:8px;text-align:left}th{background:#edf3f7}.table-scroll{overflow:auto}figure{margin:20px 0}figure img{display:block;width:100%;height:auto;min-width:0}figcaption{font-size:.92rem;color:#536576;margin-top:8px}details{border:1px solid #bbcbd5;padding:12px 15px;margin:18px 0}summary{cursor:pointer;color:#174c79}.python-alternative{background:#fafcfd}.code-grid{display:block}.note,.example,.core,.online-input,.contract{padding:12px 16px;background:#f3f7fa;border-left:4px solid #52738a;margin:16px 0}.sample-input,.output{background:#f8fafb}a{color:#174c79;text-underline-offset:3px}li{margin:7px 0}@media(max-width:700px){main{padding:14px}pre{padding:10px}th,td{padding:6px}}</style></head><body><main><p>Входът е цяло число за началната сума. Първият изходен ред е процентът, вторият — крайната сума с два дробни знака. Използвай готовия запис за два дробни знака.</p><div class=\"online-input\"><p><strong>Вход за този тест — по един ред:</strong></p><pre class=\"sample-input\">200</pre><p>След Run въведи редовете последователно в конзолата и натискай Enter. Ако програмата чака без съобщение, щракни след знака &gt; в .NET Fiddle; за Python използвай Output на Programiz. Показаните по-долу изходни редове не включват въведения от теб текст.</p></div><div class=\"code-grid main-language\"><div><h3>C#</h3><pre><code data-language=\"csharp\">using System;\nusing System.Globalization;\n\nint subtotal = int.Parse(Console.ReadLine() ?? \"\");\nif (subtotal &lt; 0)\n{\n    Console.WriteLine(\"Недопустима сума\");\n}\nelse\n{\n    int percent;\n    if (subtotal &gt;= 500)\n    {\n        percent = 10;\n    }\n    else if (subtotal &gt;= 100)\n    {\n        percent = 5;\n    }\n    else\n    {\n        percent = 0;\n    }\n    double finalTotal = subtotal * (1 - percent / 100.0);\n    Console.WriteLine(percent);\n    Console.WriteLine(finalTotal.ToString(\n        \"F2\", CultureInfo.InvariantCulture));\n}</code></pre></div></div><details class=\"python-alternative\"><summary>Алтернатива: Python</summary><pre><code data-language=\"python\">subtotal = int(input())\nif subtotal &lt; 0:\n    print(\"Недопустима сума\")\nelse:\n    if subtotal &gt;= 500:\n        percent = 10\n    elif subtotal &gt;= 100:\n        percent = 5\n    else:\n        percent = 0\n    final_total = subtotal * (1 - percent / 100)\n    print(percent)\n    print(format(final_total, \".2f\"))</code></pre></details><p><strong>Изход на програмата (Python и C#):</strong></p><pre class=\"output\">5\n190.00</pre><figure><img style=\"width:100%;height:auto\" alt=\"Вход: 200 → Избери процент и пресметни → Изход: 5 190.00\" src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/programming/assets/fe4b161058b07e5fff41.svg\"><figcaption>Входът преминава през действията в програмата до показания изход.</figcaption></figure></main></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true
+        }
+      },
+      {
+        "id": "step-5",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Проследи новия тест",
+          "instruction": "<h3>C#</h3><pre><code data-language=\"csharp\">using System;\nusing System.Globalization;\n\nint subtotal = int.Parse(Console.ReadLine() ?? &quot;&quot;);\nif (subtotal &lt; 0)\n{\n    Console.WriteLine(&quot;Недопустима сума&quot;);\n}\nelse\n{\n    int percent;\n    if (subtotal &gt;= 500)\n    {\n        percent = 10;\n    }\n    else if (subtotal &gt;= 100)\n    {\n        percent = 5;\n    }\n    else\n    {\n        percent = 0;\n    }\n    double finalTotal = subtotal * (1 - percent / 100.0);\n    Console.WriteLine(percent);\n    Console.WriteLine(finalTotal.ToString(\n        &quot;F2&quot;, CultureInfo.InvariantCulture));\n}</code></pre><details class=\"python-alternative\"><summary>Алтернатива: Python</summary><pre><code data-language=\"python\">subtotal = int(input())\nif subtotal &lt; 0:\n    print(&quot;Недопустима сума&quot;)\nelse:\n    if subtotal &gt;= 500:\n        percent = 10\n    elif subtotal &gt;= 100:\n        percent = 5\n    else:\n        percent = 0\n    final_total = subtotal * (1 - percent / 100)\n    print(percent)\n    print(format(final_total, &quot;.2f&quot;))</code></pre></details><p>Проследи показаната програма при този вход, подаван по един ред:</p><pre>99</pre><p>Запиши очаквания изход и обясни кои изчисления или проверки водят до него.</p>",
+          "instruction_format": "html",
+          "reference_answer": "<p><strong>Очакван изход:</strong></p><pre>0\n99.00</pre><p>99 е допустима сума, но е под 100. Избира се percent=0 и finalTotal=99×1=99; двата дробни знака дават 99.00.</p>"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true,
+          "ai_feedback": false,
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "step-6",
+        "step_content": {
+          "type": "information",
+          "title": "Защо проверяваме 500 преди 100?",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><style>*{box-sizing:border-box}html{color-scheme:light}body{font-family:Arial,sans-serif;line-height:1.6;color:#202b33;background:#fff;margin:0}main{max-width:980px;margin:auto;padding:20px}p,li{overflow-wrap:anywhere}h2,h3{color:#183b56}h3{font-size:1.05rem}pre{padding:14px;background:#eef3f7;border:1px solid #d5e0e9;white-space:pre;overflow:auto;line-height:1.5;tab-size:4}code{font-family:Consolas,monospace}p code,li code{background:#edf2f5;padding:2px 4px}table{border-collapse:collapse;width:100%;margin:16px 0}th,td{border:1px solid #aebfca;padding:8px;text-align:left}th{background:#edf3f7}.table-scroll{overflow:auto}figure{margin:20px 0}figure img{display:block;width:100%;height:auto;min-width:0}figcaption{font-size:.92rem;color:#536576;margin-top:8px}details{border:1px solid #bbcbd5;padding:12px 15px;margin:18px 0}summary{cursor:pointer;color:#174c79}.python-alternative{background:#fafcfd}.code-grid{display:block}.note,.example,.core,.online-input,.contract{padding:12px 16px;background:#f3f7fa;border-left:4px solid #52738a;margin:16px 0}.sample-input,.output{background:#f8fafb}a{color:#174c79;text-underline-offset:3px}li{margin:7px 0}@media(max-width:700px){main{padding:14px}pre{padding:10px}th,td{padding:6px}}</style></head><body><main><p>Всяка сума поне 500 е и поне 100. При обратен ред първото вярно условие ще даде само 5%. Тест с 200 няма да открие тази грешка, защото и двата реда на проверки дават 5% за него.</p><figure><img style=\"width:100%;height:auto\" alt=\"Опорни понятия: Защо проверяваме 500 преди 100?; Всяка сума поне 500 е и поне 100. При обратен ред първото вярно условие ще даде само 5%. Тест с 200 няма да открие тази грешка, защото и двата реда на…\" src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/programming/assets/5225f8a1f3e77be4680d.svg\"><figcaption>Свържи опорните понятия с обяснението.</figcaption></figure></main></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true
+        }
+      },
+      {
+        "id": "step-7",
+        "step_content": {
+          "type": "information",
+          "title": "Граници и точност",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><style>*{box-sizing:border-box}html{color-scheme:light}body{font-family:Arial,sans-serif;line-height:1.6;color:#202b33;background:#fff;margin:0}main{max-width:980px;margin:auto;padding:20px}p,li{overflow-wrap:anywhere}h2,h3{color:#183b56}h3{font-size:1.05rem}pre{padding:14px;background:#eef3f7;border:1px solid #d5e0e9;white-space:pre;overflow:auto;line-height:1.5;tab-size:4}code{font-family:Consolas,monospace}p code,li code{background:#edf2f5;padding:2px 4px}table{border-collapse:collapse;width:100%;margin:16px 0}th,td{border:1px solid #aebfca;padding:8px;text-align:left}th{background:#edf3f7}.table-scroll{overflow:auto}figure{margin:20px 0}figure img{display:block;width:100%;height:auto;min-width:0}figcaption{font-size:.92rem;color:#536576;margin-top:8px}details{border:1px solid #bbcbd5;padding:12px 15px;margin:18px 0}summary{cursor:pointer;color:#174c79}.python-alternative{background:#fafcfd}.code-grid{display:block}.note,.example,.core,.online-input,.contract{padding:12px 16px;background:#f3f7fa;border-left:4px solid #52738a;margin:16px 0}.sample-input,.output{background:#f8fafb}a{color:#174c79;text-underline-offset:3px}li{margin:7px 0}@media(max-width:700px){main{padding:14px}pre{padding:10px}th,td{padding:6px}}</style></head><body><main><div class=\"table-scroll\"><figure><img style=\"width:100%;height:auto\" alt=\"Таблица: Сума | Процент | Причина; 99 | 0 | Под първия праг; 100 | 5 | Първият праг се включва; 499 | 5 | Под втория праг; 500 | 10 | Вторият праг се включва\" src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/programming/assets/a24b5ef5ac3c2de2d31c.svg\"><figcaption>Сравни данните по редове и колони.</figcaption></figure></div><p>Това е процент върху цялата сума, а не отделни части по различни ставки. Типовете float и double са приблизителни; оформянето до два знака е показване на резултата, а не точна десетична аритметика.</p><details><summary>Справка за конструкциите</summary><p><a href=\"https://docs.python.org/3/tutorial/controlflow.html\">Python: официална документация</a> · <a href=\"https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/statements/selection-statements\">C#: официална документация</a></p></details></main></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true
+        }
+      },
+      {
+        "id": "step-8",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Предвиди резултата",
+          "instruction": "<h3>C#</h3><pre><code data-language=\"csharp\">using System;\nusing System.Globalization;\n\nint subtotal = int.Parse(Console.ReadLine() ?? &quot;&quot;);\nif (subtotal &lt; 0)\n{\n    Console.WriteLine(&quot;Недопустима сума&quot;);\n}\nelse\n{\n    int percent;\n    if (subtotal &gt;= 500)\n    {\n        percent = 10;\n    }\n    else if (subtotal &gt;= 100)\n    {\n        percent = 5;\n    }\n    else\n    {\n        percent = 0;\n    }\n    double finalTotal = subtotal * (1 - percent / 100.0);\n    Console.WriteLine(percent);\n    Console.WriteLine(finalTotal.ToString(\n        &quot;F2&quot;, CultureInfo.InvariantCulture));\n}</code></pre><details class=\"python-alternative\"><summary>Алтернатива: Python</summary><pre><code data-language=\"python\">subtotal = int(input())\nif subtotal &lt; 0:\n    print(&quot;Недопустима сума&quot;)\nelse:\n    if subtotal &gt;= 500:\n        percent = 10\n    elif subtotal &gt;= 100:\n        percent = 5\n    else:\n        percent = 0\n    final_total = subtotal * (1 - percent / 100)\n    print(percent)\n    print(format(final_total, &quot;.2f&quot;))</code></pre></details><p>Проследи тази програма при сума 500. Запиши избрания процент и точните два изходни реда.</p>",
+          "instruction_format": "html",
+          "reference_answer": "<p>За сума 500 е избран процент 10. Крайната сума е 500 × 0.90 = 450.00. Изходът е 10 и 450.00 на два реда.</p>"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true,
+          "ai_feedback": false,
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "step-9",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Поправи решението",
+          "instruction": "<p>Работи на C#; ако избираш Python, използвай неговия вариант. Първо запиши очакването си, после провери.</p><p>Разгледай умишлено грешния фрагмент:</p><pre><code>if (subtotal &gt;= 100)\n{\n    percent = 5;\n}\nelse if (subtotal &gt;= 500)\n{\n    percent = 10;\n}</code></pre><p>За сума 600 очакваме 10% и крайна сума 540.00. Какво избира фрагментът? Поправи последователността, после провери и 100.</p>",
+          "instruction_format": "html",
+          "reference_answer": "<p>При 600 първата проверка за поне 100 е вярна и погрешно се избира 5%. По-високият праг трябва да е първи.</p><pre><code data-language=\"csharp\">if (subtotal &gt;= 500) { percent = 10; }\nelse if (subtotal &gt;= 100) { percent = 5; }\nelse { percent = 0; }</code></pre><p>След поправката 600 получава 10% и крайна сума 540.00. При 100 процентът е 5.</p>"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true,
+          "ai_feedback": false,
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "step-10",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Създай самостоятелно решение",
+          "instruction": "<p>Работи на C#; ако избираш Python, използвай неговия вариант. Първо запиши очакването си, после провери.</p><p>Прочети цяла сума от 0 до 10000. Под 200 няма отстъпка; от 200 до под 800 е 5%; при поне 800 е 12%. Изведи процента и крайната сума с два дробни знака на два реда.</p><div class=\"contract\"><p><strong>Вход за проверка:</strong></p><pre>800</pre><p><strong>Очакван изход:</strong></p><pre>12\n704.00</pre></div><p><strong>Самопроверка:</strong> обясни защо избраните действия решават задачата, сравни точния изход и добави поне един различен допустим случай. В задачите с конзолен вход извеждай само поисканите резултати.</p><p>Предай целия код в полето за отговор — основно на C# или на Python, ако избираш алтернативата. Добави резултата от проверката.</p>",
+          "instruction_format": "html",
+          "reference_answer": "<p>След избора на процент използваме една обща формула.</p><h3>Пример на C#</h3><pre><code data-language=\"csharp\">using System;\nusing System.Globalization;\nint subtotal = int.Parse(Console.ReadLine() ?? &quot;&quot;);\nint percent;\nif (subtotal &gt;= 800) { percent = 12; }\nelse if (subtotal &gt;= 200) { percent = 5; }\nelse { percent = 0; }\ndouble total = subtotal * (1 - percent / 100.0);\nConsole.WriteLine(percent);\nConsole.WriteLine(total.ToString(&quot;F2&quot;, CultureInfo.InvariantCulture));</code></pre><h3>Python алтернатива</h3><pre><code data-language=\"python\">subtotal = int(input())\nif subtotal &gt;= 800:\n    percent = 12\nelif subtotal &gt;= 200:\n    percent = 5\nelse:\n    percent = 0\ntotal = subtotal * (1 - percent / 100)\nprint(percent)\nprint(format(total, &quot;.2f&quot;))</code></pre><p><strong>Самопроверка:</strong> За 800 изходът е 12 и 704.00. Провери още 199 → 0 и 199.00; 200 → 5 и 190.00; 799 → 5 и 759.05.</p>"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true,
+          "ai_feedback": false,
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "step-11",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Приложи в още ситуации — задача 1",
+          "instruction": "<p>Разшири самостоятелната тарифа: под 200 — 0%; от 200 до под 800 — 5%; от 800 до под 1000 — 12%; при поне 1000 — 15%. Входът е една цяла сума от 0 до 10000. Изведи процента и крайната сума с два дробни знака на два реда. Предай целия код и провери 1000.</p>",
+          "instruction_format": "html",
+          "reference_answer": "<h3>C#</h3><pre><code data-language=\"csharp\">using System;\nusing System.Globalization;\nint subtotal = int.Parse(Console.ReadLine() ?? &quot;&quot;);\nint percent;\nif (subtotal &gt;= 1000) { percent = 15; }\nelse if (subtotal &gt;= 800) { percent = 12; }\nelse if (subtotal &gt;= 200) { percent = 5; }\nelse { percent = 0; }\ndouble total = subtotal * (1 - percent / 100.0);\nConsole.WriteLine(percent);\nConsole.WriteLine(total.ToString(&quot;F2&quot;, CultureInfo.InvariantCulture));</code></pre><details class=\"python-alternative\"><summary>Алтернатива: Python</summary><pre><code data-language=\"python\">subtotal = int(input())\nif subtotal &gt;= 1000:\n    percent = 15\nelif subtotal &gt;= 800:\n    percent = 12\nelif subtotal &gt;= 200:\n    percent = 5\nelse:\n    percent = 0\ntotal = subtotal * (1 - percent / 100)\nprint(percent)\nprint(format(total, &quot;.2f&quot;))</code></pre></details><p>При 1000 изходът е 15 и 850.00. Най-високият праг 1000 се проверява преди 800 и 200.</p>"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true,
+          "ai_feedback": false,
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "step-12",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Приложи в още ситуации — задача 2",
+          "instruction": "<p>За начална сума 200 и вече избран процент 5 е получена крайна сума 190.00. Добави израз за спестената сума и ред за извеждането ѝ с два дробни знака. Запиши израза и очаквания нов ред; не е нужна цяла програма.</p>",
+          "instruction_format": "html",
+          "reference_answer": "<p>Спестеното е началната минус крайната сума: <code>double saved = subtotal - total;</code> в C# или <code>saved = subtotal - total</code> в Python. Извеждане: <code>Console.WriteLine(saved.ToString(\"F2\", CultureInfo.InvariantCulture));</code> или <code>print(format(saved, \".2f\"))</code>. Новият ред е 10.00.</p>"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true,
+          "ai_feedback": false,
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "step-13",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Приложи в още ситуации — задача 3",
+          "instruction": "<p>За разширената тарифа с 12% от 800 до под 1000 и 15% при поне 1000 избери три целочислени теста непосредствено около 1000. За всеки запиши процента и крайната сума с два дробни знака.</p>",
+          "instruction_format": "html",
+          "reference_answer": "<p>999 → 12% и 879.12; 1000 → 15% и 850.00; 1001 → 15% и 850.85. Тестовете проверяват стойността преди прага, самия праг и стойността след него.</p>"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true,
+          "ai_feedback": false,
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "step-14",
+        "step_content": {
+          "type": "information",
+          "title": "Какво да запомниш",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><style>*{box-sizing:border-box}html{color-scheme:light}body{font-family:Arial,sans-serif;line-height:1.6;color:#202b33;background:#fff;margin:0}main{max-width:980px;margin:auto;padding:20px}p,li{overflow-wrap:anywhere}h2,h3{color:#183b56}h3{font-size:1.05rem}pre{padding:14px;background:#eef3f7;border:1px solid #d5e0e9;white-space:pre;overflow:auto;line-height:1.5;tab-size:4}code{font-family:Consolas,monospace}p code,li code{background:#edf2f5;padding:2px 4px}table{border-collapse:collapse;width:100%;margin:16px 0}th,td{border:1px solid #aebfca;padding:8px;text-align:left}th{background:#edf3f7}.table-scroll{overflow:auto}figure{margin:20px 0}figure img{display:block;width:100%;height:auto;min-width:0}figcaption{font-size:.92rem;color:#536576;margin-top:8px}details{border:1px solid #bbcbd5;padding:12px 15px;margin:18px 0}summary{cursor:pointer;color:#174c79}.python-alternative{background:#fafcfd}.code-grid{display:block}.note,.example,.core,.online-input,.contract{padding:12px 16px;background:#f3f7fa;border-left:4px solid #52738a;margin:16px 0}.sample-input,.output{background:#f8fafb}a{color:#174c79;text-underline-offset:3px}li{margin:7px 0}@media(max-width:700px){main{padding:14px}pre{padding:10px}th,td{padding:6px}}</style></head><body><main><ol><li>Опиши диапазоните без празнини.</li><li>Припокриващите се прагове трябва да са в правилен ред.</li><li>Избери процента, после използвай общата формула.</li><li>Проверявай точно на границите.</li></ol><figure><img style=\"width:100%;height:auto\" alt=\"Сума 500 → Праг &gt;= 500 → 10% отстъпка\" src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/programming/assets/728e1c2c0f6d2f0db48d.svg\"><figcaption>Свържи наученото в една обща картина.</figcaption></figure></main></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true
+        }
+      }
+    ]
+  },
+  "mission_rules": {
+    "allow_back_navigation": true,
+    "show_progress_panel": true
+  }
+}

@@ -1,0 +1,301 @@
+{
+  "mission_version": 4,
+  "mission_id": "c43e34fe-b599-4a9b-a9d2-85f8e9a32de5",
+  "next_mission_id": "f05fe9e3-e395-4b6b-aa30-5e6a1ce579f6",
+  "mission_content": {
+    "title": "Променливи. Правила за именуване и присвояване на стойности",
+    "description": "Учебна мисия с обяснения, конкретни проверки и предварително зададена обратна връзка. C# е основен език, Python е алтернатива.",
+    "class_name": "11. клас",
+    "subject": "Програмиране",
+    "category": "Основи на програмирането",
+    "lesson": "23. Променливи. Правила за именуване и присвояване на стойности",
+    "content_format": "html",
+    "steps": [
+      {
+        "id": "step-1",
+        "step_content": {
+          "type": "information",
+          "title": "За какво е този урок?",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><style>*{box-sizing:border-box}html{color-scheme:light}body{font-family:Arial,sans-serif;line-height:1.6;color:#202b33;background:#fff;margin:0}main{max-width:980px;margin:auto;padding:20px}p,li{overflow-wrap:anywhere}h2,h3{color:#183b56}h3{font-size:1.05rem}pre{padding:14px;background:#eef3f7;border:1px solid #d5e0e9;white-space:pre;overflow:auto;line-height:1.5;tab-size:4}code{font-family:Consolas,monospace}p code,li code{background:#edf2f5;padding:2px 4px}table{border-collapse:collapse;width:100%;margin:16px 0}th,td{border:1px solid #aebfca;padding:8px;text-align:left}th{background:#edf3f7}.table-scroll{overflow:auto}figure{margin:20px 0}figure img{display:block;width:100%;height:auto;min-width:0}figcaption{font-size:.92rem;color:#536576;margin-top:8px}details{border:1px solid #bbcbd5;padding:12px 15px;margin:18px 0}summary{cursor:pointer;color:#174c79}.python-alternative{background:#fafcfd}.code-grid{display:block}.note,.example,.core,.online-input,.contract{padding:12px 16px;background:#f3f7fa;border-left:4px solid #52738a;margin:16px 0}.sample-input,.output{background:#f8fafb}a{color:#174c79;text-underline-offset:3px}li{margin:7px 0}@media(max-width:700px){main{padding:14px}pre{padding:10px}th,td{padding:6px}}</style></head><body><main><p class=\"lead\">Готовите числа в програмата могат да получат имена. Така ще променяме броя на тетрадките и ще проследяваме кога се пресмята общата цена.</p><aside class=\"online-lab\" aria-label=\"Работа онлайн\"><p><strong>Основна работа:</strong> <a href=\"https://dotnetfiddle.net/\">C# — .NET Fiddle</a>. <strong>Алтернатива:</strong> <a href=\"https://www.programiz.com/python-programming/online-compiler/\">Python — Programiz</a>.</p><details><summary>Как да изпълниш пример</summary><p>Замени целия код в съответния редактор с примера за избрания език и натисни Run. В .NET Fiddle избери Language: C#, Project Type: Console, съвременна .NET версия и Auto Run: No. Примерите използват кратък C# запис; не ги вмъквай в предварителния Main. В Programiz използвай main.py и Output. При вход въвеждай всяка стойност в конзолата на отделен ред с Enter.</p></details></aside><p><strong>Опитай първо:</strong> Три тетрадки по два лева струват шест. Ако тетрадките станат четири, коя стойност се променя и кое действие трябва да изпълним отново?</p><figure><img style=\"width:100%;height:auto\" alt=\"quantity = 3 → quantity + 1 = 4 → quantity получава 4\" src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/programming/assets/1b1fd7f9836f0ea266d7.svg\"><figcaption>Проследи основната връзка в темата.</figcaption></figure></main></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true
+        }
+      },
+      {
+        "id": "step-2",
+        "step_content": {
+          "type": "information",
+          "title": "Име, стойност и присвояване",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><style>*{box-sizing:border-box}html{color-scheme:light}body{font-family:Arial,sans-serif;line-height:1.6;color:#202b33;background:#fff;margin:0}main{max-width:980px;margin:auto;padding:20px}p,li{overflow-wrap:anywhere}h2,h3{color:#183b56}h3{font-size:1.05rem}pre{padding:14px;background:#eef3f7;border:1px solid #d5e0e9;white-space:pre;overflow:auto;line-height:1.5;tab-size:4}code{font-family:Consolas,monospace}p code,li code{background:#edf2f5;padding:2px 4px}table{border-collapse:collapse;width:100%;margin:16px 0}th,td{border:1px solid #aebfca;padding:8px;text-align:left}th{background:#edf3f7}.table-scroll{overflow:auto}figure{margin:20px 0}figure img{display:block;width:100%;height:auto;min-width:0}figcaption{font-size:.92rem;color:#536576;margin-top:8px}details{border:1px solid #bbcbd5;padding:12px 15px;margin:18px 0}summary{cursor:pointer;color:#174c79}.python-alternative{background:#fafcfd}.code-grid{display:block}.note,.example,.core,.online-input,.contract{padding:12px 16px;background:#f3f7fa;border-left:4px solid #52738a;margin:16px 0}.sample-input,.output{background:#f8fafb}a{color:#174c79;text-underline-offset:3px}li{margin:7px 0}@media(max-width:700px){main{padding:14px}pre{padding:10px}th,td{padding:6px}}</style></head><body><main><p><strong>Променлива</strong> ни позволява да използваме стойност чрез име. Например quantity ще обозначава брой тетрадки. <strong>Присвояване</strong> е задаване на стойност на променливата. В псевдокода използвахме стрелката ←, а тук използваме знака <code>=</code>.</p><p>При присвояване първо се определя стойността вдясно, после тя се свързва с името отляво. Преди да прочетеш променлива, тя трябва да има зададена стойност.</p><p>В C# <strong>деклариране</strong> означава да създадем променлива с име и тип. В следващите примери <code>int</code> означава тип за цели числа. В <code>int quantity = 3;</code> едновременно декларираме quantity и задаваме началната ѝ стойност. Това начално задаване се нарича <strong>инициализация</strong>. В Python <code>quantity = 3</code> свързва името със стойността без отделен запис на типа. За тази задача са достатъчни цели числа.</p><figure><img style=\"width:100%;height:auto\" alt=\"Опорни понятия: Променлива; Присвояване; деклариране\" src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/programming/assets/084f82957bb97fa3780a.svg\"><figcaption>Свържи опорните понятия с обяснението.</figcaption></figure></main></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true
+        }
+      },
+      {
+        "id": "step-3",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Как се променя стойността?",
+          "instruction": "<p>Проследи двата реда. Каква е стойността на quantity след всеки? Защо вторият ред използва старата стойност, преди да запази новата?</p><h3>C#</h3><pre><code data-language=\"csharp\">int quantity = 3;\nquantity = quantity + 1;</code></pre><details class=\"python-alternative\"><summary>Алтернатива: Python</summary><pre><code data-language=\"python\">quantity = 3\nquantity = quantity + 1</code></pre></details>",
+          "instruction_format": "html",
+          "reference_answer": "<p>След първия ред quantity е 3. При втория първо се пресмята 3+1, после резултатът 4 се присвоява на quantity. Знакът = задава нова стойност; това не е математическо равенство.</p>"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true,
+          "ai_feedback": false,
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "step-4",
+        "step_content": {
+          "type": "information",
+          "title": "Изчисли чрез променливи",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><style>*{box-sizing:border-box}html{color-scheme:light}body{font-family:Arial,sans-serif;line-height:1.6;color:#202b33;background:#fff;margin:0}main{max-width:980px;margin:auto;padding:20px}p,li{overflow-wrap:anywhere}h2,h3{color:#183b56}h3{font-size:1.05rem}pre{padding:14px;background:#eef3f7;border:1px solid #d5e0e9;white-space:pre;overflow:auto;line-height:1.5;tab-size:4}code{font-family:Consolas,monospace}p code,li code{background:#edf2f5;padding:2px 4px}table{border-collapse:collapse;width:100%;margin:16px 0}th,td{border:1px solid #aebfca;padding:8px;text-align:left}th{background:#edf3f7}.table-scroll{overflow:auto}figure{margin:20px 0}figure img{display:block;width:100%;height:auto;min-width:0}figcaption{font-size:.92rem;color:#536576;margin-top:8px}details{border:1px solid #bbcbd5;padding:12px 15px;margin:18px 0}summary{cursor:pointer;color:#174c79}.python-alternative{background:#fafcfd}.code-grid{display:block}.note,.example,.core,.online-input,.contract{padding:12px 16px;background:#f3f7fa;border-left:4px solid #52738a;margin:16px 0}.sample-input,.output{background:#f8fafb}a{color:#174c79;text-underline-offset:3px}li{margin:7px 0}@media(max-width:700px){main{padding:14px}pre{padding:10px}th,td{padding:6px}}</style></head><body><main><p>Имената имат смисъл: quantity — брой, unit_price или unitPrice — единична цена, total — обща цена. Алгоритъмът и входните стойности са еднакви. Извеждаме стойността на total без кавички.</p><div class=\"code-grid main-language\"><div><h3>C#</h3><pre><code data-language=\"csharp\">using System;\n\nint quantity = 3;\nint unitPrice = 2;\nint total = quantity * unitPrice;\nConsole.WriteLine(total);</code></pre></div></div><details class=\"python-alternative\"><summary>Алтернатива: Python</summary><pre><code data-language=\"python\">quantity = 3\nunit_price = 2\ntotal = quantity * unit_price\nprint(total)</code></pre></details><p><strong>Изход на програмата (Python и C#):</strong></p><pre class=\"output\">6</pre><figure><img style=\"width:100%;height:auto\" alt=\"Стойности в кода → Изчисли чрез променливи → Изход: 6\" src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/programming/assets/50b2694f7270610efe4a.svg\"><figcaption>Входът преминава през действията в програмата до показания изход.</figcaption></figure></main></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true
+        }
+      },
+      {
+        "id": "step-6",
+        "step_content": {
+          "type": "information",
+          "title": "Проследи стойностите",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><style>*{box-sizing:border-box}html{color-scheme:light}body{font-family:Arial,sans-serif;line-height:1.6;color:#202b33;background:#fff;margin:0}main{max-width:980px;margin:auto;padding:20px}p,li{overflow-wrap:anywhere}h2,h3{color:#183b56}h3{font-size:1.05rem}pre{padding:14px;background:#eef3f7;border:1px solid #d5e0e9;white-space:pre;overflow:auto;line-height:1.5;tab-size:4}code{font-family:Consolas,monospace}p code,li code{background:#edf2f5;padding:2px 4px}table{border-collapse:collapse;width:100%;margin:16px 0}th,td{border:1px solid #aebfca;padding:8px;text-align:left}th{background:#edf3f7}.table-scroll{overflow:auto}figure{margin:20px 0}figure img{display:block;width:100%;height:auto;min-width:0}figcaption{font-size:.92rem;color:#536576;margin-top:8px}details{border:1px solid #bbcbd5;padding:12px 15px;margin:18px 0}summary{cursor:pointer;color:#174c79}.python-alternative{background:#fafcfd}.code-grid{display:block}.note,.example,.core,.online-input,.contract{padding:12px 16px;background:#f3f7fa;border-left:4px solid #52738a;margin:16px 0}.sample-input,.output{background:#f8fafb}a{color:#174c79;text-underline-offset:3px}li{margin:7px 0}@media(max-width:700px){main{padding:14px}pre{padding:10px}th,td{padding:6px}}</style></head><body><main><div class=\"table-scroll\"><figure><img style=\"width:100%;height:auto\" alt=\"Таблица: След действието | quantity | Единична цена | total; Задаване на броя | 3 | Още не е зададена | Още не е зададена; Задаване на цената | 3 | 2 | Още не е зададена; Пресмятане на общата цена | 3 | 2 | 6\" src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/programming/assets/e56c639758df16445d9e.svg\"><figcaption>Сравни данните по редове и колони.</figcaption></figure></div><p>Името <code>total</code> и текстът <code>\"total\"</code> са различни. Първото използва запазената стойност; второто е надпис от пет букви. Ако total е 6, извеждането му без кавички показва 6.</p></main></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true
+        }
+      },
+      {
+        "id": "step-7",
+        "step_content": {
+          "type": "information",
+          "title": "Промяна на стойност",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><style>*{box-sizing:border-box}html{color-scheme:light}body{font-family:Arial,sans-serif;line-height:1.6;color:#202b33;background:#fff;margin:0}main{max-width:980px;margin:auto;padding:20px}p,li{overflow-wrap:anywhere}h2,h3{color:#183b56}h3{font-size:1.05rem}pre{padding:14px;background:#eef3f7;border:1px solid #d5e0e9;white-space:pre;overflow:auto;line-height:1.5;tab-size:4}code{font-family:Consolas,monospace}p code,li code{background:#edf2f5;padding:2px 4px}table{border-collapse:collapse;width:100%;margin:16px 0}th,td{border:1px solid #aebfca;padding:8px;text-align:left}th{background:#edf3f7}.table-scroll{overflow:auto}figure{margin:20px 0}figure img{display:block;width:100%;height:auto;min-width:0}figcaption{font-size:.92rem;color:#536576;margin-top:8px}details{border:1px solid #bbcbd5;padding:12px 15px;margin:18px 0}summary{cursor:pointer;color:#174c79}.python-alternative{background:#fafcfd}.code-grid{display:block}.note,.example,.core,.online-input,.contract{padding:12px 16px;background:#f3f7fa;border-left:4px solid #52738a;margin:16px 0}.sample-input,.output{background:#f8fafb}a{color:#174c79;text-underline-offset:3px}li{margin:7px 0}@media(max-width:700px){main{padding:14px}pre{padding:10px}th,td{padding:6px}}</style></head><body><main><p>В инструкцията <code>quantity = quantity + 1</code> използваме старата стойност, прибавяме 1 и присвояваме новата. Това не е математическото равенство quantity = quantity + 1. Първо се използва старата стойност, после се записва новата.</p><h3>Увеличи броя</h3><p>В C# при повторното присвояване не пишем отново int: използваме вече декларираната променлива. В Python формата на присвояването остава същата.</p><div class=\"code-grid main-language\"><div><h3>C#</h3><pre><code data-language=\"csharp\">using System;\n\nint quantity = 3;\nConsole.WriteLine(quantity);\nquantity = quantity + 1;\nConsole.WriteLine(quantity);</code></pre></div></div><details class=\"python-alternative\"><summary>Алтернатива: Python</summary><pre><code data-language=\"python\">quantity = 3\nprint(quantity)\nquantity = quantity + 1\nprint(quantity)</code></pre></details><p><strong>Изход на програмата (Python и C#):</strong></p><pre class=\"output\">3\n4</pre><figure><img style=\"width:100%;height:auto\" alt=\"Опорни понятия: Промяна на стойност; В инструкцията quantity = quantity + 1 използваме старата стойност, прибавяме 1 и присвояваме новата. Това не е математическото равенство quantity = q…\" src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/programming/assets/fab6d40f405da5b72dae.svg\"><figcaption>Свържи опорните понятия с обяснението.</figcaption></figure></main></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true
+        }
+      },
+      {
+        "id": "step-8",
+        "step_content": {
+          "type": "multiple_choice",
+          "title": "Стара и нова стойност",
+          "instruction": "<p>quantity е 3. Изпълнява се quantity = quantity + 1. Кои обяснения са верни?</p><p>Избери всички верни твърдения.</p>",
+          "instruction_format": "html",
+          "options": [
+            {
+              "id": "option-1",
+              "text": "Дясната страна използва старата стойност 3."
+            },
+            {
+              "id": "option-2",
+              "text": "След присвояването quantity е 4."
+            },
+            {
+              "id": "option-3",
+              "text": "Записът е математическо равенство, което трябва да е вярно за всяка quantity."
+            },
+            {
+              "id": "option-4",
+              "text": "За новото присвояване трябва да създадем второ име quantity."
+            },
+            {
+              "id": "option-5",
+              "text": "Прибавянето не променя пазената стойност."
+            },
+            {
+              "id": "option-6",
+              "text": "Стойността отляво се използва само като надпис за извеждане."
+            }
+          ],
+          "correct_option_ids": [
+            "option-1",
+            "option-2"
+          ],
+          "feedback": "Присвояването първо пресмята 3 + 1, после запазва 4 под същото име. То задава ново състояние, а не твърди математическо равенство."
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true
+        }
+      },
+      {
+        "id": "step-9",
+        "step_content": {
+          "type": "information",
+          "title": "Присвоената стойност не е постоянно правило",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><style>*{box-sizing:border-box}html{color-scheme:light}body{font-family:Arial,sans-serif;line-height:1.6;color:#202b33;background:#fff;margin:0}main{max-width:980px;margin:auto;padding:20px}p,li{overflow-wrap:anywhere}h2,h3{color:#183b56}h3{font-size:1.05rem}pre{padding:14px;background:#eef3f7;border:1px solid #d5e0e9;white-space:pre;overflow:auto;line-height:1.5;tab-size:4}code{font-family:Consolas,monospace}p code,li code{background:#edf2f5;padding:2px 4px}table{border-collapse:collapse;width:100%;margin:16px 0}th,td{border:1px solid #aebfca;padding:8px;text-align:left}th{background:#edf3f7}.table-scroll{overflow:auto}figure{margin:20px 0}figure img{display:block;width:100%;height:auto;min-width:0}figcaption{font-size:.92rem;color:#536576;margin-top:8px}details{border:1px solid #bbcbd5;padding:12px 15px;margin:18px 0}summary{cursor:pointer;color:#174c79}.python-alternative{background:#fafcfd}.code-grid{display:block}.note,.example,.core,.online-input,.contract{padding:12px 16px;background:#f3f7fa;border-left:4px solid #52738a;margin:16px 0}.sample-input,.output{background:#f8fafb}a{color:#174c79;text-underline-offset:3px}li{margin:7px 0}@media(max-width:700px){main{padding:14px}pre{padding:10px}th,td{padding:6px}}</style></head><body><main><p>След <code>total = quantity * unitPrice</code> в C# в total се пази полученият резултат. Ако после променим quantity, total не се преизчислява сам. За новата обща цена трябва отново да изпълним пресмятането.</p><figure><img style=\"width:100%;height:auto\" alt=\"Опорни понятия: Присвоената стойност не е постоянно правило; След total = quantity * unitPrice в C# в total се пази полученият резултат. Ако после променим quantity, total не се преизчислява сам. За новата обща …\" src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/programming/assets/c3b8b62166b64eb67057.svg\"><figcaption>Свържи опорните понятия с обяснението.</figcaption></figure></main></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true
+        }
+      },
+      {
+        "id": "step-10",
+        "step_content": {
+          "type": "information",
+          "title": "Преизчисли зависимия резултат",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><style>*{box-sizing:border-box}html{color-scheme:light}body{font-family:Arial,sans-serif;line-height:1.6;color:#202b33;background:#fff;margin:0}main{max-width:980px;margin:auto;padding:20px}p,li{overflow-wrap:anywhere}h2,h3{color:#183b56}h3{font-size:1.05rem}pre{padding:14px;background:#eef3f7;border:1px solid #d5e0e9;white-space:pre;overflow:auto;line-height:1.5;tab-size:4}code{font-family:Consolas,monospace}p code,li code{background:#edf2f5;padding:2px 4px}table{border-collapse:collapse;width:100%;margin:16px 0}th,td{border:1px solid #aebfca;padding:8px;text-align:left}th{background:#edf3f7}.table-scroll{overflow:auto}figure{margin:20px 0}figure img{display:block;width:100%;height:auto;min-width:0}figcaption{font-size:.92rem;color:#536576;margin-top:8px}details{border:1px solid #bbcbd5;padding:12px 15px;margin:18px 0}summary{cursor:pointer;color:#174c79}.python-alternative{background:#fafcfd}.code-grid{display:block}.note,.example,.core,.online-input,.contract{padding:12px 16px;background:#f3f7fa;border-left:4px solid #52738a;margin:16px 0}.sample-input,.output{background:#f8fafb}a{color:#174c79;text-underline-offset:3px}li{margin:7px 0}@media(max-width:700px){main{padding:14px}pre{padding:10px}th,td{padding:6px}}</style></head><body><main><p>Първото извеждане показва старото total = 6. След новото присвояване то става 8. И на двата езика променливата не пази формула за автоматично обновяване.</p><div class=\"code-grid main-language\"><div><h3>C#</h3><pre><code data-language=\"csharp\">using System;\n\nint quantity = 3;\nint unitPrice = 2;\nint total = quantity * unitPrice;\nquantity = 4;\nConsole.WriteLine(total);\ntotal = quantity * unitPrice;\nConsole.WriteLine(total);</code></pre></div></div><details class=\"python-alternative\"><summary>Алтернатива: Python</summary><pre><code data-language=\"python\">quantity = 3\nunit_price = 2\ntotal = quantity * unit_price\nquantity = 4\nprint(total)\ntotal = quantity * unit_price\nprint(total)</code></pre></details><p><strong>Изход на програмата (Python и C#):</strong></p><pre class=\"output\">6\n8</pre><figure><img style=\"width:100%;height:auto\" alt=\"Стойности в кода → Преизчисли зависимия резултат → Изход: 6 8\" src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/programming/assets/68c9577f1878462f234b.svg\"><figcaption>Входът преминава през действията в програмата до показания изход.</figcaption></figure></main></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true
+        }
+      },
+      {
+        "id": "step-12",
+        "step_content": {
+          "type": "information",
+          "title": "Правила и смислени имена",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><style>*{box-sizing:border-box}html{color-scheme:light}body{font-family:Arial,sans-serif;line-height:1.6;color:#202b33;background:#fff;margin:0}main{max-width:980px;margin:auto;padding:20px}p,li{overflow-wrap:anywhere}h2,h3{color:#183b56}h3{font-size:1.05rem}pre{padding:14px;background:#eef3f7;border:1px solid #d5e0e9;white-space:pre;overflow:auto;line-height:1.5;tab-size:4}code{font-family:Consolas,monospace}p code,li code{background:#edf2f5;padding:2px 4px}table{border-collapse:collapse;width:100%;margin:16px 0}th,td{border:1px solid #aebfca;padding:8px;text-align:left}th{background:#edf3f7}.table-scroll{overflow:auto}figure{margin:20px 0}figure img{display:block;width:100%;height:auto;min-width:0}figcaption{font-size:.92rem;color:#536576;margin-top:8px}details{border:1px solid #bbcbd5;padding:12px 15px;margin:18px 0}summary{cursor:pointer;color:#174c79}.python-alternative{background:#fafcfd}.code-grid{display:block}.note,.example,.core,.online-input,.contract{padding:12px 16px;background:#f3f7fa;border-left:4px solid #52738a;margin:16px 0}.sample-input,.output{background:#f8fafb}a{color:#174c79;text-underline-offset:3px}li{margin:7px 0}@media(max-width:700px){main{padding:14px}pre{padding:10px}th,td{padding:6px}}</style></head><body><main><p><strong>Идентификатор</strong> е име, използвано в кода, например име на променлива. За нашите програми избирай латинска буква в началото и след нея латински букви, цифри или долна черта. Не започвай с цифра и не използвай интервали или тире.</p><p><strong>Ключова дума</strong> е дума със специално значение в езика, която не използваме като обикновено име. Например <code>class</code> е ключова дума и в двата езика. Различават се главни и малки букви: quantity и Quantity са различни имена.</p><div class=\"table-scroll\"><figure><img style=\"width:100%;height:auto\" alt=\"Таблица: Запис | Подходящ ли е? | Причина; quantity | Да | Описва брой.; price2 | Да | Цифрата е след първата буква.; unit_price | Да | Долната черта е допустима.; 2price | Не | Започва с цифра.; unit-price | Не като едно име | Тирето се тълкува като знак за изваждане.; first name | Не | Съдържа интервал.; class | Не като обикновено име | Ключова дума.\" src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/programming/assets/5492b6fdc8fdb26903b5.svg\"><figcaption>Сравни данните по редове и колони.</figcaption></figure></div><p><strong>Конвенция</strong> е приет стил на именуване, а не задължително синтактично правило. За съставни имена в Python често използваме <strong>snake_case</strong>: unit_price. За местни променливи в C# често използваме <strong>camelCase</strong>: unitPrice. И двата записа са допустими и в двата езика, но ще спазваме съответния стил.</p><details><summary>Справка</summary><p><a href=\"https://docs.python.org/3/reference/simple_stmts.html#assignment-statements\">Python: присвояване</a> · <a href=\"https://docs.python.org/3/reference/lexical_analysis.html#identifiers\">Python: имена</a> · <a href=\"https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/language-specification/variables\">C#: променливи</a></p></details></main></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true
+        }
+      },
+      {
+        "id": "step-13",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Разпознай допустимите имена",
+          "instruction": "<p>Кои от имената <code>studentName</code>, <code>1student</code>, <code>student-name</code> и <code>class</code> са подходящи обикновени имена на променливи в тези упражнения? Поправи останалите и посочи правилото.</p>",
+          "instruction_format": "html",
+          "reference_answer": "<p><code>studentName</code> е допустимо. Например поправяме 1student на student1, student-name на studentName или student_name, а class на classNumber. Името не започва с цифра, няма тире и не е ключова дума. snake_case и camelCase са стилове, а не различни правила за допустимост.</p>"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true,
+          "ai_feedback": false,
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "step-14",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Упражнения — задача 1",
+          "instruction": "<p>Промени първия пример за 4 тетрадки по 3 лева. Запиши очаквания резултат преди изпълнение.</p>",
+          "instruction_format": "html",
+          "reference_answer": "<p>За четири тетрадки по три лева очакваме 12.</p><h3>Пример на C#</h3><pre><code data-language=\"csharp\">using System;\nint quantity = 4;\nint unitPrice = 3;\nint total = quantity * unitPrice;\nConsole.WriteLine(total);</code></pre><h3>Python алтернатива</h3><pre><code data-language=\"python\">quantity = 4\nunit_price = 3\ntotal = quantity * unit_price\nprint(total)</code></pre><p><strong>Самопроверка:</strong> Новата стойност на total се получава след изпълнение на формулата.</p>"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true,
+          "ai_feedback": false,
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "step-15",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Упражнения — задача 2",
+          "instruction": "<h3>C#</h3><pre><code data-language=\"csharp\">using System;\n\nint quantity = 3;\nConsole.WriteLine(quantity);\nquantity = quantity + 1;\nConsole.WriteLine(quantity);</code></pre><details class=\"python-alternative\"><summary>Алтернатива: Python</summary><pre><code data-language=\"python\">quantity = 3\nprint(quantity)\nquantity = quantity + 1\nprint(quantity)</code></pre></details><p>В показаната програма замени началната стойност на quantity с 10. Запиши двата изходни реда и стойността след увеличаването.</p>",
+          "instruction_format": "html",
+          "reference_answer": "<p>10 и 11.</p>"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true,
+          "ai_feedback": false,
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "step-16",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Упражнения — задача 3",
+          "instruction": "<h3>C#</h3><pre><code data-language=\"csharp\">using System;\n\nint quantity = 3;\nint unitPrice = 2;\nint total = quantity * unitPrice;\nquantity = 4;\nConsole.WriteLine(total);\ntotal = quantity * unitPrice;\nConsole.WriteLine(total);</code></pre><details class=\"python-alternative\"><summary>Алтернатива: Python</summary><pre><code data-language=\"python\">quantity = 3\nunit_price = 2\ntotal = quantity * unit_price\nquantity = 4\nprint(total)\ntotal = quantity * unit_price\nprint(total)</code></pre></details><p>В показаната програма премахни второто присвояване <code>total = quantity * unitPrice;</code> в C# или съответния ред с unit_price в Python, което е след <code>quantity = 4</code>. Какви са двата изходни реда и защо?</p>",
+          "instruction_format": "html",
+          "reference_answer": "<pre>6\n6</pre><p>Първо total=3×2=6. След промяна на quantity на 4 total пази вече пресметнатата 6; без ново пресмятане не става 8.</p>"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true,
+          "ai_feedback": false,
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "step-17",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Упражнения — задача 4",
+          "instruction": "<p>Поправи имената: 1number, student name, total-price.</p>",
+          "instruction_format": "html",
+          "reference_answer": "<p>Например number1; student_name / studentName; total_price / totalPrice.</p>"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true,
+          "ai_feedback": false,
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "step-18",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Упражнения — задача 5",
+          "instruction": "<p>Защо извеждането на „total“ в кавички не показва общата цена?</p>",
+          "instruction_format": "html",
+          "reference_answer": "<p>Кавичките задават текстов низ, а не прочитане на променливата.</p>"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true,
+          "ai_feedback": false,
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "step-19",
+        "step_content": {
+          "type": "information",
+          "title": "Какво да запомниш",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><style>*{box-sizing:border-box}html{color-scheme:light}body{font-family:Arial,sans-serif;line-height:1.6;color:#202b33;background:#fff;margin:0}main{max-width:980px;margin:auto;padding:20px}p,li{overflow-wrap:anywhere}h2,h3{color:#183b56}h3{font-size:1.05rem}pre{padding:14px;background:#eef3f7;border:1px solid #d5e0e9;white-space:pre;overflow:auto;line-height:1.5;tab-size:4}code{font-family:Consolas,monospace}p code,li code{background:#edf2f5;padding:2px 4px}table{border-collapse:collapse;width:100%;margin:16px 0}th,td{border:1px solid #aebfca;padding:8px;text-align:left}th{background:#edf3f7}.table-scroll{overflow:auto}figure{margin:20px 0}figure img{display:block;width:100%;height:auto;min-width:0}figcaption{font-size:.92rem;color:#536576;margin-top:8px}details{border:1px solid #bbcbd5;padding:12px 15px;margin:18px 0}summary{cursor:pointer;color:#174c79}.python-alternative{background:#fafcfd}.code-grid{display:block}.note,.example,.core,.online-input,.contract{padding:12px 16px;background:#f3f7fa;border-left:4px solid #52738a;margin:16px 0}.sample-input,.output{background:#f8fafb}a{color:#174c79;text-underline-offset:3px}li{margin:7px 0}@media(max-width:700px){main{padding:14px}pre{padding:10px}th,td{padding:6px}}</style></head><body><main><ol><li>Присвояването първо пресмята дясната страна и записва стойност отляво.</li><li>Промяната на входна променлива не преизчислява вече получения резултат.</li><li>Името и текстът в кавички са различни.</li><li>Използвай допустими и смислени имена.</li></ol><figure><img style=\"width:100%;height:auto\" alt=\"quantity = 3 → quantity + 1 = 4 → quantity получава 4\" src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/programming/assets/1b1fd7f9836f0ea266d7.svg\"><figcaption>Свържи наученото в една обща картина.</figcaption></figure></main></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true
+        }
+      }
+    ]
+  },
+  "mission_rules": {
+    "allow_back_navigation": true,
+    "show_progress_panel": true
+  }
+}

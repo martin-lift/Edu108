@@ -1,0 +1,263 @@
+{
+  "mission_version": 4,
+  "mission_id": "fe844956-6950-4cfa-a881-9731b650e941",
+  "next_mission_id": "bf009c2f-d762-4862-be3c-6103a68a5302",
+  "mission_content": {
+    "title": "Създаване на програма с меню чрез многовариантен избор. Упражнение",
+    "description": "Учебна мисия с обяснения, конкретни проверки и предварително зададена обратна връзка. C# е основен език, Python е алтернатива.",
+    "class_name": "11. клас",
+    "subject": "Програмиране",
+    "category": "Основи на програмирането",
+    "lesson": "41. Създаване на програма с меню чрез многовариантен избор. Упражнение",
+    "content_format": "html",
+    "steps": [
+      {
+        "id": "step-1",
+        "step_content": {
+          "type": "information",
+          "title": "За какво е този урок?",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><style>*{box-sizing:border-box}html{color-scheme:light}body{font-family:Arial,sans-serif;line-height:1.6;color:#202b33;background:#fff;margin:0}main{max-width:980px;margin:auto;padding:20px}p,li{overflow-wrap:anywhere}h2,h3{color:#183b56}h3{font-size:1.05rem}pre{padding:14px;background:#eef3f7;border:1px solid #d5e0e9;white-space:pre;overflow:auto;line-height:1.5;tab-size:4}code{font-family:Consolas,monospace}p code,li code{background:#edf2f5;padding:2px 4px}table{border-collapse:collapse;width:100%;margin:16px 0}th,td{border:1px solid #aebfca;padding:8px;text-align:left}th{background:#edf3f7}.table-scroll{overflow:auto}figure{margin:20px 0}figure img{display:block;width:100%;height:auto;min-width:0}figcaption{font-size:.92rem;color:#536576;margin-top:8px}details{border:1px solid #bbcbd5;padding:12px 15px;margin:18px 0}summary{cursor:pointer;color:#174c79}.python-alternative{background:#fafcfd}.code-grid{display:block}.note,.example,.core,.online-input,.contract{padding:12px 16px;background:#f3f7fa;border-left:4px solid #52738a;margin:16px 0}.sample-input,.output{background:#f8fafb}a{color:#174c79;text-underline-offset:3px}li{margin:7px 0}@media(max-width:700px){main{padding:14px}pre{padding:10px}th,td{padding:6px}}</style></head><body><main><p class=\"lead\">Ще създадем еднократно меню: показваме възможностите, прочитаме номер и изпълняваме едно действие.</p><aside class=\"online-lab\" aria-label=\"Работа онлайн\"><p><strong>Основна работа:</strong> <a href=\"https://dotnetfiddle.net/\">C# — .NET Fiddle</a>. <strong>Алтернатива:</strong> <a href=\"https://www.programiz.com/python-programming/online-compiler/\">Python — Programiz</a>.</p><details><summary>Как да изпълниш пример</summary><p>Замени целия код в съответния редактор с примера за избрания език и натисни Run. В .NET Fiddle избери Language: C#, Project Type: Console, съвременна .NET версия и Auto Run: No. Примерите използват кратък C# запис; не ги вмъквай в предварителния Main. В Programiz използвай main.py и Output. При вход въвеждай всяка стойност в конзолата на отделен ред с Enter.</p></details></aside><p><strong>Опитай първо:</strong> За правоъгълник със страни 3 и 5 пресметни лицето и обиколката. Как номерът на избора може да определи кой резултат да покажем?</p><figure><img style=\"width:100%;height:auto\" alt=\"Меню 1/2/0 → Избор 2 → Обиколка 16\" src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/programming/assets/891a51fed2c3d30cba00.svg\"><figcaption>Проследи основната връзка в темата.</figcaption></figure></main></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true
+        }
+      },
+      {
+        "id": "step-2",
+        "step_content": {
+          "type": "information",
+          "title": "Договор между менюто и избора",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><style>*{box-sizing:border-box}html{color-scheme:light}body{font-family:Arial,sans-serif;line-height:1.6;color:#202b33;background:#fff;margin:0}main{max-width:980px;margin:auto;padding:20px}p,li{overflow-wrap:anywhere}h2,h3{color:#183b56}h3{font-size:1.05rem}pre{padding:14px;background:#eef3f7;border:1px solid #d5e0e9;white-space:pre;overflow:auto;line-height:1.5;tab-size:4}code{font-family:Consolas,monospace}p code,li code{background:#edf2f5;padding:2px 4px}table{border-collapse:collapse;width:100%;margin:16px 0}th,td{border:1px solid #aebfca;padding:8px;text-align:left}th{background:#edf3f7}.table-scroll{overflow:auto}figure{margin:20px 0}figure img{display:block;width:100%;height:auto;min-width:0}figcaption{font-size:.92rem;color:#536576;margin-top:8px}details{border:1px solid #bbcbd5;padding:12px 15px;margin:18px 0}summary{cursor:pointer;color:#174c79}.python-alternative{background:#fafcfd}.code-grid{display:block}.note,.example,.core,.online-input,.contract{padding:12px 16px;background:#f3f7fa;border-left:4px solid #52738a;margin:16px 0}.sample-input,.output{background:#f8fafb}a{color:#174c79;text-underline-offset:3px}li{margin:7px 0}@media(max-width:700px){main{padding:14px}pre{padding:10px}th,td{padding:6px}}</style></head><body><main><p>Всеки показан номер трябва да има действие. Избор 0 ще означава „край без изчисление“. Непредвиденият номер трябва да получи разбираемо съобщение. Това разграничение не бива да се скрива в математическите изрази.</p><p>Ще използваме правоъгълник със страни 3 и 5. Избор 1 намира лице, избор 2 — обиколка. Данните са зададени в кода, за да се съсредоточим върху менюто.</p><figure><img style=\"width:100%;height:auto\" alt=\"Опорни понятия: Договор между менюто и избора; Всеки показан номер трябва да има действие. Избор 0 ще означава „край без изчисление“. Непредвиденият номер трябва да получи разбираемо съобщение. Тов…\" src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/programming/assets/2622bfe0519b0e8f5a97.svg\"><figcaption>Свържи опорните понятия с обяснението.</figcaption></figure></main></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true
+        }
+      },
+      {
+        "id": "step-3",
+        "step_content": {
+          "type": "multiple_choice",
+          "title": "Меню и действие",
+          "instruction": "<p>Менюто показва 1 за лице, 2 за обиколка и 0 за край без изчисление. Кои изисквания са верни?</p><p>Избери всички верни твърдения.</p>",
+          "instruction_format": "html",
+          "options": [
+            {
+              "id": "option-1",
+              "text": "Всеки показан номер трябва да има съответно действие."
+            },
+            {
+              "id": "option-2",
+              "text": "Избор 0 трябва да извърши и двете изчисления преди края."
+            },
+            {
+              "id": "option-3",
+              "text": "Непредвиден номер трябва да получи разбираемо съобщение."
+            },
+            {
+              "id": "option-4",
+              "text": "Правилото за действие трябва да е скрито в надписите, без case в кода."
+            },
+            {
+              "id": "option-5",
+              "text": "Не използваме един и същ номер за две различни действия."
+            },
+            {
+              "id": "option-6",
+              "text": "Страните 3 и 5 трябва да се въвеждат отново дори когато са зададени в кода."
+            }
+          ],
+          "correct_option_ids": [
+            "option-1",
+            "option-3",
+            "option-5"
+          ],
+          "feedback": "Менюто е договор с потребителя: номерът и кодът трябва да означават едно и също. Непознатият избор и изборът за край имат различен смисъл."
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true
+        }
+      },
+      {
+        "id": "step-4",
+        "step_content": {
+          "type": "information",
+          "title": "Меню за правоъгълник",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><style>*{box-sizing:border-box}html{color-scheme:light}body{font-family:Arial,sans-serif;line-height:1.6;color:#202b33;background:#fff;margin:0}main{max-width:980px;margin:auto;padding:20px}p,li{overflow-wrap:anywhere}h2,h3{color:#183b56}h3{font-size:1.05rem}pre{padding:14px;background:#eef3f7;border:1px solid #d5e0e9;white-space:pre;overflow:auto;line-height:1.5;tab-size:4}code{font-family:Consolas,monospace}p code,li code{background:#edf2f5;padding:2px 4px}table{border-collapse:collapse;width:100%;margin:16px 0}th,td{border:1px solid #aebfca;padding:8px;text-align:left}th{background:#edf3f7}.table-scroll{overflow:auto}figure{margin:20px 0}figure img{display:block;width:100%;height:auto;min-width:0}figcaption{font-size:.92rem;color:#536576;margin-top:8px}details{border:1px solid #bbcbd5;padding:12px 15px;margin:18px 0}summary{cursor:pointer;color:#174c79}.python-alternative{background:#fafcfd}.code-grid{display:block}.note,.example,.core,.online-input,.contract{padding:12px 16px;background:#f3f7fa;border-left:4px solid #52738a;margin:16px 0}.sample-input,.output{background:#f8fafb}a{color:#174c79;text-underline-offset:3px}li{margin:7px 0}@media(max-width:700px){main{padding:14px}pre{padding:10px}th,td{padding:6px}}</style></head><body><main><p>Програмата прочита един избор, показва един резултат и приключва. Въвежданият номер не е включен в показания изход.</p><div class=\"online-input\"><p><strong>Вход за този тест — по един ред:</strong></p><pre class=\"sample-input\">1</pre><p>След Run въведи редовете последователно в конзолата и натискай Enter. Ако програмата чака без съобщение, щракни след знака &gt; в .NET Fiddle; за Python използвай Output на Programiz. Показаните по-долу изходни редове не включват въведения от теб текст.</p></div><div class=\"code-grid main-language\"><div><h3>C#</h3><pre><code data-language=\"csharp\">using System;\n\nConsole.WriteLine(\"1 - Лице\");\nConsole.WriteLine(\"2 - Обиколка\");\nConsole.WriteLine(\"0 - Край\");\nint choice = int.Parse(Console.ReadLine() ?? \"\");\nint a = 3;\nint b = 5;\nswitch (choice)\n{\n    case 1:\n        Console.WriteLine(a * b);\n        break;\n    case 2:\n        Console.WriteLine(2 * (a + b));\n        break;\n    case 0:\n        Console.WriteLine(\"Край\");\n        break;\n    default:\n        Console.WriteLine(\"Невалиден избор\");\n        break;\n}</code></pre></div></div><details class=\"python-alternative\"><summary>Алтернатива: Python</summary><pre><code data-language=\"python\">print(\"1 - Лице\")\nprint(\"2 - Обиколка\")\nprint(\"0 - Край\")\nchoice = int(input())\na = 3\nb = 5\nmatch choice:\n    case 1:\n        print(a * b)\n    case 2:\n        print(2 * (a + b))\n    case 0:\n        print(\"Край\")\n    case _:\n        print(\"Невалиден избор\")</code></pre></details><p><strong>Изход на програмата (Python и C#):</strong></p><pre class=\"output\">1 - Лице\n2 - Обиколка\n0 - Край\n15</pre><figure><img style=\"width:100%;height:auto\" alt=\"Вход: 1 → Меню за правоъгълник → Изход: 1 - Лице 2 - Обиколка 0 - Край 15\" src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/programming/assets/77dada4652587043f7c5.svg\"><figcaption>Входът преминава през действията в програмата до показания изход.</figcaption></figure></main></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true
+        }
+      },
+      {
+        "id": "step-5",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Проследи новия тест",
+          "instruction": "<h3>C#</h3><pre><code data-language=\"csharp\">using System;\n\nConsole.WriteLine(&quot;1 - Лице&quot;);\nConsole.WriteLine(&quot;2 - Обиколка&quot;);\nConsole.WriteLine(&quot;0 - Край&quot;);\nint choice = int.Parse(Console.ReadLine() ?? &quot;&quot;);\nint a = 3;\nint b = 5;\nswitch (choice)\n{\n    case 1:\n        Console.WriteLine(a * b);\n        break;\n    case 2:\n        Console.WriteLine(2 * (a + b));\n        break;\n    case 0:\n        Console.WriteLine(&quot;Край&quot;);\n        break;\n    default:\n        Console.WriteLine(&quot;Невалиден избор&quot;);\n        break;\n}</code></pre><details class=\"python-alternative\"><summary>Алтернатива: Python</summary><pre><code data-language=\"python\">print(&quot;1 - Лице&quot;)\nprint(&quot;2 - Обиколка&quot;)\nprint(&quot;0 - Край&quot;)\nchoice = int(input())\na = 3\nb = 5\nmatch choice:\n    case 1:\n        print(a * b)\n    case 2:\n        print(2 * (a + b))\n    case 0:\n        print(&quot;Край&quot;)\n    case _:\n        print(&quot;Невалиден избор&quot;)</code></pre></details><p>Проследи показаната програма при този вход, подаван по един ред:</p><pre>2</pre><p>Запиши очаквания изход и обясни кои изчисления или проверки водят до него.</p>",
+          "instruction_format": "html",
+          "reference_answer": "<p><strong>Очакван изход:</strong></p><pre>1 - Лице\n2 - Обиколка\n0 - Край\n16</pre><p>Първите три реда са видимото меню. Избор 2 пресмята 2×(3+5)=16. Самият въведен номер 2 не е допълнителен изходен ред.</p>"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true,
+          "ai_feedback": false,
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "step-6",
+        "step_content": {
+          "type": "information",
+          "title": "Проследяване и разширяване",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><style>*{box-sizing:border-box}html{color-scheme:light}body{font-family:Arial,sans-serif;line-height:1.6;color:#202b33;background:#fff;margin:0}main{max-width:980px;margin:auto;padding:20px}p,li{overflow-wrap:anywhere}h2,h3{color:#183b56}h3{font-size:1.05rem}pre{padding:14px;background:#eef3f7;border:1px solid #d5e0e9;white-space:pre;overflow:auto;line-height:1.5;tab-size:4}code{font-family:Consolas,monospace}p code,li code{background:#edf2f5;padding:2px 4px}table{border-collapse:collapse;width:100%;margin:16px 0}th,td{border:1px solid #aebfca;padding:8px;text-align:left}th{background:#edf3f7}.table-scroll{overflow:auto}figure{margin:20px 0}figure img{display:block;width:100%;height:auto;min-width:0}figcaption{font-size:.92rem;color:#536576;margin-top:8px}details{border:1px solid #bbcbd5;padding:12px 15px;margin:18px 0}summary{cursor:pointer;color:#174c79}.python-alternative{background:#fafcfd}.code-grid{display:block}.note,.example,.core,.online-input,.contract{padding:12px 16px;background:#f3f7fa;border-left:4px solid #52738a;margin:16px 0}.sample-input,.output{background:#f8fafb}a{color:#174c79;text-underline-offset:3px}li{margin:7px 0}@media(max-width:700px){main{padding:14px}pre{padding:10px}th,td{padding:6px}}</style></head><body><main><p>Провери всеки номер от менюто, както и поне един непоказан номер. Ако добавиш действие, първо промени видимия списък, после добави съответния case и тест. Не използвай един номер за две различни действия.</p><p>При въвеждане на буква вместо число текущите int / Parse ще съобщят грешка. Случаят по подразбиране обработва непредвидена <strong>вече прочетена числова стойност</strong>, а не грешка при преобразуването. Това е разлика между валидност на записа и валидност на избора.</p><figure><img style=\"width:100%;height:auto\" alt=\"Опорни понятия: Проследяване и разширяване; Провери всеки номер от менюто, както и поне един непоказан номер. Ако добавиш действие, първо промени видимия списък, после добави съответния case и т…\" src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/programming/assets/56326385eb973b736610.svg\"><figcaption>Свържи опорните понятия с обяснението.</figcaption></figure></main></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true
+        }
+      },
+      {
+        "id": "step-7",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Непознат номер и нечислов запис",
+          "instruction": "<p>Менюто първо чете число чрез <code>int.Parse</code> в C# или <code>int(input())</code> в Python, после обработва 0, 1 и 2. Сравни вход 9 с вход abc. Кой може да бъде обработен от default / case _ и защо?</p>",
+          "instruction_format": "html",
+          "reference_answer": "<p>9 успешно се преобразува в число, но няма собствен случай, затова се обработва от default или case _. abc не е целочислен запис: преобразуването съобщава грешка преди достигането на switch/match. Случаят по подразбиране не обработва грешки при преобразуването.</p>"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true,
+          "ai_feedback": false,
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "step-8",
+        "step_content": {
+          "type": "information",
+          "title": "Кога да прочетем допълнителните данни?",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><style>*{box-sizing:border-box}html{color-scheme:light}body{font-family:Arial,sans-serif;line-height:1.6;color:#202b33;background:#fff;margin:0}main{max-width:980px;margin:auto;padding:20px}p,li{overflow-wrap:anywhere}h2,h3{color:#183b56}h3{font-size:1.05rem}pre{padding:14px;background:#eef3f7;border:1px solid #d5e0e9;white-space:pre;overflow:auto;line-height:1.5;tab-size:4}code{font-family:Consolas,monospace}p code,li code{background:#edf2f5;padding:2px 4px}table{border-collapse:collapse;width:100%;margin:16px 0}th,td{border:1px solid #aebfca;padding:8px;text-align:left}th{background:#edf3f7}.table-scroll{overflow:auto}figure{margin:20px 0}figure img{display:block;width:100%;height:auto;min-width:0}figcaption{font-size:.92rem;color:#536576;margin-top:8px}details{border:1px solid #bbcbd5;padding:12px 15px;margin:18px 0}summary{cursor:pointer;color:#174c79}.python-alternative{background:#fafcfd}.code-grid{display:block}.note,.example,.core,.online-input,.contract{padding:12px 16px;background:#f3f7fa;border-left:4px solid #52738a;margin:16px 0}.sample-input,.output{background:#f8fafb}a{color:#174c79;text-underline-offset:3px}li{margin:7px 0}@media(max-width:700px){main{padding:14px}pre{padding:10px}th,td{padding:6px}}</style></head><body><main><p>Ако някои действия изискват различни данни, въведи ги вътре в избрания case. Ако всички изчисления използват едни и същи страни, можеш да ги прочетеш общо преди switch / match. При избор „Край“ не е нужно да изискваш ненужни величини.</p><figure><img style=\"width:100%;height:auto\" alt=\"Опорни понятия: Кога да прочетем допълнителните данни?; Ако някои действия изискват различни данни, въведи ги вътре в избрания case. Ако всички изчисления използват едни и същи страни, можеш да ги прочетеш …\" src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/programming/assets/6e00ef8e82c480d90285.svg\"><figcaption>Свържи опорните понятия с обяснението.</figcaption></figure><details><summary>Справка за конструкциите</summary><p><a href=\"https://docs.python.org/3/tutorial/controlflow.html\">Python: официална документация</a> · <a href=\"https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/statements/selection-statements\">C#: официална документация</a></p></details></main></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true
+        }
+      },
+      {
+        "id": "step-9",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Предвиди резултата",
+          "instruction": "<h3>C#</h3><pre><code data-language=\"csharp\">using System;\n\nConsole.WriteLine(&quot;1 - Лице&quot;);\nConsole.WriteLine(&quot;2 - Обиколка&quot;);\nConsole.WriteLine(&quot;0 - Край&quot;);\nint choice = int.Parse(Console.ReadLine() ?? &quot;&quot;);\nint a = 3;\nint b = 5;\nswitch (choice)\n{\n    case 1:\n        Console.WriteLine(a * b);\n        break;\n    case 2:\n        Console.WriteLine(2 * (a + b));\n        break;\n    case 0:\n        Console.WriteLine(&quot;Край&quot;);\n        break;\n    default:\n        Console.WriteLine(&quot;Невалиден избор&quot;);\n        break;\n}</code></pre><details class=\"python-alternative\"><summary>Алтернатива: Python</summary><pre><code data-language=\"python\">print(&quot;1 - Лице&quot;)\nprint(&quot;2 - Обиколка&quot;)\nprint(&quot;0 - Край&quot;)\nchoice = int(input())\na = 3\nb = 5\nmatch choice:\n    case 1:\n        print(a * b)\n    case 2:\n        print(2 * (a + b))\n    case 0:\n        print(&quot;Край&quot;)\n    case _:\n        print(&quot;Невалиден избор&quot;)</code></pre></details><p>При избор 0 предвиди всички изходни редове на показаната програма. Извършва ли се пресмятане на лице или обиколка?</p>",
+          "instruction_format": "html",
+          "reference_answer": "<pre>1 - Лице\n2 - Обиколка\n0 - Край\nКрай</pre><p>Менюто се показва преди прочитането. case 0 извежда Край и не извършва геометрично пресмятане. Въведеният номер 0 не е част от изхода.</p>"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true,
+          "ai_feedback": false,
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "step-10",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Поправи решението",
+          "instruction": "<p>Работи на C#; ако избираш Python, използвай неговия вариант. Първо запиши очакването си, после провери.</p><p>Разгледай умишлено грешния фрагмент:</p><pre><code>Console.WriteLine(\"1 - Лице\");\nConsole.WriteLine(\"2 - Обиколка\");\nConsole.WriteLine(\"0 - Край\");\nswitch (choice)\n{\n    case 1: Console.WriteLine(a * b); break;\n    case 2: Console.WriteLine(2 * (a + b)); break;\n    case 3: Console.WriteLine(a + b); break;\n}</code></pre><p>За a = 3 и b = 5 избор 3 вече показва 8, но потребителят не вижда тази възможност. Допълни менюто и посочи тест, който проверява съответствието.</p>",
+          "instruction_format": "html",
+          "reference_answer": "<p>Добави видим надпис за съществуващия case 3, например:</p><pre><code data-language=\"csharp\">Console.WriteLine(&quot;3 - Сбор на страните&quot;);</code></pre><p>За a = 3, b = 5 и избор 3 очакваме 8. Така новият номер е и показан, и обработен. Проверяваме съответствието, а не само изчислението.</p>"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true,
+          "ai_feedback": false,
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "step-11",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Създай самостоятелно решение",
+          "instruction": "<p>Работи на C#; ако избираш Python, използвай неговия вариант. Първо запиши очакването си, после провери.</p><p>Прочети само номер на команда. За зададени a=4,b=6: 1 извежда лице; 2 — обиколка; 0 — Край; друг цял номер — Невалиден избор. В това упражнение не извеждай самото меню, за да сравниш точно резултата.</p><div class=\"contract\"><p><strong>Вход за проверка:</strong></p><pre>2</pre><p><strong>Очакван изход:</strong></p><pre>20</pre></div><p><strong>Самопроверка:</strong> обясни защо избраните действия решават задачата, сравни точния изход и добави поне един различен допустим случай. В задачите с конзолен вход извеждай само поисканите резултати.</p><p>Предай целия код в полето за отговор — основно на C# или на Python, ако избираш алтернативата. Добави резултата от проверката.</p>",
+          "instruction_format": "html",
+          "reference_answer": "<p>Четем само команда; в тази задача не извеждаме менюто.</p><h3>Пример на C#</h3><pre><code data-language=\"csharp\">using System;\nint choice = int.Parse(Console.ReadLine() ?? &quot;&quot;);\nint a = 4;\nint b = 6;\nswitch (choice)\n{\n    case 1: Console.WriteLine(a * b); break;\n    case 2: Console.WriteLine(2 * (a + b)); break;\n    case 0: Console.WriteLine(&quot;Край&quot;); break;\n    default: Console.WriteLine(&quot;Невалиден избор&quot;); break;\n}</code></pre><h3>Python алтернатива</h3><pre><code data-language=\"python\">choice = int(input())\na = 4\nb = 6\nmatch choice:\n    case 1:\n        print(a * b)\n    case 2:\n        print(2 * (a + b))\n    case 0:\n        print(&quot;Край&quot;)\n    case _:\n        print(&quot;Невалиден избор&quot;)</code></pre><p><strong>Самопроверка:</strong> 1 → 24; 2 → 20; 0 → Край; 9 → Невалиден избор.</p>"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true,
+          "ai_feedback": false,
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "step-12",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Приложи в още ситуации — задача 1",
+          "instruction": "<p>Създай вариант, който първо чете само команда. При 1 или 2 прочита още две положителни цели страни a и b и извежда съответно лице или обиколка. При 0 извежда Край, а при друг цял номер — Невалиден избор, без да чака страни. Не извеждай менюто в този вариант. Предай целия код и провери вход само 0 и входове 2, 3, 5 на три реда.</p>",
+          "instruction_format": "html",
+          "reference_answer": "<h3>C#</h3><pre><code data-language=\"csharp\">using System;\nint choice = int.Parse(Console.ReadLine() ?? &quot;&quot;);\nif (choice == 1 || choice == 2)\n{\n    int a = int.Parse(Console.ReadLine() ?? &quot;&quot;);\n    int b = int.Parse(Console.ReadLine() ?? &quot;&quot;);\n    switch (choice)\n    {\n        case 1: Console.WriteLine(a * b); break;\n        case 2: Console.WriteLine(2 * (a + b)); break;\n    }\n}\nelse if (choice == 0)\n{\n    Console.WriteLine(&quot;Край&quot;);\n}\nelse\n{\n    Console.WriteLine(&quot;Невалиден избор&quot;);\n}</code></pre><details class=\"python-alternative\"><summary>Алтернатива: Python</summary><pre><code data-language=\"python\">choice = int(input())\nif choice == 1 or choice == 2:\n    a = int(input())\n    b = int(input())\n    match choice:\n        case 1:\n            print(a * b)\n        case 2:\n            print(2 * (a + b))\nelif choice == 0:\n    print(&quot;Край&quot;)\nelse:\n    print(&quot;Невалиден избор&quot;)</code></pre></details><p>Само 0 → Край, без допълнителен вход. 2,3,5 → 16. 9 → Невалиден избор, също без прочитане на страни.</p>"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true,
+          "ai_feedback": false,
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "step-13",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Приложи в още ситуации — задача 2",
+          "instruction": "<p>Защо избор 9 не трябва да даде нулево лице по подразбиране?</p>",
+          "instruction_format": "html",
+          "reference_answer": "<p>Номерът е невалиден, а не изчисление с резултат 0.</p>"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true,
+          "ai_feedback": false,
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "step-14",
+        "step_content": {
+          "type": "information",
+          "title": "Какво да запомниш",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><style>*{box-sizing:border-box}html{color-scheme:light}body{font-family:Arial,sans-serif;line-height:1.6;color:#202b33;background:#fff;margin:0}main{max-width:980px;margin:auto;padding:20px}p,li{overflow-wrap:anywhere}h2,h3{color:#183b56}h3{font-size:1.05rem}pre{padding:14px;background:#eef3f7;border:1px solid #d5e0e9;white-space:pre;overflow:auto;line-height:1.5;tab-size:4}code{font-family:Consolas,monospace}p code,li code{background:#edf2f5;padding:2px 4px}table{border-collapse:collapse;width:100%;margin:16px 0}th,td{border:1px solid #aebfca;padding:8px;text-align:left}th{background:#edf3f7}.table-scroll{overflow:auto}figure{margin:20px 0}figure img{display:block;width:100%;height:auto;min-width:0}figcaption{font-size:.92rem;color:#536576;margin-top:8px}details{border:1px solid #bbcbd5;padding:12px 15px;margin:18px 0}summary{cursor:pointer;color:#174c79}.python-alternative{background:#fafcfd}.code-grid{display:block}.note,.example,.core,.online-input,.contract{padding:12px 16px;background:#f3f7fa;border-left:4px solid #52738a;margin:16px 0}.sample-input,.output{background:#f8fafb}a{color:#174c79;text-underline-offset:3px}li{margin:7px 0}@media(max-width:700px){main{padding:14px}pre{padding:10px}th,td{padding:6px}}</style></head><body><main><ol><li>Менюто, случаите и тестовете трябва да съвпадат.</li><li>Изборът за край е различен от непознат номер.</li><li>Допълнителните данни се четат там, където са нужни.</li><li>default не замества проверката на числовия запис.</li></ol><figure><img style=\"width:100%;height:auto\" alt=\"Меню 1/2/0 → Избор 2 → Обиколка 16\" src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/programming/assets/891a51fed2c3d30cba00.svg\"><figcaption>Свържи наученото в една обща картина.</figcaption></figure></main></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true
+        }
+      }
+    ]
+  },
+  "mission_rules": {
+    "allow_back_navigation": true,
+    "show_progress_panel": true
+  }
+}

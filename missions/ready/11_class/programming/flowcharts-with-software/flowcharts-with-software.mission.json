@@ -1,0 +1,422 @@
+{
+  "mission_version": 4,
+  "mission_id": "7a49d5c1-92fa-4748-9bff-0e98f2c579e6",
+  "next_mission_id": "2a69b47b-50d2-4721-862c-6ec7362ab27b",
+  "mission_content": {
+    "title": "Създаване и изпълнение на блок-схеми със софтуер",
+    "description": "Учебна мисия с обяснения, конкретни проверки и предварително зададена обратна връзка. C# е основен език, Python е алтернатива.",
+    "class_name": "11. клас",
+    "subject": "Програмиране",
+    "category": "Алгоритми",
+    "lesson": "19. Създаване и изпълнение на блок-схеми със софтуер",
+    "content_format": "html",
+    "steps": [
+      {
+        "id": "step-1",
+        "step_content": {
+          "type": "information",
+          "title": "За какво е този урок?",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><style>*{box-sizing:border-box}html{color-scheme:light}body{font-family:Arial,sans-serif;line-height:1.6;color:#202b33;background:#fff;margin:0}main{max-width:980px;margin:auto;padding:20px}p,li{overflow-wrap:anywhere}h2,h3{color:#183b56}h3{font-size:1.05rem}pre{padding:14px;background:#eef3f7;border:1px solid #d5e0e9;white-space:pre;overflow:auto;line-height:1.5;tab-size:4}code{font-family:Consolas,monospace}p code,li code{background:#edf2f5;padding:2px 4px}table{border-collapse:collapse;width:100%;margin:16px 0}th,td{border:1px solid #aebfca;padding:8px;text-align:left}th{background:#edf3f7}.table-scroll{overflow:auto}figure{margin:20px 0}figure img{display:block;width:100%;height:auto;min-width:0}figcaption{font-size:.92rem;color:#536576;margin-top:8px}details{border:1px solid #bbcbd5;padding:12px 15px;margin:18px 0}summary{cursor:pointer;color:#174c79}.python-alternative{background:#fafcfd}.code-grid{display:block}.note,.example,.core,.online-input,.contract{padding:12px 16px;background:#f3f7fa;border-left:4px solid #52738a;margin:16px 0}.sample-input,.output{background:#f8fafb}a{color:#174c79;text-underline-offset:3px}li{margin:7px 0}@media(max-width:700px){main{padding:14px}pre{padding:10px}th,td{padding:6px}}</style></head><body><main><p class=\"lead\">Ще проследим познатите последователност, избор и повторение в графична среда. Вниманието е върху реда на блоковете и променящите се стойности.</p><p class=\"note\"><strong>Демонстрация на графична среда.</strong> Тук разглеждаме Flowgorithm за създаване и стъпково изпълнение на блок-схеми на подготвен компютър. Следвай демонстрацията и проследявай схемите; този урок не изисква подготовка на локална C# или Python среда. Текстовите програми в следващите уроци се изпълняват онлайн.</p><p><strong>Цел:</strong> Да предвидиш и проследиш блоковете в демонстрацията и да сравниш очакван с действителен резултат.</p><figure><img style=\"width:100%;height:auto\" alt=\"Предвиди → Проследи блоковете → Наблюдавай стойностите → Сравни\" src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/programming/assets/5f5bfe1dac0cb5ca3995.svg\"><figcaption>Проследи основната връзка в темата.</figcaption></figure></main></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true
+        }
+      },
+      {
+        "id": "step-2",
+        "step_content": {
+          "type": "information",
+          "title": "Среда за изпълнение на блок-схеми",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><style>*{box-sizing:border-box}html{color-scheme:light}body{font-family:Arial,sans-serif;line-height:1.6;color:#202b33;background:#fff;margin:0}main{max-width:980px;margin:auto;padding:20px}p,li{overflow-wrap:anywhere}h2,h3{color:#183b56}h3{font-size:1.05rem}pre{padding:14px;background:#eef3f7;border:1px solid #d5e0e9;white-space:pre;overflow:auto;line-height:1.5;tab-size:4}code{font-family:Consolas,monospace}p code,li code{background:#edf2f5;padding:2px 4px}table{border-collapse:collapse;width:100%;margin:16px 0}th,td{border:1px solid #aebfca;padding:8px;text-align:left}th{background:#edf3f7}.table-scroll{overflow:auto}figure{margin:20px 0}figure img{display:block;width:100%;height:auto;min-width:0}figcaption{font-size:.92rem;color:#536576;margin-top:8px}details{border:1px solid #bbcbd5;padding:12px 15px;margin:18px 0}summary{cursor:pointer;color:#174c79}.python-alternative{background:#fafcfd}.code-grid{display:block}.note,.example,.core,.online-input,.contract{padding:12px 16px;background:#f3f7fa;border-left:4px solid #52738a;margin:16px 0}.sample-input,.output{background:#f8fafb}a{color:#174c79;text-underline-offset:3px}li{margin:7px 0}@media(max-width:700px){main{padding:14px}pre{padding:10px}th,td{padding:6px}}</style></head><body><main><p><strong>Графична среда</strong> е приложение, в което добавяме и свързваме блокове, настройваме съдържанието им и стартираме алгоритъма. Разглеждаме <a href=\"https://www.flowgorithm.org/\">Flowgorithm</a> на предварително подготвен компютър. Следвай показаните действия и записвай очакваните резултати. Ако средата е достъпна и при теб, можеш да ги изпълниш сам.</p><p>Следващите указания показват как се работи в подготвената среда. При наблюдение проследявай блоковете на екрана; при собствена работа изпълнявай действията. При нова схема има начало и край. Добавяй блок чрез мястото за вмъкване върху свързващата стрелка и избирай вида му. За промяна на съдържанието отвори блока с двойно щракване. Външният вид и преводът на надписите може да се различават; по-долу са дадени и английските имена.</p><figure><img style=\"width:100%;height:auto\" alt=\"Опорни понятия: Среда за изпълнение на блок-схеми; Графична среда е приложение, в което добавяме и свързваме блокове, настройваме съдържанието им и стартираме алгоритъма. Разглеждаме Flowgorithm на пре…\" src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/programming/assets/3f3512d977eea3e74f5c.svg\"><figcaption>Свържи опорните понятия с обяснението.</figcaption></figure></main></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true
+        }
+      },
+      {
+        "id": "step-3",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Добави и редактирай блок",
+          "instruction": "<p>В демонстрацията новата схема има Начало и Край. Къде се добавя блок между тях и как се отваря съдържанието му за промяна? Достатъчно е да опишеш наблюдаваното действие.</p>",
+          "instruction_format": "html",
+          "reference_answer": "<p>Блок се добавя чрез мястото за вмъкване върху свързващата стрелка, като се избере нужният вид. Съдържанието му се отваря с двойно щракване върху блока. Описването на демонстрацията не изисква инсталиране на среда.</p>"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true,
+          "ai_feedback": false,
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "step-4",
+        "step_content": {
+          "type": "information",
+          "title": "От познатия символ към блок в средата",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><style>*{box-sizing:border-box}html{color-scheme:light}body{font-family:Arial,sans-serif;line-height:1.6;color:#202b33;background:#fff;margin:0}main{max-width:980px;margin:auto;padding:20px}p,li{overflow-wrap:anywhere}h2,h3{color:#183b56}h3{font-size:1.05rem}pre{padding:14px;background:#eef3f7;border:1px solid #d5e0e9;white-space:pre;overflow:auto;line-height:1.5;tab-size:4}code{font-family:Consolas,monospace}p code,li code{background:#edf2f5;padding:2px 4px}table{border-collapse:collapse;width:100%;margin:16px 0}th,td{border:1px solid #aebfca;padding:8px;text-align:left}th{background:#edf3f7}.table-scroll{overflow:auto}figure{margin:20px 0}figure img{display:block;width:100%;height:auto;min-width:0}figcaption{font-size:.92rem;color:#536576;margin-top:8px}details{border:1px solid #bbcbd5;padding:12px 15px;margin:18px 0}summary{cursor:pointer;color:#174c79}.python-alternative{background:#fafcfd}.code-grid{display:block}.note,.example,.core,.online-input,.contract{padding:12px 16px;background:#f3f7fa;border-left:4px solid #52738a;margin:16px 0}.sample-input,.output{background:#f8fafb}a{color:#174c79;text-underline-offset:3px}li{margin:7px 0}@media(max-width:700px){main{padding:14px}pre{padding:10px}th,td{padding:6px}}</style></head><body><main><p><strong>Израз</strong> е запис, който се пресмята до стойност. Например 2 * (a + b) е числов израз, а a &gt; b е логически израз със стойност вярно или невярно. Блокът за присвояване записва стойността на израза в избрана променлива.</p><div class=\"table-scroll\"><figure><img style=\"width:100%;height:auto\" alt=\"Таблица: Блок | Значение | Какво задаваме; Declare — деклариране | Създава променлива. | Име и вид на стойностите; Input — вход | Прочита стойност и я запазва. | Името на променливата; Assignment — присвояване | Пресмята израз и запазва резултата. | Променлива и израз; Output — изход | Показва стойност или съобщение. | Израз за извеждане; If — избор | Изпълнява един от два клона. | Условие; While — цикъл | Проверява условието преди повторение. | Условие и тяло на цикъла\" src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/programming/assets/87f7c925ac63116a4a5a.svg\"><figcaption>Сравни данните по редове и колони.</figcaption></figure></div><p>При <strong>деклариране</strong> избираме <strong>тип</strong> — какъв вид стойности ще пази променливата. Тук са нужни Integer за цели числа и Real за числа, които може да имат дробна част. Създаването на променлива и задаването на началната ѝ стойност са отделни действия. Задавай стойност преди използване.</p><p>Използвай кратки имена с латински букви: a, b, p, m, n, s, i. За умножение в полето за израз използвай <strong>*</strong>, а за „по-малко или равно“ — <strong>&lt;=</strong>. Това са записите на математическите знаци × и ≤ в средата. В блок за присвояване името и изразът се задават в отделни полета.</p></main></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true
+        }
+      },
+      {
+        "id": "step-5",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Израз и променлива",
+          "instruction": "<p>В Assignment името е p, а изразът е 2*(a+b). При a=2.5 и b=4 каква стойност се записва в p? Защо тип Real е подходящ за a?</p>",
+          "instruction_format": "html",
+          "reference_answer": "<p>Първо пресмятаме 2×(2.5+4)=13 и записваме 13 в p. Името p и изразът имат различни полета. Real е подходящ, защото страната a може да има дробна част, както 2.5.</p>"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true,
+          "ai_feedback": false,
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "step-6",
+        "step_content": {
+          "type": "information",
+          "title": "Ориентирай се преди първата схема",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><style>*{box-sizing:border-box}html{color-scheme:light}body{font-family:Arial,sans-serif;line-height:1.6;color:#202b33;background:#fff;margin:0}main{max-width:980px;margin:auto;padding:20px}p,li{overflow-wrap:anywhere}h2,h3{color:#183b56}h3{font-size:1.05rem}pre{padding:14px;background:#eef3f7;border:1px solid #d5e0e9;white-space:pre;overflow:auto;line-height:1.5;tab-size:4}code{font-family:Consolas,monospace}p code,li code{background:#edf2f5;padding:2px 4px}table{border-collapse:collapse;width:100%;margin:16px 0}th,td{border:1px solid #aebfca;padding:8px;text-align:left}th{background:#edf3f7}.table-scroll{overflow:auto}figure{margin:20px 0}figure img{display:block;width:100%;height:auto;min-width:0}figcaption{font-size:.92rem;color:#536576;margin-top:8px}details{border:1px solid #bbcbd5;padding:12px 15px;margin:18px 0}summary{cursor:pointer;color:#174c79}.python-alternative{background:#fafcfd}.code-grid{display:block}.note,.example,.core,.online-input,.contract{padding:12px 16px;background:#f3f7fa;border-left:4px solid #52738a;margin:16px 0}.sample-input,.output{background:#f8fafb}a{color:#174c79;text-underline-offset:3px}li{margin:7px 0}@media(max-width:700px){main{padding:14px}pre{padding:10px}th,td{padding:6px}}</style></head><body><main><ol><li>Отвори Flowgorithm и създай нова схема с начало и край.</li><li>Място за нов блок: свързващата стрелка. Избери Declare, преди Input или Assignment да използва променлива.</li><li>Съдържание на блока: отвори го с двойно щракване; за Assignment попълни отделно променливата и израза.</li><li>Изпълнение: Run стартира, Step проследява отделните действия, а Variable Watch показва стойностите.</li><li>Запазване: Save съхранява схемата като .fprg; отвори файла отново и направи още един тест.</li></ol><p>За изглед на главния прозорец, конзолата и следенето на променливи виж <a href=\"https://www.flowgorithm.org/documentation/application/screenshots.html\">официалните снимки на Flowgorithm</a>. При собствена работа на подготвен компютър провери, че можеш да запишеш .fprg файл в своята папка. При наблюдение запиши входа и очаквания резултат в бележките си. При различен език на интерфейса търси посочените английски имена.</p><figure><img style=\"width:100%;height:auto\" alt=\"Опорни понятия: Ориентирай се преди първата схема; За изглед на главния прозорец, конзолата и следенето на променливи виж официалните снимки на Flowgorithm. При собствена работа на подготвен компютър п…\" src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/programming/assets/281caeeb60a2bb17a8b9.svg\"><figcaption>Свържи опорните понятия с обяснението.</figcaption></figure></main></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true
+        }
+      },
+      {
+        "id": "step-7",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Избери команда според целта",
+          "instruction": "<p>Искаш да преминаваш през схемата по едно действие и да виждаш текущите стойности. Кои команда и прозорец избираш? Коя команда съхранява схемата за следващо отваряне?</p>",
+          "instruction_format": "html",
+          "reference_answer": "<p>Step преминава стъпково през действията, а Variable Watch показва стойностите. Save съхранява схемата като .fprg файл. Run изпълнява автоматично и не заменя нито наблюдението, нито запазването.</p>"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true,
+          "ai_feedback": false,
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "step-8",
+        "step_content": {
+          "type": "information",
+          "title": "Практическа задача 1: линеен алгоритъм",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><style>*{box-sizing:border-box}html{color-scheme:light}body{font-family:Arial,sans-serif;line-height:1.6;color:#202b33;background:#fff;margin:0}main{max-width:980px;margin:auto;padding:20px}p,li{overflow-wrap:anywhere}h2,h3{color:#183b56}h3{font-size:1.05rem}pre{padding:14px;background:#eef3f7;border:1px solid #d5e0e9;white-space:pre;overflow:auto;line-height:1.5;tab-size:4}code{font-family:Consolas,monospace}p code,li code{background:#edf2f5;padding:2px 4px}table{border-collapse:collapse;width:100%;margin:16px 0}th,td{border:1px solid #aebfca;padding:8px;text-align:left}th{background:#edf3f7}.table-scroll{overflow:auto}figure{margin:20px 0}figure img{display:block;width:100%;height:auto;min-width:0}figcaption{font-size:.92rem;color:#536576;margin-top:8px}details{border:1px solid #bbcbd5;padding:12px 15px;margin:18px 0}summary{cursor:pointer;color:#174c79}.python-alternative{background:#fafcfd}.code-grid{display:block}.note,.example,.core,.online-input,.contract{padding:12px 16px;background:#f3f7fa;border-left:4px solid #52738a;margin:16px 0}.sample-input,.output{background:#f8fafb}a{color:#174c79;text-underline-offset:3px}li{margin:7px 0}@media(max-width:700px){main{padding:14px}pre{padding:10px}th,td{padding:6px}}</style></head><body><main><p>Намери обиколката на правоъгълник с положителни страни a и b.</p><ol><li>Създай нова схема. Добави Declare за a, b и p с тип Real. Можеш да ги създадеш в един блок с имена, разделени със запетаи, или в три отделни блока.</li><li>Добави Input за a и после Input за b.</li><li>Добави Assignment: променлива p; израз <code>2 * (a + b)</code>.</li><li>Добави Output с израз p.</li><li>Запази чрез Save в своя работна папка с име <code>19-rectangle.fprg</code>. Това е файлът със схемата; той позволява по-късно да я отвориш и промениш.</li><li>Избери Run — изпълнение. При всяка заявка въведи съответната стойност и потвърди.</li></ol><p><strong>Конзола</strong> е прозорецът за текстов вход и изход на средата. Там подаваш данните и виждаш резултата. При a = 3 и b = 5 резултатът е 16. Провери още a = 2, b = 7: очакваш 18.</p><p>Въведи само числото, без мерна единица. При дробни стойности Flowgorithm използва десетична точка, например <code>2.5</code>. При a = 2.5 и b = 4 резултатът трябва да е 13.</p><figure><img style=\"width:100%;height:auto\" alt=\"Опорни понятия: Практическа задача 1: линеен алгоритъм; Намери обиколката на правоъгълник с положителни страни a и b.\" src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/programming/assets/2061b9b0e10ac5b7d061.svg\"><figcaption>Свържи опорните понятия с обяснението.</figcaption></figure></main></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true
+        }
+      },
+      {
+        "id": "step-9",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Вход и изход в конзолата",
+          "instruction": "<p>Схемата прочита a и b, пресмята p=2*(a+b) и извежда p. В конзолата потребителят подава редовете 3 и 5, а програмата показва 16. Кои редове са вход и кой е изход? Какво очакваш при 2 и 7?</p>",
+          "instruction_format": "html",
+          "reference_answer": "<p>3 и 5 са входът на потребителя. 16 е изходът на програмата. При 2 и 7 очакваме 2×(2+7)=18. Въведеният текст и показаният резултат могат да се виждат в един прозорец, но имат различна роля.</p>"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true,
+          "ai_feedback": false,
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "step-10",
+        "step_content": {
+          "type": "information",
+          "title": "Практическа задача 2: разклонен алгоритъм",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><style>*{box-sizing:border-box}html{color-scheme:light}body{font-family:Arial,sans-serif;line-height:1.6;color:#202b33;background:#fff;margin:0}main{max-width:980px;margin:auto;padding:20px}p,li{overflow-wrap:anywhere}h2,h3{color:#183b56}h3{font-size:1.05rem}pre{padding:14px;background:#eef3f7;border:1px solid #d5e0e9;white-space:pre;overflow:auto;line-height:1.5;tab-size:4}code{font-family:Consolas,monospace}p code,li code{background:#edf2f5;padding:2px 4px}table{border-collapse:collapse;width:100%;margin:16px 0}th,td{border:1px solid #aebfca;padding:8px;text-align:left}th{background:#edf3f7}.table-scroll{overflow:auto}figure{margin:20px 0}figure img{display:block;width:100%;height:auto;min-width:0}figcaption{font-size:.92rem;color:#536576;margin-top:8px}details{border:1px solid #bbcbd5;padding:12px 15px;margin:18px 0}summary{cursor:pointer;color:#174c79}.python-alternative{background:#fafcfd}.code-grid{display:block}.note,.example,.core,.online-input,.contract{padding:12px 16px;background:#f3f7fa;border-left:4px solid #52738a;margin:16px 0}.sample-input,.output{background:#f8fafb}a{color:#174c79;text-underline-offset:3px}li{margin:7px 0}@media(max-width:700px){main{padding:14px}pre{padding:10px}th,td{padding:6px}}</style></head><body><main><p>Намери по-голямото от две числа чрез проверката a &gt; b.</p><ol><li>Създай отделна схема и декларирай a, b и m като Real.</li><li>Въведи a и b чрез два Input блока.</li><li>Добави If с условие <code>a &gt; b</code>.</li><li>В клона True — вярно, добави Assignment за m с израз a.</li><li>В клона False — невярно, добави Assignment за m с израз b.</li><li>След събирането на клоновете добави общ Output за m.</li><li>Запази като <code>19-maximum.fprg</code> и изпълни трите проверки от таблицата.</li></ol><div class=\"table-scroll\"><figure><img style=\"width:100%;height:auto\" alt=\"Таблица: a | b | Клон | Очаквано m; 8 | 3 | True | 8; 2 | 5 | False | 5; 4 | 4 | False | 4\" src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/programming/assets/3e761b43aebca7ae7c18.svg\"><figcaption>Сравни данните по редове и колони.</figcaption></figure></div><p>Последната проверка е важна: равенството не удовлетворява условието „по-голямо“. Ако m се задава само в единия клон, другият път няма да осигури надеждно резултат.</p></main></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true
+        }
+      },
+      {
+        "id": "step-11",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Поправи непълния втори клон",
+          "instruction": "<p>Схема за максимум прочита a и b. В If a&gt;b клона True задава m←a, но False е празен. После общ Output извежда m. Какво присвояване липсва, за да работи и при a=2, b=5?</p>",
+          "instruction_format": "html",
+          "reference_answer": "<p>В False трябва да има m←b. При 2&gt;5 условието е невярно и резултатът трябва да е 5. Ако този клон не задава m, общото извеждане няма надеждно пресметнат резултат за този път.</p>"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true,
+          "ai_feedback": false,
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "step-12",
+        "step_content": {
+          "type": "information",
+          "title": "Практическа задача 3: цикличен алгоритъм",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><style>*{box-sizing:border-box}html{color-scheme:light}body{font-family:Arial,sans-serif;line-height:1.6;color:#202b33;background:#fff;margin:0}main{max-width:980px;margin:auto;padding:20px}p,li{overflow-wrap:anywhere}h2,h3{color:#183b56}h3{font-size:1.05rem}pre{padding:14px;background:#eef3f7;border:1px solid #d5e0e9;white-space:pre;overflow:auto;line-height:1.5;tab-size:4}code{font-family:Consolas,monospace}p code,li code{background:#edf2f5;padding:2px 4px}table{border-collapse:collapse;width:100%;margin:16px 0}th,td{border:1px solid #aebfca;padding:8px;text-align:left}th{background:#edf3f7}.table-scroll{overflow:auto}figure{margin:20px 0}figure img{display:block;width:100%;height:auto;min-width:0}figcaption{font-size:.92rem;color:#536576;margin-top:8px}details{border:1px solid #bbcbd5;padding:12px 15px;margin:18px 0}summary{cursor:pointer;color:#174c79}.python-alternative{background:#fafcfd}.code-grid{display:block}.note,.example,.core,.online-input,.contract{padding:12px 16px;background:#f3f7fa;border-left:4px solid #52738a;margin:16px 0}.sample-input,.output{background:#f8fafb}a{color:#174c79;text-underline-offset:3px}li{margin:7px 0}@media(max-width:700px){main{padding:14px}pre{padding:10px}th,td{padding:6px}}</style></head><body><main><p>Намери сумата на целите числа от 1 до n. Въвеждай неотрицателно цяло n.</p><ol><li>Декларирай n, s и i като Integer. Добави Input за n.</li><li>Преди цикъла добави две присвоявания: s получава 0; i получава 1.</li><li>Добави While с условие <code>i &lt;= n</code>.</li><li>В тялото добави Assignment за s с израз <code>s + i</code>.</li><li>Веднага след него, още в тялото, добави Assignment за i с израз <code>i + 1</code>.</li><li>След цикъла добави Output за s. Извеждането трябва да е извън тялото.</li><li>Запази като <code>19-sum.fprg</code>. Провери n = 3 → 6; n = 1 → 1; n = 0 → 0.</li></ol><p>В While условието се проверява преди тялото. Ако забравиш увеличаването на i, при n = 3 алгоритъмът няма да стигне до изхода. Ако поставиш s ← 0 вътре в цикъла, при всяка итерация ще изтриваш натрупаната сума.</p><figure><img style=\"width:100%;height:auto\" alt=\"Опорни понятия: Практическа задача 3: цикличен алгоритъм; Намери сумата на целите числа от 1 до n. Въвеждай неотрицателно цяло n.\" src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/programming/assets/1fe9a3216b6154174006.svg\"><figcaption>Свържи опорните понятия с обяснението.</figcaption></figure></main></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true
+        }
+      },
+      {
+        "id": "step-13",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Проследи две повторения",
+          "instruction": "<p>В схемата n=2, s=0, i=1. While проверява i≤n; тялото първо задава s←s+i, после i←i+1. Какви са s и i след всяко повторение? Какъв е крайният изход и какво става при n=0?</p>",
+          "instruction_format": "html",
+          "reference_answer": "<p>След първото повторение s=1, i=2; след второто s=3, i=3. Следващата проверка е невярна и общият Output показва 3. При n=0 тялото не се изпълнява и Output показва началната сума 0.</p>"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true,
+          "ai_feedback": false,
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "step-14",
+        "step_content": {
+          "type": "information",
+          "title": "Стъпково изпълнение и откриване на грешки",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><style>*{box-sizing:border-box}html{color-scheme:light}body{font-family:Arial,sans-serif;line-height:1.6;color:#202b33;background:#fff;margin:0}main{max-width:980px;margin:auto;padding:20px}p,li{overflow-wrap:anywhere}h2,h3{color:#183b56}h3{font-size:1.05rem}pre{padding:14px;background:#eef3f7;border:1px solid #d5e0e9;white-space:pre;overflow:auto;line-height:1.5;tab-size:4}code{font-family:Consolas,monospace}p code,li code{background:#edf2f5;padding:2px 4px}table{border-collapse:collapse;width:100%;margin:16px 0}th,td{border:1px solid #aebfca;padding:8px;text-align:left}th{background:#edf3f7}.table-scroll{overflow:auto}figure{margin:20px 0}figure img{display:block;width:100%;height:auto;min-width:0}figcaption{font-size:.92rem;color:#536576;margin-top:8px}details{border:1px solid #bbcbd5;padding:12px 15px;margin:18px 0}summary{cursor:pointer;color:#174c79}.python-alternative{background:#fafcfd}.code-grid{display:block}.note,.example,.core,.online-input,.contract{padding:12px 16px;background:#f3f7fa;border-left:4px solid #52738a;margin:16px 0}.sample-input,.output{background:#f8fafb}a{color:#174c79;text-underline-offset:3px}li{margin:7px 0}@media(max-width:700px){main{padding:14px}pre{padding:10px}th,td{padding:6px}}</style></head><body><main><p><strong>Стъпково изпълнение</strong> означава преминаване през отделните действия под твой контрол. Използвай Step — стъпка, за да наблюдаваш реда; Run изпълнява последователността автоматично. Pause временно спира, а Stop прекратява текущото изпълнение. Прозорецът Variable Watch показва текущите стойности на променливите.</p><ol><li>Стартирай цикличната схема стъпково с n = 3.</li><li>След началните присвоявания провери s = 0 и i = 1.</li><li>След първото прибавяне s трябва да е 1; след увеличаването i трябва да е 2.</li><li>Продължи, като записваш s и i след всяко прибавяне и увеличаване. След третата итерация s = 6 и i = 4.</li><li>При следващата проверка условието е невярно и изпълнението напуска цикъла.</li></ol><p><strong>Тестов случай</strong> е набор входни данни с предварително известен очакван резултат. Един успешен тест не е достатъчен: провери двата клона, равни стойности и случай с нула повторения. Ако видиш съобщение за грешка, прочети кой блок е посочен и провери името, израза и дали стойността е зададена.</p><details><summary>Други визуални среди за сравнение</summary><p><a href=\"https://raptor.martincarlisle.com/\">RAPTOR</a> също позволява построяване и стъпково изпълнение на блок-схеми. Има блокове за вход, изход, присвояване, избор и повторение. При пренасяне на схема провери кога условието означава продължаване и кога излизане: надписите не са еднакви във всички среди.</p><p><a href=\"https://blockly.com/\">Blockly</a> е основа за редактори със свързващи се визуални блокове. Пример за онлайн упражнения е <a href=\"https://blockly.games/\">Blockly Games</a>. Това са блокове, подобни на пъзел, а не класическите фигури на блок-схемата. При упражнение с движение подреди последователност, добави повторение и разпознай къде се използва условие.</p>\n</details><figure><img style=\"width:100%;height:auto\" alt=\"Опорни понятия: Стъпково изпълнение; Тестов случай\" src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/programming/assets/1dd9eaec8b0d71cf0dbd.svg\"><figcaption>Свържи опорните понятия с обяснението.</figcaption></figure><details><summary>Справка за работата със средите</summary><p>Flowgorithm: <a href=\"https://flowgorithm.org/documentation/declare.html\">променливи</a>, <a href=\"https://flowgorithm.org/documentation/language/types.html\">типове</a>, <a href=\"https://flowgorithm.org/documentation/input.html\">вход</a>, <a href=\"https://flowgorithm.org/documentation/assignment.html\">присвояване</a>, <a href=\"https://flowgorithm.org/documentation/output.html\">изход</a>, <a href=\"https://flowgorithm.org/documentation/if.html\">избор</a>, <a href=\"https://flowgorithm.org/documentation/while.html\">цикъл</a>. RAPTOR: <a href=\"https://raptor.martincarlisle.com/docs/UsingRaptor/Using_the_toolbar.shtml\">изпълнение и стъпки</a>.</p></details></main></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true
+        }
+      },
+      {
+        "id": "step-15",
+        "step_content": {
+          "type": "multiple_choice",
+          "title": "Избери подходящото действие",
+          "instruction": "<p>Кои действия на графичната среда помагат за проследяване?</p><p>Избери всички верни твърдения.</p>",
+          "instruction_format": "html",
+          "options": [
+            {
+              "id": "option-1",
+              "text": "Step позволява да преминаваме през отделни действия под свой контрол."
+            },
+            {
+              "id": "option-2",
+              "text": "Run изпълнява последователността автоматично."
+            },
+            {
+              "id": "option-3",
+              "text": "Pause прекратява окончателно текущото изпълнение вместо временно да го спре."
+            },
+            {
+              "id": "option-4",
+              "text": "Stop прекратява текущото изпълнение."
+            },
+            {
+              "id": "option-5",
+              "text": "Variable Watch показва текущите стойности на променливите."
+            },
+            {
+              "id": "option-6",
+              "text": "Един успешен тест е достатъчен за проверка на всички клонове и граници."
+            }
+          ],
+          "correct_option_ids": [
+            "option-1",
+            "option-2",
+            "option-4",
+            "option-5"
+          ],
+          "feedback": "Step проследява отделните действия, Run стартира автоматично, Pause временно спира, а Stop прекратява. Variable Watch помага да свържем действието с текущата стойност. Проверяваме различни съществени случаи."
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true
+        }
+      },
+      {
+        "id": "step-16",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Предвиди резултата",
+          "instruction": "<p>Следвай демонстрацията или проследи на хартия: Input a; Input b; Assignment p←2*(a+b); Output p. При a=4,b=6 предвиди p и броя изпълнения на присвояването.</p>",
+          "instruction_format": "html",
+          "reference_answer": "<p>p=2×(4+6)=20. Присвояването се изпълнява веднъж. Това е последователност, без повторение.</p>"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true,
+          "ai_feedback": false,
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "step-17",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Поправи решението",
+          "instruction": "<p>Схемата за сума е с грешка: преди While имаме i←1; условието е i≤n; тялото е s←0,s←s+i,i←i+1; след цикъла има Output s. Кое действие трябва да преместиш и къде? Провери n=3.</p>",
+          "instruction_format": "html",
+          "reference_answer": "<p>Премести s←0 преди While, за да се изпълни веднъж. В тялото остават s←s+i и i←i+1. При n=3 натрупаните суми са 1,3 и 6, а крайният изход е 6. Ако зануляваме вътре, след всяка итерация губим предишната сума.</p>"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true,
+          "ai_feedback": false,
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "step-18",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Създай самостоятелно решение",
+          "instruction": "<p>Опиши цяла блок-схема за лице на квадрат по една положителна страна a. Посочи видовете блокове, променливите, изразите и реда им. Провери a=4 и още една допустима страна. Можеш да следваш демонстрацията; ако работиш в подготвената среда, създай и запази отделен .fprg файл.</p>",
+          "instruction_format": "html",
+          "reference_answer": "<ol><li>Declare: a и area с тип Real.</li><li>Input: a.</li><li>Assignment: area получава a*a.</li><li>Output: area.</li></ol><p>За a = 4 очакваме <strong>16</strong>; за a = 2.5 — <strong>6.25</strong>. При наблюдение опиши блоковете и сравни с показаното. При собствена работа на подготвен компютър схемата може да се запази като отделен .fprg файл.</p>"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true,
+          "ai_feedback": false,
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "step-19",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Самостоятелна работа — задача 1",
+          "instruction": "<p>Изходната линейна схема има Declare за a,b,p с тип Real;Input за a и b;Assignment p←2*(a+b);Output p. Промени я за лице на правоъгълник a×b. Кое поле променяш и какъв е резултатът при a=3,b=5?</p>",
+          "instruction_format": "html",
+          "reference_answer": "<p>В Assignment променяме израза на a*b. Ако запазим името p, присвояването става p←a*b, а Output p остава. При a=3,b=5 резултатът е 15. Може и да преименуваме резултата на area, ако последователно сменим декларацията,Assignment и Output.</p>"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true,
+          "ai_feedback": false,
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "step-20",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Самостоятелна работа — задача 2",
+          "instruction": "<p>Изходната схема за максимум проверява a&gt;b: при True задава m←a, при False задава m←b, после Output m. Промени я за по-малкото число и провери <code>a=8, b=3</code>; <code>a=2, b=5</code>; <code>a=4, b=4</code>.</p>",
+          "instruction_format": "html",
+          "reference_answer": "<p>Сменяме условието с a&lt;b. В True остава m←a, във False остава m←b, след тях Output m. Получаваме 3,2 и 4. При равни стойности False избира b, което е равно на a.</p>"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true,
+          "ai_feedback": false,
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "step-21",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Самостоятелна работа — задача 3",
+          "instruction": "<p>Схемата за сума задава s←0,i←1. Докато i≤n, изпълнява s←s+i, после i←i+1. Първоначално Output s е след цикъла. Премести го вътре веднага след прибавянето и предвиди изхода при n=3 и n=0.</p>",
+          "instruction_format": "html",
+          "reference_answer": "<p>При n=3 се показват 1,3 и 6 — междинната сума след всяко прибавяне. При n=0 тялото не се изпълнява и няма изход. Общото извеждане след цикъла е преместено, а не е оставено като второ извеждане.</p>"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true,
+          "ai_feedback": false,
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "step-22",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Самостоятелна работа — задача 4",
+          "instruction": "<p>При работа в подготвената среда запази трите изучени схеми: обиколка на правоъгълник p=2*(a+b), максимум чрез a&gt;b и сума 1 до n. Затвори една и я отвори отново. Опиши проверката, с която ще установиш, че блоковете и изразите са съхранени. При наблюдение опиши действията от демонстрацията.</p>",
+          "instruction_format": "html",
+          "reference_answer": "<ol><li>В подготвената среда запази трите схеми в работната папка като 19-rectangle.fprg, 19-maximum.fprg и 19-sum.fprg.</li><li>Затвори например 19-rectangle.fprg. Чрез File → Open отвори същия файл от същата папка.</li><li>Провери, че са запазени декларациите a, b и p с тип Real, двата Input блока, присвояването p ← 2*(a+b) и Output за p.</li><li>Изпълни повторно с a=3 и b=5. Очакваният резултат остава 16. Допълнителните проверки са максимумът за 8 и 3 → 8 и сумата за n=3 → 6.</li></ol><p>Запазването е успешно, ако файлът се отваря със същите блокове и изрази и повторният тест дава очаквания резултат. При наблюдение опиши тези проверки по демонстрацията.</p>"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true,
+          "ai_feedback": false,
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "step-23",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Самостоятелна работа — задача 5",
+          "instruction": "<p>Избери една от схемите за обиколка p=2*(a+b), максимум чрез a&gt;b или сума от 1 до n. Дай поне 3 тестови случая. За всеки запиши вход и предварително очакване; след демонстрацията или изпълнението добави действително наблюдавания резултат.</p>",
+          "instruction_format": "html",
+          "reference_answer": "<p>Например за схемата за максимум: вход 8 и 3 → очакваме 8; вход 2 и 5 → очакваме 5; вход 4 и 4 → очакваме 4. До всяко очакване записваме действително наблюдавания резултат. Трите случая проверяват двата клона и равенството.</p>"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true,
+          "ai_feedback": false,
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "step-24",
+        "step_content": {
+          "type": "information",
+          "title": "Какво да запомниш",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><style>*{box-sizing:border-box}html{color-scheme:light}body{font-family:Arial,sans-serif;line-height:1.6;color:#202b33;background:#fff;margin:0}main{max-width:980px;margin:auto;padding:20px}p,li{overflow-wrap:anywhere}h2,h3{color:#183b56}h3{font-size:1.05rem}pre{padding:14px;background:#eef3f7;border:1px solid #d5e0e9;white-space:pre;overflow:auto;line-height:1.5;tab-size:4}code{font-family:Consolas,monospace}p code,li code{background:#edf2f5;padding:2px 4px}table{border-collapse:collapse;width:100%;margin:16px 0}th,td{border:1px solid #aebfca;padding:8px;text-align:left}th{background:#edf3f7}.table-scroll{overflow:auto}figure{margin:20px 0}figure img{display:block;width:100%;height:auto;min-width:0}figcaption{font-size:.92rem;color:#536576;margin-top:8px}details{border:1px solid #bbcbd5;padding:12px 15px;margin:18px 0}summary{cursor:pointer;color:#174c79}.python-alternative{background:#fafcfd}.code-grid{display:block}.note,.example,.core,.online-input,.contract{padding:12px 16px;background:#f3f7fa;border-left:4px solid #52738a;margin:16px 0}.sample-input,.output{background:#f8fafb}a{color:#174c79;text-underline-offset:3px}li{margin:7px 0}@media(max-width:700px){main{padding:14px}pre{padding:10px}th,td{padding:6px}}</style></head><body><main><ol><li>Предвиждай резултата преди изпълнение на схемата.</li><li>Свързвай блока с променливата, която той променя.</li><li>Стъпковото изпълнение показва реда и междинните стойности.</li><li>Проверявай различни клони и случая с нула повторения.</li><li>Сравнявай очакван и наблюдаван резултат, за да откриеш грешния блок.</li></ol><figure><img style=\"width:100%;height:auto\" alt=\"Предвиди → Проследи блоковете → Наблюдавай стойностите → Сравни\" src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/programming/assets/5f5bfe1dac0cb5ca3995.svg\"><figcaption>Свържи наученото в една обща картина.</figcaption></figure></main></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true
+        }
+      }
+    ]
+  },
+  "mission_rules": {
+    "allow_back_navigation": true,
+    "show_progress_panel": true
+  }
+}

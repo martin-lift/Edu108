@@ -1,0 +1,245 @@
+{
+  "mission_version": 4,
+  "mission_id": "38d3299f-5ad8-4382-a3bb-1922397b53b1",
+  "next_mission_id": "79077ccf-d9d8-46d2-94de-bc55118d7852",
+  "mission_content": {
+    "title": "Самостоятелно решаване на задачи с условия и цикли. Упражнение",
+    "description": "Учебна мисия с обяснения, конкретни проверки и предварително зададена обратна връзка. C# е основен език, Python е алтернатива.",
+    "class_name": "11. клас",
+    "subject": "Програмиране",
+    "category": "Основи на програмирането",
+    "lesson": "57. Самостоятелно решаване на задачи с условия и цикли. Упражнение",
+    "content_format": "html",
+    "steps": [
+      {
+        "id": "step-1",
+        "step_content": {
+          "type": "information",
+          "title": "За какво е този урок?",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><style>*{box-sizing:border-box}html{color-scheme:light}body{font-family:Arial,sans-serif;line-height:1.6;color:#202b33;background:#fff;margin:0}main{max-width:980px;margin:auto;padding:20px}p,li{overflow-wrap:anywhere}h2,h3{color:#183b56}h3{font-size:1.05rem}pre{padding:14px;background:#eef3f7;border:1px solid #d5e0e9;white-space:pre;overflow:auto;line-height:1.5;tab-size:4}code{font-family:Consolas,monospace}p code,li code{background:#edf2f5;padding:2px 4px}table{border-collapse:collapse;width:100%;margin:16px 0}th,td{border:1px solid #aebfca;padding:8px;text-align:left}th{background:#edf3f7}.table-scroll{overflow:auto}figure{margin:20px 0}figure img{display:block;width:100%;height:auto;min-width:0}figcaption{font-size:.92rem;color:#536576;margin-top:8px}details{border:1px solid #bbcbd5;padding:12px 15px;margin:18px 0}summary{cursor:pointer;color:#174c79}.python-alternative{background:#fafcfd}.code-grid{display:block}.note,.example,.core,.online-input,.contract{padding:12px 16px;background:#f3f7fa;border-left:4px solid #52738a;margin:16px 0}.sample-input,.output{background:#f8fafb}a{color:#174c79;text-underline-offset:3px}li{margin:7px 0}@media(max-width:700px){main{padding:14px}pre{padding:10px}th,td{padding:6px}}</style></head><body><main><p class=\"lead\">Ще изграждаш решение от текстово условие с повторение и избор. Започни с пример на ръка и запиши какво трябва да остане вярно след всяко прочитане.</p><aside class=\"online-lab\" aria-label=\"Работа онлайн\"><p><strong>Основна работа:</strong> <a href=\"https://dotnetfiddle.net/\">C# — .NET Fiddle</a>. <strong>Алтернатива:</strong> <a href=\"https://www.programiz.com/python-programming/online-compiler/\">Python — Programiz</a>.</p><details><summary>Как да изпълниш пример</summary><p>Замени целия код в съответния редактор с примера за избрания език и натисни Run. В .NET Fiddle избери Language: C#, Project Type: Console, съвременна .NET версия и Auto Run: No. Примерите използват кратък C# запис; не ги вмъквай в предварителния Main. В Programiz използвай main.py и Output. При вход въвеждай всяка стойност в конзолата на отделен ред с Enter.</p></details></aside><p><strong>Цел:</strong> Да изградиш решение по условие и да подбереш различаващи тестове.</p><figure><img style=\"width:100%;height:auto\" alt=\"Условие → План → Решение → Различни тестове\" src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/programming/assets/0ac32965fbfecd05088f.svg\"><figcaption>Проследи основната връзка в темата.</figcaption></figure></main></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true
+        }
+      },
+      {
+        "id": "step-2",
+        "step_content": {
+          "type": "information",
+          "title": "Практическа задача: обработки по критерий",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><style>*{box-sizing:border-box}html{color-scheme:light}body{font-family:Arial,sans-serif;line-height:1.6;color:#202b33;background:#fff;margin:0}main{max-width:980px;margin:auto;padding:20px}p,li{overflow-wrap:anywhere}h2,h3{color:#183b56}h3{font-size:1.05rem}pre{padding:14px;background:#eef3f7;border:1px solid #d5e0e9;white-space:pre;overflow:auto;line-height:1.5;tab-size:4}code{font-family:Consolas,monospace}p code,li code{background:#edf2f5;padding:2px 4px}table{border-collapse:collapse;width:100%;margin:16px 0}th,td{border:1px solid #aebfca;padding:8px;text-align:left}th{background:#edf3f7}.table-scroll{overflow:auto}figure{margin:20px 0}figure img{display:block;width:100%;height:auto;min-width:0}figcaption{font-size:.92rem;color:#536576;margin-top:8px}details{border:1px solid #bbcbd5;padding:12px 15px;margin:18px 0}summary{cursor:pointer;color:#174c79}.python-alternative{background:#fafcfd}.code-grid{display:block}.note,.example,.core,.online-input,.contract{padding:12px 16px;background:#f3f7fa;border-left:4px solid #52738a;margin:16px 0}.sample-input,.output{background:#f8fafb}a{color:#174c79;text-underline-offset:3px}li{margin:7px 0}@media(max-width:700px){main{padding:14px}pre{padding:10px}th,td{padding:6px}}</style></head><body><main><p>Прочети n числа. Намери броя и сумата на четните. Всяка стойност се посещава веднъж, но само избраните променят резултатите. Използваме познатата проверка за четност; нулата е четна, а отрицателните четни също се включват.</p><figure><img style=\"width:100%;height:auto\" alt=\"Опорни понятия: Практическа задача: обработки по критерий; Прочети n числа. Намери броя и сумата на четните. Всяка стойност се посещава веднъж, но само избраните променят резултатите. Използваме познатата пров…\" src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/programming/assets/d1cd22a398ce70bf9d2f.svg\"><figcaption>Свържи опорните понятия с обяснението.</figcaption></figure></main></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true
+        }
+      },
+      {
+        "id": "step-3",
+        "step_content": {
+          "type": "information",
+          "title": "Сума и брой на четните",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><style>*{box-sizing:border-box}html{color-scheme:light}body{font-family:Arial,sans-serif;line-height:1.6;color:#202b33;background:#fff;margin:0}main{max-width:980px;margin:auto;padding:20px}p,li{overflow-wrap:anywhere}h2,h3{color:#183b56}h3{font-size:1.05rem}pre{padding:14px;background:#eef3f7;border:1px solid #d5e0e9;white-space:pre;overflow:auto;line-height:1.5;tab-size:4}code{font-family:Consolas,monospace}p code,li code{background:#edf2f5;padding:2px 4px}table{border-collapse:collapse;width:100%;margin:16px 0}th,td{border:1px solid #aebfca;padding:8px;text-align:left}th{background:#edf3f7}.table-scroll{overflow:auto}figure{margin:20px 0}figure img{display:block;width:100%;height:auto;min-width:0}figcaption{font-size:.92rem;color:#536576;margin-top:8px}details{border:1px solid #bbcbd5;padding:12px 15px;margin:18px 0}summary{cursor:pointer;color:#174c79}.python-alternative{background:#fafcfd}.code-grid{display:block}.note,.example,.core,.online-input,.contract{padding:12px 16px;background:#f3f7fa;border-left:4px solid #52738a;margin:16px 0}.sample-input,.output{background:#f8fafb}a{color:#174c79;text-underline-offset:3px}li{margin:7px 0}@media(max-width:700px){main{padding:14px}pre{padding:10px}th,td{padding:6px}}</style></head><body><main><p>Ограничаваме n до интервала от 0 до 100 и стойностите до интервала −1000…1000. Сборът може да е нула, въпреки че има избрани числа.</p><div class=\"online-input\"><p><strong>Вход за този тест — по един ред:</strong></p><pre class=\"sample-input\">5\n-2\n3\n4\n0\n5</pre><p>След Run въведи редовете последователно в конзолата и натискай Enter. Ако програмата чака без съобщение, щракни след знака &gt; в .NET Fiddle; за Python използвай Output на Programiz. Показаните по-долу изходни редове не включват въведения от теб текст.</p></div><div class=\"code-grid main-language\"><div><h3>C#</h3><pre><code data-language=\"csharp\">using System;\n\nint n = int.Parse(Console.ReadLine() ?? \"\");\nint evenSum = 0;\nint evenCount = 0;\nfor (int i = 0; i &lt; n; i = i + 1)\n{\n    int value = int.Parse(Console.ReadLine() ?? \"\");\n    if (value % 2 == 0)\n    {\n        evenSum = evenSum + value;\n        evenCount = evenCount + 1;\n    }\n}\nConsole.WriteLine(evenSum);\nConsole.WriteLine(evenCount);</code></pre></div></div><details class=\"python-alternative\"><summary>Алтернатива: Python</summary><pre><code data-language=\"python\">n = int(input())\neven_sum = 0\neven_count = 0\nfor i in range(n):\n    value = int(input())\n    if value % 2 == 0:\n        even_sum = even_sum + value\n        even_count = even_count + 1\nprint(even_sum)\nprint(even_count)</code></pre></details><p><strong>Изход на програмата (Python и C#):</strong></p><pre class=\"output\">2\n3</pre><figure><img style=\"width:100%;height:auto\" alt=\"Вход: 5, -2, 3, 4, 0, 5 → Сума и брой на четните → Изход: 2 3\" src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/programming/assets/7fd2b2e1fdfdac9ebe21.svg\"><figcaption>Входът преминава през действията в програмата до показания изход.</figcaption></figure></main></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true
+        }
+      },
+      {
+        "id": "step-4",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Проследи конкретния вариант",
+          "instruction": "<p>Проследи този вариант, преди да го изпълниш. Запиши точните изходни редове и обясни кои промени или проверки ги получават.</p><p><strong>C#:</strong></p><pre><code data-language=\"csharp\">using System;\n\nint n = int.Parse(Console.ReadLine() ?? &quot;&quot;);\nint evenSum = 0;\nint evenCount = 0;\nfor (int i = 0; i &lt; n; i = i + 1)\n{\n    int value = int.Parse(Console.ReadLine() ?? &quot;&quot;);\n    if (value % 2 == 0)\n    {\n        evenSum = evenSum + value;\n        evenCount = evenCount + 1;\n    }\n}\nConsole.WriteLine(evenSum);\nConsole.WriteLine(evenCount);</code></pre><details><summary>Алтернатива: Python</summary><pre><code data-language=\"python\">n = int(input())\neven_sum = 0\neven_count = 0\nfor i in range(n):\n    value = int(input())\n    if value % 2 == 0:\n        even_sum = even_sum + value\n        even_count = even_count + 1\nprint(even_sum)\nprint(even_count)</code></pre></details><p><strong>Вход — всеки ред отделно:</strong></p><pre>0</pre>",
+          "instruction_format": "html",
+          "reference_answer": "<p><strong>Очакван изход:</strong></p><pre>0\n0</pre><p>При n = 0 няма четни входове. И сумата, и броят остават 0; те са два различни изходни реда.</p>"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true,
+          "ai_feedback": false,
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "step-5",
+        "step_content": {
+          "type": "information",
+          "title": "План за самостоятелните задачи",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><style>*{box-sizing:border-box}html{color-scheme:light}body{font-family:Arial,sans-serif;line-height:1.6;color:#202b33;background:#fff;margin:0}main{max-width:980px;margin:auto;padding:20px}p,li{overflow-wrap:anywhere}h2,h3{color:#183b56}h3{font-size:1.05rem}pre{padding:14px;background:#eef3f7;border:1px solid #d5e0e9;white-space:pre;overflow:auto;line-height:1.5;tab-size:4}code{font-family:Consolas,monospace}p code,li code{background:#edf2f5;padding:2px 4px}table{border-collapse:collapse;width:100%;margin:16px 0}th,td{border:1px solid #aebfca;padding:8px;text-align:left}th{background:#edf3f7}.table-scroll{overflow:auto}figure{margin:20px 0}figure img{display:block;width:100%;height:auto;min-width:0}figcaption{font-size:.92rem;color:#536576;margin-top:8px}details{border:1px solid #bbcbd5;padding:12px 15px;margin:18px 0}summary{cursor:pointer;color:#174c79}.python-alternative{background:#fafcfd}.code-grid{display:block}.note,.example,.core,.online-input,.contract{padding:12px 16px;background:#f3f7fa;border-left:4px solid #52738a;margin:16px 0}.sample-input,.output{background:#f8fafb}a{color:#174c79;text-underline-offset:3px}li{margin:7px 0}@media(max-width:700px){main{padding:14px}pre{padding:10px}th,td{padding:6px}}</style></head><body><main><p>Опиши входа и края на четенето. Избери променливите за обобщение и началните им стойности. Запиши условието за избор. След цикъла реши как да се показва липса на избрани данни, ако резултатът е средно, минимум или максимум.</p><p>Разделяй тестовете по смисъл. Поредица без четни и поредица с четни, чиято сума е 0, имат еднаква сума, но различни броячи. Само сравнение на сумата няма да открие грешно броене.</p><figure><img style=\"width:100%;height:auto\" alt=\"Опорни понятия: План за самостоятелните задачи; Опиши входа и края на четенето. Избери променливите за обобщение и началните им стойности. Запиши условието за избор. След цикъла реши как да се показ…\" src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/programming/assets/d59e9a601a16163cb90a.svg\"><figcaption>Свържи опорните понятия с обяснението.</figcaption></figure></main></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true
+        }
+      },
+      {
+        "id": "step-6",
+        "step_content": {
+          "type": "multiple_choice",
+          "title": "Избери различаваща проверка",
+          "instruction": "<p>За две поредици сумата на четните е 0. Кои твърдения са обосновани?</p><p>Избери всички верни твърдения.</p>",
+          "instruction_format": "html",
+          "options": [
+            {
+              "id": "option-1",
+              "text": "Броят на четните може да е различен."
+            },
+            {
+              "id": "option-2",
+              "text": "Трябва да проверим отделно сумата и броя."
+            },
+            {
+              "id": "option-3",
+              "text": "Сумата 0 означава, че няма четни стойности."
+            },
+            {
+              "id": "option-4",
+              "text": "Всеки тест с правилна сума проверява и броенето."
+            },
+            {
+              "id": "option-5",
+              "text": "Крайното условие може да се избере след приключване на изпълнението."
+            },
+            {
+              "id": "option-6",
+              "text": "Броячът и сумата трябва да са една и съща променлива."
+            }
+          ],
+          "correct_option_ids": [
+            "option-1",
+            "option-2"
+          ],
+          "feedback": "Без четни и с четни, чиято сума е 0, са различни случаи. Една проверка на сумата не проверява всички изисквания."
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true
+        }
+      },
+      {
+        "id": "step-7",
+        "step_content": {
+          "type": "information",
+          "title": "Независими упражнения",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><style>*{box-sizing:border-box}html{color-scheme:light}body{font-family:Arial,sans-serif;line-height:1.6;color:#202b33;background:#fff;margin:0}main{max-width:980px;margin:auto;padding:20px}p,li{overflow-wrap:anywhere}h2,h3{color:#183b56}h3{font-size:1.05rem}pre{padding:14px;background:#eef3f7;border:1px solid #d5e0e9;white-space:pre;overflow:auto;line-height:1.5;tab-size:4}code{font-family:Consolas,monospace}p code,li code{background:#edf2f5;padding:2px 4px}table{border-collapse:collapse;width:100%;margin:16px 0}th,td{border:1px solid #aebfca;padding:8px;text-align:left}th{background:#edf3f7}.table-scroll{overflow:auto}figure{margin:20px 0}figure img{display:block;width:100%;height:auto;min-width:0}figcaption{font-size:.92rem;color:#536576;margin-top:8px}details{border:1px solid #bbcbd5;padding:12px 15px;margin:18px 0}summary{cursor:pointer;color:#174c79}.python-alternative{background:#fafcfd}.code-grid{display:block}.note,.example,.core,.online-input,.contract{padding:12px 16px;background:#f3f7fa;border-left:4px solid #52738a;margin:16px 0}.sample-input,.output{background:#f8fafb}a{color:#174c79;text-underline-offset:3px}li{margin:7px 0}@media(max-width:700px){main{padding:14px}pre{padding:10px}th,td{padding:6px}}</style></head><body><main><p>Състави решение на C# или, ако го избираш, на Python. Изгради алгоритъма по условието, без да копираш само имената от примера. Подбери тестове с нула повторения, равни стойности, отрицателни числа и резултат точно на избран праг. При задачи със сигнал за край осигури той да бъде подаден.</p><figure><img style=\"width:100%;height:auto\" alt=\"Опорни понятия: Независими упражнения; Състави решение на C# или, ако го избираш, на Python. Изгради алгоритъма по условието, без да копираш само имената от примера. Подбери тестове с нула …\" src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/programming/assets/2a023daa3a64f76daedd.svg\"><figcaption>Свържи опорните понятия с обяснението.</figcaption></figure><details><summary>Справка за конструкциите</summary><p><a href=\"https://docs.python.org/3/tutorial/controlflow.html\">Python: официална документация</a> · <a href=\"https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/statements/iteration-statements\">C#: официална документация</a></p></details></main></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true
+        }
+      },
+      {
+        "id": "step-8",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Предвиди резултата",
+          "instruction": "<p>Работи на C#; ако избираш Python, използвай неговия вариант. Първо запиши очакването си, после провери.</p><p>Сравни две поредици: 1,3 и −2,2. Имат ли еднакви сума и брой на четните?</p>",
+          "instruction_format": "html",
+          "reference_answer": "<p>За 1 и 3 няма четни: сума 0, брой 0. За −2 и 2 сумата на четните е 0, но броят е 2. Равните суми не означават равни броячи.</p>"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true,
+          "ai_feedback": false,
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "step-9",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Поправи решението",
+          "instruction": "<p>Работи на C#; ако избираш Python, използвай неговия вариант. Първо запиши очакването си, после провери.</p><p>Задачата иска нечетните стойности. За −3, 0, 2 този фрагмент избира 0 и 2. Поправи условието и провери отново и отрицателната стойност.</p><p><strong>Фрагмент с грешка — за поправяне:</strong></p><pre><code data-language=\"csharp\" data-example-intent=\"broken\">if (value % 2 == 0)\n{\n    selectedSum = selectedSum + value;\n}</code></pre><details class=\"python-alternative\"><summary>Алтернатива: Python</summary><pre><code data-language=\"python\" data-example-intent=\"broken\">if value % 2 == 0:\n    selected_sum = selected_sum + value</code></pre></details>",
+          "instruction_format": "html",
+          "reference_answer": "<p>Изискването е за нечетни стойности, затова остатъкът трябва да е различен от 0. От −3, 0, 2 се избира само −3. Проверката != 0 работи и при отрицателни нечетни в двата езика.</p><p><strong>C# — поправеният фрагмент:</strong></p><pre><code data-language=\"csharp\">if (value % 2 != 0)\n{\n    selectedSum = selectedSum + value;\n}</code></pre><details><summary>Алтернатива: Python</summary><pre><code data-language=\"python\">if value % 2 != 0:\n    selected_sum = selected_sum + value</code></pre></details>"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true,
+          "ai_feedback": false,
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "step-10",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Създай самостоятелно решение",
+          "instruction": "<p>Работи на C#; ако избираш Python, използвай неговия вариант. Първо запиши очакването си, после провери.</p><p>Прочети положителен брой до 100 и толкова цели числа от −1000 до 1000. Изведи разликата между максимума и минимума.</p><div class=\"contract\"><p><strong>Вход за проверка:</strong></p><pre>3\n-4\n7\n2</pre><p><strong>Очакван изход:</strong></p><pre>11</pre></div><p><strong>Самопроверка:</strong> обясни защо избраните действия решават задачата, сравни точния изход и добави поне един различен допустим случай. В задачите с конзолен вход извеждай само поисканите резултати.</p><p>Предай целия код в полето за отговор — основно на C# или на Python, ако избираш алтернативата. Добави резултата от проверката.</p>",
+          "instruction_format": "html",
+          "reference_answer": "<p>Условието гарантира положителен брой. Началните крайни стойности са първото число, а цикълът обработва останалите n − 1.</p><p><strong>C#:</strong></p><pre><code data-language=\"csharp\">using System;\nint n = int.Parse(Console.ReadLine() ?? &quot;&quot;);\nint first = int.Parse(Console.ReadLine() ?? &quot;&quot;);\nint minimum = first;\nint maximum = first;\nfor (int i = 1; i &lt; n; i = i + 1)\n{\n    int value = int.Parse(Console.ReadLine() ?? &quot;&quot;);\n    if (value &lt; minimum) { minimum = value; }\n    if (value &gt; maximum) { maximum = value; }\n}\nConsole.WriteLine(maximum - minimum);</code></pre><details><summary>Алтернатива: Python</summary><pre><code data-language=\"python\">n = int(input())\nfirst = int(input())\nminimum = first\nmaximum = first\nfor i in range(1, n):\n    value = int(input())\n    if value &lt; minimum:\n        minimum = value\n    if value &gt; maximum:\n        maximum = value\nprint(maximum - minimum)</code></pre></details><p><strong>Самопроверка:</strong> −4, 7, 2 → 11; една стойност −6 → 0; −1000 и 1000 → 2000.</p>"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true,
+          "ai_feedback": false,
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "step-11",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Разшири и провери — задача 1",
+          "instruction": "<p>Чети цели стойности от −1000 до 1000 до сигнал −1 и преброй тези над 50. За 50, 51, −2, 100, −1 запиши резултата и мястото на новото четене.</p>",
+          "instruction_format": "html",
+          "reference_answer": "<p>Резултатът е 2: 51 и 100. Сигналът −1 не се обработва. Новото четене е след обработката в тялото и трябва да се достига и при 50 или −2, които не се броят.</p>"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true,
+          "ai_feedback": false,
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "step-12",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Разшири и провери — задача 2",
+          "instruction": "<p>За n = 4 и стойности −3, 2, 5, 0 намери средното само на нечетните. Запиши условието, сумата, избрания брой и средното. Какво правиш при липса на нечетни?</p>",
+          "instruction_format": "html",
+          "reference_answer": "<p>Критерият е value % 2 != 0. Избрани са −3 и 5: сума 2, брой 2, средно 1.00. При брой 0 показваме съобщение вместо деление. В C# използваме дробно деление, например total * 1.0 / count.</p>"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true,
+          "ai_feedback": false,
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "step-13",
+        "step_content": {
+          "type": "information",
+          "title": "Какво да запомниш",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><style>*{box-sizing:border-box}html{color-scheme:light}body{font-family:Arial,sans-serif;line-height:1.6;color:#202b33;background:#fff;margin:0}main{max-width:980px;margin:auto;padding:20px}p,li{overflow-wrap:anywhere}h2,h3{color:#183b56}h3{font-size:1.05rem}pre{padding:14px;background:#eef3f7;border:1px solid #d5e0e9;white-space:pre;overflow:auto;line-height:1.5;tab-size:4}code{font-family:Consolas,monospace}p code,li code{background:#edf2f5;padding:2px 4px}table{border-collapse:collapse;width:100%;margin:16px 0}th,td{border:1px solid #aebfca;padding:8px;text-align:left}th{background:#edf3f7}.table-scroll{overflow:auto}figure{margin:20px 0}figure img{display:block;width:100%;height:auto;min-width:0}figcaption{font-size:.92rem;color:#536576;margin-top:8px}details{border:1px solid #bbcbd5;padding:12px 15px;margin:18px 0}summary{cursor:pointer;color:#174c79}.python-alternative{background:#fafcfd}.code-grid{display:block}.note,.example,.core,.online-input,.contract{padding:12px 16px;background:#f3f7fa;border-left:4px solid #52738a;margin:16px 0}.sample-input,.output{background:#f8fafb}a{color:#174c79;text-underline-offset:3px}li{margin:7px 0}@media(max-width:700px){main{padding:14px}pre{padding:10px}th,td{padding:6px}}</style></head><body><main><ol><li>Уточни вход и край.</li><li>Разделяй сума от брой.</li><li>Провери липса на избрани данни.</li><li>Подбирай тест за всяко изискване.</li></ol><figure><img style=\"width:100%;height:auto\" alt=\"Условие → План → Решение → Различни тестове\" src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/programming/assets/0ac32965fbfecd05088f.svg\"><figcaption>Свържи наученото в една обща картина.</figcaption></figure></main></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true
+        }
+      }
+    ]
+  },
+  "mission_rules": {
+    "allow_back_navigation": true,
+    "show_progress_panel": true
+  }
+}

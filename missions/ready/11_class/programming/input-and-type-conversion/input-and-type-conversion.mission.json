@@ -1,0 +1,272 @@
+{
+  "mission_version": 4,
+  "mission_id": "e9ce8fe4-d81e-4e21-83fa-dcffaa3407df",
+  "next_mission_id": "fa652c0c-4537-414c-a177-741185984ae0",
+  "mission_content": {
+    "title": "Въвеждане на данни и преобразуване на типове",
+    "description": "Учебна мисия с обяснения, конкретни проверки и предварително зададена обратна връзка. C# е основен език, Python е алтернатива.",
+    "class_name": "11. клас",
+    "subject": "Програмиране",
+    "category": "Основи на програмирането",
+    "lesson": "25. Въвеждане на данни и преобразуване на типове",
+    "content_format": "html",
+    "steps": [
+      {
+        "id": "step-1",
+        "step_content": {
+          "type": "information",
+          "title": "За какво е този урок?",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><style>*{box-sizing:border-box}html{color-scheme:light}body{font-family:Arial,sans-serif;line-height:1.6;color:#202b33;background:#fff;margin:0}main{max-width:980px;margin:auto;padding:20px}p,li{overflow-wrap:anywhere}h2,h3{color:#183b56}h3{font-size:1.05rem}pre{padding:14px;background:#eef3f7;border:1px solid #d5e0e9;white-space:pre;overflow:auto;line-height:1.5;tab-size:4}code{font-family:Consolas,monospace}p code,li code{background:#edf2f5;padding:2px 4px}table{border-collapse:collapse;width:100%;margin:16px 0}th,td{border:1px solid #aebfca;padding:8px;text-align:left}th{background:#edf3f7}.table-scroll{overflow:auto}figure{margin:20px 0}figure img{display:block;width:100%;height:auto;min-width:0}figcaption{font-size:.92rem;color:#536576;margin-top:8px}details{border:1px solid #bbcbd5;padding:12px 15px;margin:18px 0}summary{cursor:pointer;color:#174c79}.python-alternative{background:#fafcfd}.code-grid{display:block}.note,.example,.core,.online-input,.contract{padding:12px 16px;background:#f3f7fa;border-left:4px solid #52738a;margin:16px 0}.sample-input,.output{background:#f8fafb}a{color:#174c79;text-underline-offset:3px}li{margin:7px 0}@media(max-width:700px){main{padding:14px}pre{padding:10px}th,td{padding:6px}}</style></head><body><main><p class=\"lead\">Стойностите вече ще се задават от потребителя. Ще започнем с текст, после ще го превърнем в цяло число и ще използваме познато пресмятане.</p><aside class=\"online-lab\" aria-label=\"Работа онлайн\"><p><strong>Основна работа:</strong> <a href=\"https://dotnetfiddle.net/\">C# — .NET Fiddle</a>. <strong>Алтернатива:</strong> <a href=\"https://www.programiz.com/python-programming/online-compiler/\">Python — Programiz</a>.</p><details><summary>Как да изпълниш пример</summary><p>Замени целия код в съответния редактор с примера за избрания език и натисни Run. В .NET Fiddle избери Language: C#, Project Type: Console, съвременна .NET версия и Auto Run: No. Примерите използват кратък C# запис; не ги вмъквай в предварителния Main. В Programiz използвай main.py и Output. При вход въвеждай всяка стойност в конзолата на отделен ред с Enter.</p></details></aside><p><strong>Ще можеш:</strong> да различаваш въведен текст от число и да преобразуваш данните преди смятане.</p><figure><img style=\"width:100%;height:auto\" alt=\"Прочетен текст → Преобразуване → Числова стойност → Пресмятане\" src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/programming/assets/40111348e9a91437e3d2.svg\"><figcaption>Проследи основната връзка в темата.</figcaption></figure></main></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true
+        }
+      },
+      {
+        "id": "step-2",
+        "step_content": {
+          "type": "information",
+          "title": "Подай един ред в онлайн конзолата",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><style>*{box-sizing:border-box}html{color-scheme:light}body{font-family:Arial,sans-serif;line-height:1.6;color:#202b33;background:#fff;margin:0}main{max-width:980px;margin:auto;padding:20px}p,li{overflow-wrap:anywhere}h2,h3{color:#183b56}h3{font-size:1.05rem}pre{padding:14px;background:#eef3f7;border:1px solid #d5e0e9;white-space:pre;overflow:auto;line-height:1.5;tab-size:4}code{font-family:Consolas,monospace}p code,li code{background:#edf2f5;padding:2px 4px}table{border-collapse:collapse;width:100%;margin:16px 0}th,td{border:1px solid #aebfca;padding:8px;text-align:left}th{background:#edf3f7}.table-scroll{overflow:auto}figure{margin:20px 0}figure img{display:block;width:100%;height:auto;min-width:0}figcaption{font-size:.92rem;color:#536576;margin-top:8px}details{border:1px solid #bbcbd5;padding:12px 15px;margin:18px 0}summary{cursor:pointer;color:#174c79}.python-alternative{background:#fafcfd}.code-grid{display:block}.note,.example,.core,.online-input,.contract{padding:12px 16px;background:#f3f7fa;border-left:4px solid #52738a;margin:16px 0}.sample-input,.output{background:#f8fafb}a{color:#174c79;text-underline-offset:3px}li{margin:7px 0}@media(max-width:700px){main{padding:14px}pre{padding:10px}th,td{padding:6px}}</style></head><body><main><p>След Run програмата изчаква при Console.ReadLine(). Щракни след знака &gt; в .NET Fiddle, въведи поисканото и натисни Enter. За следващо прочитане подай следващ ред. В Programiz входът е в Output.</p><p>Различавай въведеното от теб от изхода на програмата. При нов тест стартирай отначало и подай всички редове отново.</p><figure><img style=\"width:100%;height:auto\" alt=\"Опорни понятия: Подай един ред в онлайн конзолата; След Run програмата изчаква при Console.ReadLine(). Щракни след знака &gt; в .NET Fiddle, въведи поисканото и натисни Enter. За следващо прочитане подай …\" src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/programming/assets/80f23e521779bb9745f6.svg\"><figcaption>Свържи опорните понятия с обяснението.</figcaption></figure></main></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true
+        }
+      },
+      {
+        "id": "step-3",
+        "step_content": {
+          "type": "information",
+          "title": "Първо прочети текст",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><style>*{box-sizing:border-box}html{color-scheme:light}body{font-family:Arial,sans-serif;line-height:1.6;color:#202b33;background:#fff;margin:0}main{max-width:980px;margin:auto;padding:20px}p,li{overflow-wrap:anywhere}h2,h3{color:#183b56}h3{font-size:1.05rem}pre{padding:14px;background:#eef3f7;border:1px solid #d5e0e9;white-space:pre;overflow:auto;line-height:1.5;tab-size:4}code{font-family:Consolas,monospace}p code,li code{background:#edf2f5;padding:2px 4px}table{border-collapse:collapse;width:100%;margin:16px 0}th,td{border:1px solid #aebfca;padding:8px;text-align:left}th{background:#edf3f7}.table-scroll{overflow:auto}figure{margin:20px 0}figure img{display:block;width:100%;height:auto;min-width:0}figcaption{font-size:.92rem;color:#536576;margin-top:8px}details{border:1px solid #bbcbd5;padding:12px 15px;margin:18px 0}summary{cursor:pointer;color:#174c79}.python-alternative{background:#fafcfd}.code-grid{display:block}.note,.example,.core,.online-input,.contract{padding:12px 16px;background:#f3f7fa;border-left:4px solid #52738a;margin:16px 0}.sample-input,.output{background:#f8fafb}a{color:#174c79;text-underline-offset:3px}li{margin:7px 0}@media(max-width:700px){main{padding:14px}pre{padding:10px}th,td{padding:6px}}</style></head><body><main><p>Console.ReadLine() прочита един ред. Записът <code>Console.ReadLine() ?? \"\"</code> е готовият ни начин за получаване на текст. Ако въведеш 12, прочиташ текста „12“; за числово пресмятане е нужна следваща стъпка.</p><figure><img style=\"width:100%;height:auto\" alt=\"Опорни понятия: Първо прочети текст; Console.ReadLine() прочита един ред. Записът Console.ReadLine() ?? &quot;&quot; е готовият ни начин за получаване на текст. Ако въведеш 12, прочиташ текста „12“…\" src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/programming/assets/43dc53f7e69e71f8c007.svg\"><figcaption>Свържи опорните понятия с обяснението.</figcaption></figure></main></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true
+        }
+      },
+      {
+        "id": "step-4",
+        "step_content": {
+          "type": "information",
+          "title": "Използвай прочетеното име",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><style>*{box-sizing:border-box}html{color-scheme:light}body{font-family:Arial,sans-serif;line-height:1.6;color:#202b33;background:#fff;margin:0}main{max-width:980px;margin:auto;padding:20px}p,li{overflow-wrap:anywhere}h2,h3{color:#183b56}h3{font-size:1.05rem}pre{padding:14px;background:#eef3f7;border:1px solid #d5e0e9;white-space:pre;overflow:auto;line-height:1.5;tab-size:4}code{font-family:Consolas,monospace}p code,li code{background:#edf2f5;padding:2px 4px}table{border-collapse:collapse;width:100%;margin:16px 0}th,td{border:1px solid #aebfca;padding:8px;text-align:left}th{background:#edf3f7}.table-scroll{overflow:auto}figure{margin:20px 0}figure img{display:block;width:100%;height:auto;min-width:0}figcaption{font-size:.92rem;color:#536576;margin-top:8px}details{border:1px solid #bbcbd5;padding:12px 15px;margin:18px 0}summary{cursor:pointer;color:#174c79}.python-alternative{background:#fafcfd}.code-grid{display:block}.note,.example,.core,.online-input,.contract{padding:12px 16px;background:#f3f7fa;border-left:4px solid #52738a;margin:16px 0}.sample-input,.output{background:#f8fafb}a{color:#174c79;text-underline-offset:3px}li{margin:7px 0}@media(max-width:700px){main{padding:14px}pre{padding:10px}th,td{padding:6px}}</style></head><body><main><p>Първо показваме какви данни очакваме. После програмата изчаква един ред и използва получения текст. В показания изход не включваме реда, който сам въвеждаш; онлайн конзолата може да го показва отделно. В .NET Fiddle знакът &gt; обозначава мястото за вход, а не част от изхода на програмата.</p><div class=\"online-input\"><p><strong>Вход за този тест — по един ред:</strong></p><pre class=\"sample-input\">Мая</pre><p>След Run въведи редовете последователно в конзолата и натискай Enter. Ако програмата чака без съобщение, щракни след знака &gt; в .NET Fiddle; за Python използвай Output на Programiz. Показаните по-долу изходни редове не включват въведения от теб текст.</p></div><div class=\"code-grid main-language\"><div><h3>C#</h3><pre><code data-language=\"csharp\">using System;\n\nConsole.WriteLine(\"Име:\");\nstring name = Console.ReadLine() ?? \"\";\nConsole.Write(\"Здравей, \");\nConsole.WriteLine(name);</code></pre></div></div><details class=\"python-alternative\"><summary>Алтернатива: Python</summary><pre><code data-language=\"python\">print(\"Име:\")\nname = input()\nprint(\"Здравей,\", name)</code></pre></details><p><strong>Изход на програмата (Python и C#):</strong></p><pre class=\"output\">Име:\nЗдравей, Мая</pre><figure><img style=\"width:100%;height:auto\" alt=\"Вход: Мая → Използвай прочетеното име → Изход: Име: Здравей, Мая\" src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/programming/assets/53db3c2e0cb92cf2b365.svg\"><figcaption>Входът преминава през действията в програмата до показания изход.</figcaption></figure></main></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true
+        }
+      },
+      {
+        "id": "step-5",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Проследи новия тест",
+          "instruction": "<h3>C#</h3><pre><code data-language=\"csharp\">using System;\n\nConsole.WriteLine(&quot;Име:&quot;);\nstring name = Console.ReadLine() ?? &quot;&quot;;\nConsole.Write(&quot;Здравей, &quot;);\nConsole.WriteLine(name);</code></pre><details class=\"python-alternative\"><summary>Алтернатива: Python</summary><pre><code data-language=\"python\">print(&quot;Име:&quot;)\nname = input()\nprint(&quot;Здравей,&quot;, name)</code></pre></details><p>Проследи показаната програма при този вход, подаван по един ред:</p><pre>Мая</pre><p>Запиши очаквания изход и обясни кои изчисления или проверки водят до него.</p>",
+          "instruction_format": "html",
+          "reference_answer": "<p><strong>Очакван изход:</strong></p><pre>Име:\nЗдравей, Мая</pre><p>Програмата показва Име:, прочита Мая и съединява поздрава с прочетения текст. Редът Мая, който потребителят въвежда, не се брои за изход.</p>"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true,
+          "ai_feedback": false,
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "step-6",
+        "step_content": {
+          "type": "information",
+          "title": "След това преобразувай текста",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><style>*{box-sizing:border-box}html{color-scheme:light}body{font-family:Arial,sans-serif;line-height:1.6;color:#202b33;background:#fff;margin:0}main{max-width:980px;margin:auto;padding:20px}p,li{overflow-wrap:anywhere}h2,h3{color:#183b56}h3{font-size:1.05rem}pre{padding:14px;background:#eef3f7;border:1px solid #d5e0e9;white-space:pre;overflow:auto;line-height:1.5;tab-size:4}code{font-family:Consolas,monospace}p code,li code{background:#edf2f5;padding:2px 4px}table{border-collapse:collapse;width:100%;margin:16px 0}th,td{border:1px solid #aebfca;padding:8px;text-align:left}th{background:#edf3f7}.table-scroll{overflow:auto}figure{margin:20px 0}figure img{display:block;width:100%;height:auto;min-width:0}figcaption{font-size:.92rem;color:#536576;margin-top:8px}details{border:1px solid #bbcbd5;padding:12px 15px;margin:18px 0}summary{cursor:pointer;color:#174c79}.python-alternative{background:#fafcfd}.code-grid{display:block}.note,.example,.core,.online-input,.contract{padding:12px 16px;background:#f3f7fa;border-left:4px solid #52738a;margin:16px 0}.sample-input,.output{background:#f8fafb}a{color:#174c79;text-underline-offset:3px}li{margin:7px 0}@media(max-width:700px){main{padding:14px}pre{padding:10px}th,td{padding:6px}}</style></head><body><main><p>В C# int.Parse(text) разчита подходящ текст като цяло число. Първо запазваме текста, после създаваме числовата стойност. В Python същата идея използва int(text).</p><figure><img style=\"width:100%;height:auto\" src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/programming/assets/f050f8dc73a5ce915a20.svg\" alt=\"Въвеждам „3“ → Получавам текст → Числото 3 → Пресмятам\"></figure></main></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true
+        }
+      },
+      {
+        "id": "step-7",
+        "step_content": {
+          "type": "information",
+          "title": "Проследи двете отделни действия",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><style>*{box-sizing:border-box}html{color-scheme:light}body{font-family:Arial,sans-serif;line-height:1.6;color:#202b33;background:#fff;margin:0}main{max-width:980px;margin:auto;padding:20px}p,li{overflow-wrap:anywhere}h2,h3{color:#183b56}h3{font-size:1.05rem}pre{padding:14px;background:#eef3f7;border:1px solid #d5e0e9;white-space:pre;overflow:auto;line-height:1.5;tab-size:4}code{font-family:Consolas,monospace}p code,li code{background:#edf2f5;padding:2px 4px}table{border-collapse:collapse;width:100%;margin:16px 0}th,td{border:1px solid #aebfca;padding:8px;text-align:left}th{background:#edf3f7}.table-scroll{overflow:auto}figure{margin:20px 0}figure img{display:block;width:100%;height:auto;min-width:0}figcaption{font-size:.92rem;color:#536576;margin-top:8px}details{border:1px solid #bbcbd5;padding:12px 15px;margin:18px 0}summary{cursor:pointer;color:#174c79}.python-alternative{background:#fafcfd}.code-grid{display:block}.note,.example,.core,.online-input,.contract{padding:12px 16px;background:#f3f7fa;border-left:4px solid #52738a;margin:16px 0}.sample-input,.output{background:#f8fafb}a{color:#174c79;text-underline-offset:3px}li{margin:7px 0}@media(max-width:700px){main{padding:14px}pre{padding:10px}th,td{padding:6px}}</style></head><body><main><p>Проследи къде стойността е текст и къде вече е число. Подай коректен запис на малко цяло число.</p><div class=\"online-input\"><p><strong>Вход — по един ред с Enter:</strong></p><pre class=\"sample-input\">3</pre></div><div class=\"code-grid main-language\"><div><h3>C#</h3><pre><code data-language=\"csharp\">using System;\nstring text = Console.ReadLine() ?? \"\";\nint number = int.Parse(text);\nConsole.WriteLine(number + 1);</code></pre></div></div><details class=\"python-alternative\"><summary>Алтернатива: Python</summary><pre><code data-language=\"python\">text = input()\nnumber = int(text)\nprint(number + 1)</code></pre></details><p><strong>Очакван изход:</strong></p><pre class=\"output\">4</pre><details><summary>Как работят ?? и съкратеният запис?</summary><p>ReadLine може да върне null, когато входът е приключил. Операторът <code>?? \"\"</code> използва празен низ вместо null; той не проверява дали текстът е число. Само Enter също дава празен текст.</p><p>Когато двете действия са ясни, можем да запишем <code>int.Parse(Console.ReadLine() ?? \"\")</code>. Първо се изпълнява вътрешното прочитане, после преобразуването. В Python краткият запис е <code>int(input())</code>. Това е вложено извикване.</p></details><figure><img style=\"width:100%;height:auto\" alt=\"Вход: 3 → Проследи двете отделни действия → Изход: 4\" src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/programming/assets/0a5910838f76d003769a.svg\"><figcaption>Входът преминава през действията в програмата до показания изход.</figcaption></figure></main></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true
+        }
+      },
+      {
+        "id": "step-8",
+        "step_content": {
+          "type": "multiple_choice",
+          "title": "Текст, число и резултат",
+          "instruction": "<p>В примера първо прочитаме text, после получаваме number чрез int.Parse и показваме number + 1. Кои обяснения са верни?</p><p>Избери всички верни твърдения.</p>",
+          "instruction_format": "html",
+          "options": [
+            {
+              "id": "option-1",
+              "text": "Променливата text пази прочетения текст."
+            },
+            {
+              "id": "option-2",
+              "text": "int.Parse(text) създава числовата стойност от подходящ запис."
+            },
+            {
+              "id": "option-3",
+              "text": "number + 1 съединява два текстови низа."
+            },
+            {
+              "id": "option-4",
+              "text": "При въведено 3 изходът е 4."
+            },
+            {
+              "id": "option-5",
+              "text": "Прочитането и преобразуването са едно и също действие."
+            },
+            {
+              "id": "option-6",
+              "text": "При въведено 3 показаният резултат е 31."
+            }
+          ],
+          "correct_option_ids": [
+            "option-1",
+            "option-2",
+            "option-4"
+          ],
+          "feedback": "ReadLine получава текст, а int.Parse го преобразува към цяло число. Върху числовата променлива number прибавяме 1, затова вход 3 дава 4. Извеждането на 31 би означавало друга работа с текст."
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true
+        }
+      },
+      {
+        "id": "step-9",
+        "step_content": {
+          "type": "information",
+          "title": "Приложи преобразуването при покупка",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><style>*{box-sizing:border-box}html{color-scheme:light}body{font-family:Arial,sans-serif;line-height:1.6;color:#202b33;background:#fff;margin:0}main{max-width:980px;margin:auto;padding:20px}p,li{overflow-wrap:anywhere}h2,h3{color:#183b56}h3{font-size:1.05rem}pre{padding:14px;background:#eef3f7;border:1px solid #d5e0e9;white-space:pre;overflow:auto;line-height:1.5;tab-size:4}code{font-family:Consolas,monospace}p code,li code{background:#edf2f5;padding:2px 4px}table{border-collapse:collapse;width:100%;margin:16px 0}th,td{border:1px solid #aebfca;padding:8px;text-align:left}th{background:#edf3f7}.table-scroll{overflow:auto}figure{margin:20px 0}figure img{display:block;width:100%;height:auto;min-width:0}figcaption{font-size:.92rem;color:#536576;margin-top:8px}details{border:1px solid #bbcbd5;padding:12px 15px;margin:18px 0}summary{cursor:pointer;color:#174c79}.python-alternative{background:#fafcfd}.code-grid{display:block}.note,.example,.core,.online-input,.contract{padding:12px 16px;background:#f3f7fa;border-left:4px solid #52738a;margin:16px 0}.sample-input,.output{background:#f8fafb}a{color:#174c79;text-underline-offset:3px}li{margin:7px 0}@media(max-width:700px){main{padding:14px}pre{padding:10px}th,td{padding:6px}}</style></head><body><main><p>Въвеждаме неотрицателен брой и неотрицателна целочислена цена. Избираме малки стойности, така че произведението да се побере в C# int. Прочитаме броя и цената, преобразуваме и умножаваме.</p><div class=\"online-input\"><p><strong>Вход за този тест — по един ред:</strong></p><pre class=\"sample-input\">3\n2</pre><p>След Run въведи редовете последователно в конзолата и натискай Enter. Ако програмата чака без съобщение, щракни след знака &gt; в .NET Fiddle; за Python използвай Output на Programiz. Показаните по-долу изходни редове не включват въведения от теб текст.</p></div><div class=\"code-grid main-language\"><div><h3>C#</h3><pre><code data-language=\"csharp\">using System;\n\nConsole.WriteLine(\"Брой:\");\nint quantity = int.Parse(Console.ReadLine() ?? \"\");\nConsole.WriteLine(\"Единична цена:\");\nint unitPrice = int.Parse(Console.ReadLine() ?? \"\");\nint total = quantity * unitPrice;\nConsole.Write(\"Общо: \");\nConsole.WriteLine(total);</code></pre></div></div><details class=\"python-alternative\"><summary>Алтернатива: Python</summary><pre><code data-language=\"python\">print(\"Брой:\")\nquantity = int(input())\nprint(\"Единична цена:\")\nunit_price = int(input())\ntotal = quantity * unit_price\nprint(\"Общо:\", total)</code></pre></details><p><strong>Изход на програмата (Python и C#):</strong></p><pre class=\"output\">Брой:\nЕдинична цена:\nОбщо: 6</pre><details><summary>Следваща стъпка: вход с дробна част</summary><p>За стойности като 2.5 използваме double.Parse в C# и float в Python. Тук въвеждаме десетична точка. Готовият C# шаблон задава еднакви правила за прочитане и показване, независимо от настройките на компютъра.</p><section class=\"programs\" data-input=\"[&quot;2.5&quot;, &quot;4.5&quot;]\" data-tests=\"[{&quot;input&quot;: [&quot;1.5&quot;, &quot;1.5&quot;], &quot;expected&quot;: &quot;Дължина:\\nШирочина:\\nЛице: 2.25&quot;}]\"><h2>7. Лице с дробни дължини</h2><p>Въведи положителни дължини с точка при дробната част. Дългите C# извиквания са пренесени на няколко реда за четимост; скобите и крайното ; запазват инструкцията цяла. При тези данни двата езика показват еднакъв запис. При други стойности представянето на цяло число с дробен тип може да е например 10.0 в Python и 10 в C# — стойността е една и съща.</p><div class=\"online-input\"><p><strong>Вход за този тест — по един ред:</strong></p><pre class=\"sample-input\">2.5\n4.5</pre><p>След Run въведи редовете последователно в конзолата и натискай Enter. Ако програмата чака без съобщение, щракни след знака &gt; в .NET Fiddle; за Python използвай Output на Programiz. Показаните по-долу изходни редове не включват въведения от теб текст.</p></div><div class=\"code-grid main-language\"><div><h3>C#</h3><pre><code data-language=\"csharp\">using System;\nusing System.Globalization;\n\nConsole.WriteLine(\"Дължина:\");\ndouble length = double.Parse(\n    Console.ReadLine() ?? \"\",\n    NumberStyles.Float,\n    CultureInfo.InvariantCulture);\nConsole.WriteLine(\"Широчина:\");\ndouble width = double.Parse(\n    Console.ReadLine() ?? \"\",\n    NumberStyles.Float,\n    CultureInfo.InvariantCulture);\ndouble area = length * width;\nConsole.Write(\"Лице: \");\nConsole.WriteLine(\n    area.ToString(CultureInfo.InvariantCulture));</code></pre></div></div><details class=\"python-alternative\"><summary>Алтернатива: Python</summary><pre><code data-language=\"python\">print(\"Дължина:\")\nlength = float(input())\nprint(\"Широчина:\")\nwidth = float(input())\narea = length * width\nprint(\"Лице:\", area)</code></pre></details><p><strong>Изход на програмата (Python и C#):</strong></p><pre class=\"output\">Дължина:\nШирочина:\nЛице: 11.25</pre></section><p>CultureInfo.InvariantCulture задава тези правила; NumberStyles.Float позволява числов запис с дробна част. Първо проследи „текст → число → лице“. Подробните имена могат да останат в готовия шаблон.</p></details><figure><img style=\"width:100%;height:auto\" alt=\"Вход: 3, 2 → Приложи преобразуването при покупка → Изход: Брой: Единична цена: Общо: 6\" src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/programming/assets/96d09ec3ae4a01efa5dc.svg\"><figcaption>Входът преминава през действията в програмата до показания изход.</figcaption></figure></main></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true
+        }
+      },
+      {
+        "id": "step-10",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Проследи новия тест",
+          "instruction": "<h3>C#</h3><pre><code data-language=\"csharp\">using System;\nusing System.Globalization;\n\nConsole.WriteLine(&quot;Дължина:&quot;);\ndouble length = double.Parse(\n    Console.ReadLine() ?? &quot;&quot;,\n    NumberStyles.Float,\n    CultureInfo.InvariantCulture);\nConsole.WriteLine(&quot;Широчина:&quot;);\ndouble width = double.Parse(\n    Console.ReadLine() ?? &quot;&quot;,\n    NumberStyles.Float,\n    CultureInfo.InvariantCulture);\ndouble area = length * width;\nConsole.Write(&quot;Лице: &quot;);\nConsole.WriteLine(\n    area.ToString(CultureInfo.InvariantCulture));</code></pre><details class=\"python-alternative\"><summary>Алтернатива: Python</summary><pre><code data-language=\"python\">print(&quot;Дължина:&quot;)\nlength = float(input())\nprint(&quot;Широчина:&quot;)\nwidth = float(input())\narea = length * width\nprint(&quot;Лице:&quot;, area)</code></pre></details><p>Проследи показаната програма при този вход, подаван по един ред:</p><pre>0\n2</pre><p>Запиши очаквания изход и обясни кои изчисления или проверки водят до него.</p>",
+          "instruction_format": "html",
+          "reference_answer": "<p><strong>Очакван изход:</strong></p><pre>Брой:\nЕдинична цена:\nОбщо: 0</pre><p>quantity става 0, unitPrice е 2 и total=0×2=0. Надписите за вход са WriteLine, а Общо: е Write и стои на реда с резултата.</p>"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true,
+          "ai_feedback": false,
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "step-11",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Предвиди",
+          "instruction": "<h3>C#</h3><pre><code data-language=\"csharp\">using System;\nstring text = Console.ReadLine() ?? &quot;&quot;;\nint number = int.Parse(text);\nConsole.WriteLine(number + 1);</code></pre><details class=\"python-alternative\"><summary>Алтернатива: Python</summary><pre><code data-language=\"python\">text = input()\nnumber = int(text)\nprint(number + 1)</code></pre></details><p>При вход 12 проследи показаната програма. Какво се показва след преобразуването и прибавянето на 1?</p>",
+          "instruction_format": "html",
+          "reference_answer": "<p>При вход 12 текстът се преобразува в числото 12. Прибавянето на 1 дава <strong>13</strong>. Изходът е един ред с 13.</p>"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true,
+          "ai_feedback": false,
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "step-12",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Допълни",
+          "instruction": "<p>Прочети второ цяло число в отделна текстова променлива, преобразувай го и покажи сбора на двете числа.</p>",
+          "instruction_format": "html",
+          "reference_answer": "<p><strong>C#:</strong></p><pre><code data-language=\"csharp\">using System;\nstring firstText = Console.ReadLine() ?? &quot;&quot;;\nint first = int.Parse(firstText);\nstring secondText = Console.ReadLine() ?? &quot;&quot;;\nint second = int.Parse(secondText);\nConsole.WriteLine(first + second);</code></pre><details><summary>Алтернатива: Python</summary><pre><code data-language=\"python\">first_text = input()\nfirst = int(first_text)\nsecond_text = input()\nsecond = int(second_text)\nprint(first + second)</code></pre></details><p>Прочитаме и преобразуваме всяка стойност отделно. После събираме числата. Например входни редове 3 и 4 дават 7. Последното извеждане е сборът на двете числа, а не първото число плюс 1.</p>"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true,
+          "ai_feedback": false,
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "step-13",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Поправи",
+          "instruction": "<p>При text = \"3\" е използвано извеждане на text + text и се получава „33“. Как да получиш числовия сбор 6?</p>",
+          "instruction_format": "html",
+          "reference_answer": "<p><strong>C#:</strong></p><pre><code data-language=\"csharp\">using System;\nstring text = &quot;3&quot;;\nint number = int.Parse(text);\nConsole.WriteLine(number + number);</code></pre><details><summary>Алтернатива: Python</summary><pre><code data-language=\"python\">text = &quot;3&quot;\nnumber = int(text)\nprint(number + number)</code></pre></details><p>Изходът е 6. text+text съединява два текста и дава 33; number+number събира две числови стойности. Нужно е преобразуване преди събирането.</p>"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true,
+          "ai_feedback": false,
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "step-14",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Реши сам",
+          "instruction": "<p>Създай програма на C# или Python, която прочита две цели числа и извежда сбора им. Провери 7 и 5 → 12, после 0 и 5 → 5.</p><p>Предай целия код в полето за отговор — основно на C# или на Python, ако избираш алтернативата. Добави резултата от проверката.</p>",
+          "instruction_format": "html",
+          "reference_answer": "<p><strong>C#:</strong></p><pre><code data-language=\"csharp\">using System;\nstring firstText = Console.ReadLine() ?? &quot;&quot;;\nint first = int.Parse(firstText);\nstring secondText = Console.ReadLine() ?? &quot;&quot;;\nint second = int.Parse(secondText);\nConsole.WriteLine(first + second);</code></pre><details><summary>Алтернатива: Python</summary><pre><code data-language=\"python\">first_text = input()\nfirst = int(first_text)\nsecond_text = input()\nsecond = int(second_text)\nprint(first + second)</code></pre></details><p>За вход 7 и 5 очакваме 12; за 0 и 5 — 5. Входът се подава на два реда. Решението използва подходящи записи на малки цели числа, както е зададено в упражнението, и извежда само сбора.</p>"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true,
+          "ai_feedback": false,
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "step-15",
+        "step_content": {
+          "type": "information",
+          "title": "Какво да запомниш",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><style>*{box-sizing:border-box}html{color-scheme:light}body{font-family:Arial,sans-serif;line-height:1.6;color:#202b33;background:#fff;margin:0}main{max-width:980px;margin:auto;padding:20px}p,li{overflow-wrap:anywhere}h2,h3{color:#183b56}h3{font-size:1.05rem}pre{padding:14px;background:#eef3f7;border:1px solid #d5e0e9;white-space:pre;overflow:auto;line-height:1.5;tab-size:4}code{font-family:Consolas,monospace}p code,li code{background:#edf2f5;padding:2px 4px}table{border-collapse:collapse;width:100%;margin:16px 0}th,td{border:1px solid #aebfca;padding:8px;text-align:left}th{background:#edf3f7}.table-scroll{overflow:auto}figure{margin:20px 0}figure img{display:block;width:100%;height:auto;min-width:0}figcaption{font-size:.92rem;color:#536576;margin-top:8px}details{border:1px solid #bbcbd5;padding:12px 15px;margin:18px 0}summary{cursor:pointer;color:#174c79}.python-alternative{background:#fafcfd}.code-grid{display:block}.note,.example,.core,.online-input,.contract{padding:12px 16px;background:#f3f7fa;border-left:4px solid #52738a;margin:16px 0}.sample-input,.output{background:#f8fafb}a{color:#174c79;text-underline-offset:3px}li{margin:7px 0}@media(max-width:700px){main{padding:14px}pre{padding:10px}th,td{padding:6px}}</style></head><body><main><ol><li>Прочитането получава текстов запис.</li><li>Преобразувай към нужния числов тип преди смятане.</li><li>Различавай съединяване на текст от числово събиране.</li><li>В онлайн конзолата подавай всеки входен ред с Enter.</li><li>Проверявай с поне два подходящи входа.</li></ol><figure><img style=\"width:100%;height:auto\" alt=\"Прочетен текст → Преобразуване → Числова стойност → Пресмятане\" src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/programming/assets/40111348e9a91437e3d2.svg\"><figcaption>Свържи наученото в една обща картина.</figcaption></figure></main></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true
+        }
+      }
+    ]
+  },
+  "mission_rules": {
+    "allow_back_navigation": true,
+    "show_progress_panel": true
+  }
+}

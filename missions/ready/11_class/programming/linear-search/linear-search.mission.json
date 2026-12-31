@@ -1,0 +1,245 @@
+{
+  "mission_version": 4,
+  "mission_id": "f89b7d07-dc14-45f1-96c6-2a02191c67af",
+  "next_mission_id": "2207d1ec-f923-4a6f-a83e-0157f5c5e34d",
+  "mission_content": {
+    "title": "Търсене на стойност в масив или списък",
+    "description": "Учебна мисия с обяснения, конкретни проверки и предварително зададена обратна връзка. C# е основен език, Python е алтернатива.",
+    "class_name": "11. клас",
+    "subject": "Програмиране",
+    "category": "Основи на програмирането",
+    "lesson": "65. Търсене на стойност в масив или списък",
+    "content_format": "html",
+    "steps": [
+      {
+        "id": "step-1",
+        "step_content": {
+          "type": "information",
+          "title": "За какво е този урок?",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><style>*{box-sizing:border-box}html{color-scheme:light}body{font-family:Arial,sans-serif;line-height:1.6;color:#202b33;background:#fff;margin:0}main{max-width:980px;margin:auto;padding:20px}p,li{overflow-wrap:anywhere}h2,h3{color:#183b56}h3{font-size:1.05rem}pre{padding:14px;background:#eef3f7;border:1px solid #d5e0e9;white-space:pre;overflow:auto;line-height:1.5;tab-size:4}code{font-family:Consolas,monospace}p code,li code{background:#edf2f5;padding:2px 4px}table{border-collapse:collapse;width:100%;margin:16px 0}th,td{border:1px solid #aebfca;padding:8px;text-align:left}th{background:#edf3f7}.table-scroll{overflow:auto}figure{margin:20px 0}figure img{display:block;width:100%;height:auto;min-width:0}figcaption{font-size:.92rem;color:#536576;margin-top:8px}details{border:1px solid #bbcbd5;padding:12px 15px;margin:18px 0}summary{cursor:pointer;color:#174c79}.python-alternative{background:#fafcfd}.code-grid{display:block}.note,.example,.core,.online-input,.contract{padding:12px 16px;background:#f3f7fa;border-left:4px solid #52738a;margin:16px 0}.sample-input,.output{background:#f8fafb}a{color:#174c79;text-underline-offset:3px}li{margin:7px 0}@media(max-width:700px){main{padding:14px}pre{padding:10px}th,td{padding:6px}}</style></head><body><main><p class=\"lead\">Търсенето отговаря дали дадена стойност присъства и на коя позиция я намираме. Ще проверяваме последователно от първия елемент.</p><aside class=\"online-lab\" aria-label=\"Работа онлайн\"><p><strong>Основна работа:</strong> <a href=\"https://dotnetfiddle.net/\">C# — .NET Fiddle</a>. <strong>Алтернатива:</strong> <a href=\"https://www.programiz.com/python-programming/online-compiler/\">Python — Programiz</a>.</p><details><summary>Как да изпълниш пример</summary><p>Замени целия код в съответния редактор с примера за избрания език и натисни Run. В .NET Fiddle избери Language: C#, Project Type: Console, съвременна .NET версия и Auto Run: No. Примерите използват кратък C# запис; не ги вмъквай в предварителния Main. В Programiz използвай main.py и Output. При вход въвеждай всяка стойност в конзолата на отделен ред с Enter.</p></details></aside><p><strong>Цел:</strong> Да намериш първата позиция и безопасно да различиш липса от индекс 0.</p><figure><img style=\"width:100%;height:auto\" alt=\"Първа позиция → Сравнение → Следваща или стоп → Индекс/липса\" src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/programming/assets/21cbfb020f9d22569e7a.svg\"><figcaption>Проследи основната връзка в темата.</figcaption></figure></main></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true
+        }
+      },
+      {
+        "id": "step-2",
+        "step_content": {
+          "type": "information",
+          "title": "Линейно търсене",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><style>*{box-sizing:border-box}html{color-scheme:light}body{font-family:Arial,sans-serif;line-height:1.6;color:#202b33;background:#fff;margin:0}main{max-width:980px;margin:auto;padding:20px}p,li{overflow-wrap:anywhere}h2,h3{color:#183b56}h3{font-size:1.05rem}pre{padding:14px;background:#eef3f7;border:1px solid #d5e0e9;white-space:pre;overflow:auto;line-height:1.5;tab-size:4}code{font-family:Consolas,monospace}p code,li code{background:#edf2f5;padding:2px 4px}table{border-collapse:collapse;width:100%;margin:16px 0}th,td{border:1px solid #aebfca;padding:8px;text-align:left}th{background:#edf3f7}.table-scroll{overflow:auto}figure{margin:20px 0}figure img{display:block;width:100%;height:auto;min-width:0}figcaption{font-size:.92rem;color:#536576;margin-top:8px}details{border:1px solid #bbcbd5;padding:12px 15px;margin:18px 0}summary{cursor:pointer;color:#174c79}.python-alternative{background:#fafcfd}.code-grid{display:block}.note,.example,.core,.online-input,.contract{padding:12px 16px;background:#f3f7fa;border-left:4px solid #52738a;margin:16px 0}.sample-input,.output{background:#f8fafb}a{color:#174c79;text-underline-offset:3px}li{margin:7px 0}@media(max-width:700px){main{padding:14px}pre{padding:10px}th,td{padding:6px}}</style></head><body><main><p><strong>Линейно търсене</strong> сравнява елементите един след друг. То не изисква предварително подреждане. Ако е нужен първият индекс, можем да прекратим веднага при първото съвпадение.</p><p>Пазим position = −1 като знак „не е намерено“. −1 не е допустим неотрицателен индекс в общия модел. В Python той има специално значение при достъп, затова никога не използвай values[position], преди да провериш дали търсенето е успешно.</p><p>В показаното търсене <code>break</code> прекратява цикъла при първото съвпадение. След това изпълнението продължава след цикъла.</p><details><summary>Подробност: break в други конструкции</summary><p>В Python break се отнася за най-близкия цикъл; в C# — за най-близкия обгръщащ цикъл или switch. При switch вътре в цикъл break в неговия case приключва switch, а не целия цикъл.</p></details><figure><img style=\"width:100%;height:auto\" alt=\"Опорни понятия: Линейно търсене; Линейно търсене сравнява елементите един след друг. То не изисква предварително подреждане. Ако е нужен първият индекс, можем да прекратим веднага при…\" src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/programming/assets/80552be6af658c7c4e23.svg\"><figcaption>Свържи опорните понятия с обяснението.</figcaption></figure></main></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true
+        }
+      },
+      {
+        "id": "step-3",
+        "step_content": {
+          "type": "multiple_choice",
+          "title": "Провери първото съвпадение",
+          "instruction": "<p>Кои твърдения описват линейното търсене?</p><p>Избери всички верни твърдения.</p>",
+          "instruction_format": "html",
+          "options": [
+            {
+              "id": "option-1",
+              "text": "Сравнява елементите последователно."
+            },
+            {
+              "id": "option-2",
+              "text": "Не изисква предварителна подредба."
+            },
+            {
+              "id": "option-3",
+              "text": "Позиция −1 трябва веднага да се използва за достъп."
+            },
+            {
+              "id": "option-4",
+              "text": "Нужно е да започне от последния елемент, за да намери първия."
+            },
+            {
+              "id": "option-5",
+              "text": "Индекс 0 означава липса."
+            },
+            {
+              "id": "option-6",
+              "text": "След първото съвпадение трябва да продължи да заменя position, за да запази първия индекс."
+            }
+          ],
+          "correct_option_ids": [
+            "option-1",
+            "option-2"
+          ],
+          "feedback": "Последователното посещаване от началото и спирането при успех дават първия индекс. −1 е отделно означение за липса; 0 е допустима успешна позиция."
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true
+        }
+      },
+      {
+        "id": "step-4",
+        "step_content": {
+          "type": "information",
+          "title": "Намери първото съвпадение",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><style>*{box-sizing:border-box}html{color-scheme:light}body{font-family:Arial,sans-serif;line-height:1.6;color:#202b33;background:#fff;margin:0}main{max-width:980px;margin:auto;padding:20px}p,li{overflow-wrap:anywhere}h2,h3{color:#183b56}h3{font-size:1.05rem}pre{padding:14px;background:#eef3f7;border:1px solid #d5e0e9;white-space:pre;overflow:auto;line-height:1.5;tab-size:4}code{font-family:Consolas,monospace}p code,li code{background:#edf2f5;padding:2px 4px}table{border-collapse:collapse;width:100%;margin:16px 0}th,td{border:1px solid #aebfca;padding:8px;text-align:left}th{background:#edf3f7}.table-scroll{overflow:auto}figure{margin:20px 0}figure img{display:block;width:100%;height:auto;min-width:0}figcaption{font-size:.92rem;color:#536576;margin-top:8px}details{border:1px solid #bbcbd5;padding:12px 15px;margin:18px 0}summary{cursor:pointer;color:#174c79}.python-alternative{background:#fafcfd}.code-grid{display:block}.note,.example,.core,.online-input,.contract{padding:12px 16px;background:#f3f7fa;border-left:4px solid #52738a;margin:16px 0}.sample-input,.output{background:#f8fafb}a{color:#174c79;text-underline-offset:3px}li{margin:7px 0}@media(max-width:700px){main{padding:14px}pre{padding:10px}th,td{padding:6px}}</style></head><body><main><p>При повторени стойности връщаме първия индекс. Индексът 0 е успешен резултат, а не липса.</p><div class=\"online-input\"><p><strong>Вход за този тест — по един ред:</strong></p><pre class=\"sample-input\">3</pre><p>След Run въведи редовете последователно в конзолата и натискай Enter. Ако програмата чака без съобщение, щракни след знака &gt; в .NET Fiddle; за Python използвай Output на Programiz. Показаните по-долу изходни редове не включват въведения от теб текст.</p></div><div class=\"code-grid main-language\"><div><h3>C#</h3><pre><code data-language=\"csharp\">using System;\n\nint[] values = new int[] { 8, 3, 5, 3 };\nint target = int.Parse(Console.ReadLine() ?? \"\");\nint position = -1;\nfor (int i = 0; i &lt; values.Length; i = i + 1)\n{\n    if (values[i] == target)\n    {\n        position = i;\n        break;\n    }\n}\nif (position == -1)\n{\n    Console.WriteLine(\"Не е намерено\");\n}\nelse\n{\n    Console.WriteLine(position);\n}</code></pre></div></div><details class=\"python-alternative\"><summary>Алтернатива: Python</summary><pre><code data-language=\"python\">values = [8, 3, 5, 3]\ntarget = int(input())\nposition = -1\nfor i in range(len(values)):\n    if values[i] == target:\n        position = i\n        break\nif position == -1:\n    print(\"Не е намерено\")\nelse:\n    print(position)</code></pre></details><p><strong>Изход на програмата (Python и C#):</strong></p><pre class=\"output\">1</pre><figure><img style=\"width:100%;height:auto\" alt=\"Вход: 3 → Намери първото съвпадение → Изход: 1\" src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/programming/assets/0a1c800619d8ef594b6a.svg\"><figcaption>Входът преминава през действията в програмата до показания изход.</figcaption></figure></main></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true
+        }
+      },
+      {
+        "id": "step-5",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Проследи конкретния вариант",
+          "instruction": "<p>Проследи този вариант, преди да го изпълниш. Запиши точните изходни редове и обясни кои промени или проверки ги получават.</p><p><strong>C#:</strong></p><pre><code data-language=\"csharp\">using System;\n\nint[] values = new int[] { 8, 3, 5, 3 };\nint target = int.Parse(Console.ReadLine() ?? &quot;&quot;);\nint position = -1;\nfor (int i = 0; i &lt; values.Length; i = i + 1)\n{\n    if (values[i] == target)\n    {\n        position = i;\n        break;\n    }\n}\nif (position == -1)\n{\n    Console.WriteLine(&quot;Не е намерено&quot;);\n}\nelse\n{\n    Console.WriteLine(position);\n}</code></pre><details><summary>Алтернатива: Python</summary><pre><code data-language=\"python\">values = [8, 3, 5, 3]\ntarget = int(input())\nposition = -1\nfor i in range(len(values)):\n    if values[i] == target:\n        position = i\n        break\nif position == -1:\n    print(&quot;Не е намерено&quot;)\nelse:\n    print(position)</code></pre></details><p><strong>Вход — всеки ред отделно:</strong></p><pre>8</pre>",
+          "instruction_format": "html",
+          "reference_answer": "<p><strong>Очакван изход:</strong></p><pre>0</pre><p>Първият елемент е 8, затова търсенето успява на индекс 0 и спира. Показва се 0 като успешен индекс.</p>"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true,
+          "ai_feedback": false,
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "step-6",
+        "step_content": {
+          "type": "information",
+          "title": "Колко сравнения са нужни?",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><style>*{box-sizing:border-box}html{color-scheme:light}body{font-family:Arial,sans-serif;line-height:1.6;color:#202b33;background:#fff;margin:0}main{max-width:980px;margin:auto;padding:20px}p,li{overflow-wrap:anywhere}h2,h3{color:#183b56}h3{font-size:1.05rem}pre{padding:14px;background:#eef3f7;border:1px solid #d5e0e9;white-space:pre;overflow:auto;line-height:1.5;tab-size:4}code{font-family:Consolas,monospace}p code,li code{background:#edf2f5;padding:2px 4px}table{border-collapse:collapse;width:100%;margin:16px 0}th,td{border:1px solid #aebfca;padding:8px;text-align:left}th{background:#edf3f7}.table-scroll{overflow:auto}figure{margin:20px 0}figure img{display:block;width:100%;height:auto;min-width:0}figcaption{font-size:.92rem;color:#536576;margin-top:8px}details{border:1px solid #bbcbd5;padding:12px 15px;margin:18px 0}summary{cursor:pointer;color:#174c79}.python-alternative{background:#fafcfd}.code-grid{display:block}.note,.example,.core,.online-input,.contract{padding:12px 16px;background:#f3f7fa;border-left:4px solid #52738a;margin:16px 0}.sample-input,.output{background:#f8fafb}a{color:#174c79;text-underline-offset:3px}li{margin:7px 0}@media(max-width:700px){main{padding:14px}pre{padding:10px}th,td{padding:6px}}</style></head><body><main><p>Ако първият елемент съвпадне, е нужно едно сравнение. Ако стойността липсва, посещаваме всички n елемента. При празна структура цикълът няма повторения и position остава −1.</p><p>Ако премахнем break и продължим да задаваме position при всяко съвпадение, ще получим последната позиция. Това е друга задача; уточни дали се търси първа, последна или всяка позиция.</p><figure><img style=\"width:100%;height:auto\" alt=\"Опорни понятия: Колко сравнения са нужни?; Ако първият елемент съвпадне, е нужно едно сравнение. Ако стойността липсва, посещаваме всички n елемента. При празна структура цикълът няма повторени…\" src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/programming/assets/5e8d29fda6a8b8c8f65d.svg\"><figcaption>Свържи опорните понятия с обяснението.</figcaption></figure></main></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true
+        }
+      },
+      {
+        "id": "step-7",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Сравнения до успех или до края",
+          "instruction": "<p>Линейно търсим от началото в [8, 3, 5, 3] и спираме при първо съвпадение. Колко сравнения на елемент с целта са нужни за цел 8 и за цел 9? Какво става при празна структура?</p>",
+          "instruction_format": "html",
+          "reference_answer": "<p>За 8 е нужно едно сравнение на индекс 0. За 9 са нужни четири, защото стойността липсва и трябва да проверим всички позиции. При празна структура няма такива сравнения; position остава −1. Тук броим сравненията на стойност с целта, а не проверките на условието на цикъла.</p>"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true,
+          "ai_feedback": false,
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "step-8",
+        "step_content": {
+          "type": "information",
+          "title": "Тестове за търсене",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><style>*{box-sizing:border-box}html{color-scheme:light}body{font-family:Arial,sans-serif;line-height:1.6;color:#202b33;background:#fff;margin:0}main{max-width:980px;margin:auto;padding:20px}p,li{overflow-wrap:anywhere}h2,h3{color:#183b56}h3{font-size:1.05rem}pre{padding:14px;background:#eef3f7;border:1px solid #d5e0e9;white-space:pre;overflow:auto;line-height:1.5;tab-size:4}code{font-family:Consolas,monospace}p code,li code{background:#edf2f5;padding:2px 4px}table{border-collapse:collapse;width:100%;margin:16px 0}th,td{border:1px solid #aebfca;padding:8px;text-align:left}th{background:#edf3f7}.table-scroll{overflow:auto}figure{margin:20px 0}figure img{display:block;width:100%;height:auto;min-width:0}figcaption{font-size:.92rem;color:#536576;margin-top:8px}details{border:1px solid #bbcbd5;padding:12px 15px;margin:18px 0}summary{cursor:pointer;color:#174c79}.python-alternative{background:#fafcfd}.code-grid{display:block}.note,.example,.core,.online-input,.contract{padding:12px 16px;background:#f3f7fa;border-left:4px solid #52738a;margin:16px 0}.sample-input,.output{background:#f8fafb}a{color:#174c79;text-underline-offset:3px}li{margin:7px 0}@media(max-width:700px){main{padding:14px}pre{padding:10px}th,td{padding:6px}}</style></head><body><main><div class=\"table-scroll\"><figure><img style=\"width:100%;height:auto\" alt=\"Таблица: Случай | Защо е нужен; Съвпадение на индекс 0 | Нулевият индекс трябва да е успех; Съвпадение накрая | Проверява последната граница; Липсваща стойност | Нужно е пълно обхождане; Повторена стойност | Уточнява първо или последно съвпадение; Празна структура | Няма допустима позиция\" src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/programming/assets/a2a76d412ec7b6fb41d4.svg\"><figcaption>Сравни данните по редове и колони.</figcaption></figure></div><details><summary>Справка за конструкциите</summary><p><a href=\"https://docs.python.org/3/tutorial/datastructures.html\">Python: официална документация</a> · <a href=\"https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/builtin-types/arrays\">C#: официална документация</a></p></details></main></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true
+        }
+      },
+      {
+        "id": "step-9",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Самостоятелни задачи — задача 1",
+          "instruction": "<p>Линейно потърси първото 3 в [8, 3, 5, 3]. Запиши сравненията на стойностите до успеха и намерения индекс.</p>",
+          "instruction_format": "html",
+          "reference_answer": "<p>8 != 3; после 3 == 3. Спираме при второто сравнение и резултатът е индекс 1. Второто срещане на 3 на индекс 3 не се посещава.</p>"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true,
+          "ai_feedback": false,
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "step-10",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Самостоятелни задачи — задача 2",
+          "instruction": "<p>В [8, 3, 5, 3] промени линейното търсене така, че да намира последното съвпадение. Прочети търсената стойност. При успех покажи индекса, а при липса „Не е намерено“. Провери цели 3, 8 и 9.</p>",
+          "instruction_format": "html",
+          "reference_answer": "<p>Оставяме цикъла да достигне края. Всяко следващо съвпадение заменя запазения индекс; следователно остава последният.</p><p><strong>C#:</strong></p><pre><code data-language=\"csharp\">using System;\nint[] values = new int[] { 8, 3, 5, 3 };\nint target = int.Parse(Console.ReadLine() ?? &quot;&quot;);\nint position = -1;\nfor (int i = 0; i &lt; values.Length; i = i + 1)\n{\n    if (values[i] == target)\n    {\n        position = i;\n    }\n}\nif (position == -1)\n{\n    Console.WriteLine(&quot;Не е намерено&quot;);\n}\nelse\n{\n    Console.WriteLine(position);\n}</code></pre><details><summary>Алтернатива: Python</summary><pre><code data-language=\"python\">values = [8, 3, 5, 3]\ntarget = int(input())\nposition = -1\nfor i in range(len(values)):\n    if values[i] == target:\n        position = i\nif position == -1:\n    print(&quot;Не е намерено&quot;)\nelse:\n    print(position)</code></pre></details><p><strong>Самопроверка:</strong> 3 → 3; 8 → 0; 9 → Не е намерено. Успешният индекс 0 се запазва.</p>"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true,
+          "ai_feedback": false,
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "step-11",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Самостоятелни задачи — задача 3",
+          "instruction": "<p>В [8, 3, 5, 3] изведи всички индекси на стойността 3, без да спираш при първия успех. Запиши действието във верния клон и очакваните редове.</p>",
+          "instruction_format": "html",
+          "reference_answer": "<p>Използваме индексен цикъл до края. При values[i] == 3 извеждаме i; не използваме break. Показват се 1 и 3 на отделни редове.</p>"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true,
+          "ai_feedback": false,
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "step-12",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Самостоятелни задачи — задача 4",
+          "instruction": "<p>Защо position = 0 не е добро начално означение за липса?</p>",
+          "instruction_format": "html",
+          "reference_answer": "<p>0 е валиден индекс на първия елемент.</p>"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true,
+          "ai_feedback": false,
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "step-13",
+        "step_content": {
+          "type": "information",
+          "title": "Какво да запомниш",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><style>*{box-sizing:border-box}html{color-scheme:light}body{font-family:Arial,sans-serif;line-height:1.6;color:#202b33;background:#fff;margin:0}main{max-width:980px;margin:auto;padding:20px}p,li{overflow-wrap:anywhere}h2,h3{color:#183b56}h3{font-size:1.05rem}pre{padding:14px;background:#eef3f7;border:1px solid #d5e0e9;white-space:pre;overflow:auto;line-height:1.5;tab-size:4}code{font-family:Consolas,monospace}p code,li code{background:#edf2f5;padding:2px 4px}table{border-collapse:collapse;width:100%;margin:16px 0}th,td{border:1px solid #aebfca;padding:8px;text-align:left}th{background:#edf3f7}.table-scroll{overflow:auto}figure{margin:20px 0}figure img{display:block;width:100%;height:auto;min-width:0}figcaption{font-size:.92rem;color:#536576;margin-top:8px}details{border:1px solid #bbcbd5;padding:12px 15px;margin:18px 0}summary{cursor:pointer;color:#174c79}.python-alternative{background:#fafcfd}.code-grid{display:block}.note,.example,.core,.online-input,.contract{padding:12px 16px;background:#f3f7fa;border-left:4px solid #52738a;margin:16px 0}.sample-input,.output{background:#f8fafb}a{color:#174c79;text-underline-offset:3px}li{margin:7px 0}@media(max-width:700px){main{padding:14px}pre{padding:10px}th,td{padding:6px}}</style></head><body><main><ol><li>Сравнявай по ред.</li><li>Уточни първо или последно срещане.</li><li>Използвай отделно означение за липса.</li><li>Провери успеха преди достъп.</li></ol><figure><img style=\"width:100%;height:auto\" alt=\"Първа позиция → Сравнение → Следваща или стоп → Индекс/липса\" src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/programming/assets/21cbfb020f9d22569e7a.svg\"><figcaption>Свържи наученото в една обща картина.</figcaption></figure></main></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true
+        }
+      }
+    ]
+  },
+  "mission_rules": {
+    "allow_back_navigation": true,
+    "show_progress_panel": true
+  }
+}

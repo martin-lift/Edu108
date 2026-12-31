@@ -1,0 +1,370 @@
+{
+  "mission_version": 4,
+  "mission_id": "c54ca835-5601-4cc0-bc3e-9dd7ebd00641",
+  "next_mission_id": "02f72763-b2eb-4ea7-8b97-7e2d6cb725d6",
+  "mission_content": {
+    "title": "Видове алгоритми (линейни, разклонени, циклични).",
+    "description": "Учебна мисия с обяснения, конкретни проверки и предварително зададена обратна връзка. C# е основен език, Python е алтернатива.",
+    "class_name": "11. клас",
+    "subject": "Програмиране",
+    "category": "Алгоритми",
+    "lesson": "17. Видове алгоритми (линейни, разклонени, циклични).",
+    "content_format": "html",
+    "steps": [
+      {
+        "id": "step-1",
+        "step_content": {
+          "type": "information",
+          "title": "За какво е този урок?",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><style>*{box-sizing:border-box}html{color-scheme:light}body{font-family:Arial,sans-serif;line-height:1.6;color:#202b33;background:#fff;margin:0}main{max-width:980px;margin:auto;padding:20px}p,li{overflow-wrap:anywhere}h2,h3{color:#183b56}h3{font-size:1.05rem}pre{padding:14px;background:#eef3f7;border:1px solid #d5e0e9;white-space:pre;overflow:auto;line-height:1.5;tab-size:4}code{font-family:Consolas,monospace}p code,li code{background:#edf2f5;padding:2px 4px}table{border-collapse:collapse;width:100%;margin:16px 0}th,td{border:1px solid #aebfca;padding:8px;text-align:left}th{background:#edf3f7}.table-scroll{overflow:auto}figure{margin:20px 0}figure img{display:block;width:100%;height:auto;min-width:0}figcaption{font-size:.92rem;color:#536576;margin-top:8px}details{border:1px solid #bbcbd5;padding:12px 15px;margin:18px 0}summary{cursor:pointer;color:#174c79}.python-alternative{background:#fafcfd}.code-grid{display:block}.note,.example,.core,.online-input,.contract{padding:12px 16px;background:#f3f7fa;border-left:4px solid #52738a;margin:16px 0}.sample-input,.output{background:#f8fafb}a{color:#174c79;text-underline-offset:3px}li{margin:7px 0}@media(max-width:700px){main{padding:14px}pre{padding:10px}th,td{padding:6px}}</style></head><body><main><p class=\"lead\">Познати действия като пресмятане на покупка, избор според условие и повторно прибавяне могат да се опишат с точни стъпки. Ще разграничим последователност, избор и повторение.</p><p>Например „подреди числата“ задава цел, но не обяснява как да я постигнем. Алгоритъмът описва самия начин: кои числа сравняваме, кога ги разменяме и кога спираме. Един алгоритъм може да се прилага многократно с различни начални данни.</p><div class=\"example\"><h3>Познат пример: приготвяне на сандвич</h3>\n<p><strong>Начални продукти:</strong> две филии хляб, масло и парче сирене. <strong>Резултат:</strong> готов сандвич.</p>\n<ol><li>Постави двете филии върху чиния.</li><li>Намажи едната страна на едната филия с масло.</li><li>Постави сиренето върху намазаната страна.</li><li>Покрий с втората филия.</li></ol>\n<p>Редът има значение: сиренето се поставя след намазването, а втората филия — след сиренето. Това е пример за последователни действия.</p></div><p><strong>Цел:</strong> Да различиш последователност, избор и повторение и да проследиш текущите стойности.</p><figure><img style=\"width:100%;height:auto\" alt=\"Последователност → Избор → Повторение\" src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/programming/assets/8c0f706ac6720826c86d.svg\"><figcaption>Проследи основната връзка в темата.</figcaption></figure></main></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true
+        }
+      },
+      {
+        "id": "step-2",
+        "step_content": {
+          "type": "information",
+          "title": "Какво трябва да е ясно в един алгоритъм?",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><style>*{box-sizing:border-box}html{color-scheme:light}body{font-family:Arial,sans-serif;line-height:1.6;color:#202b33;background:#fff;margin:0}main{max-width:980px;margin:auto;padding:20px}p,li{overflow-wrap:anywhere}h2,h3{color:#183b56}h3{font-size:1.05rem}pre{padding:14px;background:#eef3f7;border:1px solid #d5e0e9;white-space:pre;overflow:auto;line-height:1.5;tab-size:4}code{font-family:Consolas,monospace}p code,li code{background:#edf2f5;padding:2px 4px}table{border-collapse:collapse;width:100%;margin:16px 0}th,td{border:1px solid #aebfca;padding:8px;text-align:left}th{background:#edf3f7}.table-scroll{overflow:auto}figure{margin:20px 0}figure img{display:block;width:100%;height:auto;min-width:0}figcaption{font-size:.92rem;color:#536576;margin-top:8px}details{border:1px solid #bbcbd5;padding:12px 15px;margin:18px 0}summary{cursor:pointer;color:#174c79}.python-alternative{background:#fafcfd}.code-grid{display:block}.note,.example,.core,.online-input,.contract{padding:12px 16px;background:#f3f7fa;border-left:4px solid #52738a;margin:16px 0}.sample-input,.output{background:#f8fafb}a{color:#174c79;text-underline-offset:3px}li{margin:7px 0}@media(max-width:700px){main{padding:14px}pre{padding:10px}th,td{padding:6px}}</style></head><body><main><p>Трябва да знаем какви са входните данни, кои действия извършваме и какъв резултат очакваме. Стъпките трябва да са еднозначни: „направи подходящо изчисление“ не е достатъчно, а „умножи броя по единичната цена“ е точно указание.</p><p><strong>Изпълнител</strong> е човекът или устройството, което следва алгоритъма. Едно действие трябва да е разбираемо и изпълнимо за него. Алгоритъмът трябва да приключва за допустимите входни данни.</p><figure><img style=\"width:100%;height:auto\" alt=\"Опорни понятия: Какво трябва да е ясно в един алгоритъм?; Трябва да знаем какви са входните данни, кои действия извършваме и какъв резултат очакваме. Стъпките трябва да са еднозначни: „направи подходящо изчис…\" src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/programming/assets/1793e81f71e545775ed6.svg\"><figcaption>Свържи опорните понятия с обяснението.</figcaption></figure></main></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true
+        }
+      },
+      {
+        "id": "step-3",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Избери точно указание",
+          "instruction": "<p>Кое указание може да бъде изпълнено еднозначно: „направи подходяща сметка“ или „умножи броя тетрадки по единичната им цена“? Какво трябва да знае изпълнителят?</p>",
+          "instruction_format": "html",
+          "reference_answer": "<p>Второто е точно: посочва действието и данните. Изпълнителят трябва да има броя и единичната цена и да може да извърши умножение. Първото не уточнява каква сметка се изисква.</p>"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true,
+          "ai_feedback": false,
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "step-4",
+        "step_content": {
+          "type": "information",
+          "title": "Променливи и текущи стойности",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><style>*{box-sizing:border-box}html{color-scheme:light}body{font-family:Arial,sans-serif;line-height:1.6;color:#202b33;background:#fff;margin:0}main{max-width:980px;margin:auto;padding:20px}p,li{overflow-wrap:anywhere}h2,h3{color:#183b56}h3{font-size:1.05rem}pre{padding:14px;background:#eef3f7;border:1px solid #d5e0e9;white-space:pre;overflow:auto;line-height:1.5;tab-size:4}code{font-family:Consolas,monospace}p code,li code{background:#edf2f5;padding:2px 4px}table{border-collapse:collapse;width:100%;margin:16px 0}th,td{border:1px solid #aebfca;padding:8px;text-align:left}th{background:#edf3f7}.table-scroll{overflow:auto}figure{margin:20px 0}figure img{display:block;width:100%;height:auto;min-width:0}figcaption{font-size:.92rem;color:#536576;margin-top:8px}details{border:1px solid #bbcbd5;padding:12px 15px;margin:18px 0}summary{cursor:pointer;color:#174c79}.python-alternative{background:#fafcfd}.code-grid{display:block}.note,.example,.core,.online-input,.contract{padding:12px 16px;background:#f3f7fa;border-left:4px solid #52738a;margin:16px 0}.sample-input,.output{background:#f8fafb}a{color:#174c79;text-underline-offset:3px}li{margin:7px 0}@media(max-width:700px){main{padding:14px}pre{padding:10px}th,td{padding:6px}}</style></head><body><main><p><strong>Променлива</strong> е именувано място за запазване на стойност, която може да се променя при изпълнение. Например a може да пази дължината, а b — широчината на правоъгълник. Имената са обозначения; при различни изпълнения стойностите могат да са различни.</p><p><strong>Присвояване</strong> означава да запишем стойност в променлива. Ако сумата досега е 5 и към нея добавим 3, новата стойност на променливата за сумата става 8. Не променяме математическото равенство 5 + 3 = 8; обновяваме запазената стойност.</p><figure><img style=\"width:100%;height:auto\" alt=\"Опорни понятия: Променлива; Присвояване\" src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/programming/assets/eef52e01cff8ed742efa.svg\"><figcaption>Свържи опорните понятия с обяснението.</figcaption></figure></main></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true
+        }
+      },
+      {
+        "id": "step-5",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Проследи две присвоявания",
+          "instruction": "<p>Началните стойности са s=4 и i=2. Първо s получава s+i, после i получава i+1. Какви са крайните стойности? Кое присвояване променя всяка от тях?</p>",
+          "instruction_format": "html",
+          "reference_answer": "<p>Първото действие използва 4 и 2 и записва 6 в s. Второто увеличава i от 2 на 3. Накрая s=6 и i=3. Промяната на i не пресмята отново вече записаното s.</p>"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true,
+          "ai_feedback": false,
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "step-6",
+        "step_content": {
+          "type": "information",
+          "title": "Линеен алгоритъм — последователност",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><style>*{box-sizing:border-box}html{color-scheme:light}body{font-family:Arial,sans-serif;line-height:1.6;color:#202b33;background:#fff;margin:0}main{max-width:980px;margin:auto;padding:20px}p,li{overflow-wrap:anywhere}h2,h3{color:#183b56}h3{font-size:1.05rem}pre{padding:14px;background:#eef3f7;border:1px solid #d5e0e9;white-space:pre;overflow:auto;line-height:1.5;tab-size:4}code{font-family:Consolas,monospace}p code,li code{background:#edf2f5;padding:2px 4px}table{border-collapse:collapse;width:100%;margin:16px 0}th,td{border:1px solid #aebfca;padding:8px;text-align:left}th{background:#edf3f7}.table-scroll{overflow:auto}figure{margin:20px 0}figure img{display:block;width:100%;height:auto;min-width:0}figcaption{font-size:.92rem;color:#536576;margin-top:8px}details{border:1px solid #bbcbd5;padding:12px 15px;margin:18px 0}summary{cursor:pointer;color:#174c79}.python-alternative{background:#fafcfd}.code-grid{display:block}.note,.example,.core,.online-input,.contract{padding:12px 16px;background:#f3f7fa;border-left:4px solid #52738a;margin:16px 0}.sample-input,.output{background:#f8fafb}a{color:#174c79;text-underline-offset:3px}li{margin:7px 0}@media(max-width:700px){main{padding:14px}pre{padding:10px}th,td{padding:6px}}</style></head><body><main><p>В <strong>линеен алгоритъм</strong> действията се изпълняват едно след друго, в зададен ред, без избор между пътища и без повторение на група стъпки.</p><div class=\"example\"><h3>Обиколка на правоъгълник</h3><p>Вход: положителните дължини a и b. Резултат: обиколката p.</p><ol><li>Вземи стойностите на a и b.</li><li>Пресметни p = 2 × (a + b).</li><li>Покажи p.</li></ol><p>При a = 3 и b = 5 получаваме p = 16. При a = 2 и b = 7 редът е същият, но резултатът е 18. Важно е входът да е получен преди пресмятането.</p></div><figure><img style=\"width:100%;height:auto\" alt=\"Опорни понятия: Линеен алгоритъм — последователност; В линеен алгоритъм действията се изпълняват едно след друго, в зададен ред, без избор между пътища и без повторение на група стъпки.\" src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/programming/assets/900214cdea06cf0bee87.svg\"><figcaption>Свържи опорните понятия с обяснението.</figcaption></figure></main></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true
+        }
+      },
+      {
+        "id": "step-7",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Следвай реда до резултата",
+          "instruction": "<p>Алгоритъмът е: вземи a и b; пресметни p=2×(a+b); покажи p. При a=2 и b=6 какъв е резултатът и колко пъти се изпълнява пресмятането? Защо алгоритъмът е линеен?</p>",
+          "instruction_format": "html",
+          "reference_answer": "<p>p=2×(2+6)=16. Пресмятането се изпълнява веднъж. Стъпките следват един ред, без избор между пътища и без повторение на група действия.</p>"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true,
+          "ai_feedback": false,
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "step-8",
+        "step_content": {
+          "type": "information",
+          "title": "Разклонен алгоритъм — избор",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><style>*{box-sizing:border-box}html{color-scheme:light}body{font-family:Arial,sans-serif;line-height:1.6;color:#202b33;background:#fff;margin:0}main{max-width:980px;margin:auto;padding:20px}p,li{overflow-wrap:anywhere}h2,h3{color:#183b56}h3{font-size:1.05rem}pre{padding:14px;background:#eef3f7;border:1px solid #d5e0e9;white-space:pre;overflow:auto;line-height:1.5;tab-size:4}code{font-family:Consolas,monospace}p code,li code{background:#edf2f5;padding:2px 4px}table{border-collapse:collapse;width:100%;margin:16px 0}th,td{border:1px solid #aebfca;padding:8px;text-align:left}th{background:#edf3f7}.table-scroll{overflow:auto}figure{margin:20px 0}figure img{display:block;width:100%;height:auto;min-width:0}figcaption{font-size:.92rem;color:#536576;margin-top:8px}details{border:1px solid #bbcbd5;padding:12px 15px;margin:18px 0}summary{cursor:pointer;color:#174c79}.python-alternative{background:#fafcfd}.code-grid{display:block}.note,.example,.core,.online-input,.contract{padding:12px 16px;background:#f3f7fa;border-left:4px solid #52738a;margin:16px 0}.sample-input,.output{background:#f8fafb}a{color:#174c79;text-underline-offset:3px}li{margin:7px 0}@media(max-width:700px){main{padding:14px}pre{padding:10px}th,td{padding:6px}}</style></head><body><main><p><strong>Условие</strong> е твърдение, което за конкретните данни е вярно или невярно. Например „a е по-голямо от b“ е вярно при a = 8 и b = 3, но невярно при a = 2 и b = 5.</p><p>В <strong>разклонен алгоритъм</strong> условието определя кой път да бъде изпълнен. Всеки от възможните пътища се нарича <strong>клон</strong>. При една проверка се избира един клон.</p><div class=\"example\"><h3>По-голямото от две числа</h3><ol><li>Вземи a и b.</li><li>Провери дали a &gt; b.</li><li>Ако е вярно, запази a като резултат m; иначе запази b.</li><li>Покажи m.</li></ol><p>При 8 и 3 получаваме 8. При 2 и 5 получаваме 5. При 4 и 4 условието е невярно, избираме b и получаваме 4 — това също е правилният резултат.</p></div><figure><img style=\"width:100%;height:auto\" alt=\"Опорни понятия: Условие; разклонен алгоритъм; клон\" src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/programming/assets/8bda02f49a83d3552efa.svg\"><figcaption>Свържи опорните понятия с обяснението.</figcaption></figure></main></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true
+        }
+      },
+      {
+        "id": "step-9",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Избери един клон",
+          "instruction": "<p>За a=4 и b=9 проверяваме a&gt;b. При вярно условие m получава a, иначе m получава b. Кой клон се изпълнява и каква е стойността на m?</p>",
+          "instruction_format": "html",
+          "reference_answer": "<p>4&gt;9 е невярно. Изпълнява се само вторият клон и m получава b=9. Не се изпълняват и двете присвоявания при една проверка.</p>"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true,
+          "ai_feedback": false,
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "step-10",
+        "step_content": {
+          "type": "information",
+          "title": "Цикличен алгоритъм — повторение",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><style>*{box-sizing:border-box}html{color-scheme:light}body{font-family:Arial,sans-serif;line-height:1.6;color:#202b33;background:#fff;margin:0}main{max-width:980px;margin:auto;padding:20px}p,li{overflow-wrap:anywhere}h2,h3{color:#183b56}h3{font-size:1.05rem}pre{padding:14px;background:#eef3f7;border:1px solid #d5e0e9;white-space:pre;overflow:auto;line-height:1.5;tab-size:4}code{font-family:Consolas,monospace}p code,li code{background:#edf2f5;padding:2px 4px}table{border-collapse:collapse;width:100%;margin:16px 0}th,td{border:1px solid #aebfca;padding:8px;text-align:left}th{background:#edf3f7}.table-scroll{overflow:auto}figure{margin:20px 0}figure img{display:block;width:100%;height:auto;min-width:0}figcaption{font-size:.92rem;color:#536576;margin-top:8px}details{border:1px solid #bbcbd5;padding:12px 15px;margin:18px 0}summary{cursor:pointer;color:#174c79}.python-alternative{background:#fafcfd}.code-grid{display:block}.note,.example,.core,.online-input,.contract{padding:12px 16px;background:#f3f7fa;border-left:4px solid #52738a;margin:16px 0}.sample-input,.output{background:#f8fafb}a{color:#174c79;text-underline-offset:3px}li{margin:7px 0}@media(max-width:700px){main{padding:14px}pre{padding:10px}th,td{padding:6px}}</style></head><body><main><p><strong>Цикъл</strong> е повторение на група действия. Повтаряните действия образуват <strong>тяло на цикъла</strong>, а едно тяхно изпълнение се нарича <strong>итерация</strong>. Условието определя дали повторението да продължи.</p><div class=\"example\"><h3>Сума на целите числа от 1 до n</h3><p>Входът n е неотрицателно цяло число. Пазим сумата в s, а поредното число в i.</p><ol><li>Задай начална сума s = 0 и първо число i = 1.</li><li>Докато i е по-малко или равно на n, прибавяй i към s и увеличавай i с 1.</li><li>След приключването покажи s.</li></ol><p>Променливата i е <strong>брояч</strong>: тя следи до кое число сме стигнали. Променливата s е <strong>натрупваща сума</strong>: тя пази сбора на вече обработените числа.</p></div><figure><img style=\"width:100%;height:auto\" alt=\"Опорни понятия: Цикъл; тяло на цикъла; итерация\" src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/programming/assets/ce5f83ad1d3bfff61956.svg\"><figcaption>Свържи опорните понятия с обяснението.</figcaption></figure></main></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true
+        }
+      },
+      {
+        "id": "step-11",
+        "step_content": {
+          "type": "multiple_choice",
+          "title": "Проследи сумата",
+          "instruction": "<p>При алгоритъма за сумата от 1 до n кои действия и роли са правилни?</p><p>Избери всички верни твърдения.</p>",
+          "instruction_format": "html",
+          "options": [
+            {
+              "id": "option-1",
+              "text": "Началната сума s е 0."
+            },
+            {
+              "id": "option-2",
+              "text": "Първото поредно число i е 1."
+            },
+            {
+              "id": "option-3",
+              "text": "При всяко повторение прибавяме i към s и увеличаваме i."
+            },
+            {
+              "id": "option-4",
+              "text": "Променливата s показва единствено броя повторения, без да пази сума."
+            },
+            {
+              "id": "option-5",
+              "text": "След всяко повторение трябва отново да зададем s = 0."
+            },
+            {
+              "id": "option-6",
+              "text": "Извеждането на крайната сума трябва да е преди първото прибавяне."
+            }
+          ],
+          "correct_option_ids": [
+            "option-1",
+            "option-2",
+            "option-3"
+          ],
+          "feedback": "Преди натрупването сборът е 0. Броячът i започва от 1, прибавя се към s и се увеличава. Началното задаване на s не се повтаря в тялото, защото би изтривало натрупаното."
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true
+        }
+      },
+      {
+        "id": "step-12",
+        "step_content": {
+          "type": "information",
+          "title": "Проследяване на изпълнението",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><style>*{box-sizing:border-box}html{color-scheme:light}body{font-family:Arial,sans-serif;line-height:1.6;color:#202b33;background:#fff;margin:0}main{max-width:980px;margin:auto;padding:20px}p,li{overflow-wrap:anywhere}h2,h3{color:#183b56}h3{font-size:1.05rem}pre{padding:14px;background:#eef3f7;border:1px solid #d5e0e9;white-space:pre;overflow:auto;line-height:1.5;tab-size:4}code{font-family:Consolas,monospace}p code,li code{background:#edf2f5;padding:2px 4px}table{border-collapse:collapse;width:100%;margin:16px 0}th,td{border:1px solid #aebfca;padding:8px;text-align:left}th{background:#edf3f7}.table-scroll{overflow:auto}figure{margin:20px 0}figure img{display:block;width:100%;height:auto;min-width:0}figcaption{font-size:.92rem;color:#536576;margin-top:8px}details{border:1px solid #bbcbd5;padding:12px 15px;margin:18px 0}summary{cursor:pointer;color:#174c79}.python-alternative{background:#fafcfd}.code-grid{display:block}.note,.example,.core,.online-input,.contract{padding:12px 16px;background:#f3f7fa;border-left:4px solid #52738a;margin:16px 0}.sample-input,.output{background:#f8fafb}a{color:#174c79;text-underline-offset:3px}li{margin:7px 0}@media(max-width:700px){main{padding:14px}pre{padding:10px}th,td{padding:6px}}</style></head><body><main><p><strong>Проследяване</strong> означава да изпълняваме стъпките последователно и да записваме текущите стойности. При n = 3:</p><div class=\"table-scroll\"><figure><img style=\"width:100%;height:auto\" alt=\"Таблица: Момент | Проверка | s след действието | i след действието; Начало | Още не е проверено | 0 | 1; Първа итерация | 1 ≤ 3 — да | 1 | 2; Втора итерация | 2 ≤ 3 — да | 3 | 3; Трета итерация | 3 ≤ 3 — да | 6 | 4; Изход от цикъла | 4 ≤ 3 — не | 6 | 4\" src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/programming/assets/dc5647632169d3e5521f.svg\"><figcaption>Сравни данните по редове и колони.</figcaption></figure></div><p>Знакът ≤ означава „по-малко или равно“. При n = 0 още първата проверка е невярна. Тялото не се изпълнява и резултатът е 0 — няма числа за прибавяне.</p><p>Ако забравим увеличаването на i, при n = 3 условието ще остане вярно и алгоритъмът няма да приключи. Това е <strong>безкраен цикъл</strong>. За правилното прекратяване трябва да има промяна, която води към невярно условие.</p></main></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true
+        }
+      },
+      {
+        "id": "step-13",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Запиши стойностите преди проверка",
+          "instruction": "<p>За n=2 започваме със s=0 и i=1. Докато i≤n, изпълняваме s←s+i, после i←i+1. Запиши (s,i) преди всяка проверка, включително последната.</p>",
+          "instruction_format": "html",
+          "reference_answer": "<p>Преди проверките двойките са (0,1), (1,2), (3,3). Първите две проверки са верни, последната 3≤2 е невярна. Тялото се изпълнява два пъти и крайната сума е 3.</p>"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true,
+          "ai_feedback": false,
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "step-14",
+        "step_content": {
+          "type": "information",
+          "title": "Трите конструкции могат да се съчетават",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><style>*{box-sizing:border-box}html{color-scheme:light}body{font-family:Arial,sans-serif;line-height:1.6;color:#202b33;background:#fff;margin:0}main{max-width:980px;margin:auto;padding:20px}p,li{overflow-wrap:anywhere}h2,h3{color:#183b56}h3{font-size:1.05rem}pre{padding:14px;background:#eef3f7;border:1px solid #d5e0e9;white-space:pre;overflow:auto;line-height:1.5;tab-size:4}code{font-family:Consolas,monospace}p code,li code{background:#edf2f5;padding:2px 4px}table{border-collapse:collapse;width:100%;margin:16px 0}th,td{border:1px solid #aebfca;padding:8px;text-align:left}th{background:#edf3f7}.table-scroll{overflow:auto}figure{margin:20px 0}figure img{display:block;width:100%;height:auto;min-width:0}figcaption{font-size:.92rem;color:#536576;margin-top:8px}details{border:1px solid #bbcbd5;padding:12px 15px;margin:18px 0}summary{cursor:pointer;color:#174c79}.python-alternative{background:#fafcfd}.code-grid{display:block}.note,.example,.core,.online-input,.contract{padding:12px 16px;background:#f3f7fa;border-left:4px solid #52738a;margin:16px 0}.sample-input,.output{background:#f8fafb}a{color:#174c79;text-underline-offset:3px}li{margin:7px 0}@media(max-width:700px){main{padding:14px}pre{padding:10px}th,td{padding:6px}}</style></head><body><main><p>Алгоритъмът може да съдържа последователни стъпки, условие и цикъл. Например въвеждаме n, проверяваме дали е допустимо и после намираме сумата. Затова разглеждаме и отделните конструкции, а не само даваме едно име на целия алгоритъм.</p><p>Преобразуването чрез последователно деление е пример за повторение: делим, записваме остатъка и продължаваме с новото частно, докато то стане 0.</p><details><summary>Разгледай съчетаването на конструкциите в още два примера</summary><div class=\"example\"><h3>В математиката: намиране на най-голям общ делител</h3>\n<p><strong>Най-голям общ делител (НОД)</strong> на две положителни цели числа е най-голямото число, на което и двете се делят без остатък. Алгоритъмът на Евклид го намира чрез последователно деление с остатък.</p>\n<ol><li>Раздели първото число на второто и намери остатъка.</li><li>Ако остатъкът е 0, второто число е търсеният НОД. Приключи.</li><li>Ако остатъкът не е 0, замени първото число с второто, а второто — с остатъка. Повтори от първата стъпка.</li></ol>\n<p>За 24 и 18: <strong>24 = 1 × 18 + 6</strong>, след това <strong>18 = 3 × 6 + 0</strong>. Получаваме <strong>НОД(24, 18) = 6</strong>. Същите стъпки работят и за други положителни цели числа.</p></div><div class=\"example\"><h3>В програмирането: преброяване на положителните числа в списък</h3>\n<p><strong>Вход:</strong> краен списък от числа, например [3, −2, 0, 7]. <strong>Резултат:</strong> броят на числата, по-големи от 0.</p>\n<ol><li>Задай начален брой 0.</li><li>Разгледай последователно всяко число от списъка.</li><li>Ако текущото число е по-голямо от 0, увеличи броя с 1.</li><li>След последното число покажи натрупания брой.</li></ol>\n<p>За [3, −2, 0, 7] резултатът е <strong>2</strong>, защото положителни са 3 и 7. Нулата не е положителна. Тук има и повторение за всяко число, и избор според условие. Алгоритъмът може да се запише като програма на различни езици.</p></div></details><details><summary>Откъде произлиза думата „алгоритъм“?</summary>\n<p>Думата идва от името на <strong>Мухаммад ибн Муса ал-Хорезми</strong> — персийски математик, работил в Багдад през IX век. Той описва методи за пресмятане с индийските цифри, които познаваме днес като част от десетичната позиционна система. При преводите на неговите трудове на латински името му се предава във форми като <em>Algoritmi</em>. От тези форми постепенно възниква думата „алгоритъм“, която днес използваме за точно описани методи за решаване на задачи.</p>\n<p>Допълнителен източник за произхода на думата: <a href=\"https://science.nasa.gov/earth/earth-observatory/how-algorithm-got-its-name-91544/\" target=\"_blank\" rel=\"noopener noreferrer\">NASA — How Algorithm Got Its Name</a> (на английски).</p>\n</details><figure><img style=\"width:100%;height:auto\" alt=\"Опорни понятия: Най-голям общ делител (НОД); 24 = 1 × 18 + 6; 18 = 3 × 6 + 0\" src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/programming/assets/38183a52576b77150536.svg\"><figcaption>Свържи опорните понятия с обяснението.</figcaption></figure></main></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true
+        }
+      },
+      {
+        "id": "step-15",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Разпознай частите в общ алгоритъм",
+          "instruction": "<p>Алгоритъмът прочита n. Ако n&lt;0, показва „Невалидно“. Иначе задава s=0, i=1 и повтаря прибавяне на i към s и увеличаване на i, докато i≤n. Посочи къде има последователност, избор и повторение. При n=0 изпълнява ли се тялото на цикъла?</p>",
+          "instruction_format": "html",
+          "reference_answer": "<p>Прочитането и началните присвоявания са последователни действия. Проверката n&lt;0 избира един от два пътя. Проверяването i≤n и тялото с прибавяне и увеличаване образуват цикъл. При n=0 стойността i=1 не удовлетворява условието и тялото не се изпълнява. Не е нужно всеки цял алгоритъм да получи само едно от трите имена.</p>"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true,
+          "ai_feedback": false,
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "step-16",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Упражнения — задача 1",
+          "instruction": "<p>Определи основната конструкция: намиране на лице на квадрат; избор дали да вземеш чадър според това дали вали; преброяване на всички тетрадки в раница.</p>",
+          "instruction_format": "html",
+          "reference_answer": "<p>Последователност; избор; повторение за всяка тетрадка.</p>"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true,
+          "ai_feedback": false,
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "step-17",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Упражнения — задача 2",
+          "instruction": "<p>Алгоритъмът проверява a&gt;b: при вярно условие m←a, иначе m←b; накрая показва m. Проследи го за a=−2,b=−5 и за a=6,b=6. Посочи избрания клон и резултата.</p>",
+          "instruction_format": "html",
+          "reference_answer": "<p>−2&gt;−5 е вярно, затова m←a=−2. При 6&gt;6 условието е невярно, затова m←b=6. Равенството избира втория клон, но резултатът остава правилен.</p>"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true,
+          "ai_feedback": false,
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "step-18",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Упражнения — задача 3",
+          "instruction": "<p>За сума от 1 до 4 започваме със s=0,i=1. Докато i≤4, първо s←s+i, после i←i+1. Направи таблица на s и i след всяка итерация и посочи броя итерации.</p>",
+          "instruction_format": "html",
+          "reference_answer": "<p>След итерациите:(s=1,i=2),(s=3,i=3),(s=6,i=4),(s=10,i=5). Има 4 итерации. След тях 5≤4 е невярно и крайната сума е 10.</p>"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true,
+          "ai_feedback": false,
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "step-19",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Упражнения — задача 4",
+          "instruction": "<p>Защо трябва да зададем s = 0 преди натрупването?</p>",
+          "instruction_format": "html",
+          "reference_answer": "<p>Трябва да знаем началната стойност; преди първото прибавяне сборът е 0.</p>"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true,
+          "ai_feedback": false,
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "step-20",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Упражнения — задача 5",
+          "instruction": "<p>Алгоритъмът за сума от 1 до n започва със s=0,i=1. Тялото е s←s+i, после i←i+1. Какво се променя, ако условието i≤n бъде заменено с i&lt;n? Покажи резултата при n=3.</p>",
+          "instruction_format": "html",
+          "reference_answer": "<p>Новото условие пропуска последното прибавяне на n. При n=3 се добавят само 1 и 2, затова сумата е 3 вместо 6. При i=3 условието 3&lt;3 вече е невярно.</p>"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true,
+          "ai_feedback": false,
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "step-21",
+        "step_content": {
+          "type": "information",
+          "title": "Какво да запомниш",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><style>*{box-sizing:border-box}html{color-scheme:light}body{font-family:Arial,sans-serif;line-height:1.6;color:#202b33;background:#fff;margin:0}main{max-width:980px;margin:auto;padding:20px}p,li{overflow-wrap:anywhere}h2,h3{color:#183b56}h3{font-size:1.05rem}pre{padding:14px;background:#eef3f7;border:1px solid #d5e0e9;white-space:pre;overflow:auto;line-height:1.5;tab-size:4}code{font-family:Consolas,monospace}p code,li code{background:#edf2f5;padding:2px 4px}table{border-collapse:collapse;width:100%;margin:16px 0}th,td{border:1px solid #aebfca;padding:8px;text-align:left}th{background:#edf3f7}.table-scroll{overflow:auto}figure{margin:20px 0}figure img{display:block;width:100%;height:auto;min-width:0}figcaption{font-size:.92rem;color:#536576;margin-top:8px}details{border:1px solid #bbcbd5;padding:12px 15px;margin:18px 0}summary{cursor:pointer;color:#174c79}.python-alternative{background:#fafcfd}.code-grid{display:block}.note,.example,.core,.online-input,.contract{padding:12px 16px;background:#f3f7fa;border-left:4px solid #52738a;margin:16px 0}.sample-input,.output{background:#f8fafb}a{color:#174c79;text-underline-offset:3px}li{margin:7px 0}@media(max-width:700px){main{padding:14px}pre{padding:10px}th,td{padding:6px}}</style></head><body><main><ol><li>Последователността задава ред на действията.</li><li>Условието избира един от възможните пътища.</li><li>Цикълът повтаря тяло от действия.</li><li>Проследяването записва текущите стойности.</li><li>Промяната на управляваща стойност трябва да води към приключване.</li></ol><figure><img style=\"width:100%;height:auto\" alt=\"Последователност → Избор → Повторение\" src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/programming/assets/8c0f706ac6720826c86d.svg\"><figcaption>Свържи наученото в една обща картина.</figcaption></figure></main></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true
+        }
+      }
+    ]
+  },
+  "mission_rules": {
+    "allow_back_navigation": true,
+    "show_progress_panel": true
+  }
+}

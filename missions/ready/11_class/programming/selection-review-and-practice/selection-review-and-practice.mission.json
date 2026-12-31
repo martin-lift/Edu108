@@ -1,0 +1,251 @@
+{
+  "mission_version": 4,
+  "mission_id": "bf009c2f-d762-4862-be3c-6103a68a5302",
+  "next_mission_id": "fa0a7a40-32d8-4ed4-b980-4d3e002961da",
+  "mission_content": {
+    "title": "Условни конструкции и многовариантен избор. Обобщение и упражнение",
+    "description": "Учебна мисия с обяснения, конкретни проверки и предварително зададена обратна връзка. C# е основен език, Python е алтернатива.",
+    "class_name": "11. клас",
+    "subject": "Програмиране",
+    "category": "Основи на програмирането",
+    "lesson": "42. Условни конструкции и многовариантен избор. Обобщение и упражнение",
+    "content_format": "html",
+    "steps": [
+      {
+        "id": "step-1",
+        "step_content": {
+          "type": "information",
+          "title": "За какво е този урок?",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><style>*{box-sizing:border-box}html{color-scheme:light}body{font-family:Arial,sans-serif;line-height:1.6;color:#202b33;background:#fff;margin:0}main{max-width:980px;margin:auto;padding:20px}p,li{overflow-wrap:anywhere}h2,h3{color:#183b56}h3{font-size:1.05rem}pre{padding:14px;background:#eef3f7;border:1px solid #d5e0e9;white-space:pre;overflow:auto;line-height:1.5;tab-size:4}code{font-family:Consolas,monospace}p code,li code{background:#edf2f5;padding:2px 4px}table{border-collapse:collapse;width:100%;margin:16px 0}th,td{border:1px solid #aebfca;padding:8px;text-align:left}th{background:#edf3f7}.table-scroll{overflow:auto}figure{margin:20px 0}figure img{display:block;width:100%;height:auto;min-width:0}figcaption{font-size:.92rem;color:#536576;margin-top:8px}details{border:1px solid #bbcbd5;padding:12px 15px;margin:18px 0}summary{cursor:pointer;color:#174c79}.python-alternative{background:#fafcfd}.code-grid{display:block}.note,.example,.core,.online-input,.contract{padding:12px 16px;background:#f3f7fa;border-left:4px solid #52738a;margin:16px 0}.sample-input,.output{background:#f8fafb}a{color:#174c79;text-underline-offset:3px}li{margin:7px 0}@media(max-width:700px){main{padding:14px}pre{padding:10px}th,td{padding:6px}}</style></head><body><main><p class=\"lead\">Ще изберем подходящ вид проверка за задачата, преди да напишем кода.</p><aside class=\"online-lab\" aria-label=\"Работа онлайн\"><p><strong>Основна работа:</strong> <a href=\"https://dotnetfiddle.net/\">C# — .NET Fiddle</a>. <strong>Алтернатива:</strong> <a href=\"https://www.programiz.com/python-programming/online-compiler/\">Python — Programiz</a>.</p><details><summary>Как да изпълниш пример</summary><p>Замени целия код в съответния редактор с примера за избрания език и натисни Run. В .NET Fiddle избери Language: C#, Project Type: Console, съвременна .NET версия и Auto Run: No. Примерите използват кратък C# запис; не ги вмъквай в предварителния Main. В Programiz използвай main.py и Output. При вход въвеждай всяка стойност в конзолата на отделен ред с Enter.</p></details></aside><p><strong>Опитай първо:</strong> Сравни две нужди: „избор на команда 1 или 2“ и „количество от 10 до 20“. Еднакъв вид проверка ли е най-ясен за тях?</p><figure><img style=\"width:100%;height:auto\" alt=\"Нужда: числов диапазон → Верига от сравнения → Един подходящ клон\" src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/programming/assets/bfd2e80028e7624ff612.svg\"><figcaption>Проследи основната връзка в темата.</figcaption></figure></main></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true
+        }
+      },
+      {
+        "id": "step-2",
+        "step_content": {
+          "type": "information",
+          "title": "Кой вид избор е нужен?",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><style>*{box-sizing:border-box}html{color-scheme:light}body{font-family:Arial,sans-serif;line-height:1.6;color:#202b33;background:#fff;margin:0}main{max-width:980px;margin:auto;padding:20px}p,li{overflow-wrap:anywhere}h2,h3{color:#183b56}h3{font-size:1.05rem}pre{padding:14px;background:#eef3f7;border:1px solid #d5e0e9;white-space:pre;overflow:auto;line-height:1.5;tab-size:4}code{font-family:Consolas,monospace}p code,li code{background:#edf2f5;padding:2px 4px}table{border-collapse:collapse;width:100%;margin:16px 0}th,td{border:1px solid #aebfca;padding:8px;text-align:left}th{background:#edf3f7}.table-scroll{overflow:auto}figure{margin:20px 0}figure img{display:block;width:100%;height:auto;min-width:0}figcaption{font-size:.92rem;color:#536576;margin-top:8px}details{border:1px solid #bbcbd5;padding:12px 15px;margin:18px 0}summary{cursor:pointer;color:#174c79}.python-alternative{background:#fafcfd}.code-grid{display:block}.note,.example,.core,.online-input,.contract{padding:12px 16px;background:#f3f7fa;border-left:4px solid #52738a;margin:16px 0}.sample-input,.output{background:#f8fafb}a{color:#174c79;text-underline-offset:3px}li{margin:7px 0}@media(max-width:700px){main{padding:14px}pre{padding:10px}th,td{padding:6px}}</style></head><body><main><div class=\"table-scroll\"><figure><img style=\"width:100%;height:auto\" alt=\"Таблица: Необходимост | Конструкция; Действие само при вярно условие | if; Два взаимно изключващи се пътя | if / else; Няколко диапазона | if / elif / else или else if; Номера на команди | match / switch; Допълнителна проверка по избран път | Вложено if\" src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/programming/assets/24e9a18ca9d2b0c67c6b.svg\"><figcaption>Сравни данните по редове и колони.</figcaption></figure></div><p>Винаги започвай с входните данни и очакваните случаи. Изборът на конструкция идва след разбирането на задачата.</p><h3>От номер към описание, после проверка</h3><p>Въвеждат се две цели числа на отделни редове: команда и брой. При команда 1 проверяваме броя вътре в случая. Този пример винаги прочита двата реда, включително при команда 0.</p><div class=\"online-input\"><p><strong>Вход за този тест — по един ред:</strong></p><pre class=\"sample-input\">1\n3</pre><p>След Run въведи редовете последователно в конзолата и натискай Enter. Ако програмата чака без съобщение, щракни след знака &gt; в .NET Fiddle; за Python използвай Output на Programiz. Показаните по-долу изходни редове не включват въведения от теб текст.</p></div><div class=\"code-grid main-language\"><div><h3>C#</h3><pre><code data-language=\"csharp\">using System;\n\nint choice = int.Parse(Console.ReadLine() ?? \"\");\nint count = int.Parse(Console.ReadLine() ?? \"\");\nswitch (choice)\n{\n    case 1:\n        if (count &gt; 0)\n        {\n            Console.WriteLine(count * 5);\n        }\n        else\n        {\n            Console.WriteLine(\"Нужен е положителен брой\");\n        }\n        break;\n    case 0:\n        Console.WriteLine(\"Край\");\n        break;\n    default:\n        Console.WriteLine(\"Непозната команда\");\n        break;\n}</code></pre></div></div><details class=\"python-alternative\"><summary>Алтернатива: Python</summary><pre><code data-language=\"python\">choice = int(input())\ncount = int(input())\nmatch choice:\n    case 1:\n        if count &gt; 0:\n            print(count * 5)\n        else:\n            print(\"Нужен е положителен брой\")\n    case 0:\n        print(\"Край\")\n    case _:\n        print(\"Непозната команда\")</code></pre></details><p><strong>Изход на програмата (Python и C#):</strong></p><pre class=\"output\">15</pre></main></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true
+        }
+      },
+      {
+        "id": "step-3",
+        "step_content": {
+          "type": "multiple_choice",
+          "title": "Избери конструкция по задачата",
+          "instruction": "<p>Кои съответствия между задача и конструкция са подходящи?</p><p>Избери всички верни твърдения.</p>",
+          "instruction_format": "html",
+          "options": [
+            {
+              "id": "option-1",
+              "text": "Действие само при вярно условие — if."
+            },
+            {
+              "id": "option-2",
+              "text": "Два взаимно изключващи се пътя — if / else."
+            },
+            {
+              "id": "option-3",
+              "text": "Конкретни номера на команди — switch."
+            },
+            {
+              "id": "option-4",
+              "text": "Две независими характеристики — непременно една верига, която избира само една."
+            },
+            {
+              "id": "option-5",
+              "text": "Няколко числови диапазона — верига от сравнения."
+            },
+            {
+              "id": "option-6",
+              "text": "Всеки възможен брой в интервал трябва да има отделен case."
+            }
+          ],
+          "correct_option_ids": [
+            "option-1",
+            "option-2",
+            "option-3",
+            "option-5"
+          ],
+          "feedback": "Видът на избора следва задачата. Конкретните номера са удобни за switch; диапазоните са неравенства; независимите характеристики може да изискват отделни проверки."
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true
+        }
+      },
+      {
+        "id": "step-4",
+        "step_content": {
+          "type": "information",
+          "title": "Покритие на случаите",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><style>*{box-sizing:border-box}html{color-scheme:light}body{font-family:Arial,sans-serif;line-height:1.6;color:#202b33;background:#fff;margin:0}main{max-width:980px;margin:auto;padding:20px}p,li{overflow-wrap:anywhere}h2,h3{color:#183b56}h3{font-size:1.05rem}pre{padding:14px;background:#eef3f7;border:1px solid #d5e0e9;white-space:pre;overflow:auto;line-height:1.5;tab-size:4}code{font-family:Consolas,monospace}p code,li code{background:#edf2f5;padding:2px 4px}table{border-collapse:collapse;width:100%;margin:16px 0}th,td{border:1px solid #aebfca;padding:8px;text-align:left}th{background:#edf3f7}.table-scroll{overflow:auto}figure{margin:20px 0}figure img{display:block;width:100%;height:auto;min-width:0}figcaption{font-size:.92rem;color:#536576;margin-top:8px}details{border:1px solid #bbcbd5;padding:12px 15px;margin:18px 0}summary{cursor:pointer;color:#174c79}.python-alternative{background:#fafcfd}.code-grid{display:block}.note,.example,.core,.online-input,.contract{padding:12px 16px;background:#f3f7fa;border-left:4px solid #52738a;margin:16px 0}.sample-input,.output{background:#f8fafb}a{color:#174c79;text-underline-offset:3px}li{margin:7px 0}@media(max-width:700px){main{padding:14px}pre{padding:10px}th,td{padding:6px}}</style></head><body><main><p>За горния пример са нужни: валидна команда с положителен брой; същата команда с нула или отрицателен брой; край; непозната команда. Само тестове за положителни количества няма да проверят останалите пътища.</p><p>Състави тестова таблица преди кода. След изпълнение отбележи кой case и кой вложен клон са били посетени. Съобщението „Край“ не означава, че цялата програма непременно е прекратена на този ред: след конструкцията може да има общи инструкции.</p><figure><img style=\"width:100%;height:auto\" alt=\"Опорни понятия: Покритие на случаите; За горния пример са нужни: валидна команда с положителен брой; същата команда с нула или отрицателен брой; край; непозната команда. Само тестове за по…\" src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/programming/assets/bcac7e2bbfb4f18abc5f.svg\"><figcaption>Свържи опорните понятия с обяснението.</figcaption></figure></main></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true
+        }
+      },
+      {
+        "id": "step-5",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Покрий четирите различни пътя",
+          "instruction": "<p>Програма чете команда и брой. При команда 1 и положителен брой извежда брой×5; при команда 1 и неположителен брой — „Нужен е положителен брой“; при команда 0 — „Край“; иначе — „Непозната команда“. Дай четири двойки входове, така че да се провери всеки път. Запиши очаквания изход.</p>",
+          "instruction_format": "html",
+          "reference_answer": "<p>Например: команда 1, брой 2 → 10; команда 1, брой 0 → Нужен е положителен брой; команда 0, брой 3 → Край; команда 9, брой 3 → Непозната команда. Във всеки тест се подават два реда. Само положителни количества с команда 1 не проверяват останалите пътища.</p>"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true,
+          "ai_feedback": false,
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "step-6",
+        "step_content": {
+          "type": "information",
+          "title": "Подготовка за самостоятелно решение",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><style>*{box-sizing:border-box}html{color-scheme:light}body{font-family:Arial,sans-serif;line-height:1.6;color:#202b33;background:#fff;margin:0}main{max-width:980px;margin:auto;padding:20px}p,li{overflow-wrap:anywhere}h2,h3{color:#183b56}h3{font-size:1.05rem}pre{padding:14px;background:#eef3f7;border:1px solid #d5e0e9;white-space:pre;overflow:auto;line-height:1.5;tab-size:4}code{font-family:Consolas,monospace}p code,li code{background:#edf2f5;padding:2px 4px}table{border-collapse:collapse;width:100%;margin:16px 0}th,td{border:1px solid #aebfca;padding:8px;text-align:left}th{background:#edf3f7}.table-scroll{overflow:auto}figure{margin:20px 0}figure img{display:block;width:100%;height:auto;min-width:0}figcaption{font-size:.92rem;color:#536576;margin-top:8px}details{border:1px solid #bbcbd5;padding:12px 15px;margin:18px 0}summary{cursor:pointer;color:#174c79}.python-alternative{background:#fafcfd}.code-grid{display:block}.note,.example,.core,.online-input,.contract{padding:12px 16px;background:#f3f7fa;border-left:4px solid #52738a;margin:16px 0}.sample-input,.output{background:#f8fafb}a{color:#174c79;text-underline-offset:3px}li{margin:7px 0}@media(max-width:700px){main{padding:14px}pre{padding:10px}th,td{padding:6px}}</style></head><body><main><p>Планирай по една задача за диапазони, за конкретни номера и за две вложени проверки. Към всяка добави обикновен вход, граница, равенство и недопустима стойност, когато тези случаи имат смисъл. Изпиши очакваните резултати, преди да стартираш програмата.</p><figure><img style=\"width:100%;height:auto\" alt=\"Опорни понятия: Подготовка за самостоятелно решение; Планирай по една задача за диапазони, за конкретни номера и за две вложени проверки. Към всяка добави обикновен вход, граница, равенство и недопустима…\" src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/programming/assets/4ea1d27910797aec2d50.svg\"><figcaption>Свържи опорните понятия с обяснението.</figcaption></figure><details><summary>Справка за конструкциите</summary><p><a href=\"https://docs.python.org/3/tutorial/controlflow.html\">Python: официална документация</a> · <a href=\"https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/statements/selection-statements\">C#: официална документация</a></p></details></main></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true
+        }
+      },
+      {
+        "id": "step-7",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Предвиди резултата",
+          "instruction": "<h3>C#</h3><pre><code data-language=\"csharp\">using System;\n\nint choice = int.Parse(Console.ReadLine() ?? &quot;&quot;);\nint count = int.Parse(Console.ReadLine() ?? &quot;&quot;);\nswitch (choice)\n{\n    case 1:\n        if (count &gt; 0)\n        {\n            Console.WriteLine(count * 5);\n        }\n        else\n        {\n            Console.WriteLine(&quot;Нужен е положителен брой&quot;);\n        }\n        break;\n    case 0:\n        Console.WriteLine(&quot;Край&quot;);\n        break;\n    default:\n        Console.WriteLine(&quot;Непозната команда&quot;);\n        break;\n}</code></pre><details class=\"python-alternative\"><summary>Алтернатива: Python</summary><pre><code data-language=\"python\">choice = int(input())\ncount = int(input())\nmatch choice:\n    case 1:\n        if count &gt; 0:\n            print(count * 5)\n        else:\n            print(&quot;Нужен е положителен брой&quot;)\n    case 0:\n        print(&quot;Край&quot;)\n    case _:\n        print(&quot;Непозната команда&quot;)</code></pre></details><p>Проследи тази програма при входни редове 0 и 3. Запиши изхода, достигнатия случай и дали се извършва умножение.</p>",
+          "instruction_format": "html",
+          "reference_answer": "<p>За команда 0 се показва Край и не се прави изчисление. Основният пример все пак прочита и двата входни реда, затова се подават 0 и 3.</p>"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true,
+          "ai_feedback": false,
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "step-8",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Поправи решението",
+          "instruction": "<p>Работи на C#; ако избираш Python, използвай неговия вариант. Първо запиши очакването си, после провери.</p><p>Разгледай умишлено грешния фрагмент:</p><pre><code>switch (x)\n{\n    case 10: Console.WriteLine(\"Средно\"); break;\n    case 20: Console.WriteLine(\"Средно\"); break;\n    default: Console.WriteLine(\"Друго\"); break;\n}</code></pre><p>Всички числа от 10 до 20 включително трябва да са „Средно“. Провери x = 15. Замени избора с подходяща проверка за диапазон.</p>",
+          "instruction_format": "html",
+          "reference_answer": "<p>Конкретните case 10 и case 20 не покриват вътрешните стойности като 15. За диапазона използваме две сравнения с И.</p><pre><code data-language=\"csharp\">if ((x &gt;= 10) &amp;&amp; (x &lt;= 20))\n{\n    Console.WriteLine(&quot;Средно&quot;);\n}\nelse\n{\n    Console.WriteLine(&quot;Друго&quot;);\n}</code></pre><p>За 15 вече получаваме Средно. Границите 10 и 20 също се включват.</p>"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true,
+          "ai_feedback": false,
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "step-9",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Създай самостоятелно решение",
+          "instruction": "<p>Работи на C#; ако избираш Python, използвай неговия вариант. Първо запиши очакването си, после провери.</p><p>Прочети цяло число и го класифицирай: под 10 → Малко; 10–20 включително → Средно; над 20 → Голямо.</p><div class=\"contract\"><p><strong>Вход за проверка:</strong></p><pre>20</pre><p><strong>Очакван изход:</strong></p><pre>Средно</pre></div><p><strong>Самопроверка:</strong> обясни защо избраните действия решават задачата, сравни точния изход и добави поне един различен допустим случай. В задачите с конзолен вход извеждай само поисканите резултати.</p><p>Предай целия код в полето за отговор — основно на C# или на Python, ако избираш алтернативата. Добави резултата от проверката.</p>",
+          "instruction_format": "html",
+          "reference_answer": "<p>Избираме една от трите категории чрез верига.</p><h3>Пример на C#</h3><pre><code data-language=\"csharp\">using System;\nint x = int.Parse(Console.ReadLine() ?? &quot;&quot;);\nif (x &lt; 10) { Console.WriteLine(&quot;Малко&quot;); }\nelse if (x &lt;= 20) { Console.WriteLine(&quot;Средно&quot;); }\nelse { Console.WriteLine(&quot;Голямо&quot;); }</code></pre><h3>Python алтернатива</h3><pre><code data-language=\"python\">x = int(input())\nif x &lt; 10:\n    print(&quot;Малко&quot;)\nelif x &lt;= 20:\n    print(&quot;Средно&quot;)\nelse:\n    print(&quot;Голямо&quot;)</code></pre><p><strong>Самопроверка:</strong> Провери 9 → Малко; 10 и 20 → Средно; 21 → Голямо. След отказа на първата проверка вече знаем x >= 10.</p>"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true,
+          "ai_feedback": false,
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "step-10",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Приложи в още ситуации — задача 1",
+          "instruction": "<p>Създай програма за команда 1 — четност, 2 — знак, 0 — край. Първо прочети цял номер на команда; само при 1 или 2 прочети още едно цяло число. Изведи Четно/Нечетно при 1, Отрицателно/Нула/Положително при 2, Край при 0 и Невалиден избор при друг номер. Не извеждай самото меню. Предай целия код и провери 1,−2; 2,0; само 0.</p>",
+          "instruction_format": "html",
+          "reference_answer": "<h3>C#</h3><pre><code data-language=\"csharp\">using System;\nint choice = int.Parse(Console.ReadLine() ?? &quot;&quot;);\nif (choice == 0)\n{\n    Console.WriteLine(&quot;Край&quot;);\n}\nelse if (choice == 1 || choice == 2)\n{\n    int n = int.Parse(Console.ReadLine() ?? &quot;&quot;);\n    switch (choice)\n    {\n        case 1:\n            if (n % 2 == 0) { Console.WriteLine(&quot;Четно&quot;); }\n            else { Console.WriteLine(&quot;Нечетно&quot;); }\n            break;\n        case 2:\n            if (n &lt; 0) { Console.WriteLine(&quot;Отрицателно&quot;); }\n            else if (n == 0) { Console.WriteLine(&quot;Нула&quot;); }\n            else { Console.WriteLine(&quot;Положително&quot;); }\n            break;\n    }\n}\nelse\n{\n    Console.WriteLine(&quot;Невалиден избор&quot;);\n}</code></pre><details class=\"python-alternative\"><summary>Алтернатива: Python</summary><pre><code data-language=\"python\">choice = int(input())\nif choice == 0:\n    print(&quot;Край&quot;)\nelif choice == 1 or choice == 2:\n    n = int(input())\n    match choice:\n        case 1:\n            if n % 2 == 0:\n                print(&quot;Четно&quot;)\n            else:\n                print(&quot;Нечетно&quot;)\n        case 2:\n            if n &lt; 0:\n                print(&quot;Отрицателно&quot;)\n            elif n == 0:\n                print(&quot;Нула&quot;)\n            else:\n                print(&quot;Положително&quot;)\nelse:\n    print(&quot;Невалиден избор&quot;)</code></pre></details><p>Тестове: 1,−2 → Четно; 2,0 → Нула; само 0 → Край; само 9 → Невалиден избор.</p>"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true,
+          "ai_feedback": false,
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "step-11",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Приложи в още ситуации — задача 2",
+          "instruction": "<p>Прочети две реални страни a и b на два реда, с точка при дробна част. Ако и двете са положителни, изведи лицето с два дробни знака; иначе изведи Невалидни страни. Предай целия код. Провери 3,5 и 0,5.</p>",
+          "instruction_format": "html",
+          "reference_answer": "<h3>C#</h3><pre><code data-language=\"csharp\">using System;\nusing System.Globalization;\ndouble a = double.Parse(Console.ReadLine() ?? &quot;&quot;, CultureInfo.InvariantCulture);\ndouble b = double.Parse(Console.ReadLine() ?? &quot;&quot;, CultureInfo.InvariantCulture);\nif (a &gt; 0 &amp;&amp; b &gt; 0)\n{\n    Console.WriteLine((a * b).ToString(&quot;F2&quot;, CultureInfo.InvariantCulture));\n}\nelse\n{\n    Console.WriteLine(&quot;Невалидни страни&quot;);\n}</code></pre><details class=\"python-alternative\"><summary>Алтернатива: Python</summary><pre><code data-language=\"python\">a = float(input())\nb = float(input())\nif a &gt; 0 and b &gt; 0:\n    print(format(a * b, &quot;.2f&quot;))\nelse:\n    print(&quot;Невалидни страни&quot;)</code></pre></details><p>При 3 и 5 → 15.00. При 0 и 5 → Невалидни страни. Умножението е само в допустимия клон.</p>"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true,
+          "ai_feedback": false,
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "step-12",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Приложи в още ситуации — задача 3",
+          "instruction": "<p>Защо изборът между команди 0,1,2 може да използва switch/match, а проверката на две положителни страни използва if с И? Обясни по едно основание за двете задачи.</p>",
+          "instruction_format": "html",
+          "reference_answer": "<p>Командите са конкретни фиксирани стойности и се съпоставят с отделни случаи. Положителността е неравенство, а допустимостта изисква едновременно a&gt;0 и b&gt;0, затова if с И изразява пряко условието.</p>"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true,
+          "ai_feedback": false,
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "step-13",
+        "step_content": {
+          "type": "information",
+          "title": "Какво да запомниш",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><style>*{box-sizing:border-box}html{color-scheme:light}body{font-family:Arial,sans-serif;line-height:1.6;color:#202b33;background:#fff;margin:0}main{max-width:980px;margin:auto;padding:20px}p,li{overflow-wrap:anywhere}h2,h3{color:#183b56}h3{font-size:1.05rem}pre{padding:14px;background:#eef3f7;border:1px solid #d5e0e9;white-space:pre;overflow:auto;line-height:1.5;tab-size:4}code{font-family:Consolas,monospace}p code,li code{background:#edf2f5;padding:2px 4px}table{border-collapse:collapse;width:100%;margin:16px 0}th,td{border:1px solid #aebfca;padding:8px;text-align:left}th{background:#edf3f7}.table-scroll{overflow:auto}figure{margin:20px 0}figure img{display:block;width:100%;height:auto;min-width:0}figcaption{font-size:.92rem;color:#536576;margin-top:8px}details{border:1px solid #bbcbd5;padding:12px 15px;margin:18px 0}summary{cursor:pointer;color:#174c79}.python-alternative{background:#fafcfd}.code-grid{display:block}.note,.example,.core,.online-input,.contract{padding:12px 16px;background:#f3f7fa;border-left:4px solid #52738a;margin:16px 0}.sample-input,.output{background:#f8fafb}a{color:#174c79;text-underline-offset:3px}li{margin:7px 0}@media(max-width:700px){main{padding:14px}pre{padding:10px}th,td{padding:6px}}</style></head><body><main><ol><li>Избирай конструкцията след разбирането на задачата.</li><li>Номерата и диапазоните изискват различен вид избор.</li><li>Условни конструкции могат да се съчетават.</li><li>Подбирай тест за всеки съществен път.</li></ol><figure><img style=\"width:100%;height:auto\" alt=\"Нужда: числов диапазон → Верига от сравнения → Един подходящ клон\" src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/programming/assets/bfd2e80028e7624ff612.svg\"><figcaption>Свържи наученото в една обща картина.</figcaption></figure></main></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true
+        }
+      }
+    ]
+  },
+  "mission_rules": {
+    "allow_back_navigation": true,
+    "show_progress_panel": true
+  }
+}

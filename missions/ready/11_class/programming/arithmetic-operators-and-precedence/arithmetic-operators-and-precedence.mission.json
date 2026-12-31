@@ -1,0 +1,315 @@
+{
+  "mission_version": 4,
+  "mission_id": "fa652c0c-4537-414c-a177-741185984ae0",
+  "next_mission_id": "447c29d8-74a7-48a0-8bd1-9affd66c228d",
+  "mission_content": {
+    "title": "Аритметични оператори и приоритет на операциите",
+    "description": "Учебна мисия с обяснения, конкретни проверки и предварително зададена обратна връзка. C# е основен език, Python е алтернатива.",
+    "class_name": "11. клас",
+    "subject": "Програмиране",
+    "category": "Основи на програмирането",
+    "lesson": "26. Аритметични оператори и приоритет на операциите",
+    "content_format": "html",
+    "steps": [
+      {
+        "id": "step-1",
+        "step_content": {
+          "type": "information",
+          "title": "За какво е този урок?",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><style>*{box-sizing:border-box}html{color-scheme:light}body{font-family:Arial,sans-serif;line-height:1.6;color:#202b33;background:#fff;margin:0}main{max-width:980px;margin:auto;padding:20px}p,li{overflow-wrap:anywhere}h2,h3{color:#183b56}h3{font-size:1.05rem}pre{padding:14px;background:#eef3f7;border:1px solid #d5e0e9;white-space:pre;overflow:auto;line-height:1.5;tab-size:4}code{font-family:Consolas,monospace}p code,li code{background:#edf2f5;padding:2px 4px}table{border-collapse:collapse;width:100%;margin:16px 0}th,td{border:1px solid #aebfca;padding:8px;text-align:left}th{background:#edf3f7}.table-scroll{overflow:auto}figure{margin:20px 0}figure img{display:block;width:100%;height:auto;min-width:0}figcaption{font-size:.92rem;color:#536576;margin-top:8px}details{border:1px solid #bbcbd5;padding:12px 15px;margin:18px 0}summary{cursor:pointer;color:#174c79}.python-alternative{background:#fafcfd}.code-grid{display:block}.note,.example,.core,.online-input,.contract{padding:12px 16px;background:#f3f7fa;border-left:4px solid #52738a;margin:16px 0}.sample-input,.output{background:#f8fafb}a{color:#174c79;text-underline-offset:3px}li{margin:7px 0}@media(max-width:700px){main{padding:14px}pre{padding:10px}th,td{padding:6px}}</style></head><body><main><p class=\"lead\">Ще записваме познати математически формули като програмни изрази и ще проверяваме влиянието на скобите и видовете числа.</p><aside class=\"online-lab\" aria-label=\"Работа онлайн\"><p><strong>Основна работа:</strong> <a href=\"https://dotnetfiddle.net/\">C# — .NET Fiddle</a>. <strong>Алтернатива:</strong> <a href=\"https://www.programiz.com/python-programming/online-compiler/\">Python — Programiz</a>.</p><details><summary>Как да изпълниш пример</summary><p>Замени целия код в съответния редактор с примера за избрания език и натисни Run. В .NET Fiddle избери Language: C#, Project Type: Console, съвременна .NET версия и Auto Run: No. Примерите използват кратък C# запис; не ги вмъквай в предварителния Main. В Programiz използвай main.py и Output. При вход въвеждай всяка стойност в конзолата на отделен ред с Enter.</p></details></aside><p><strong>Опитай първо:</strong> Пресметни <code>2 + 3 * 4</code> и <code>(2 + 3) * 4</code>. Кое действие започва първо във всеки случай?</p><figure><img style=\"width:100%;height:auto\" alt=\"2 + 3 × 4 → Първо 3 × 4 = 12 → После 2 + 12 = 14\" src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/programming/assets/c549693457c2a1e12e28.svg\"><figcaption>Проследи основната връзка в темата.</figcaption></figure></main></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true
+        }
+      },
+      {
+        "id": "step-2",
+        "step_content": {
+          "type": "information",
+          "title": "Оператори и операнди",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><style>*{box-sizing:border-box}html{color-scheme:light}body{font-family:Arial,sans-serif;line-height:1.6;color:#202b33;background:#fff;margin:0}main{max-width:980px;margin:auto;padding:20px}p,li{overflow-wrap:anywhere}h2,h3{color:#183b56}h3{font-size:1.05rem}pre{padding:14px;background:#eef3f7;border:1px solid #d5e0e9;white-space:pre;overflow:auto;line-height:1.5;tab-size:4}code{font-family:Consolas,monospace}p code,li code{background:#edf2f5;padding:2px 4px}table{border-collapse:collapse;width:100%;margin:16px 0}th,td{border:1px solid #aebfca;padding:8px;text-align:left}th{background:#edf3f7}.table-scroll{overflow:auto}figure{margin:20px 0}figure img{display:block;width:100%;height:auto;min-width:0}figcaption{font-size:.92rem;color:#536576;margin-top:8px}details{border:1px solid #bbcbd5;padding:12px 15px;margin:18px 0}summary{cursor:pointer;color:#174c79}.python-alternative{background:#fafcfd}.code-grid{display:block}.note,.example,.core,.online-input,.contract{padding:12px 16px;background:#f3f7fa;border-left:4px solid #52738a;margin:16px 0}.sample-input,.output{background:#f8fafb}a{color:#174c79;text-underline-offset:3px}li{margin:7px 0}@media(max-width:700px){main{padding:14px}pre{padding:10px}th,td{padding:6px}}</style></head><body><main><p><strong>Аритметичен оператор</strong> е знак за числово действие. Стойностите, върху които работи, се наричат <strong>операнди</strong>. В израза <code>8 + 3</code> операторът е +, а операндите са 8 и 3. Операнд може да бъде и променлива или резултат от друг израз.</p><div class=\"table-scroll\"><figure><img style=\"width:100%;height:auto\" alt=\"Таблица: Действие | Python и C# | Пример; Събиране | + | 8 + 3 дава 11; Изваждане | −, записвано в кода като - | 8 - 3 дава 5; Умножение | * | 8 * 3 дава 24; Деление | / | Поведението зависи и от езика, и от типовете.\" src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/programming/assets/24ea795b8908d840b7ca.svg\"><figcaption>Сравни данните по редове и колони.</figcaption></figure></div><p>Знакът - може да има и един операнд: <code>-5</code> означава отрицателната стойност на 5. Това е <strong>едноместен</strong> оператор. При 8 - 3 той е двуместен, защото използва две стойности.</p></main></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true
+        }
+      },
+      {
+        "id": "step-3",
+        "step_content": {
+          "type": "multiple_choice",
+          "title": "Разчети числовия израз",
+          "instruction": "<p>Разглеждаме 8 + 3 и 8 * 3. Кои твърдения са верни?</p><p>Избери всички верни твърдения.</p>",
+          "instruction_format": "html",
+          "options": [
+            {
+              "id": "option-1",
+              "text": "В 8 + 3 операторът е +."
+            },
+            {
+              "id": "option-2",
+              "text": "Операндите в 8 + 3 са 8 и 3."
+            },
+            {
+              "id": "option-3",
+              "text": "В 8 * 3 знакът * означава умножение."
+            },
+            {
+              "id": "option-4",
+              "text": "Замяната на + с * запазва същия резултат."
+            },
+            {
+              "id": "option-5",
+              "text": "Всяко деление с / дава еднакъв вид резултат независимо от типовете."
+            },
+            {
+              "id": "option-6",
+              "text": "Операнд може да бъде само числов литерал, а не променлива."
+            }
+          ],
+          "correct_option_ids": [
+            "option-1",
+            "option-2",
+            "option-3"
+          ],
+          "feedback": "Операторът задава действието, а операндите са стойностите. Операнд може да е и променлива или друг израз. При делението имат значение езикът и типовете."
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true
+        }
+      },
+      {
+        "id": "step-4",
+        "step_content": {
+          "type": "information",
+          "title": "Приоритет на действията",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><style>*{box-sizing:border-box}html{color-scheme:light}body{font-family:Arial,sans-serif;line-height:1.6;color:#202b33;background:#fff;margin:0}main{max-width:980px;margin:auto;padding:20px}p,li{overflow-wrap:anywhere}h2,h3{color:#183b56}h3{font-size:1.05rem}pre{padding:14px;background:#eef3f7;border:1px solid #d5e0e9;white-space:pre;overflow:auto;line-height:1.5;tab-size:4}code{font-family:Consolas,monospace}p code,li code{background:#edf2f5;padding:2px 4px}table{border-collapse:collapse;width:100%;margin:16px 0}th,td{border:1px solid #aebfca;padding:8px;text-align:left}th{background:#edf3f7}.table-scroll{overflow:auto}figure{margin:20px 0}figure img{display:block;width:100%;height:auto;min-width:0}figcaption{font-size:.92rem;color:#536576;margin-top:8px}details{border:1px solid #bbcbd5;padding:12px 15px;margin:18px 0}summary{cursor:pointer;color:#174c79}.python-alternative{background:#fafcfd}.code-grid{display:block}.note,.example,.core,.online-input,.contract{padding:12px 16px;background:#f3f7fa;border-left:4px solid #52738a;margin:16px 0}.sample-input,.output{background:#f8fafb}a{color:#174c79;text-underline-offset:3px}li{margin:7px 0}@media(max-width:700px){main{padding:14px}pre{padding:10px}th,td{padding:6px}}</style></head><body><main><p><strong>Приоритет</strong> означава кои операции се групират за пресмятане преди други. За изучените тук действия следваме реда: скоби; знак пред число; умножение и деление; събиране и изваждане. Когато действията са с един и същ приоритет, обикновено ги групираме отляво надясно.</p><figure><img style=\"width:100%;height:auto\" alt=\"Опорни понятия: Приоритет на действията; Приоритет означава кои операции се групират за пресмятане преди други. За изучените тук действия следваме реда: скоби; знак пред число; умножение и де…\" src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/programming/assets/e04929941b517f402beb.svg\"><figcaption>Свържи опорните понятия с обяснението.</figcaption></figure></main></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true
+        }
+      },
+      {
+        "id": "step-5",
+        "step_content": {
+          "type": "information",
+          "title": "Промени резултата със скоби",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><style>*{box-sizing:border-box}html{color-scheme:light}body{font-family:Arial,sans-serif;line-height:1.6;color:#202b33;background:#fff;margin:0}main{max-width:980px;margin:auto;padding:20px}p,li{overflow-wrap:anywhere}h2,h3{color:#183b56}h3{font-size:1.05rem}pre{padding:14px;background:#eef3f7;border:1px solid #d5e0e9;white-space:pre;overflow:auto;line-height:1.5;tab-size:4}code{font-family:Consolas,monospace}p code,li code{background:#edf2f5;padding:2px 4px}table{border-collapse:collapse;width:100%;margin:16px 0}th,td{border:1px solid #aebfca;padding:8px;text-align:left}th{background:#edf3f7}.table-scroll{overflow:auto}figure{margin:20px 0}figure img{display:block;width:100%;height:auto;min-width:0}figcaption{font-size:.92rem;color:#536576;margin-top:8px}details{border:1px solid #bbcbd5;padding:12px 15px;margin:18px 0}summary{cursor:pointer;color:#174c79}.python-alternative{background:#fafcfd}.code-grid{display:block}.note,.example,.core,.online-input,.contract{padding:12px 16px;background:#f3f7fa;border-left:4px solid #52738a;margin:16px 0}.sample-input,.output{background:#f8fafb}a{color:#174c79;text-underline-offset:3px}li{margin:7px 0}@media(max-width:700px){main{padding:14px}pre{padding:10px}th,td{padding:6px}}</style></head><body><main><p>Първият ред пресмята 3 * 4 преди събирането. Вторият започва със скобите. Третият се групира като (20 - 6) - 2. И двата езика следват същите правила за тези изрази.</p><div class=\"code-grid main-language\"><div><h3>C#</h3><pre><code data-language=\"csharp\">using System;\n\nConsole.WriteLine(2 + 3 * 4);\nConsole.WriteLine((2 + 3) * 4);\nConsole.WriteLine(20 - 6 - 2);</code></pre></div></div><details class=\"python-alternative\"><summary>Алтернатива: Python</summary><pre><code data-language=\"python\">print(2 + 3 * 4)\nprint((2 + 3) * 4)\nprint(20 - 6 - 2)</code></pre></details><p><strong>Изход на програмата (Python и C#):</strong></p><pre class=\"output\">14\n20\n12</pre><p>Скобите могат и само да направят намерението по-ясно. Например a + (b * c) има същия резултат като a + b * c. В математическа формула понякога пишем 2(a + b), но в програмния код умножението трябва да е изрично: <code>2 * (a + b)</code>.</p><figure><img style=\"width:100%;height:auto\" alt=\"Стойности в кода → Промени резултата със скоби → Изход: 14 20 12\" src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/programming/assets/87cca5392a9135a98091.svg\"><figcaption>Входът преминава през действията в програмата до показания изход.</figcaption></figure></main></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true
+        }
+      },
+      {
+        "id": "step-7",
+        "step_content": {
+          "type": "information",
+          "title": "Деление в Python и C#",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><style>*{box-sizing:border-box}html{color-scheme:light}body{font-family:Arial,sans-serif;line-height:1.6;color:#202b33;background:#fff;margin:0}main{max-width:980px;margin:auto;padding:20px}p,li{overflow-wrap:anywhere}h2,h3{color:#183b56}h3{font-size:1.05rem}pre{padding:14px;background:#eef3f7;border:1px solid #d5e0e9;white-space:pre;overflow:auto;line-height:1.5;tab-size:4}code{font-family:Consolas,monospace}p code,li code{background:#edf2f5;padding:2px 4px}table{border-collapse:collapse;width:100%;margin:16px 0}th,td{border:1px solid #aebfca;padding:8px;text-align:left}th{background:#edf3f7}.table-scroll{overflow:auto}figure{margin:20px 0}figure img{display:block;width:100%;height:auto;min-width:0}figcaption{font-size:.92rem;color:#536576;margin-top:8px}details{border:1px solid #bbcbd5;padding:12px 15px;margin:18px 0}summary{cursor:pointer;color:#174c79}.python-alternative{background:#fafcfd}.code-grid{display:block}.note,.example,.core,.online-input,.contract{padding:12px 16px;background:#f3f7fa;border-left:4px solid #52738a;margin:16px 0}.sample-input,.output{background:#f8fafb}a{color:#174c79;text-underline-offset:3px}li{margin:7px 0}@media(max-width:700px){main{padding:14px}pre{padding:10px}th,td{padding:6px}}</style></head><body><main><p>В Python операторът <code>/</code> извършва обикновено числово деление: <code>7 / 2</code> дава 3.5, а <code>8 / 2</code> дава 4.0. В C#, ако и двата операнда са цели числа, <code>7 / 2</code> дава цялото частно 3. За дробен резултат поне един операнд трябва да е от подходящ дробен тип: <code>7.0 / 2</code> дава 3.5.</p><figure><img style=\"width:100%;height:auto\" alt=\"Опорни понятия: Деление в Python и C#; В Python операторът / извършва обикновено числово деление: 7 / 2 дава 3.5, а 8 / 2 дава 4.0. В C#, ако и двата операнда са цели числа, 7 / 2 дава цяло…\" src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/programming/assets/ad3f26e1ae956e009d34.svg\"><figcaption>Свържи опорните понятия с обяснението.</figcaption></figure></main></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true
+        }
+      },
+      {
+        "id": "step-8",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Запази дробната част при деление",
+          "instruction": "<p>В C# е записано <code>double result = 13 / 2;</code>. Каква стойност се запазва и как да получим 6.5? Сравни с <code>13 / 2</code> в Python.</p>",
+          "instruction_format": "html",
+          "reference_answer": "<p>В C# първо се делят два int и се получава 6; присвояването към double не възстановява дробната част. Например <code>13 / 2.0</code> дава 6.5. В Python <code>13 / 2</code> дава 6.5; целочисленият вариант е <code>13 // 2</code>.</p>"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true,
+          "ai_feedback": false,
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "step-9",
+        "step_content": {
+          "type": "information",
+          "title": "Изведи дробния резултат",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><style>*{box-sizing:border-box}html{color-scheme:light}body{font-family:Arial,sans-serif;line-height:1.6;color:#202b33;background:#fff;margin:0}main{max-width:980px;margin:auto;padding:20px}p,li{overflow-wrap:anywhere}h2,h3{color:#183b56}h3{font-size:1.05rem}pre{padding:14px;background:#eef3f7;border:1px solid #d5e0e9;white-space:pre;overflow:auto;line-height:1.5;tab-size:4}code{font-family:Consolas,monospace}p code,li code{background:#edf2f5;padding:2px 4px}table{border-collapse:collapse;width:100%;margin:16px 0}th,td{border:1px solid #aebfca;padding:8px;text-align:left}th{background:#edf3f7}.table-scroll{overflow:auto}figure{margin:20px 0}figure img{display:block;width:100%;height:auto;min-width:0}figcaption{font-size:.92rem;color:#536576;margin-top:8px}details{border:1px solid #bbcbd5;padding:12px 15px;margin:18px 0}summary{cursor:pointer;color:#174c79}.python-alternative{background:#fafcfd}.code-grid{display:block}.note,.example,.core,.online-input,.contract{padding:12px 16px;background:#f3f7fa;border-left:4px solid #52738a;margin:16px 0}.sample-input,.output{background:#f8fafb}a{color:#174c79;text-underline-offset:3px}li{margin:7px 0}@media(max-width:700px){main{padding:14px}pre{padding:10px}th,td{padding:6px}}</style></head><body><main><p>В C# числото 7.0 е double. Готовият запис с InvariantCulture осигурява точка в изхода.</p><div class=\"code-grid main-language\"><div><h3>C#</h3><pre><code data-language=\"csharp\">using System;\nusing System.Globalization;\n\ndouble result = 7.0 / 2;\nConsole.WriteLine(\n    result.ToString(CultureInfo.InvariantCulture));</code></pre></div></div><details class=\"python-alternative\"><summary>Алтернатива: Python</summary><pre><code data-language=\"python\">result = 7 / 2\nprint(result)</code></pre></details><p><strong>Изход на програмата (Python и C#):</strong></p><pre class=\"output\">3.5</pre><p class=\"note\"><strong>Внимавай:</strong> в C# <code>double result = 7 / 2;</code> първо пресмята целочисленото деление и получава 3, после го записва като double. Типът на променливата отляво не връща вече загубената дробна част. Напиши 7.0 / 2 или използвай дробна стойност в израза.</p><figure><img style=\"width:100%;height:auto\" alt=\"Стойности в кода → Изведи дробния резултат → Изход: 3.5\" src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/programming/assets/fc5c5fad6fe5ff5c2d34.svg\"><figcaption>Входът преминава през действията в програмата до показания изход.</figcaption></figure></main></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true
+        }
+      },
+      {
+        "id": "step-11",
+        "step_content": {
+          "type": "information",
+          "title": "Средно аритметично и проследяване",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><style>*{box-sizing:border-box}html{color-scheme:light}body{font-family:Arial,sans-serif;line-height:1.6;color:#202b33;background:#fff;margin:0}main{max-width:980px;margin:auto;padding:20px}p,li{overflow-wrap:anywhere}h2,h3{color:#183b56}h3{font-size:1.05rem}pre{padding:14px;background:#eef3f7;border:1px solid #d5e0e9;white-space:pre;overflow:auto;line-height:1.5;tab-size:4}code{font-family:Consolas,monospace}p code,li code{background:#edf2f5;padding:2px 4px}table{border-collapse:collapse;width:100%;margin:16px 0}th,td{border:1px solid #aebfca;padding:8px;text-align:left}th{background:#edf3f7}.table-scroll{overflow:auto}figure{margin:20px 0}figure img{display:block;width:100%;height:auto;min-width:0}figcaption{font-size:.92rem;color:#536576;margin-top:8px}details{border:1px solid #bbcbd5;padding:12px 15px;margin:18px 0}summary{cursor:pointer;color:#174c79}.python-alternative{background:#fafcfd}.code-grid{display:block}.note,.example,.core,.online-input,.contract{padding:12px 16px;background:#f3f7fa;border-left:4px solid #52738a;margin:16px 0}.sample-input,.output{background:#f8fafb}a{color:#174c79;text-underline-offset:3px}li{margin:7px 0}@media(max-width:700px){main{padding:14px}pre{padding:10px}th,td{padding:6px}}</style></head><body><main><p><strong>Средно аритметично</strong> на две числа е сборът им, разделен на 2. За a = 7 и b = 4 изразът (a + b) / 2 трябва да даде 5.5. В C# използваме 2.0, за да запазим дробната част.</p><figure><img style=\"width:100%;height:auto\" alt=\"Опорни понятия: Средно аритметично и проследяване; Средно аритметично на две числа е сборът им, разделен на 2. За a = 7 и b = 4 изразът (a + b) / 2 трябва да даде 5.5. В C# използваме 2.0, за да запази…\" src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/programming/assets/d6fd1ba0ce182f4596d3.svg\"><figcaption>Свържи опорните понятия с обяснението.</figcaption></figure></main></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true
+        }
+      },
+      {
+        "id": "step-12",
+        "step_content": {
+          "type": "information",
+          "title": "Намери средното на две цели числа",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><style>*{box-sizing:border-box}html{color-scheme:light}body{font-family:Arial,sans-serif;line-height:1.6;color:#202b33;background:#fff;margin:0}main{max-width:980px;margin:auto;padding:20px}p,li{overflow-wrap:anywhere}h2,h3{color:#183b56}h3{font-size:1.05rem}pre{padding:14px;background:#eef3f7;border:1px solid #d5e0e9;white-space:pre;overflow:auto;line-height:1.5;tab-size:4}code{font-family:Consolas,monospace}p code,li code{background:#edf2f5;padding:2px 4px}table{border-collapse:collapse;width:100%;margin:16px 0}th,td{border:1px solid #aebfca;padding:8px;text-align:left}th{background:#edf3f7}.table-scroll{overflow:auto}figure{margin:20px 0}figure img{display:block;width:100%;height:auto;min-width:0}figcaption{font-size:.92rem;color:#536576;margin-top:8px}details{border:1px solid #bbcbd5;padding:12px 15px;margin:18px 0}summary{cursor:pointer;color:#174c79}.python-alternative{background:#fafcfd}.code-grid{display:block}.note,.example,.core,.online-input,.contract{padding:12px 16px;background:#f3f7fa;border-left:4px solid #52738a;margin:16px 0}.sample-input,.output{background:#f8fafb}a{color:#174c79;text-underline-offset:3px}li{margin:7px 0}@media(max-width:700px){main{padding:14px}pre{padding:10px}th,td{padding:6px}}</style></head><body><main><p>Първо се намира сборът 11, после той се дели на 2. Без скобите a + b / 2 би означавало друга последователност на действията.</p><div class=\"code-grid main-language\"><div><h3>C#</h3><pre><code data-language=\"csharp\">using System;\nusing System.Globalization;\n\nint a = 7;\nint b = 4;\ndouble average = (a + b) / 2.0;\nConsole.WriteLine(\n    average.ToString(CultureInfo.InvariantCulture));</code></pre></div></div><details class=\"python-alternative\"><summary>Алтернатива: Python</summary><pre><code data-language=\"python\">a = 7\nb = 4\naverage = (a + b) / 2\nprint(average)</code></pre></details><p><strong>Изход на програмата (Python и C#):</strong></p><pre class=\"output\">5.5</pre><figure><img style=\"width:100%;height:auto\" alt=\"Стойности в кода → Намери средното на две цели числа → Изход: 5.5\" src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/programming/assets/54c2bde2c54d6e7fee2f.svg\"><figcaption>Входът преминава през действията в програмата до показания изход.</figcaption></figure></main></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true
+        }
+      },
+      {
+        "id": "step-14",
+        "step_content": {
+          "type": "information",
+          "title": "Нула и ограничения на типовете",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><style>*{box-sizing:border-box}html{color-scheme:light}body{font-family:Arial,sans-serif;line-height:1.6;color:#202b33;background:#fff;margin:0}main{max-width:980px;margin:auto;padding:20px}p,li{overflow-wrap:anywhere}h2,h3{color:#183b56}h3{font-size:1.05rem}pre{padding:14px;background:#eef3f7;border:1px solid #d5e0e9;white-space:pre;overflow:auto;line-height:1.5;tab-size:4}code{font-family:Consolas,monospace}p code,li code{background:#edf2f5;padding:2px 4px}table{border-collapse:collapse;width:100%;margin:16px 0}th,td{border:1px solid #aebfca;padding:8px;text-align:left}th{background:#edf3f7}.table-scroll{overflow:auto}figure{margin:20px 0}figure img{display:block;width:100%;height:auto;min-width:0}figcaption{font-size:.92rem;color:#536576;margin-top:8px}details{border:1px solid #bbcbd5;padding:12px 15px;margin:18px 0}summary{cursor:pointer;color:#174c79}.python-alternative{background:#fafcfd}.code-grid{display:block}.note,.example,.core,.online-input,.contract{padding:12px 16px;background:#f3f7fa;border-left:4px solid #52738a;margin:16px 0}.sample-input,.output{background:#f8fafb}a{color:#174c79;text-underline-offset:3px}li{margin:7px 0}@media(max-width:700px){main{padding:14px}pre{padding:10px}th,td{padding:6px}}</style></head><body><main><p>В задачите с деление знаменателят трябва да е различен от 0. Това е условие за допустим вход. Поведението на инструментите при деление на нула зависи от типа и езика; не използваме такъв вход като нормално пресмятане.</p><p>При целите числа в C# резултатът трябва да се побира в избрания тип. При float и double продължава да важи ограничената точност на дробните типове. Когато сравняваш решение на ръка и програмата, проверявай не само формулата, но и типовете на операндите.</p><figure><img style=\"width:100%;height:auto\" alt=\"Опорни понятия: Нула и ограничения на типовете; В задачите с деление знаменателят трябва да е различен от 0. Това е условие за допустим вход. Поведението на инструментите при деление на нула зависи …\" src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/programming/assets/8475835d925af132706a.svg\"><figcaption>Свържи опорните понятия с обяснението.</figcaption></figure><details><summary>Справка</summary><p><a href=\"https://docs.python.org/3/reference/expressions.html\">Python: изрази и приоритет</a> · <a href=\"https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/operators/arithmetic-operators\">C#: аритметични оператори</a></p></details></main></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true
+        }
+      },
+      {
+        "id": "step-15",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Уточни допустимия делител",
+          "instruction": "<p>Формулата на задача е <code>a / b</code>, където a и b се въвеждат. Защо входът a=12, b=0 трябва да бъде изключен от допустимите данни? Какво трябва да проверим освен правилния запис на формулата?</p>",
+          "instruction_format": "html",
+          "reference_answer": "<p>Делителят b трябва да е различен от 0, затова 12/0 не е допустимо пресмятане. Проверяваме също типовете на операндите: два int в C# могат да премахнат дробната част, а резултатът трябва да се побере в типа. Дробните типове имат ограничена точност.</p>"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true,
+          "ai_feedback": false,
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "step-16",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Упражнения — задача 1",
+          "instruction": "<p>Пресметни първо на ръка: 18 - 3 * 4; (18 - 3) * 4; 20 - (6 - 2).</p>",
+          "instruction_format": "html",
+          "reference_answer": "<p>6; 60; 16.</p>"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true,
+          "ai_feedback": false,
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "step-17",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Упражнения — задача 2",
+          "instruction": "<p>Какви са стойностите на 9 / 2 в Python и на 9 / 2 и 9.0 / 2 в C#?</p>",
+          "instruction_format": "html",
+          "reference_answer": "<p>4.5; 4; 4.5.</p>"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true,
+          "ai_feedback": false,
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "step-18",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Упражнения — задача 3",
+          "instruction": "<p>Защо double average = (7 + 4) / 2; не дава 5.5 в C#? Поправи израза.</p>",
+          "instruction_format": "html",
+          "reference_answer": "<p>Двата операнда на делението са цели; използвай (7 + 4) / 2.0.</p>"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true,
+          "ai_feedback": false,
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "step-19",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Упражнения — задача 4",
+          "instruction": "<p>Намери средното на 10 и 3 в избрания език.</p>",
+          "instruction_format": "html",
+          "reference_answer": "<p>Сборът е 13; делим на 2 и очакваме 6.5.</p><h3>Пример на C#</h3><pre><code data-language=\"csharp\">using System;\nusing System.Globalization;\ndouble average = (10 + 3) / 2.0;\nConsole.WriteLine(average.ToString(CultureInfo.InvariantCulture));</code></pre><h3>Python алтернатива</h3><pre><code data-language=\"python\">average = (10 + 3) / 2\nprint(average)</code></pre><p><strong>Самопроверка:</strong> В C# 2.0 запазва дробната част; скобите поставят целия сбор в делението.</p>"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true,
+          "ai_feedback": false,
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "step-20",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Упражнения — задача 5",
+          "instruction": "<p>Запиши с изричен знак за умножение формулата за обиколка 2(a + b).</p>",
+          "instruction_format": "html",
+          "reference_answer": "<p>2 * (a + b).</p>"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true,
+          "ai_feedback": false,
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "step-21",
+        "step_content": {
+          "type": "information",
+          "title": "Какво да запомниш",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><style>*{box-sizing:border-box}html{color-scheme:light}body{font-family:Arial,sans-serif;line-height:1.6;color:#202b33;background:#fff;margin:0}main{max-width:980px;margin:auto;padding:20px}p,li{overflow-wrap:anywhere}h2,h3{color:#183b56}h3{font-size:1.05rem}pre{padding:14px;background:#eef3f7;border:1px solid #d5e0e9;white-space:pre;overflow:auto;line-height:1.5;tab-size:4}code{font-family:Consolas,monospace}p code,li code{background:#edf2f5;padding:2px 4px}table{border-collapse:collapse;width:100%;margin:16px 0}th,td{border:1px solid #aebfca;padding:8px;text-align:left}th{background:#edf3f7}.table-scroll{overflow:auto}figure{margin:20px 0}figure img{display:block;width:100%;height:auto;min-width:0}figcaption{font-size:.92rem;color:#536576;margin-top:8px}details{border:1px solid #bbcbd5;padding:12px 15px;margin:18px 0}summary{cursor:pointer;color:#174c79}.python-alternative{background:#fafcfd}.code-grid{display:block}.note,.example,.core,.online-input,.contract{padding:12px 16px;background:#f3f7fa;border-left:4px solid #52738a;margin:16px 0}.sample-input,.output{background:#f8fafb}a{color:#174c79;text-underline-offset:3px}li{margin:7px 0}@media(max-width:700px){main{padding:14px}pre{padding:10px}th,td{padding:6px}}</style></head><body><main><ol><li>Скобите задават групирането на действията.</li><li>Умножението и делението имат предимство пред събиране и изваждане.</li><li>При C# деление на два int губи дробната част.</li><li>Дробният тип на резултата не връща вече загубената част.</li></ol><figure><img style=\"width:100%;height:auto\" alt=\"2 + 3 × 4 → Първо 3 × 4 = 12 → После 2 + 12 = 14\" src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/programming/assets/c549693457c2a1e12e28.svg\"><figcaption>Свържи наученото в една обща картина.</figcaption></figure></main></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true
+        }
+      }
+    ]
+  },
+  "mission_rules": {
+    "allow_back_navigation": true,
+    "show_progress_panel": true
+  }
+}

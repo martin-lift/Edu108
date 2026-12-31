@@ -1,0 +1,259 @@
+{
+  "mission_version": 4,
+  "mission_id": "37e68865-9cf1-4034-8ee9-e44e999df3e8",
+  "next_mission_id": "e0eb6ad5-8b30-4f16-b6dd-e6b37299f08c",
+  "mission_content": {
+    "title": "Последователна проверка на няколко условия",
+    "description": "Учебна мисия с обяснения, конкретни проверки и предварително зададена обратна връзка. C# е основен език, Python е алтернатива.",
+    "class_name": "11. клас",
+    "subject": "Програмиране",
+    "category": "Основи на програмирането",
+    "lesson": "36. Последователна проверка на няколко условия",
+    "content_format": "html",
+    "steps": [
+      {
+        "id": "step-1",
+        "step_content": {
+          "type": "information",
+          "title": "За какво е този урок?",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><style>*{box-sizing:border-box}html{color-scheme:light}body{font-family:Arial,sans-serif;line-height:1.6;color:#202b33;background:#fff;margin:0}main{max-width:980px;margin:auto;padding:20px}p,li{overflow-wrap:anywhere}h2,h3{color:#183b56}h3{font-size:1.05rem}pre{padding:14px;background:#eef3f7;border:1px solid #d5e0e9;white-space:pre;overflow:auto;line-height:1.5;tab-size:4}code{font-family:Consolas,monospace}p code,li code{background:#edf2f5;padding:2px 4px}table{border-collapse:collapse;width:100%;margin:16px 0}th,td{border:1px solid #aebfca;padding:8px;text-align:left}th{background:#edf3f7}.table-scroll{overflow:auto}figure{margin:20px 0}figure img{display:block;width:100%;height:auto;min-width:0}figcaption{font-size:.92rem;color:#536576;margin-top:8px}details{border:1px solid #bbcbd5;padding:12px 15px;margin:18px 0}summary{cursor:pointer;color:#174c79}.python-alternative{background:#fafcfd}.code-grid{display:block}.note,.example,.core,.online-input,.contract{padding:12px 16px;background:#f3f7fa;border-left:4px solid #52738a;margin:16px 0}.sample-input,.output{background:#f8fafb}a{color:#174c79;text-underline-offset:3px}li{margin:7px 0}@media(max-width:700px){main{padding:14px}pre{padding:10px}th,td{padding:6px}}</style></head><body><main><p class=\"lead\">Един отговор „да/не“ не стига, когато трябва да изберем една от няколко категории. Ще подредим проверките така, че всеки вход да получи правилната категория.</p><aside class=\"online-lab\" aria-label=\"Работа онлайн\"><p><strong>Основна работа:</strong> <a href=\"https://dotnetfiddle.net/\">C# — .NET Fiddle</a>. <strong>Алтернатива:</strong> <a href=\"https://www.programiz.com/python-programming/online-compiler/\">Python — Programiz</a>.</p><details><summary>Как да изпълниш пример</summary><p>Замени целия код в съответния редактор с примера за избрания език и натисни Run. В .NET Fiddle избери Language: C#, Project Type: Console, съвременна .NET версия и Auto Run: No. Примерите използват кратък C# запис; не ги вмъквай в предварителния Main. В Programiz използвай main.py и Output. При вход въвеждай всяка стойност в конзолата на отделен ред с Enter.</p></details></aside><p><strong>Опитай първо:</strong> За 120 са верни и „поне 10“, и „поне 100“. Ако търсим само една категория, коя проверка трябва да разгледаме първо?</p><figure><img style=\"width:100%;height:auto\" alt=\"Количество 120 → 120 &gt;= 100 е True → Избран клон: Голямо\" src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/programming/assets/721d713b6dc24471b344.svg\"><figcaption>Проследи основната връзка в темата.</figcaption></figure></main></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true
+        }
+      },
+      {
+        "id": "step-2",
+        "step_content": {
+          "type": "information",
+          "title": "Верига от проверки",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><style>*{box-sizing:border-box}html{color-scheme:light}body{font-family:Arial,sans-serif;line-height:1.6;color:#202b33;background:#fff;margin:0}main{max-width:980px;margin:auto;padding:20px}p,li{overflow-wrap:anywhere}h2,h3{color:#183b56}h3{font-size:1.05rem}pre{padding:14px;background:#eef3f7;border:1px solid #d5e0e9;white-space:pre;overflow:auto;line-height:1.5;tab-size:4}code{font-family:Consolas,monospace}p code,li code{background:#edf2f5;padding:2px 4px}table{border-collapse:collapse;width:100%;margin:16px 0}th,td{border:1px solid #aebfca;padding:8px;text-align:left}th{background:#edf3f7}.table-scroll{overflow:auto}figure{margin:20px 0}figure img{display:block;width:100%;height:auto;min-width:0}figcaption{font-size:.92rem;color:#536576;margin-top:8px}details{border:1px solid #bbcbd5;padding:12px 15px;margin:18px 0}summary{cursor:pointer;color:#174c79}.python-alternative{background:#fafcfd}.code-grid{display:block}.note,.example,.core,.online-input,.contract{padding:12px 16px;background:#f3f7fa;border-left:4px solid #52738a;margin:16px 0}.sample-input,.output{background:#f8fafb}a{color:#174c79;text-underline-offset:3px}li{margin:7px 0}@media(max-width:700px){main{padding:14px}pre{padding:10px}th,td{padding:6px}}</style></head><body><main><p>В Python използваме <code>if</code>, след него <code>elif</code> („иначе ако“) и по желание <code>else</code>. В C# съответният запис е <code>if</code>, <code>else if</code>, <code>else</code>. Проверяваме отгоре надолу и изпълняваме първия клон с вярно условие. Останалите условия във веригата не се проверяват.</p><p>Последният else обхваща всички случаи, които не са удовлетворили предишните проверки. Така трябва да мислим за данните, които остават след всеки отказ.</p><figure><img style=\"width:100%;height:auto\" alt=\"Опорни понятия: Верига от проверки; В Python използваме if, след него elif („иначе ако“) и по желание else. В C# съответният запис е if, else if, else. Проверяваме отгоре надолу и изпълн…\" src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/programming/assets/71325d2d2e13cc3a094c.svg\"><figcaption>Свържи опорните понятия с обяснението.</figcaption></figure></main></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true
+        }
+      },
+      {
+        "id": "step-3",
+        "step_content": {
+          "type": "multiple_choice",
+          "title": "Първи подходящ клон",
+          "instruction": "<p>Във верига if / else if / else проверките са подредени отгоре надолу. Кои твърдения са верни?</p><p>Избери всички верни твърдения.</p>",
+          "instruction_format": "html",
+          "options": [
+            {
+              "id": "option-1",
+              "text": "Изпълнява се първият клон с вярно условие."
+            },
+            {
+              "id": "option-2",
+              "text": "След избрания клон останалите условия във веригата не се проверяват."
+            },
+            {
+              "id": "option-3",
+              "text": "Всеки клон се изпълнява поне веднъж."
+            },
+            {
+              "id": "option-4",
+              "text": "Последният else обхваща случаите, останали след отказите."
+            },
+            {
+              "id": "option-5",
+              "text": "Редът на припокриващи се прагове не влияе на резултата."
+            },
+            {
+              "id": "option-6",
+              "text": "След избрания клон програмата започва същата верига отначало."
+            }
+          ],
+          "correct_option_ids": [
+            "option-1",
+            "option-2",
+            "option-4"
+          ],
+          "feedback": "Веригата избира един път. След всяка невярна проверка мислим за оставащите данни. При припокриващи се прагове първата вярна проверка определя резултата."
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true
+        }
+      },
+      {
+        "id": "step-4",
+        "step_content": {
+          "type": "information",
+          "title": "Класифицирай по знак",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><style>*{box-sizing:border-box}html{color-scheme:light}body{font-family:Arial,sans-serif;line-height:1.6;color:#202b33;background:#fff;margin:0}main{max-width:980px;margin:auto;padding:20px}p,li{overflow-wrap:anywhere}h2,h3{color:#183b56}h3{font-size:1.05rem}pre{padding:14px;background:#eef3f7;border:1px solid #d5e0e9;white-space:pre;overflow:auto;line-height:1.5;tab-size:4}code{font-family:Consolas,monospace}p code,li code{background:#edf2f5;padding:2px 4px}table{border-collapse:collapse;width:100%;margin:16px 0}th,td{border:1px solid #aebfca;padding:8px;text-align:left}th{background:#edf3f7}.table-scroll{overflow:auto}figure{margin:20px 0}figure img{display:block;width:100%;height:auto;min-width:0}figcaption{font-size:.92rem;color:#536576;margin-top:8px}details{border:1px solid #bbcbd5;padding:12px 15px;margin:18px 0}summary{cursor:pointer;color:#174c79}.python-alternative{background:#fafcfd}.code-grid{display:block}.note,.example,.core,.online-input,.contract{padding:12px 16px;background:#f3f7fa;border-left:4px solid #52738a;margin:16px 0}.sample-input,.output{background:#f8fafb}a{color:#174c79;text-underline-offset:3px}li{margin:7px 0}@media(max-width:700px){main{padding:14px}pre{padding:10px}th,td{padding:6px}}</style></head><body><main><p>Всеки цял вход попада в точно един от трите случая.</p><div class=\"online-input\"><p><strong>Вход за този тест — по един ред:</strong></p><pre class=\"sample-input\">0</pre><p>След Run въведи редовете последователно в конзолата и натискай Enter. Ако програмата чака без съобщение, щракни след знака &gt; в .NET Fiddle; за Python използвай Output на Programiz. Показаните по-долу изходни редове не включват въведения от теб текст.</p></div><div class=\"code-grid main-language\"><div><h3>C#</h3><pre><code data-language=\"csharp\">using System;\n\nint n = int.Parse(Console.ReadLine() ?? \"\");\nif (n &lt; 0)\n{\n    Console.WriteLine(\"Отрицателно\");\n}\nelse if (n == 0)\n{\n    Console.WriteLine(\"Нула\");\n}\nelse\n{\n    Console.WriteLine(\"Положително\");\n}</code></pre></div></div><details class=\"python-alternative\"><summary>Алтернатива: Python</summary><pre><code data-language=\"python\">n = int(input())\nif n &lt; 0:\n    print(\"Отрицателно\")\nelif n == 0:\n    print(\"Нула\")\nelse:\n    print(\"Положително\")</code></pre></details><p><strong>Изход на програмата (Python и C#):</strong></p><pre class=\"output\">Нула</pre><figure><img style=\"width:100%;height:auto\" alt=\"Вход: 0 → Класифицирай по знак → Изход: Нула\" src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/programming/assets/8e69f05738739daf710e.svg\"><figcaption>Входът преминава през действията в програмата до показания изход.</figcaption></figure></main></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true
+        }
+      },
+      {
+        "id": "step-5",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Проследи новия тест",
+          "instruction": "<h3>C#</h3><pre><code data-language=\"csharp\">using System;\n\nint n = int.Parse(Console.ReadLine() ?? &quot;&quot;);\nif (n &lt; 0)\n{\n    Console.WriteLine(&quot;Отрицателно&quot;);\n}\nelse if (n == 0)\n{\n    Console.WriteLine(&quot;Нула&quot;);\n}\nelse\n{\n    Console.WriteLine(&quot;Положително&quot;);\n}</code></pre><details class=\"python-alternative\"><summary>Алтернатива: Python</summary><pre><code data-language=\"python\">n = int(input())\nif n &lt; 0:\n    print(&quot;Отрицателно&quot;)\nelif n == 0:\n    print(&quot;Нула&quot;)\nelse:\n    print(&quot;Положително&quot;)</code></pre></details><p>Проследи показаната програма при този вход, подаван по един ред:</p><pre>-2</pre><p>Запиши очаквания изход и обясни кои изчисления или проверки водят до него.</p>",
+          "instruction_format": "html",
+          "reference_answer": "<p><strong>Очакван изход:</strong></p><pre>Отрицателно</pre><p>−2&lt;0 е вярно. Изпълнява се първият клон, а останалите проверки от веригата не се достигат.</p>"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true,
+          "ai_feedback": false,
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "step-6",
+        "step_content": {
+          "type": "information",
+          "title": "Ред на праговете",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><style>*{box-sizing:border-box}html{color-scheme:light}body{font-family:Arial,sans-serif;line-height:1.6;color:#202b33;background:#fff;margin:0}main{max-width:980px;margin:auto;padding:20px}p,li{overflow-wrap:anywhere}h2,h3{color:#183b56}h3{font-size:1.05rem}pre{padding:14px;background:#eef3f7;border:1px solid #d5e0e9;white-space:pre;overflow:auto;line-height:1.5;tab-size:4}code{font-family:Consolas,monospace}p code,li code{background:#edf2f5;padding:2px 4px}table{border-collapse:collapse;width:100%;margin:16px 0}th,td{border:1px solid #aebfca;padding:8px;text-align:left}th{background:#edf3f7}.table-scroll{overflow:auto}figure{margin:20px 0}figure img{display:block;width:100%;height:auto;min-width:0}figcaption{font-size:.92rem;color:#536576;margin-top:8px}details{border:1px solid #bbcbd5;padding:12px 15px;margin:18px 0}summary{cursor:pointer;color:#174c79}.python-alternative{background:#fafcfd}.code-grid{display:block}.note,.example,.core,.online-input,.contract{padding:12px 16px;background:#f3f7fa;border-left:4px solid #52738a;margin:16px 0}.sample-input,.output{background:#f8fafb}a{color:#174c79;text-underline-offset:3px}li{margin:7px 0}@media(max-width:700px){main{padding:14px}pre{padding:10px}th,td{padding:6px}}</style></head><body><main><p>За „голямо количество“ при поне 100 и „средно“ при поне 10 проверяваме първо &gt;= 100. Ако започнем с &gt;= 10, стойността 120 ще попадне там и никога няма да стигне до проверката за 100. Това е логическа грешка, а не грешка в синтаксиса.</p><figure><img style=\"width:100%;height:auto\" alt=\"Опорни понятия: Ред на праговете; За „голямо количество“ при поне 100 и „средно“ при поне 10 проверяваме първо &gt;= 100. Ако започнем с &gt;= 10, стойността 120 ще попадне там и никога няма…\" src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/programming/assets/bbaad48d0488442a3822.svg\"><figcaption>Свържи опорните понятия с обяснението.</figcaption></figure></main></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true
+        }
+      },
+      {
+        "id": "step-7",
+        "step_content": {
+          "type": "information",
+          "title": "Подреди праговете от по-високия",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><style>*{box-sizing:border-box}html{color-scheme:light}body{font-family:Arial,sans-serif;line-height:1.6;color:#202b33;background:#fff;margin:0}main{max-width:980px;margin:auto;padding:20px}p,li{overflow-wrap:anywhere}h2,h3{color:#183b56}h3{font-size:1.05rem}pre{padding:14px;background:#eef3f7;border:1px solid #d5e0e9;white-space:pre;overflow:auto;line-height:1.5;tab-size:4}code{font-family:Consolas,monospace}p code,li code{background:#edf2f5;padding:2px 4px}table{border-collapse:collapse;width:100%;margin:16px 0}th,td{border:1px solid #aebfca;padding:8px;text-align:left}th{background:#edf3f7}.table-scroll{overflow:auto}figure{margin:20px 0}figure img{display:block;width:100%;height:auto;min-width:0}figcaption{font-size:.92rem;color:#536576;margin-top:8px}details{border:1px solid #bbcbd5;padding:12px 15px;margin:18px 0}summary{cursor:pointer;color:#174c79}.python-alternative{background:#fafcfd}.code-grid{display:block}.note,.example,.core,.online-input,.contract{padding:12px 16px;background:#f3f7fa;border-left:4px solid #52738a;margin:16px 0}.sample-input,.output{background:#f8fafb}a{color:#174c79;text-underline-offset:3px}li{margin:7px 0}@media(max-width:700px){main{padding:14px}pre{padding:10px}th,td{padding:6px}}</style></head><body><main><p>Входът е неотрицателно цяло число. Когато стигнем второто условие, вече знаем, че count е под 100.</p><div class=\"online-input\"><p><strong>Вход за този тест — по един ред:</strong></p><pre class=\"sample-input\">120</pre><p>След Run въведи редовете последователно в конзолата и натискай Enter. Ако програмата чака без съобщение, щракни след знака &gt; в .NET Fiddle; за Python използвай Output на Programiz. Показаните по-долу изходни редове не включват въведения от теб текст.</p></div><div class=\"code-grid main-language\"><div><h3>C#</h3><pre><code data-language=\"csharp\">using System;\n\nint count = int.Parse(Console.ReadLine() ?? \"\");\nif (count &gt;= 100)\n{\n    Console.WriteLine(\"Голямо\");\n}\nelse if (count &gt;= 10)\n{\n    Console.WriteLine(\"Средно\");\n}\nelse\n{\n    Console.WriteLine(\"Малко\");\n}</code></pre></div></div><details class=\"python-alternative\"><summary>Алтернатива: Python</summary><pre><code data-language=\"python\">count = int(input())\nif count &gt;= 100:\n    print(\"Голямо\")\nelif count &gt;= 10:\n    print(\"Средно\")\nelse:\n    print(\"Малко\")</code></pre></details><p><strong>Изход на програмата (Python и C#):</strong></p><pre class=\"output\">Голямо</pre><figure><img style=\"width:100%;height:auto\" alt=\"Вход: 120 → Подреди праговете от по-високия → Изход: Голямо\" src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/programming/assets/29da8afa0bc8fbe41913.svg\"><figcaption>Входът преминава през действията в програмата до показания изход.</figcaption></figure></main></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true
+        }
+      },
+      {
+        "id": "step-8",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Проследи новия тест",
+          "instruction": "<h3>C#</h3><pre><code data-language=\"csharp\">using System;\n\nint count = int.Parse(Console.ReadLine() ?? &quot;&quot;);\nif (count &gt;= 100)\n{\n    Console.WriteLine(&quot;Голямо&quot;);\n}\nelse if (count &gt;= 10)\n{\n    Console.WriteLine(&quot;Средно&quot;);\n}\nelse\n{\n    Console.WriteLine(&quot;Малко&quot;);\n}</code></pre><details class=\"python-alternative\"><summary>Алтернатива: Python</summary><pre><code data-language=\"python\">count = int(input())\nif count &gt;= 100:\n    print(&quot;Голямо&quot;)\nelif count &gt;= 10:\n    print(&quot;Средно&quot;)\nelse:\n    print(&quot;Малко&quot;)</code></pre></details><p>Проследи показаната програма при този вход, подаван по един ред:</p><pre>100</pre><p>Запиши очаквания изход и обясни кои изчисления или проверки водят до него.</p>",
+          "instruction_format": "html",
+          "reference_answer": "<p><strong>Очакван изход:</strong></p><pre>Голямо</pre><p>100&gt;=100 е вярно, затова се избира първата категория Голямо. До проверката &gt;=10 не се стига.</p>"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true,
+          "ai_feedback": false,
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "step-9",
+        "step_content": {
+          "type": "information",
+          "title": "Верига или независими if?",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><style>*{box-sizing:border-box}html{color-scheme:light}body{font-family:Arial,sans-serif;line-height:1.6;color:#202b33;background:#fff;margin:0}main{max-width:980px;margin:auto;padding:20px}p,li{overflow-wrap:anywhere}h2,h3{color:#183b56}h3{font-size:1.05rem}pre{padding:14px;background:#eef3f7;border:1px solid #d5e0e9;white-space:pre;overflow:auto;line-height:1.5;tab-size:4}code{font-family:Consolas,monospace}p code,li code{background:#edf2f5;padding:2px 4px}table{border-collapse:collapse;width:100%;margin:16px 0}th,td{border:1px solid #aebfca;padding:8px;text-align:left}th{background:#edf3f7}.table-scroll{overflow:auto}figure{margin:20px 0}figure img{display:block;width:100%;height:auto;min-width:0}figcaption{font-size:.92rem;color:#536576;margin-top:8px}details{border:1px solid #bbcbd5;padding:12px 15px;margin:18px 0}summary{cursor:pointer;color:#174c79}.python-alternative{background:#fafcfd}.code-grid{display:block}.note,.example,.core,.online-input,.contract{padding:12px 16px;background:#f3f7fa;border-left:4px solid #52738a;margin:16px 0}.sample-input,.output{background:#f8fafb}a{color:#174c79;text-underline-offset:3px}li{margin:7px 0}@media(max-width:700px){main{padding:14px}pre{padding:10px}th,td{padding:6px}}</style></head><body><main><p>Няколко отделни if са отделни конструкции: възможно е да се изпълнят няколко блока. Веригата if/elif/else или if/else if/else избира само един. Изборът зависи от задачата: една категория или всички изпълнени характеристики.</p><figure><img style=\"width:100%;height:auto\" alt=\"Опорни понятия: Верига или независими if?; Няколко отделни if са отделни конструкции: възможно е да се изпълнят няколко блока. Веригата if/elif/else или if/else if/else избира само един. Изборъ…\" src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/programming/assets/e95d49203e7e63e54b5b.svg\"><figcaption>Свържи опорните понятия с обяснението.</figcaption></figure><details><summary>Справка за конструкциите</summary><p><a href=\"https://docs.python.org/3/tutorial/controlflow.html\">Python: официална документация</a> · <a href=\"https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/statements/selection-statements\">C#: официална документация</a></p></details></main></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true
+        }
+      },
+      {
+        "id": "step-10",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Самостоятелни задачи — задача 1",
+          "instruction": "<h3>C#</h3><pre><code data-language=\"csharp\">using System;\n\nint count = int.Parse(Console.ReadLine() ?? &quot;&quot;);\nif (count &gt;= 100)\n{\n    Console.WriteLine(&quot;Голямо&quot;);\n}\nelse if (count &gt;= 10)\n{\n    Console.WriteLine(&quot;Средно&quot;);\n}\nelse\n{\n    Console.WriteLine(&quot;Малко&quot;);\n}</code></pre><details class=\"python-alternative\"><summary>Алтернатива: Python</summary><pre><code data-language=\"python\">count = int(input())\nif count &gt;= 100:\n    print(&quot;Голямо&quot;)\nelif count &gt;= 10:\n    print(&quot;Средно&quot;)\nelse:\n    print(&quot;Малко&quot;)</code></pre></details><p>Добави първа проверка, която извежда Недопустимо при отрицателно количество. Запази категоризирането: под 10 — Малко; 10–99 — Средно; поне 100 — Голямо. Провери −1, 0, 10 и 100. Предай кода на избрания език.</p>",
+          "instruction_format": "html",
+          "reference_answer": "<p>Проверката за недопустимост предхожда категоризирането.</p><h3>Пример на C#</h3><pre><code data-language=\"csharp\">using System;\nint count = int.Parse(Console.ReadLine() ?? &quot;&quot;);\nif (count &lt; 0) { Console.WriteLine(&quot;Недопустимо&quot;); }\nelse if (count &gt;= 100) { Console.WriteLine(&quot;Голямо&quot;); }\nelse if (count &gt;= 10) { Console.WriteLine(&quot;Средно&quot;); }\nelse { Console.WriteLine(&quot;Малко&quot;); }</code></pre><h3>Python алтернатива</h3><pre><code data-language=\"python\">count = int(input())\nif count &lt; 0:\n    print(&quot;Недопустимо&quot;)\nelif count &gt;= 100:\n    print(&quot;Голямо&quot;)\nelif count &gt;= 10:\n    print(&quot;Средно&quot;)\nelse:\n    print(&quot;Малко&quot;)</code></pre><p><strong>Самопроверка:</strong> −1 → Недопустимо; 0 → Малко; 10 → Средно; 100 → Голямо.</p>"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true,
+          "ai_feedback": false,
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "step-11",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Самостоятелни задачи — задача 2",
+          "instruction": "<p>Защо 100 трябва да е „Голямо“, а 99 — „Средно“?</p>",
+          "instruction_format": "html",
+          "reference_answer": "<p>Това са съседните стойности от двете страни на границата.</p>"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true,
+          "ai_feedback": false,
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "step-12",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Самостоятелни задачи — задача 3",
+          "instruction": "<h3>C#</h3><pre><code data-language=\"csharp\">using System;\n\nint count = int.Parse(Console.ReadLine() ?? &quot;&quot;);\nif (count &gt;= 100)\n{\n    Console.WriteLine(&quot;Голямо&quot;);\n}\nelse if (count &gt;= 10)\n{\n    Console.WriteLine(&quot;Средно&quot;);\n}\nelse\n{\n    Console.WriteLine(&quot;Малко&quot;);\n}</code></pre><details class=\"python-alternative\"><summary>Алтернатива: Python</summary><pre><code data-language=\"python\">count = int(input())\nif count &gt;= 100:\n    print(&quot;Голямо&quot;)\nelif count &gt;= 10:\n    print(&quot;Средно&quot;)\nelse:\n    print(&quot;Малко&quot;)</code></pre></details><p>Размени реда на първите две проверки, така че първо да е <code>count &gt;= 10</code> със съобщение Средно, а после <code>count &gt;= 100</code> със съобщение Голямо. Какво ще се покаже при 120 и защо?</p>",
+          "instruction_format": "html",
+          "reference_answer": "<p>Ще бъде избран „Средно“ и веригата ще приключи.</p>"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true,
+          "ai_feedback": false,
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "step-13",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Самостоятелни задачи — задача 4",
+          "instruction": "<p>За две независими характеристики „положително“ и „четно“ верига ли е подходяща?</p>",
+          "instruction_format": "html",
+          "reference_answer": "<p>Не, използвай две отделни if, ако и двете съобщения са нужни.</p>"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true,
+          "ai_feedback": false,
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "step-14",
+        "step_content": {
+          "type": "information",
+          "title": "Какво да запомниш",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><style>*{box-sizing:border-box}html{color-scheme:light}body{font-family:Arial,sans-serif;line-height:1.6;color:#202b33;background:#fff;margin:0}main{max-width:980px;margin:auto;padding:20px}p,li{overflow-wrap:anywhere}h2,h3{color:#183b56}h3{font-size:1.05rem}pre{padding:14px;background:#eef3f7;border:1px solid #d5e0e9;white-space:pre;overflow:auto;line-height:1.5;tab-size:4}code{font-family:Consolas,monospace}p code,li code{background:#edf2f5;padding:2px 4px}table{border-collapse:collapse;width:100%;margin:16px 0}th,td{border:1px solid #aebfca;padding:8px;text-align:left}th{background:#edf3f7}.table-scroll{overflow:auto}figure{margin:20px 0}figure img{display:block;width:100%;height:auto;min-width:0}figcaption{font-size:.92rem;color:#536576;margin-top:8px}details{border:1px solid #bbcbd5;padding:12px 15px;margin:18px 0}summary{cursor:pointer;color:#174c79}.python-alternative{background:#fafcfd}.code-grid{display:block}.note,.example,.core,.online-input,.contract{padding:12px 16px;background:#f3f7fa;border-left:4px solid #52738a;margin:16px 0}.sample-input,.output{background:#f8fafb}a{color:#174c79;text-underline-offset:3px}li{margin:7px 0}@media(max-width:700px){main{padding:14px}pre{padding:10px}th,td{padding:6px}}</style></head><body><main><ol><li>Веригата избира първия подходящ клон.</li><li>Редът на припокриващите се прагове има значение.</li><li>else обхваща останалите случаи.</li><li>Независимите характеристики може да изискват отделни if.</li></ol><figure><img style=\"width:100%;height:auto\" alt=\"Количество 120 → 120 &gt;= 100 е True → Избран клон: Голямо\" src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/programming/assets/721d713b6dc24471b344.svg\"><figcaption>Свържи наученото в една обща картина.</figcaption></figure></main></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true
+        }
+      }
+    ]
+  },
+  "mission_rules": {
+    "allow_back_navigation": true,
+    "show_progress_panel": true
+  }
+}

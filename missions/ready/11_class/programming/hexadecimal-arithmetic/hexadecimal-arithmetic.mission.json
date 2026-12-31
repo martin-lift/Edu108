@@ -1,0 +1,290 @@
+{
+  "mission_version": 4,
+  "mission_id": "61e47fdf-34f1-4e53-acb4-4ecbf8695a3d",
+  "next_mission_id": "77333727-8c5c-471e-b808-6826f0c57c43",
+  "mission_content": {
+    "title": "Операции в шестнадесетична система",
+    "description": "Учебна мисия с обяснения, конкретни проверки и предварително зададена обратна връзка. C# е основен език, Python е алтернатива.",
+    "class_name": "11. клас",
+    "subject": "Програмиране",
+    "category": "Бройни системи",
+    "lesson": "7. Операции в шестнадесетична система",
+    "content_format": "html",
+    "steps": [
+      {
+        "id": "step-1",
+        "step_content": {
+          "type": "information",
+          "title": "За какво е този урок?",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><style>*{box-sizing:border-box}html{color-scheme:light}body{font-family:Arial,sans-serif;line-height:1.6;color:#202b33;background:#fff;margin:0}main{max-width:980px;margin:auto;padding:20px}p,li{overflow-wrap:anywhere}h2,h3{color:#183b56}h3{font-size:1.05rem}pre{padding:14px;background:#eef3f7;border:1px solid #d5e0e9;white-space:pre;overflow:auto;line-height:1.5;tab-size:4}code{font-family:Consolas,monospace}p code,li code{background:#edf2f5;padding:2px 4px}table{border-collapse:collapse;width:100%;margin:16px 0}th,td{border:1px solid #aebfca;padding:8px;text-align:left}th{background:#edf3f7}.table-scroll{overflow:auto}figure{margin:20px 0}figure img{display:block;width:100%;height:auto;min-width:0}figcaption{font-size:.92rem;color:#536576;margin-top:8px}details{border:1px solid #bbcbd5;padding:12px 15px;margin:18px 0}summary{cursor:pointer;color:#174c79}.python-alternative{background:#fafcfd}.code-grid{display:block}.note,.example,.core,.online-input,.contract{padding:12px 16px;background:#f3f7fa;border-left:4px solid #52738a;margin:16px 0}.sample-input,.output{background:#f8fafb}a{color:#174c79;text-underline-offset:3px}li{margin:7px 0}@media(max-width:700px){main{padding:14px}pre{padding:10px}th,td{padding:6px}}</style></head><body><main><p class=\"lead\">Преносът и заемането следват стойността на разряда. Ще приложим същото действие с цифрите 0–9 и A–F и ще проверяваме сметките по втори начин.</p><p><strong>Цел:</strong> Да покажеш преноса или заемането в основа 16 и да провериш резултата чрез стойностите.</p><figure><img style=\"width:100%;height:auto\" alt=\"Десен разряд → Пренос или заемане → Ляв разряд → Проверка\" src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/programming/assets/a4aaa9583b3516b321e1.svg\"><figcaption>Проследи основната връзка в темата.</figcaption></figure></main></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true
+        }
+      },
+      {
+        "id": "step-2",
+        "step_content": {
+          "type": "information",
+          "title": "Събиране в шестнадесетична система",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><style>*{box-sizing:border-box}html{color-scheme:light}body{font-family:Arial,sans-serif;line-height:1.6;color:#202b33;background:#fff;margin:0}main{max-width:980px;margin:auto;padding:20px}p,li{overflow-wrap:anywhere}h2,h3{color:#183b56}h3{font-size:1.05rem}pre{padding:14px;background:#eef3f7;border:1px solid #d5e0e9;white-space:pre;overflow:auto;line-height:1.5;tab-size:4}code{font-family:Consolas,monospace}p code,li code{background:#edf2f5;padding:2px 4px}table{border-collapse:collapse;width:100%;margin:16px 0}th,td{border:1px solid #aebfca;padding:8px;text-align:left}th{background:#edf3f7}.table-scroll{overflow:auto}figure{margin:20px 0}figure img{display:block;width:100%;height:auto;min-width:0}figcaption{font-size:.92rem;color:#536576;margin-top:8px}details{border:1px solid #bbcbd5;padding:12px 15px;margin:18px 0}summary{cursor:pointer;color:#174c79}.python-alternative{background:#fafcfd}.code-grid{display:block}.note,.example,.core,.online-input,.contract{padding:12px 16px;background:#f3f7fa;border-left:4px solid #52738a;margin:16px 0}.sample-input,.output{background:#f8fafb}a{color:#174c79;text-underline-offset:3px}li{margin:7px 0}@media(max-width:700px){main{padding:14px}pre{padding:10px}th,td{padding:6px}}</style></head><body><main><p>Събираме отдясно наляво. Ако сборът в даден разряд е 16 или повече, записваме остатъка при деление на 16 и пренасяме 1 към следващия разряд. Стойностите от 10 до 15 записваме с A–F.</p><div class=\"example\">\n<p><strong>Пример: <code>2F<sub>16</sub> + 1A<sub>16</sub></code></strong></p>\n<ul><li>В десния разряд: <code>F + A = 15 + 10 = 25</code>. Числото 25 е <code>1 × 16 + 9</code>, затова записваме 9 и пренасяме 1.</li><li>В следващия разряд: <code>2 + 1 + 1 = 4</code>.</li></ul>\n<p>Следователно <strong><code>2F<sub>16</sub> + 1A<sub>16</sub> = 49<sub>16</sub></code></strong>. Проверка: 47 + 26 = 73, а <code>49<sub>16</sub> = 73<sub>10</sub></code>.</p>\n</div><figure><img style=\"width:100%;height:auto\" alt=\"Опорни понятия: Пример: 2F16 + 1A16; 2F16 + 1A16 = 4916\" src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/programming/assets/926f7172d9f1c861b06f.svg\"><figcaption>Свържи опорните понятия с обяснението.</figcaption></figure></main></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true
+        }
+      },
+      {
+        "id": "step-3",
+        "step_content": {
+          "type": "multiple_choice",
+          "title": "Обясни преноса",
+          "instruction": "<p>За 2F₁₆ + 1A₁₆ са извършени разрядни действия. Кои от тях са правилни?</p><p>Избери всички верни твърдения.</p>",
+          "instruction_format": "html",
+          "options": [
+            {
+              "id": "option-1",
+              "text": "F + A означава 15 + 10 = 25."
+            },
+            {
+              "id": "option-2",
+              "text": "В десния разряд записваме 9 и пренасяме 1."
+            },
+            {
+              "id": "option-3",
+              "text": "В левия разряд пресмятаме 2 + 1 + 1 = 4."
+            },
+            {
+              "id": "option-4",
+              "text": "Крайният запис е 49₁₆."
+            },
+            {
+              "id": "option-5",
+              "text": "В една шестнадесетична позиция записваме цифрата 25."
+            },
+            {
+              "id": "option-6",
+              "text": "Пренасяме 2, защото във входа има две числа."
+            }
+          ],
+          "correct_option_ids": [
+            "option-1",
+            "option-2",
+            "option-3",
+            "option-4"
+          ],
+          "feedback": "25 = 1×16 + 9. Затова записваме 9, а една единица преминава наляво. Тя участва в 2 + 1 + 1 и дава 49₁₆ = 73₁₀."
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true
+        }
+      },
+      {
+        "id": "step-4",
+        "step_content": {
+          "type": "information",
+          "title": "Изваждане в шестнадесетична система",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><style>*{box-sizing:border-box}html{color-scheme:light}body{font-family:Arial,sans-serif;line-height:1.6;color:#202b33;background:#fff;margin:0}main{max-width:980px;margin:auto;padding:20px}p,li{overflow-wrap:anywhere}h2,h3{color:#183b56}h3{font-size:1.05rem}pre{padding:14px;background:#eef3f7;border:1px solid #d5e0e9;white-space:pre;overflow:auto;line-height:1.5;tab-size:4}code{font-family:Consolas,monospace}p code,li code{background:#edf2f5;padding:2px 4px}table{border-collapse:collapse;width:100%;margin:16px 0}th,td{border:1px solid #aebfca;padding:8px;text-align:left}th{background:#edf3f7}.table-scroll{overflow:auto}figure{margin:20px 0}figure img{display:block;width:100%;height:auto;min-width:0}figcaption{font-size:.92rem;color:#536576;margin-top:8px}details{border:1px solid #bbcbd5;padding:12px 15px;margin:18px 0}summary{cursor:pointer;color:#174c79}.python-alternative{background:#fafcfd}.code-grid{display:block}.note,.example,.core,.online-input,.contract{padding:12px 16px;background:#f3f7fa;border-left:4px solid #52738a;margin:16px 0}.sample-input,.output{background:#f8fafb}a{color:#174c79;text-underline-offset:3px}li{margin:7px 0}@media(max-width:700px){main{padding:14px}pre{padding:10px}th,td{padding:6px}}</style></head><body><main><p>Изваждаме отдясно наляво. Ако горната цифра е по-малка от долната, заемаме 1 от следващия разряд вляво. Тази единица има стойност 16 в текущия разряд.</p><div class=\"example\">\n<p><strong>Пример: <code>5C<sub>16</sub> − 2F<sub>16</sub></code></strong></p>\n<ul><li>В десния разряд трябва да пресметнем <code>C − F</code>, тоест <code>12 − 15</code>. Заемаме 1 от 5. Това добавя 16 към C: <code>28 − 15 = 13 = D</code>.</li><li>След заемането 5 става 4. В следващия разряд: <code>4 − 2 = 2</code>.</li></ul>\n<p>Значи <strong><code>5C<sub>16</sub> − 2F<sub>16</sub> = 2D<sub>16</sub></code></strong>. Проверка: 92 − 47 = 45, а <code>2D<sub>16</sub> = 45<sub>10</sub></code>.</p>\n</div><figure class=\"teaching-figure\"><img src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/programming/assets/774b68a735b262909e6f.svg\" alt=\"5 става 4; C получава 16; 28−15=D и 4−2=2.\" loading=\"lazy\" width=\"880\"><figcaption>Една единица от съседния ляв разряд струва 16 единици в текущия.</figcaption></figure></main></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true
+        }
+      },
+      {
+        "id": "step-5",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Провери левия разряд след заемане",
+          "instruction": "<p>Пресметни 6A₁₆−3D₁₆. Покажи стойността в десния разряд след заемането и новата лява цифра.</p>",
+          "instruction_format": "html",
+          "reference_answer": "<p>A=10 и D=13. Заемаме от 6: вдясно 10+16−13=13=D. Лявата цифра 6 става 5, затова 5−3=2. Резултатът е 2D₁₆. Проверка: 106−61=45.</p>"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true,
+          "ai_feedback": false,
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "step-6",
+        "step_content": {
+          "type": "information",
+          "title": "Преминаване през нулев разряд",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><style>*{box-sizing:border-box}html{color-scheme:light}body{font-family:Arial,sans-serif;line-height:1.6;color:#202b33;background:#fff;margin:0}main{max-width:980px;margin:auto;padding:20px}p,li{overflow-wrap:anywhere}h2,h3{color:#183b56}h3{font-size:1.05rem}pre{padding:14px;background:#eef3f7;border:1px solid #d5e0e9;white-space:pre;overflow:auto;line-height:1.5;tab-size:4}code{font-family:Consolas,monospace}p code,li code{background:#edf2f5;padding:2px 4px}table{border-collapse:collapse;width:100%;margin:16px 0}th,td{border:1px solid #aebfca;padding:8px;text-align:left}th{background:#edf3f7}.table-scroll{overflow:auto}figure{margin:20px 0}figure img{display:block;width:100%;height:auto;min-width:0}figcaption{font-size:.92rem;color:#536576;margin-top:8px}details{border:1px solid #bbcbd5;padding:12px 15px;margin:18px 0}summary{cursor:pointer;color:#174c79}.python-alternative{background:#fafcfd}.code-grid{display:block}.note,.example,.core,.online-input,.contract{padding:12px 16px;background:#f3f7fa;border-left:4px solid #52738a;margin:16px 0}.sample-input,.output{background:#f8fafb}a{color:#174c79;text-underline-offset:3px}li{margin:7px 0}@media(max-width:700px){main{padding:14px}pre{padding:10px}th,td{padding:6px}}</style></head><body><main><div class=\"example\"><p>100₁₆ − 1₁₆ = FF₁₆. Заемаме от най-лявата единица. Средният разряд получава 16 единици и отдава една на десния; в него остават 15 = F. В десния разряд получаваме 16−1 = 15 = F. Проверка: 256−1=255.</p></div><figure><img style=\"width:100%;height:auto\" alt=\"Опорни понятия: Преминаване през нулев разряд; 100₁₆ − 1₁₆ = FF₁₆. Заемаме от най-лявата единица. Средният разряд получава 16 единици и отдава една на десния; в него остават 15 = F. В десния разряд…\" src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/programming/assets/9c1ea42a83094b4036c7.svg\"><figcaption>Свържи опорните понятия с обяснението.</figcaption></figure></main></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true
+        }
+      },
+      {
+        "id": "step-7",
+        "step_content": {
+          "type": "information",
+          "title": "Защо една шестнадесетична цифра отговаря на четири бита?",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><style>*{box-sizing:border-box}html{color-scheme:light}body{font-family:Arial,sans-serif;line-height:1.6;color:#202b33;background:#fff;margin:0}main{max-width:980px;margin:auto;padding:20px}p,li{overflow-wrap:anywhere}h2,h3{color:#183b56}h3{font-size:1.05rem}pre{padding:14px;background:#eef3f7;border:1px solid #d5e0e9;white-space:pre;overflow:auto;line-height:1.5;tab-size:4}code{font-family:Consolas,monospace}p code,li code{background:#edf2f5;padding:2px 4px}table{border-collapse:collapse;width:100%;margin:16px 0}th,td{border:1px solid #aebfca;padding:8px;text-align:left}th{background:#edf3f7}.table-scroll{overflow:auto}figure{margin:20px 0}figure img{display:block;width:100%;height:auto;min-width:0}figcaption{font-size:.92rem;color:#536576;margin-top:8px}details{border:1px solid #bbcbd5;padding:12px 15px;margin:18px 0}summary{cursor:pointer;color:#174c79}.python-alternative{background:#fafcfd}.code-grid{display:block}.note,.example,.core,.online-input,.contract{padding:12px 16px;background:#f3f7fa;border-left:4px solid #52738a;margin:16px 0}.sample-input,.output{background:#f8fafb}a{color:#174c79;text-underline-offset:3px}li{margin:7px 0}@media(max-width:700px){main{padding:14px}pre{padding:10px}th,td{padding:6px}}</style></head><body><main><p>Четири бита имат 2⁴ = 16 комбинации — точно колкото са цифрите в основа 16. Групата от четири бита се нарича <strong>полубайт</strong>. Например A₁₆ = 1010₂ и F₁₆ = 1111₂. Използвай съответствието като проверка на записаните групи.</p><figure><img style=\"width:100%;height:auto\" alt=\"Опорни понятия: Защо една шестнадесетична цифра отговаря на четири бита?; Четири бита имат 2⁴ = 16 комбинации — точно колкото са цифрите в основа 16. Групата от четири бита се нарича полубайт. Например A₁₆ = 1010₂ и F₁₆ = 11…\" src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/programming/assets/b0258349f28d4d2d4442.svg\"><figcaption>Свържи опорните понятия с обяснението.</figcaption></figure></main></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true
+        }
+      },
+      {
+        "id": "step-8",
+        "step_content": {
+          "type": "information",
+          "title": "От двоични групи към шестнадесетични цифри",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><style>*{box-sizing:border-box}html{color-scheme:light}body{font-family:Arial,sans-serif;line-height:1.6;color:#202b33;background:#fff;margin:0}main{max-width:980px;margin:auto;padding:20px}p,li{overflow-wrap:anywhere}h2,h3{color:#183b56}h3{font-size:1.05rem}pre{padding:14px;background:#eef3f7;border:1px solid #d5e0e9;white-space:pre;overflow:auto;line-height:1.5;tab-size:4}code{font-family:Consolas,monospace}p code,li code{background:#edf2f5;padding:2px 4px}table{border-collapse:collapse;width:100%;margin:16px 0}th,td{border:1px solid #aebfca;padding:8px;text-align:left}th{background:#edf3f7}.table-scroll{overflow:auto}figure{margin:20px 0}figure img{display:block;width:100%;height:auto;min-width:0}figcaption{font-size:.92rem;color:#536576;margin-top:8px}details{border:1px solid #bbcbd5;padding:12px 15px;margin:18px 0}summary{cursor:pointer;color:#174c79}.python-alternative{background:#fafcfd}.code-grid{display:block}.note,.example,.core,.online-input,.contract{padding:12px 16px;background:#f3f7fa;border-left:4px solid #52738a;margin:16px 0}.sample-input,.output{background:#f8fafb}a{color:#174c79;text-underline-offset:3px}li{margin:7px 0}@media(max-width:700px){main{padding:14px}pre{padding:10px}th,td{padding:6px}}</style></head><body><main><p>За преобразуване в шестнадесетична система групираме двоичните цифри по четири, започвайки отдясно. Всяка група се заменя с една шестнадесетична цифра. Ако е необходимо, добавяме водещи нули в най-лявата група.</p><div class=\"example\"><p><strong>Пример: <code>11010110<sub>2</sub></code></strong></p><p><code>1101 0110</code> → <code>D 6</code> → <strong><code>D6<sub>16</sub></code></strong>.</p><p>Проверка: <code>D6<sub>16</sub> = 13 × 16 + 6 = 214<sub>10</sub></code>.</p></div><p>В обратната посока заменяме всяка шестнадесетична цифра с четири бита. Например <code>A3<sub>16</sub> = 1010 0011<sub>2</sub></code>.</p><figure><img style=\"width:100%;height:auto\" alt=\"Опорни понятия: Пример: 110101102; D616\" src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/programming/assets/3f72445e278a8de2de92.svg\"><figcaption>Свържи опорните понятия с обяснението.</figcaption></figure></main></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true
+        }
+      },
+      {
+        "id": "step-9",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Преобразувай по групи",
+          "instruction": "<p>Преобразувай 10111001₂ в шестнадесетичен запис. Покажи групите от по четири бита и стойността на всяка.</p>",
+          "instruction_format": "html",
+          "reference_answer": "<p>Групираме отдясно: 1011 1001. 1011 означава 11, тоест B; 1001 означава 9. Получаваме B9₁₆. Проверка: 11×16+9=185.</p>"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true,
+          "ai_feedback": false,
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "step-10",
+        "step_content": {
+          "type": "information",
+          "title": "Байтът като двоичен и шестнадесетичен запис",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><style>*{box-sizing:border-box}html{color-scheme:light}body{font-family:Arial,sans-serif;line-height:1.6;color:#202b33;background:#fff;margin:0}main{max-width:980px;margin:auto;padding:20px}p,li{overflow-wrap:anywhere}h2,h3{color:#183b56}h3{font-size:1.05rem}pre{padding:14px;background:#eef3f7;border:1px solid #d5e0e9;white-space:pre;overflow:auto;line-height:1.5;tab-size:4}code{font-family:Consolas,monospace}p code,li code{background:#edf2f5;padding:2px 4px}table{border-collapse:collapse;width:100%;margin:16px 0}th,td{border:1px solid #aebfca;padding:8px;text-align:left}th{background:#edf3f7}.table-scroll{overflow:auto}figure{margin:20px 0}figure img{display:block;width:100%;height:auto;min-width:0}figcaption{font-size:.92rem;color:#536576;margin-top:8px}details{border:1px solid #bbcbd5;padding:12px 15px;margin:18px 0}summary{cursor:pointer;color:#174c79}.python-alternative{background:#fafcfd}.code-grid{display:block}.note,.example,.core,.online-input,.contract{padding:12px 16px;background:#f3f7fa;border-left:4px solid #52738a;margin:16px 0}.sample-input,.output{background:#f8fafb}a{color:#174c79;text-underline-offset:3px}li{margin:7px 0}@media(max-width:700px){main{padding:14px}pre{padding:10px}th,td{padding:6px}}</style></head><body><main><p>Един байт съдържа 8 бита и затова може да се запише с две шестнадесетични цифри. Най-малката стойност е <code>00000000<sub>2</sub> = 00<sub>16</sub></code>, а най-голямата е <code>11111111<sub>2</sub> = FF<sub>16</sub></code> (255 в десетична система).</p><div class=\"table-scroll\"><figure><img style=\"width:100%;height:auto\" alt=\"Таблица: Двоичен запис | Шестнадесетичен запис | Десетична стойност; 00000101 | 05 | 5; 00101010 | 2A | 42; 11111111 | FF | 255\" src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/programming/assets/22043405045924855cb1.svg\"><figcaption>Сравни данните по редове и колони.</figcaption></figure></div><p>Водещата нула в <code>05</code> не променя числовата стойност. Тя показва, че записът е с две шестнадесетични цифри и представя цял байт.</p></main></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true
+        }
+      },
+      {
+        "id": "step-11",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Запази ширината на байта",
+          "instruction": "<p>Защо стойността A₁₆ се записва като 0A₁₆, когато искаме да покажем цял байт? Дай и двоичния запис с тази ширина.</p>",
+          "instruction_format": "html",
+          "reference_answer": "<p>Една шестнадесетична цифра означава четири бита, а байтът има осем. 0A₁₆ съответства на 0000 1010₂. Водещата нула не променя стойността 10, но показва ширината от един байт.</p>"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true,
+          "ai_feedback": false,
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "step-12",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Упражнения — задача 1",
+          "instruction": "<p>Пресметни 3B₁₆ + 2D₁₆ и покажи преноса.</p>",
+          "instruction_format": "html",
+          "reference_answer": "<p>B+D=24₁₀: пишем 8 и пренасяме 1; 3+2+1=6. Резултат: 68₁₆.</p>"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true,
+          "ai_feedback": false,
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "step-13",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Упражнения — задача 2",
+          "instruction": "<p>Пресметни 72₁₆ − 2E₁₆ и покажи заемането.</p>",
+          "instruction_format": "html",
+          "reference_answer": "<p>2+16−14=4; след заемането 7 става 6 и 6−2=4. Резултат: 44₁₆.</p>"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true,
+          "ai_feedback": false,
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "step-14",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Упражнения — задача 3",
+          "instruction": "<p>Колко шестнадесетични цифри са нужни за 2 байта?</p>",
+          "instruction_format": "html",
+          "reference_answer": "<p>4 цифри: 2×8=16 бита, по 4 бита на цифра.</p>"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true,
+          "ai_feedback": false,
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "step-15",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Упражнения — задача 4",
+          "instruction": "<p>Какво става при FF₁₆ + 1₁₆, ако пазим само 8 бита без знак?</p>",
+          "instruction_format": "html",
+          "reference_answer": "<p>Сумата е 100₁₆; тя изисква 9 бита. В 8 бита остават 00₁₆ и има препълване.</p>"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true,
+          "ai_feedback": false,
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "step-16",
+        "step_content": {
+          "type": "information",
+          "title": "Какво да запомниш",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><style>*{box-sizing:border-box}html{color-scheme:light}body{font-family:Arial,sans-serif;line-height:1.6;color:#202b33;background:#fff;margin:0}main{max-width:980px;margin:auto;padding:20px}p,li{overflow-wrap:anywhere}h2,h3{color:#183b56}h3{font-size:1.05rem}pre{padding:14px;background:#eef3f7;border:1px solid #d5e0e9;white-space:pre;overflow:auto;line-height:1.5;tab-size:4}code{font-family:Consolas,monospace}p code,li code{background:#edf2f5;padding:2px 4px}table{border-collapse:collapse;width:100%;margin:16px 0}th,td{border:1px solid #aebfca;padding:8px;text-align:left}th{background:#edf3f7}.table-scroll{overflow:auto}figure{margin:20px 0}figure img{display:block;width:100%;height:auto;min-width:0}figcaption{font-size:.92rem;color:#536576;margin-top:8px}details{border:1px solid #bbcbd5;padding:12px 15px;margin:18px 0}summary{cursor:pointer;color:#174c79}.python-alternative{background:#fafcfd}.code-grid{display:block}.note,.example,.core,.online-input,.contract{padding:12px 16px;background:#f3f7fa;border-left:4px solid #52738a;margin:16px 0}.sample-input,.output{background:#f8fafb}a{color:#174c79;text-underline-offset:3px}li{margin:7px 0}@media(max-width:700px){main{padding:14px}pre{padding:10px}th,td{padding:6px}}</style></head><body><main><ol><li>В основа 16 пренасяме при сбор поне 16.</li><li>При заемане една единица отляво добавя 16 в текущия разряд.</li><li>След заемане левият разряд трябва да се намали.</li><li>Четири бита съответстват на една шестнадесетична цифра.</li><li>Независимата проверка сравнява стойностите на записите.</li></ol><figure><img style=\"width:100%;height:auto\" alt=\"Десен разряд → Пренос или заемане → Ляв разряд → Проверка\" src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/programming/assets/a4aaa9583b3516b321e1.svg\"><figcaption>Свържи наученото в една обща картина.</figcaption></figure></main></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true
+        }
+      }
+    ]
+  },
+  "mission_rules": {
+    "allow_back_navigation": true,
+    "show_progress_panel": true
+  }
+}

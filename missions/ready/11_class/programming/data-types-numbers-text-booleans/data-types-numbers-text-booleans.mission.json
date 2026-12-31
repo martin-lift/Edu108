@@ -1,0 +1,235 @@
+{
+  "mission_version": 4,
+  "mission_id": "f05fe9e3-e395-4b6b-aa30-5e6a1ce579f6",
+  "next_mission_id": "e9ce8fe4-d81e-4e21-83fa-dcffaa3407df",
+  "mission_content": {
+    "title": "Типове данни. Числа, текст и логически стойности",
+    "description": "Учебна мисия с обяснения, конкретни проверки и предварително зададена обратна връзка. C# е основен език, Python е алтернатива.",
+    "class_name": "11. клас",
+    "subject": "Програмиране",
+    "category": "Основи на програмирането",
+    "lesson": "24. Типове данни. Числа, текст и логически стойности",
+    "content_format": "html",
+    "steps": [
+      {
+        "id": "step-1",
+        "step_content": {
+          "type": "information",
+          "title": "За какво е този урок?",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><style>*{box-sizing:border-box}html{color-scheme:light}body{font-family:Arial,sans-serif;line-height:1.6;color:#202b33;background:#fff;margin:0}main{max-width:980px;margin:auto;padding:20px}p,li{overflow-wrap:anywhere}h2,h3{color:#183b56}h3{font-size:1.05rem}pre{padding:14px;background:#eef3f7;border:1px solid #d5e0e9;white-space:pre;overflow:auto;line-height:1.5;tab-size:4}code{font-family:Consolas,monospace}p code,li code{background:#edf2f5;padding:2px 4px}table{border-collapse:collapse;width:100%;margin:16px 0}th,td{border:1px solid #aebfca;padding:8px;text-align:left}th{background:#edf3f7}.table-scroll{overflow:auto}figure{margin:20px 0}figure img{display:block;width:100%;height:auto;min-width:0}figcaption{font-size:.92rem;color:#536576;margin-top:8px}details{border:1px solid #bbcbd5;padding:12px 15px;margin:18px 0}summary{cursor:pointer;color:#174c79}.python-alternative{background:#fafcfd}.code-grid{display:block}.note,.example,.core,.online-input,.contract{padding:12px 16px;background:#f3f7fa;border-left:4px solid #52738a;margin:16px 0}.sample-input,.output{background:#f8fafb}a{color:#174c79;text-underline-offset:3px}li{margin:7px 0}@media(max-width:700px){main{padding:14px}pre{padding:10px}th,td{padding:6px}}</style></head><body><main><p class=\"lead\">Ще избираме какъв вид стойност да пазим според смисъла на данните: количество, измерване, текст или отговор „да/не“.</p><aside class=\"online-lab\" aria-label=\"Работа онлайн\"><p><strong>Основна работа:</strong> <a href=\"https://dotnetfiddle.net/\">C# — .NET Fiddle</a>. <strong>Алтернатива:</strong> <a href=\"https://www.programiz.com/python-programming/online-compiler/\">Python — Programiz</a>.</p><details><summary>Как да изпълниш пример</summary><p>Замени целия код в съответния редактор с примера за избрания език и натисни Run. В .NET Fiddle избери Language: C#, Project Type: Console, съвременна .NET версия и Auto Run: No. Примерите използват кратък C# запис; не ги вмъквай в предварителния Main. В Programiz използвай main.py и Output. При вход въвеждай всяка стойност в конзолата на отделен ред с Enter.</p></details></aside><p><strong>Опитай първо:</strong> Предвиди разликата между <code>12 + 3</code> и съединяването на текстовете <code>\"12\"</code> и <code>\"3\"</code>.</p><figure><img style=\"width:100%;height:auto\" alt=\"Данни: „0042“ → Смисъл: код на артикул → Тип: string\" src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/programming/assets/55396297b2a86fb07420.svg\"><figcaption>Проследи основната връзка в темата.</figcaption></figure></main></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true
+        }
+      },
+      {
+        "id": "step-2",
+        "step_content": {
+          "type": "information",
+          "title": "Какво определя типът?",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><style>*{box-sizing:border-box}html{color-scheme:light}body{font-family:Arial,sans-serif;line-height:1.6;color:#202b33;background:#fff;margin:0}main{max-width:980px;margin:auto;padding:20px}p,li{overflow-wrap:anywhere}h2,h3{color:#183b56}h3{font-size:1.05rem}pre{padding:14px;background:#eef3f7;border:1px solid #d5e0e9;white-space:pre;overflow:auto;line-height:1.5;tab-size:4}code{font-family:Consolas,monospace}p code,li code{background:#edf2f5;padding:2px 4px}table{border-collapse:collapse;width:100%;margin:16px 0}th,td{border:1px solid #aebfca;padding:8px;text-align:left}th{background:#edf3f7}.table-scroll{overflow:auto}figure{margin:20px 0}figure img{display:block;width:100%;height:auto;min-width:0}figcaption{font-size:.92rem;color:#536576;margin-top:8px}details{border:1px solid #bbcbd5;padding:12px 15px;margin:18px 0}summary{cursor:pointer;color:#174c79}.python-alternative{background:#fafcfd}.code-grid{display:block}.note,.example,.core,.online-input,.contract{padding:12px 16px;background:#f3f7fa;border-left:4px solid #52738a;margin:16px 0}.sample-input,.output{background:#f8fafb}a{color:#174c79;text-underline-offset:3px}li{margin:7px 0}@media(max-width:700px){main{padding:14px}pre{padding:10px}th,td{padding:6px}}</style></head><body><main><p><strong>Тип данни</strong> определя вида на стойността и допустимите действия с нея. Числото 12 и текстът „12“ изглеждат сходно на екрана, но не се използват еднакво. Изборът започва от смисъла: брой предмети, измерена дължина, име или отговор „да/не“.</p><div class=\"table-scroll\"><figure><img style=\"width:100%;height:auto\" alt=\"Таблица: Вид | C# | Python | Примерна употреба; Цяло число | int; например 12 | int; например 12 | Брой тетрадки; Число с дробна част | double; например 21.5 | float; например 21.5 | Температура или дължина; Текстов низ | string; например &quot;София&quot; | str; например &quot;София&quot; | Име, адрес, код на изделие; Логическа стойност | bool: true или false | bool: True или False | Дали условие е изпълнено\" src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/programming/assets/e67f45567d92c0085d81.svg\"><figcaption>Сравни данните по редове и колони.</figcaption></figure></div><p>Имената float и double в таблицата обозначават избраните тук типове; те не са еднакви имена на един и същ тип. C# има и други числови типове, които не са необходими за тези начални примери.</p></main></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true
+        }
+      },
+      {
+        "id": "step-3",
+        "step_content": {
+          "type": "multiple_choice",
+          "title": "Избери тип според смисъла",
+          "instruction": "<p>В C# пазим брой тетрадки, измерена дължина, име и отговор „да/не“. Кои съответствия са подходящи?</p><p>Избери всички верни твърдения.</p>",
+          "instruction_format": "html",
+          "options": [
+            {
+              "id": "option-1",
+              "text": "Броят тетрадки може да е int."
+            },
+            {
+              "id": "option-2",
+              "text": "Дължина с дробна част може да е double."
+            },
+            {
+              "id": "option-3",
+              "text": "Име на град може да е string."
+            },
+            {
+              "id": "option-4",
+              "text": "Отговорът дали условие е изпълнено може да е bool."
+            },
+            {
+              "id": "option-5",
+              "text": "Текстът „0012“ е количество, което задължително трябва да се събира."
+            },
+            {
+              "id": "option-6",
+              "text": "Видът на данните не влияе на допустимите действия."
+            }
+          ],
+          "correct_option_ids": [
+            "option-1",
+            "option-2",
+            "option-3",
+            "option-4"
+          ],
+          "feedback": "Изборът започва от смисъла и действията: броим с цели числа, измерваме и с дроби, пазим имена като текст, а логически резултати — с bool. Кодът 0012 може да е текстов идентификатор."
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true
+        }
+      },
+      {
+        "id": "step-4",
+        "step_content": {
+          "type": "information",
+          "title": "Текст и число с еднакъв запис",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><style>*{box-sizing:border-box}html{color-scheme:light}body{font-family:Arial,sans-serif;line-height:1.6;color:#202b33;background:#fff;margin:0}main{max-width:980px;margin:auto;padding:20px}p,li{overflow-wrap:anywhere}h2,h3{color:#183b56}h3{font-size:1.05rem}pre{padding:14px;background:#eef3f7;border:1px solid #d5e0e9;white-space:pre;overflow:auto;line-height:1.5;tab-size:4}code{font-family:Consolas,monospace}p code,li code{background:#edf2f5;padding:2px 4px}table{border-collapse:collapse;width:100%;margin:16px 0}th,td{border:1px solid #aebfca;padding:8px;text-align:left}th{background:#edf3f7}.table-scroll{overflow:auto}figure{margin:20px 0}figure img{display:block;width:100%;height:auto;min-width:0}figcaption{font-size:.92rem;color:#536576;margin-top:8px}details{border:1px solid #bbcbd5;padding:12px 15px;margin:18px 0}summary{cursor:pointer;color:#174c79}.python-alternative{background:#fafcfd}.code-grid{display:block}.note,.example,.core,.online-input,.contract{padding:12px 16px;background:#f3f7fa;border-left:4px solid #52738a;margin:16px 0}.sample-input,.output{background:#f8fafb}a{color:#174c79;text-underline-offset:3px}li{margin:7px 0}@media(max-width:700px){main{padding:14px}pre{padding:10px}th,td{padding:6px}}</style></head><body><main><p>Кавичките обозначават текст, а числата без тях могат да участват в числов израз. При <code>+</code> разликата става видима: между числа знакът означава събиране; между два низа — <strong>съединяване</strong>, тоест подреждане на символите един след друг.</p><figure><img style=\"width:100%;height:auto\" alt=\"Опорни понятия: Текст и число с еднакъв запис; Кавичките обозначават текст, а числата без тях могат да участват в числов израз. При + разликата става видима: между числа знакът означава събиране; м…\" src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/programming/assets/c8348e98321071ef51e9.svg\"><figcaption>Свържи опорните понятия с обяснението.</figcaption></figure></main></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true
+        }
+      },
+      {
+        "id": "step-5",
+        "step_content": {
+          "type": "information",
+          "title": "Сравни число и текст",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><style>*{box-sizing:border-box}html{color-scheme:light}body{font-family:Arial,sans-serif;line-height:1.6;color:#202b33;background:#fff;margin:0}main{max-width:980px;margin:auto;padding:20px}p,li{overflow-wrap:anywhere}h2,h3{color:#183b56}h3{font-size:1.05rem}pre{padding:14px;background:#eef3f7;border:1px solid #d5e0e9;white-space:pre;overflow:auto;line-height:1.5;tab-size:4}code{font-family:Consolas,monospace}p code,li code{background:#edf2f5;padding:2px 4px}table{border-collapse:collapse;width:100%;margin:16px 0}th,td{border:1px solid #aebfca;padding:8px;text-align:left}th{background:#edf3f7}.table-scroll{overflow:auto}figure{margin:20px 0}figure img{display:block;width:100%;height:auto;min-width:0}figcaption{font-size:.92rem;color:#536576;margin-top:8px}details{border:1px solid #bbcbd5;padding:12px 15px;margin:18px 0}summary{cursor:pointer;color:#174c79}.python-alternative{background:#fafcfd}.code-grid{display:block}.note,.example,.core,.online-input,.contract{padding:12px 16px;background:#f3f7fa;border-left:4px solid #52738a;margin:16px 0}.sample-input,.output{background:#f8fafb}a{color:#174c79;text-underline-offset:3px}li{margin:7px 0}@media(max-width:700px){main{padding:14px}pre{padding:10px}th,td{padding:6px}}</style></head><body><main><p>Числовото събиране дава 15. Съединяването на „12“ и „3“ дава текста „123“. В C# string е типът за текст; в Python стойността в кавички е от тип str.</p><div class=\"code-grid main-language\"><div><h3>C#</h3><pre><code data-language=\"csharp\">using System;\n\nint number = 12;\nstring text = \"12\";\nConsole.WriteLine(number + 3);\nConsole.WriteLine(text + \"3\");</code></pre></div></div><details class=\"python-alternative\"><summary>Алтернатива: Python</summary><pre><code data-language=\"python\">number = 12\ntext = \"12\"\nprint(number + 3)\nprint(text + \"3\")</code></pre></details><p><strong>Изход на програмата (Python и C#):</strong></p><pre class=\"output\">15\n123</pre><p>Пощенски код или код на изделие често се пази като текст, дори да съдържа само цифри. Например „0042“ трябва да запази нулите в началото и не е количество за събиране. Не смесвай число и текст с + без ясна цел: Python ще откаже пряко събиране на int и str, а C# може да образува текст при съединяване с низ. За еднакво поведение избирай типа съзнателно.</p><figure><img style=\"width:100%;height:auto\" alt=\"Стойности в кода → Сравни число и текст → Изход: 15 123\" src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/programming/assets/6262b44d2198ccaa813c.svg\"><figcaption>Входът преминава през действията в програмата до показания изход.</figcaption></figure></main></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true
+        }
+      },
+      {
+        "id": "step-7",
+        "step_content": {
+          "type": "information",
+          "title": "Логически стойности",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><style>*{box-sizing:border-box}html{color-scheme:light}body{font-family:Arial,sans-serif;line-height:1.6;color:#202b33;background:#fff;margin:0}main{max-width:980px;margin:auto;padding:20px}p,li{overflow-wrap:anywhere}h2,h3{color:#183b56}h3{font-size:1.05rem}pre{padding:14px;background:#eef3f7;border:1px solid #d5e0e9;white-space:pre;overflow:auto;line-height:1.5;tab-size:4}code{font-family:Consolas,monospace}p code,li code{background:#edf2f5;padding:2px 4px}table{border-collapse:collapse;width:100%;margin:16px 0}th,td{border:1px solid #aebfca;padding:8px;text-align:left}th{background:#edf3f7}.table-scroll{overflow:auto}figure{margin:20px 0}figure img{display:block;width:100%;height:auto;min-width:0}figcaption{font-size:.92rem;color:#536576;margin-top:8px}details{border:1px solid #bbcbd5;padding:12px 15px;margin:18px 0}summary{cursor:pointer;color:#174c79}.python-alternative{background:#fafcfd}.code-grid{display:block}.note,.example,.core,.online-input,.contract{padding:12px 16px;background:#f3f7fa;border-left:4px solid #52738a;margin:16px 0}.sample-input,.output{background:#f8fafb}a{color:#174c79;text-underline-offset:3px}li{margin:7px 0}@media(max-width:700px){main{padding:14px}pre{padding:10px}th,td{padding:6px}}</style></head><body><main><p>Условието е вярно или невярно. Такива резултати се пазят с типа <strong>bool</strong>. В Python пишем True и False с главна първа буква; в C# — true и false с малки букви.</p><p>Знакът <code>&gt;</code> сравнява две стойности и получава логически резултат. За проверка на равенство в двата езика използваме <code>==</code>. Един знак <code>=</code> присвоява стойност; два знака <code>==</code> сравняват. В следващия пример само извеждаме резултата от условие — още не избираме клон на програма.</p><figure><img style=\"width:100%;height:auto\" alt=\"Опорни понятия: Логически стойности; Условието е вярно или невярно. Такива резултати се пазят с типа bool. В Python пишем True и False с главна първа буква; в C# — true и false с малки бу…\" src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/programming/assets/97f8925010f928bcedee.svg\"><figcaption>Свържи опорните понятия с обяснението.</figcaption></figure></main></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true
+        }
+      },
+      {
+        "id": "step-8",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Какъв вид резултат получаваш?",
+          "instruction": "<p>Какви са резултатите от <code>8 &gt;= 8</code> и <code>8 &lt; 3</code>? Кой тип е подходящ за запазването им? Посочи как се записва логическото „вярно“ в избрания език.</p>",
+          "instruction_format": "html",
+          "reference_answer": "<p>Резултатите са вярно и невярно, тоест True и False при използваното конзолно извеждане. Типът е bool. Литералът за вярно се пише <code>true</code> в C# и <code>True</code> в Python.</p>"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true,
+          "ai_feedback": false,
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "step-9",
+        "step_content": {
+          "type": "information",
+          "title": "Запази резултат от сравнение",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><style>*{box-sizing:border-box}html{color-scheme:light}body{font-family:Arial,sans-serif;line-height:1.6;color:#202b33;background:#fff;margin:0}main{max-width:980px;margin:auto;padding:20px}p,li{overflow-wrap:anywhere}h2,h3{color:#183b56}h3{font-size:1.05rem}pre{padding:14px;background:#eef3f7;border:1px solid #d5e0e9;white-space:pre;overflow:auto;line-height:1.5;tab-size:4}code{font-family:Consolas,monospace}p code,li code{background:#edf2f5;padding:2px 4px}table{border-collapse:collapse;width:100%;margin:16px 0}th,td{border:1px solid #aebfca;padding:8px;text-align:left}th{background:#edf3f7}.table-scroll{overflow:auto}figure{margin:20px 0}figure img{display:block;width:100%;height:auto;min-width:0}figcaption{font-size:.92rem;color:#536576;margin-top:8px}details{border:1px solid #bbcbd5;padding:12px 15px;margin:18px 0}summary{cursor:pointer;color:#174c79}.python-alternative{background:#fafcfd}.code-grid{display:block}.note,.example,.core,.online-input,.contract{padding:12px 16px;background:#f3f7fa;border-left:4px solid #52738a;margin:16px 0}.sample-input,.output{background:#f8fafb}a{color:#174c79;text-underline-offset:3px}li{margin:7px 0}@media(max-width:700px){main{padding:14px}pre{padding:10px}th,td{padding:6px}}</style></head><body><main><p>И двете стойности са логически. При извеждане с използваните операции и двата езика показват True. Това е изходният текст; литералът в C# кода остава true с малка буква. <strong>Литерал</strong> наричаме стойност, записана направо в кода.</p><div class=\"code-grid main-language\"><div><h3>C#</h3><pre><code data-language=\"csharp\">using System;\n\ndouble temperature = 21.5;\nbool isWarm = temperature &gt; 20;\nbool isReady = true;\nConsole.WriteLine(isWarm);\nConsole.WriteLine(isReady);</code></pre></div></div><details class=\"python-alternative\"><summary>Алтернатива: Python</summary><pre><code data-language=\"python\">temperature = 21.5\nis_warm = temperature &gt; 20\nis_ready = True\nprint(is_warm)\nprint(is_ready)</code></pre></details><p><strong>Изход на програмата (Python и C#):</strong></p><pre class=\"output\">True\nTrue</pre><figure><img style=\"width:100%;height:auto\" alt=\"Стойности в кода → Запази резултат от сравнение → Изход: True True\" src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/programming/assets/e27713100776545495de.svg\"><figcaption>Входът преминава през действията в програмата до показания изход.</figcaption></figure></main></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true
+        }
+      },
+      {
+        "id": "step-11",
+        "step_content": {
+          "type": "information",
+          "title": "Тип на стойност и тип на променлива",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><style>*{box-sizing:border-box}html{color-scheme:light}body{font-family:Arial,sans-serif;line-height:1.6;color:#202b33;background:#fff;margin:0}main{max-width:980px;margin:auto;padding:20px}p,li{overflow-wrap:anywhere}h2,h3{color:#183b56}h3{font-size:1.05rem}pre{padding:14px;background:#eef3f7;border:1px solid #d5e0e9;white-space:pre;overflow:auto;line-height:1.5;tab-size:4}code{font-family:Consolas,monospace}p code,li code{background:#edf2f5;padding:2px 4px}table{border-collapse:collapse;width:100%;margin:16px 0}th,td{border:1px solid #aebfca;padding:8px;text-align:left}th{background:#edf3f7}.table-scroll{overflow:auto}figure{margin:20px 0}figure img{display:block;width:100%;height:auto;min-width:0}figcaption{font-size:.92rem;color:#536576;margin-top:8px}details{border:1px solid #bbcbd5;padding:12px 15px;margin:18px 0}summary{cursor:pointer;color:#174c79}.python-alternative{background:#fafcfd}.code-grid{display:block}.note,.example,.core,.online-input,.contract{padding:12px 16px;background:#f3f7fa;border-left:4px solid #52738a;margin:16px 0}.sample-input,.output{background:#f8fafb}a{color:#174c79;text-underline-offset:3px}li{margin:7px 0}@media(max-width:700px){main{padding:14px}pre{padding:10px}th,td{padding:6px}}</style></head><body><main><p>В Python името може по-късно да се свърже със стойност от друг тип: след присвояване на 12 може да му присвоим текст. Това не прави числото и текста взаимозаменяеми. В C# променлива, декларирана като int, не може после да получи произволен текст. Компилаторът проверява съвместимостта с декларирания тип.</p><p>Използвай едно име за един смисъл, дори когато езикът допуска смяна на вида на стойността. Така се избягват грешки и програмата се проследява по-лесно.</p><figure><img style=\"width:100%;height:auto\" alt=\"Опорни понятия: Тип на стойност и тип на променлива; В Python името може по-късно да се свърже със стойност от друг тип: след присвояване на 12 може да му присвоим текст. Това не прави числото и текста в…\" src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/programming/assets/05fa3be5800557672146.svg\"><figcaption>Свържи опорните понятия с обяснението.</figcaption></figure></main></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true
+        }
+      },
+      {
+        "id": "step-12",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Може ли да сменим вида на стойността?",
+          "instruction": "<p>В C# след <code>int value = 12;</code> е написано <code>value = \"12\";</code>. Защо компилаторът отказва? Какво става в Python при <code>value = 12</code>, после <code>value = \"12\"</code>?</p>",
+          "instruction_format": "html",
+          "reference_answer": "<p>В C# value е декларирана като int, а \"12\" е string; такова присвояване не е допустимо. В Python името може да се свърже с новата текстова стойност. След това тя е текст, а не число за числово събиране. Това не прави двата вида стойности взаимозаменяеми.</p>"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true,
+          "ai_feedback": false,
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "step-13",
+        "step_content": {
+          "type": "information",
+          "title": "Допълнително: диапазон и точност",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><style>*{box-sizing:border-box}html{color-scheme:light}body{font-family:Arial,sans-serif;line-height:1.6;color:#202b33;background:#fff;margin:0}main{max-width:980px;margin:auto;padding:20px}p,li{overflow-wrap:anywhere}h2,h3{color:#183b56}h3{font-size:1.05rem}pre{padding:14px;background:#eef3f7;border:1px solid #d5e0e9;white-space:pre;overflow:auto;line-height:1.5;tab-size:4}code{font-family:Consolas,monospace}p code,li code{background:#edf2f5;padding:2px 4px}table{border-collapse:collapse;width:100%;margin:16px 0}th,td{border:1px solid #aebfca;padding:8px;text-align:left}th{background:#edf3f7}.table-scroll{overflow:auto}figure{margin:20px 0}figure img{display:block;width:100%;height:auto;min-width:0}figcaption{font-size:.92rem;color:#536576;margin-top:8px}details{border:1px solid #bbcbd5;padding:12px 15px;margin:18px 0}summary{cursor:pointer;color:#174c79}.python-alternative{background:#fafcfd}.code-grid{display:block}.note,.example,.core,.online-input,.contract{padding:12px 16px;background:#f3f7fa;border-left:4px solid #52738a;margin:16px 0}.sample-input,.output{background:#f8fafb}a{color:#174c79;text-underline-offset:3px}li{margin:7px 0}@media(max-width:700px){main{padding:14px}pre{padding:10px}th,td{padding:6px}}</style></head><body><main><p>Основните задачи използват малки стойности. Следващата справка помага да обясним защо имената на типовете не гарантират еднакъв диапазон и точност.</p><details class=\"extra-practice\"><summary>Допълнително: диапазон и точност на числата</summary><h3>Цели числа и ограничение на диапазона</h3><figure><img style=\"width:100%;height:auto\" src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/programming/assets/0302ee0eb49171edd085.svg\" alt=\"C# int има фиксирани граници от минус2147483648 до2147483647; Python int разширява представянето според необходимото и паметта.\"><figcaption>Еднаквото име int не означава еднакъв диапазон в двата езика.</figcaption></figure><p>Целите числа нямат дробна част: −5, 0, 12. В Python int може да нараства според необходимото и наличната памет. C# int е 32-битов тип със знак с диапазон от −2 147 483 648 до 2 147 483 647. Това е следствие от фиксирания брой битове.</p><p>Не приемай, че едно и също име int означава еднакъв диапазон в двата езика. В задачите тук избираме стойности, които се побират. За много големи числа в C# е нужен подходящ друг тип или различен подход.</p>\n<h3>Числа с дробна част</h3><p>При измервания често е нужна дробна част. В кода използваме десетична точка: <code>21.5</code>, а не <code>21,5</code>. Примерни присвоявания са <code>temperature = 21.5</code> в Python и <code>double temperature = 21.5;</code> в C#.</p><p>Тези типове използват <strong>плаваща запетая</strong> — начин за представяне на числа с ограничена точност. Много десетични дроби се пазят приблизително, а не точно. Например математическото равенство 0.1 + 0.2 = 0.3 не гарантира напълно еднакви битови резултати при пресмятане с тези типове. Не избирай типа само по начина, по който числото изглежда на екрана.</p>\n</details><details><summary>Справка</summary><p><a href=\"https://docs.python.org/3/library/stdtypes.html\">Python: вградени типове</a> · <a href=\"https://learn.microsoft.com/en-us/dotnet/csharp/fundamentals/types/\">C#: система от типове</a> · <a href=\"https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/builtin-types/integral-numeric-types\">C#: цели числа</a> · <a href=\"https://docs.python.org/3/tutorial/floatingpoint.html\">Приблизително представяне на дроби</a></p></details></main></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true
+        }
+      },
+      {
+        "id": "step-14",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Избери тип според смисъла",
+          "instruction": "<ol><li>Избери тип в използвания език за: брой ученици; средна температура; име на град; дали файлът е намерен.</li><li>Какво ще се получи при 7 + 5 и при съединяване на „7“ и „5“?</li><li>Защо кодът на артикул „0012“ е подходящ за текст?</li><li>Какъв е логическият резултат от 5 &gt; 8 и от 5 == 5?</li><li>Допълнително: чрез справката за диапазона обясни защо не всеки Python int се побира в C# int.</li></ol><p>Отговори в избрания език. Последният въпрос е допълнителен.</p>",
+          "instruction_format": "html",
+          "reference_answer": "<ol><li>C#: int за брой, double за температура, string за име, bool за намерен файл. Python: int, float, str, bool.</li><li>7+5 дава числото 12; съединяването на \"7\" и \"5\" дава текста \"75\".</li><li>Кодът \"0012\" е идентификатор; като текст запазва водещите нули и не обозначава количество за събиране.</li><li>5&gt;8 е False, а 5==5 е True.</li><li>C# int има фиксиран 32-битов диапазон със знак; Python int може да нараства според наличната памет. Например 3 000 000 000 не се побира в C# int.</li></ol>"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true,
+          "ai_feedback": false,
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "step-15",
+        "step_content": {
+          "type": "information",
+          "title": "Какво да запомниш",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><style>*{box-sizing:border-box}html{color-scheme:light}body{font-family:Arial,sans-serif;line-height:1.6;color:#202b33;background:#fff;margin:0}main{max-width:980px;margin:auto;padding:20px}p,li{overflow-wrap:anywhere}h2,h3{color:#183b56}h3{font-size:1.05rem}pre{padding:14px;background:#eef3f7;border:1px solid #d5e0e9;white-space:pre;overflow:auto;line-height:1.5;tab-size:4}code{font-family:Consolas,monospace}p code,li code{background:#edf2f5;padding:2px 4px}table{border-collapse:collapse;width:100%;margin:16px 0}th,td{border:1px solid #aebfca;padding:8px;text-align:left}th{background:#edf3f7}.table-scroll{overflow:auto}figure{margin:20px 0}figure img{display:block;width:100%;height:auto;min-width:0}figcaption{font-size:.92rem;color:#536576;margin-top:8px}details{border:1px solid #bbcbd5;padding:12px 15px;margin:18px 0}summary{cursor:pointer;color:#174c79}.python-alternative{background:#fafcfd}.code-grid{display:block}.note,.example,.core,.online-input,.contract{padding:12px 16px;background:#f3f7fa;border-left:4px solid #52738a;margin:16px 0}.sample-input,.output{background:#f8fafb}a{color:#174c79;text-underline-offset:3px}li{margin:7px 0}@media(max-width:700px){main{padding:14px}pre{padding:10px}th,td{padding:6px}}</style></head><body><main><ol><li>Типът се избира според смисъла на данните и нужните действия.</li><li>Цяло число, дробно число, текст и bool имат различна употреба.</li><li>Кавичките правят записа текст.</li><li>При C# int диапазонът е ограничен; дробните типове имат ограничена точност.</li></ol><figure><img style=\"width:100%;height:auto\" alt=\"Данни: „0042“ → Смисъл: код на артикул → Тип: string\" src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/programming/assets/55396297b2a86fb07420.svg\"><figcaption>Свържи наученото в една обща картина.</figcaption></figure></main></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true
+        }
+      }
+    ]
+  },
+  "mission_rules": {
+    "allow_back_navigation": true,
+    "show_progress_panel": true
+  }
+}

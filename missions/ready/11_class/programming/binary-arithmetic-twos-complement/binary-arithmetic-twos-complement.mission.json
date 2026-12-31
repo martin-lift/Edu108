@@ -1,0 +1,324 @@
+{
+  "mission_version": 4,
+  "mission_id": "0efba65c-1754-47ba-a705-806d68d4e275",
+  "next_mission_id": "61e47fdf-34f1-4e53-acb4-4ecbf8695a3d",
+  "mission_content": {
+    "title": "Операции с двоични числа и допълнителен код",
+    "description": "Учебна мисия с обяснения, конкретни проверки и предварително зададена обратна връзка. C# е основен език, Python е алтернатива.",
+    "class_name": "11. клас",
+    "subject": "Програмиране",
+    "category": "Бройни системи",
+    "lesson": "6. Операции с двоични числа и допълнителен код",
+    "content_format": "html",
+    "steps": [
+      {
+        "id": "step-1",
+        "step_content": {
+          "type": "information",
+          "title": "За какво е този урок?",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><style>*{box-sizing:border-box}html{color-scheme:light}body{font-family:Arial,sans-serif;line-height:1.6;color:#202b33;background:#fff;margin:0}main{max-width:980px;margin:auto;padding:20px}p,li{overflow-wrap:anywhere}h2,h3{color:#183b56}h3{font-size:1.05rem}pre{padding:14px;background:#eef3f7;border:1px solid #d5e0e9;white-space:pre;overflow:auto;line-height:1.5;tab-size:4}code{font-family:Consolas,monospace}p code,li code{background:#edf2f5;padding:2px 4px}table{border-collapse:collapse;width:100%;margin:16px 0}th,td{border:1px solid #aebfca;padding:8px;text-align:left}th{background:#edf3f7}.table-scroll{overflow:auto}figure{margin:20px 0}figure img{display:block;width:100%;height:auto;min-width:0}figcaption{font-size:.92rem;color:#536576;margin-top:8px}details{border:1px solid #bbcbd5;padding:12px 15px;margin:18px 0}summary{cursor:pointer;color:#174c79}.python-alternative{background:#fafcfd}.code-grid{display:block}.note,.example,.core,.online-input,.contract{padding:12px 16px;background:#f3f7fa;border-left:4px solid #52738a;margin:16px 0}.sample-input,.output{background:#f8fafb}a{color:#174c79;text-underline-offset:3px}li{margin:7px 0}@media(max-width:700px){main{padding:14px}pre{padding:10px}th,td{padding:6px}}</style></head><body><main><p class=\"lead\">Когато събираме по разряди, понякога пренасяме единица наляво. Ще приложим това в основа 2, после ще разгледаме ограничен брой битове и представяне на отрицателни числа.</p><p><strong>Цел:</strong> Да извършиш разрядните операции, после да различиш пренос, ограничена ширина и тълкуване със знак.</p><figure><img style=\"width:100%;height:auto\" alt=\"Разрядни действия → Математически резултат → Запазени битове → Тълкуване\" src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/programming/assets/7bbcbd4e7ef654dd8fd9.svg\"><figcaption>Проследи основната връзка в темата.</figcaption></figure></main></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true
+        }
+      },
+      {
+        "id": "step-2",
+        "step_content": {
+          "type": "information",
+          "title": "Събиране и пренос",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><style>*{box-sizing:border-box}html{color-scheme:light}body{font-family:Arial,sans-serif;line-height:1.6;color:#202b33;background:#fff;margin:0}main{max-width:980px;margin:auto;padding:20px}p,li{overflow-wrap:anywhere}h2,h3{color:#183b56}h3{font-size:1.05rem}pre{padding:14px;background:#eef3f7;border:1px solid #d5e0e9;white-space:pre;overflow:auto;line-height:1.5;tab-size:4}code{font-family:Consolas,monospace}p code,li code{background:#edf2f5;padding:2px 4px}table{border-collapse:collapse;width:100%;margin:16px 0}th,td{border:1px solid #aebfca;padding:8px;text-align:left}th{background:#edf3f7}.table-scroll{overflow:auto}figure{margin:20px 0}figure img{display:block;width:100%;height:auto;min-width:0}figcaption{font-size:.92rem;color:#536576;margin-top:8px}details{border:1px solid #bbcbd5;padding:12px 15px;margin:18px 0}summary{cursor:pointer;color:#174c79}.python-alternative{background:#fafcfd}.code-grid{display:block}.note,.example,.core,.online-input,.contract{padding:12px 16px;background:#f3f7fa;border-left:4px solid #52738a;margin:16px 0}.sample-input,.output{background:#f8fafb}a{color:#174c79;text-underline-offset:3px}li{margin:7px 0}@media(max-width:700px){main{padding:14px}pre{padding:10px}th,td{padding:6px}}</style></head><body><main><p>При сметките ще използваме и <strong>деление с остатък</strong>: за неотрицателно цяло N и положителен цял делител b намираме цяло частно q и остатък r, така че N = b × q + r, а r е от 0 до b − 1. Например 5 = 2 × 2 + 1: частното е 2, остатъкът е 1.</p><p>Събираме отдясно наляво. Основните случаи са 0+0=0, 0+1=1, 1+0=1 и 1+1=10₂. <strong>Пренос</strong> е единицата, която преминава в следващия разряд. При 1+1+1=11₂ записваме 1 и пренасяме 1.</p><div class=\"example\"><pre>  1011\n+ 0110\n------\n 10001</pre><p>В разряд 0: 1+0=1. В разряд 1: 1+1=10₂ — записваме 0 и пренасяме 1. В разряд 2: 0+1+1=10₂ — отново 0 и пренос 1. В разряд 3: 1+0+1=10₂ — 0 и нова единица вляво. Проверка: 11+6=17.</p></div><figure class=\"teaching-figure\"><img src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/programming/assets/eac2c8799fcbeb7f2dc8.svg\" alt=\"Подравнени разряди за 1011₂ + 0110₂ = 10001₂.\" loading=\"lazy\" width=\"880\"><figcaption>Събирай отдясно наляво. Преносът участва в следващия разряд.</figcaption></figure></main></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true
+        }
+      },
+      {
+        "id": "step-3",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Един разряд с три единици",
+          "instruction": "<p>В един двоичен разряд събираме 1+1 и пренесена отдясно 1. Каква цифра записваме в този разряд и какво пренасяме наляво? Обясни чрез 3=2×1+1.</p>",
+          "instruction_format": "html",
+          "reference_answer": "<p>Сборът е 3₁₀=11₂. Записваме остатъка 1 в текущия разряд и пренасяме 1 наляво. Преносът участва в следващото събиране, а не се пропуска.</p>"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true,
+          "ai_feedback": false,
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "step-4",
+        "step_content": {
+          "type": "information",
+          "title": "Изваждане на двоични числа",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><style>*{box-sizing:border-box}html{color-scheme:light}body{font-family:Arial,sans-serif;line-height:1.6;color:#202b33;background:#fff;margin:0}main{max-width:980px;margin:auto;padding:20px}p,li{overflow-wrap:anywhere}h2,h3{color:#183b56}h3{font-size:1.05rem}pre{padding:14px;background:#eef3f7;border:1px solid #d5e0e9;white-space:pre;overflow:auto;line-height:1.5;tab-size:4}code{font-family:Consolas,monospace}p code,li code{background:#edf2f5;padding:2px 4px}table{border-collapse:collapse;width:100%;margin:16px 0}th,td{border:1px solid #aebfca;padding:8px;text-align:left}th{background:#edf3f7}.table-scroll{overflow:auto}figure{margin:20px 0}figure img{display:block;width:100%;height:auto;min-width:0}figcaption{font-size:.92rem;color:#536576;margin-top:8px}details{border:1px solid #bbcbd5;padding:12px 15px;margin:18px 0}summary{cursor:pointer;color:#174c79}.python-alternative{background:#fafcfd}.code-grid{display:block}.note,.example,.core,.online-input,.contract{padding:12px 16px;background:#f3f7fa;border-left:4px solid #52738a;margin:16px 0}.sample-input,.output{background:#f8fafb}a{color:#174c79;text-underline-offset:3px}li{margin:7px 0}@media(max-width:700px){main{padding:14px}pre{padding:10px}th,td{padding:6px}}</style></head><body><main><p>Изваждаме отдясно наляво. Ако в даден разряд трябва да извадим 1 от 0, заемаме 1 от следващия разряд вляво. Заемането добавя стойност 10<sub>2</sub> към текущия разряд и намалява с 1 разряда, от който заемаме. Ако съседният разряд е 0, продължаваме наляво до първата 1. Например при 1000₂ − 0001₂ заемането преминава през двете нули; резултатът е 0111₂. В таблицата случаят 0 − 1 е показан след такова заемане.</p><div class=\"table-scroll\"><figure><img style=\"width:100%;height:auto\" alt=\"Таблица: Изваждане | Резултат | Обяснение; 0 − 0 | 0 | Няма заемане; 1 − 0 | 1 | Няма заемане; 1 − 1 | 0 | Няма заемане; 0 − 1 | 1 | Заемаме 1 отляво\" src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/programming/assets/766e7786394e87e78988.svg\"><figcaption>Сравни данните по редове и колони.</figcaption></figure></div><div class=\"example\"><p><strong>Пример: <code>1010<sub>2</sub> − 0011<sub>2</sub></code></strong></p><p>В десния разряд <code>0 − 1</code> изисква заемане. След заемането и изваждането получаваме:</p><p><code>1010<sub>2</sub> − 0011<sub>2</sub> = 0111<sub>2</sub></code>.</p><p>Проверка: <code>10 − 3 = 7</code>.</p></div></main></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true
+        }
+      },
+      {
+        "id": "step-5",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Заемане през нули",
+          "instruction": "<p>Пресметни 10000₂−00001₂. Покажи защо заемането не може да спре при първата нула вляво от единиците.</p>",
+          "instruction_format": "html",
+          "reference_answer": "<p>Заемаме от най-лявата 1, като пренасяме заемането през междинните нули. Получаваме 01111₂. Проверка: 16−1=15. Нулев разряд не може сам да даде единица, без първо да е заел отляво.</p>"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true,
+          "ai_feedback": false,
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "step-6",
+        "step_content": {
+          "type": "information",
+          "title": "Фиксиран брой битове",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><style>*{box-sizing:border-box}html{color-scheme:light}body{font-family:Arial,sans-serif;line-height:1.6;color:#202b33;background:#fff;margin:0}main{max-width:980px;margin:auto;padding:20px}p,li{overflow-wrap:anywhere}h2,h3{color:#183b56}h3{font-size:1.05rem}pre{padding:14px;background:#eef3f7;border:1px solid #d5e0e9;white-space:pre;overflow:auto;line-height:1.5;tab-size:4}code{font-family:Consolas,monospace}p code,li code{background:#edf2f5;padding:2px 4px}table{border-collapse:collapse;width:100%;margin:16px 0}th,td{border:1px solid #aebfca;padding:8px;text-align:left}th{background:#edf3f7}.table-scroll{overflow:auto}figure{margin:20px 0}figure img{display:block;width:100%;height:auto;min-width:0}figcaption{font-size:.92rem;color:#536576;margin-top:8px}details{border:1px solid #bbcbd5;padding:12px 15px;margin:18px 0}summary{cursor:pointer;color:#174c79}.python-alternative{background:#fafcfd}.code-grid{display:block}.note,.example,.core,.online-input,.contract{padding:12px 16px;background:#f3f7fa;border-left:4px solid #52738a;margin:16px 0}.sample-input,.output{background:#f8fafb}a{color:#174c79;text-underline-offset:3px}li{margin:7px 0}@media(max-width:700px){main{padding:14px}pre{padding:10px}th,td{padding:6px}}</style></head><body><main><p>Компютърът често съхранява число в поле с предварително определен брой битове — например 8 или 16. Ако използваме <em>n</em> бита за неотрицателно число, най-малката стойност е 0, а най-голямата е <code>2<sup>n</sup> − 1</code>.</p><div class=\"table-scroll\"><figure><img style=\"width:100%;height:auto\" alt=\"Таблица: Брой битове | Най-малко неотрицателно число | Най-голямо неотрицателно число; 4 | 00002 = 0 | 11112 = 15; 8 | 000000002 = 0 | 111111112 = 255\" src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/programming/assets/4b85ece7deef28e157b8.svg\"><figcaption>Сравни данните по редове и колони.</figcaption></figure></div></main></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true
+        }
+      },
+      {
+        "id": "step-7",
+        "step_content": {
+          "type": "information",
+          "title": "Препълване (overflow)",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><style>*{box-sizing:border-box}html{color-scheme:light}body{font-family:Arial,sans-serif;line-height:1.6;color:#202b33;background:#fff;margin:0}main{max-width:980px;margin:auto;padding:20px}p,li{overflow-wrap:anywhere}h2,h3{color:#183b56}h3{font-size:1.05rem}pre{padding:14px;background:#eef3f7;border:1px solid #d5e0e9;white-space:pre;overflow:auto;line-height:1.5;tab-size:4}code{font-family:Consolas,monospace}p code,li code{background:#edf2f5;padding:2px 4px}table{border-collapse:collapse;width:100%;margin:16px 0}th,td{border:1px solid #aebfca;padding:8px;text-align:left}th{background:#edf3f7}.table-scroll{overflow:auto}figure{margin:20px 0}figure img{display:block;width:100%;height:auto;min-width:0}figcaption{font-size:.92rem;color:#536576;margin-top:8px}details{border:1px solid #bbcbd5;padding:12px 15px;margin:18px 0}summary{cursor:pointer;color:#174c79}.python-alternative{background:#fafcfd}.code-grid{display:block}.note,.example,.core,.online-input,.contract{padding:12px 16px;background:#f3f7fa;border-left:4px solid #52738a;margin:16px 0}.sample-input,.output{background:#f8fafb}a{color:#174c79;text-underline-offset:3px}li{margin:7px 0}@media(max-width:700px){main{padding:14px}pre{padding:10px}th,td{padding:6px}}</style></head><body><main><p>Препълване възниква, когато математическият резултат не може да се представи с избрания брой битове. При 4-битови неотрицателни числа максималната стойност е 15.</p><div class=\"example\"><p><code>1111<sub>2</sub> + 0001<sub>2</sub> = 10000<sub>2</sub></code></p><p>Резултатът изисква 5 бита. Ако се съхраняват само 4 бита, остава <code>0000</code>, а единицата, излязла вляво, се нарича пренос (carry-out). Резултатът не е равен на математическата сума 16 — информацията е загубена в 4-битовото поле.</p></div><p><strong>Число със знак</strong> е представяне, което допуска и отрицателни стойности. <strong>Диапазон</strong> е интервалът от най-малката до най-голямата допустима стойност. При числа без знак преносът извън най-левия разряд показва, че резултатът е над максимума. При числа със знак препълването се определя спрямо допустимия диапазон със знак и не е винаги същото като преноса.</p><figure><img style=\"width:100%;height:auto\" alt=\"Опорни понятия: Число със знак; Диапазон\" src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/programming/assets/f216faf9aec033c211f2.svg\"><figcaption>Свържи опорните понятия с обяснението.</figcaption></figure></main></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true
+        }
+      },
+      {
+        "id": "step-8",
+        "step_content": {
+          "type": "multiple_choice",
+          "title": "Какво остава в четири бита?",
+          "instruction": "<p>Без знак, с четири бита, събираме 1111₂ + 0001₂. Кои обяснения са верни?</p><p>Избери всички верни твърдения.</p>",
+          "instruction_format": "html",
+          "options": [
+            {
+              "id": "option-1",
+              "text": "Математическият резултат е 16."
+            },
+            {
+              "id": "option-2",
+              "text": "За пълния резултат са нужни пет бита."
+            },
+            {
+              "id": "option-3",
+              "text": "В четирибитовото поле остават 0000."
+            },
+            {
+              "id": "option-4",
+              "text": "Най-голямата представима стойност без знак е 15."
+            },
+            {
+              "id": "option-5",
+              "text": "Запазеното 0000 означава, че математическата сума е 0."
+            },
+            {
+              "id": "option-6",
+              "text": "Преносът извън полето доказва един и същ вид препълване при всяко тълкуване със знак."
+            }
+          ],
+          "correct_option_ids": [
+            "option-1",
+            "option-2",
+            "option-3",
+            "option-4"
+          ],
+          "feedback": "Сумата е 10000₂ = 16. Тя не се побира в четири бита без знак. Запазените четири десни бита са 0000, но това не променя математическата сума. При числа със знак се проверява техният допустим диапазон."
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true
+        }
+      },
+      {
+        "id": "step-9",
+        "step_content": {
+          "type": "information",
+          "title": "Отрицателни числа с допълнителен код (two’s complement)",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><style>*{box-sizing:border-box}html{color-scheme:light}body{font-family:Arial,sans-serif;line-height:1.6;color:#202b33;background:#fff;margin:0}main{max-width:980px;margin:auto;padding:20px}p,li{overflow-wrap:anywhere}h2,h3{color:#183b56}h3{font-size:1.05rem}pre{padding:14px;background:#eef3f7;border:1px solid #d5e0e9;white-space:pre;overflow:auto;line-height:1.5;tab-size:4}code{font-family:Consolas,monospace}p code,li code{background:#edf2f5;padding:2px 4px}table{border-collapse:collapse;width:100%;margin:16px 0}th,td{border:1px solid #aebfca;padding:8px;text-align:left}th{background:#edf3f7}.table-scroll{overflow:auto}figure{margin:20px 0}figure img{display:block;width:100%;height:auto;min-width:0}figcaption{font-size:.92rem;color:#536576;margin-top:8px}details{border:1px solid #bbcbd5;padding:12px 15px;margin:18px 0}summary{cursor:pointer;color:#174c79}.python-alternative{background:#fafcfd}.code-grid{display:block}.note,.example,.core,.online-input,.contract{padding:12px 16px;background:#f3f7fa;border-left:4px solid #52738a;margin:16px 0}.sample-input,.output{background:#f8fafb}a{color:#174c79;text-underline-offset:3px}li{margin:7px 0}@media(max-width:700px){main{padding:14px}pre{padding:10px}th,td{padding:6px}}</style></head><body><main><p> Допълнителният код е широко използван начин за записване на отрицателни цели числа. При <em>n</em> бита най-левият бит участва като знак: в този запис 0 означава неотрицателно число, а 1 — отрицателно. За да разчетем отрицателен запис, обръщаме всички битове и прибавяме 1: така получаваме големината на числото, пред която поставяме минус. При обръщането 0 става 1, а 1 става 0.</p><div class=\"example\"><p><strong>Пример: представяне на −5 с 4 бита.</strong></p><ol><li>Записваме +5: <code>0101</code>.</li><li>Обръщаме битовете: <code>1010</code>.</li><li>Прибавяме 1: <code>1010 + 0001 = 1011</code>.</li></ol><p>Следователно <code>−5</code> се записва като <code>1011</code> в 4-битов допълнителен код.</p></div><p>С <em>n</em> бита допълнителният код представя стойности от <code>−2<sup>n−1</sup></code> до <code>2<sup>n−1</sup> − 1</code>. Например с 4 бита диапазонът е от −8 до +7. Понеже диапазонът е ограничен, и при числа със знак може да има препълване.</p><figure><img style=\"width:100%;height:auto\" alt=\"Опорни понятия: Отрицателни числа с допълнителен код (two’s complement); Допълнителният код е широко използван начин за записване на отрицателни цели числа. При n бита най-левият бит участва като знак: в този запис 0 означа…\" src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/programming/assets/7ea68ea2b1d2ea4d1f7a.svg\"><figcaption>Свържи опорните понятия с обяснението.</figcaption></figure></main></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true
+        }
+      },
+      {
+        "id": "step-10",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Получи отрицателен запис",
+          "instruction": "<p>Представи −2 с 4-битов допълнителен код. Покажи положителния запис, обръщането и последното действие.</p>",
+          "instruction_format": "html",
+          "reference_answer": "<p>+2 е 0010. Обръщаме всички битове: 1101. Прибавяме 1: 1110. Следователно −2 е 1110 в четирибитов допълнителен код. Самото обръщане не е достатъчно.</p>"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true,
+          "ai_feedback": false,
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "step-11",
+        "step_content": {
+          "type": "information",
+          "title": "Как разчитаме допълнителния код?",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><style>*{box-sizing:border-box}html{color-scheme:light}body{font-family:Arial,sans-serif;line-height:1.6;color:#202b33;background:#fff;margin:0}main{max-width:980px;margin:auto;padding:20px}p,li{overflow-wrap:anywhere}h2,h3{color:#183b56}h3{font-size:1.05rem}pre{padding:14px;background:#eef3f7;border:1px solid #d5e0e9;white-space:pre;overflow:auto;line-height:1.5;tab-size:4}code{font-family:Consolas,monospace}p code,li code{background:#edf2f5;padding:2px 4px}table{border-collapse:collapse;width:100%;margin:16px 0}th,td{border:1px solid #aebfca;padding:8px;text-align:left}th{background:#edf3f7}.table-scroll{overflow:auto}figure{margin:20px 0}figure img{display:block;width:100%;height:auto;min-width:0}figcaption{font-size:.92rem;color:#536576;margin-top:8px}details{border:1px solid #bbcbd5;padding:12px 15px;margin:18px 0}summary{cursor:pointer;color:#174c79}.python-alternative{background:#fafcfd}.code-grid{display:block}.note,.example,.core,.online-input,.contract{padding:12px 16px;background:#f3f7fa;border-left:4px solid #52738a;margin:16px 0}.sample-input,.output{background:#f8fafb}a{color:#174c79;text-underline-offset:3px}li{margin:7px 0}@media(max-width:700px){main{padding:14px}pre{padding:10px}th,td{padding:6px}}</style></head><body><main><p>Първо уточняваме ширината и тълкуването. За 4 бита без знак 1011₂ означава 11. В 4-битов допълнителен код левият разряд има тежест −8, а останалите — 4, 2 и 1. Така 1011 означава −8+0+2+1=−5. Не разглеждай левия бит като отделен знак пред обикновена положителна стойност.</p><div class=\"example\"><p>Събиране на +5 и −5 с 4 бита: 0101 + 1011 = 10000. Запазваме четирите десни бита: 0000. Резултатът 0 е в диапазона −8…7. Преносът извън полето сам по себе си не означава препълване при числа със знак.</p><p>При +7 + 1: 0111 + 0001 = 1000. Ако тълкуваме 1000 в допълнителен код, получаваме −8, а не 8. Има препълване, защото +8 е извън диапазона.</p></div><figure><img style=\"width:100%;height:auto\" alt=\"Опорни понятия: Как разчитаме допълнителния код?; Първо уточняваме ширината и тълкуването. За 4 бита без знак 1011₂ означава 11. В 4-битов допълнителен код левият разряд има тежест −8, а останалите — …\" src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/programming/assets/7624c493988659b559fb.svg\"><figcaption>Свържи опорните понятия с обяснението.</figcaption></figure></main></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true
+        }
+      },
+      {
+        "id": "step-12",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Едни битове, две тълкувания",
+          "instruction": "<p>Записът е 1001 с ширина 4 бита. Разчети го без знак и в допълнителен код, като използваш тежестта на левия разряд.</p>",
+          "instruction_format": "html",
+          "reference_answer": "<p>Без знак: 8+1=9. В четирибитов допълнителен код левият разряд има тежест −8, затова −8+1=−7. Битовете са едни и същи; тълкуването и ширината определят стойността.</p>"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true,
+          "ai_feedback": false,
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "step-13",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Упражнения — задача 1",
+          "instruction": "<p>Пресметни 1101₂ + 0011₂ без ограничение до 4 бита.</p>",
+          "instruction_format": "html",
+          "reference_answer": "<p>10000₂ = 16₁₀.</p>"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true,
+          "ai_feedback": false,
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "step-14",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Упражнения — задача 2",
+          "instruction": "<p>Пресметни 1100₂ − 0101₂.</p>",
+          "instruction_format": "html",
+          "reference_answer": "<p>0111₂ = 7₁₀.</p>"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true,
+          "ai_feedback": false,
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "step-15",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Упражнения — задача 3",
+          "instruction": "<p>Запиши −6 в 4-битов допълнителен код.</p>",
+          "instruction_format": "html",
+          "reference_answer": "<p>0110 → 1001 → 1010.</p>"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true,
+          "ai_feedback": false,
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "step-16",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Упражнения — задача 4",
+          "instruction": "<p>Каква стойност има 1111 без знак и в 4-битов допълнителен код?</p>",
+          "instruction_format": "html",
+          "reference_answer": "<p>15 без знак; −1 със знак.</p>"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true,
+          "ai_feedback": false,
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "step-17",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Упражнения — задача 5",
+          "instruction": "<p>Има ли препълване при +6 + 3 в 4-битов допълнителен код?</p>",
+          "instruction_format": "html",
+          "reference_answer": "<p>Да: 9 е над максимума 7; останалите битове 1001 биха означавали −7.</p>"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true,
+          "ai_feedback": false,
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "step-18",
+        "step_content": {
+          "type": "information",
+          "title": "Какво да запомниш",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><style>*{box-sizing:border-box}html{color-scheme:light}body{font-family:Arial,sans-serif;line-height:1.6;color:#202b33;background:#fff;margin:0}main{max-width:980px;margin:auto;padding:20px}p,li{overflow-wrap:anywhere}h2,h3{color:#183b56}h3{font-size:1.05rem}pre{padding:14px;background:#eef3f7;border:1px solid #d5e0e9;white-space:pre;overflow:auto;line-height:1.5;tab-size:4}code{font-family:Consolas,monospace}p code,li code{background:#edf2f5;padding:2px 4px}table{border-collapse:collapse;width:100%;margin:16px 0}th,td{border:1px solid #aebfca;padding:8px;text-align:left}th{background:#edf3f7}.table-scroll{overflow:auto}figure{margin:20px 0}figure img{display:block;width:100%;height:auto;min-width:0}figcaption{font-size:.92rem;color:#536576;margin-top:8px}details{border:1px solid #bbcbd5;padding:12px 15px;margin:18px 0}summary{cursor:pointer;color:#174c79}.python-alternative{background:#fafcfd}.code-grid{display:block}.note,.example,.core,.online-input,.contract{padding:12px 16px;background:#f3f7fa;border-left:4px solid #52738a;margin:16px 0}.sample-input,.output{background:#f8fafb}a{color:#174c79;text-underline-offset:3px}li{margin:7px 0}@media(max-width:700px){main{padding:14px}pre{padding:10px}th,td{padding:6px}}</style></head><body><main><ol><li>Събираме и изваждаме отдясно наляво.</li><li>Преносът и заемането участват в следващия разряд.</li><li>Фиксираната ширина ограничава представимите стойности.</li><li>Едни битове могат да имат различно тълкуване със и без знак.</li><li>Преносът и препълването при числа със знак не са едно и също.</li></ol><figure><img style=\"width:100%;height:auto\" alt=\"Разрядни действия → Математически резултат → Запазени битове → Тълкуване\" src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/programming/assets/7bbcbd4e7ef654dd8fd9.svg\"><figcaption>Свържи наученото в една обща картина.</figcaption></figure></main></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true
+        }
+      }
+    ]
+  },
+  "mission_rules": {
+    "allow_back_navigation": true,
+    "show_progress_panel": true
+  }
+}

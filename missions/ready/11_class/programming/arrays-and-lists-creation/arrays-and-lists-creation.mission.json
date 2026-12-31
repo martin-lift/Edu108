@@ -1,0 +1,234 @@
+{
+  "mission_version": 4,
+  "mission_id": "99dad7c9-87a8-4db4-be52-235d298d0276",
+  "next_mission_id": "d4428991-b413-4131-9859-3f6e949eed2c",
+  "mission_content": {
+    "title": "Едномерни масиви и списъци. Предназначение и създаване",
+    "description": "Учебна мисия с обяснения, конкретни проверки и предварително зададена обратна връзка. C# е основен език, Python е алтернатива.",
+    "class_name": "11. клас",
+    "subject": "Програмиране",
+    "category": "Основи на програмирането",
+    "lesson": "59. Едномерни масиви и списъци. Предназначение и създаване",
+    "content_format": "html",
+    "steps": [
+      {
+        "id": "step-1",
+        "step_content": {
+          "type": "information",
+          "title": "За какво е този урок?",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><style>*{box-sizing:border-box}html{color-scheme:light}body{font-family:Arial,sans-serif;line-height:1.6;color:#202b33;background:#fff;margin:0}main{max-width:980px;margin:auto;padding:20px}p,li{overflow-wrap:anywhere}h2,h3{color:#183b56}h3{font-size:1.05rem}pre{padding:14px;background:#eef3f7;border:1px solid #d5e0e9;white-space:pre;overflow:auto;line-height:1.5;tab-size:4}code{font-family:Consolas,monospace}p code,li code{background:#edf2f5;padding:2px 4px}table{border-collapse:collapse;width:100%;margin:16px 0}th,td{border:1px solid #aebfca;padding:8px;text-align:left}th{background:#edf3f7}.table-scroll{overflow:auto}figure{margin:20px 0}figure img{display:block;width:100%;height:auto;min-width:0}figcaption{font-size:.92rem;color:#536576;margin-top:8px}details{border:1px solid #bbcbd5;padding:12px 15px;margin:18px 0}summary{cursor:pointer;color:#174c79}.python-alternative{background:#fafcfd}.code-grid{display:block}.note,.example,.core,.online-input,.contract{padding:12px 16px;background:#f3f7fa;border-left:4px solid #52738a;margin:16px 0}.sample-input,.output{background:#f8fafb}a{color:#174c79;text-underline-offset:3px}li{margin:7px 0}@media(max-width:700px){main{padding:14px}pre{padding:10px}th,td{padding:6px}}</style></head><body><main><p class=\"lead\">Досега обработвахме входните стойности веднага и пазехме само обобщения. Когато трябва да използваме данните отново, е удобно да съхраним цяла поредица под общо име.</p><aside class=\"online-lab\" aria-label=\"Работа онлайн\"><p><strong>Основна работа:</strong> <a href=\"https://dotnetfiddle.net/\">C# — .NET Fiddle</a>. <strong>Алтернатива:</strong> <a href=\"https://www.programiz.com/python-programming/online-compiler/\">Python — Programiz</a>.</p><details><summary>Как да изпълниш пример</summary><p>Замени целия код в съответния редактор с примера за избрания език и натисни Run. В .NET Fiddle избери Language: C#, Project Type: Console, съвременна .NET версия и Auto Run: No. Примерите използват кратък C# запис; не ги вмъквай в предварителния Main. В Programiz използвай main.py и Output. При вход въвеждай всяка стойност в конзолата на отделен ред с Enter.</p></details></aside><p><strong>Цел:</strong> Да решиш кога е необходимо да запазиш цялата поредица.</p><figure><img style=\"width:100%;height:auto\" alt=\"Измервания → Запазени клетки → Повторно използване\" src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/programming/assets/a8218cf1d8da77c65730.svg\"><figcaption>Проследи основната връзка в темата.</figcaption></figure></main></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true
+        }
+      },
+      {
+        "id": "step-2",
+        "step_content": {
+          "type": "information",
+          "title": "Елемент, индекс и дължина",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><style>*{box-sizing:border-box}html{color-scheme:light}body{font-family:Arial,sans-serif;line-height:1.6;color:#202b33;background:#fff;margin:0}main{max-width:980px;margin:auto;padding:20px}p,li{overflow-wrap:anywhere}h2,h3{color:#183b56}h3{font-size:1.05rem}pre{padding:14px;background:#eef3f7;border:1px solid #d5e0e9;white-space:pre;overflow:auto;line-height:1.5;tab-size:4}code{font-family:Consolas,monospace}p code,li code{background:#edf2f5;padding:2px 4px}table{border-collapse:collapse;width:100%;margin:16px 0}th,td{border:1px solid #aebfca;padding:8px;text-align:left}th{background:#edf3f7}.table-scroll{overflow:auto}figure{margin:20px 0}figure img{display:block;width:100%;height:auto;min-width:0}figcaption{font-size:.92rem;color:#536576;margin-top:8px}details{border:1px solid #bbcbd5;padding:12px 15px;margin:18px 0}summary{cursor:pointer;color:#174c79}.python-alternative{background:#fafcfd}.code-grid{display:block}.note,.example,.core,.online-input,.contract{padding:12px 16px;background:#f3f7fa;border-left:4px solid #52738a;margin:16px 0}.sample-input,.output{background:#f8fafb}a{color:#174c79;text-underline-offset:3px}li{margin:7px 0}@media(max-width:700px){main{padding:14px}pre{padding:10px}th,td{padding:6px}}</style></head><body><main><p>Запазваме трите измервания 4, 7, 2 като отделни клетки. Така можем да ги покажем отново, а не само да използваме сумата 13.</p><div class=\"table-scroll\"><figure><img style=\"width:100%;height:auto\" alt=\"Таблица: Запазени стойности | 4 | 7 | 2\" src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/programming/assets/7113ad82730929c1d079.svg\"><figcaption>Сравни данните по редове и колони.</figcaption></figure></div><p><strong>Елемент</strong> е една стойност в поредицата. <strong>Индекс</strong> е номерът на позицията, а <strong>дължина</strong> — броят елементи. Едномерна структура има една редица от позиции. В C# ще използваме едномерен масив, а в Python — списък.</p><p>Списъкът запазва реда и допуска повторени стойности. Масивът също пази стойностите по позиции. Те са различни структури, въпреки че много от началните алгоритми върху тях са еднакви.</p></main></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true
+        }
+      },
+      {
+        "id": "step-3",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Сумата не пази всеки елемент",
+          "instruction": "<p>Поредиците [4, 7, 2] и [5, 5, 3] имат еднаква сума 13. Ако запазим само сумата, можем ли по-късно да покажем стойността на индекс 1 за първоначалната поредица? Какво трябва да съхраним?</p>",
+          "instruction_format": "html",
+          "reference_answer": "<p>Не. Сумата 13 не показва дали стойността на индекс 1 е била 7 или 5. Трябва да пазим отделните елементи по реда им в масив/списък. Индекс 1 избира втората позиция; в първата поредица тя съдържа 7.</p>"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true,
+          "ai_feedback": false,
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "step-4",
+        "step_content": {
+          "type": "information",
+          "title": "Създай поредица и празна структура",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><style>*{box-sizing:border-box}html{color-scheme:light}body{font-family:Arial,sans-serif;line-height:1.6;color:#202b33;background:#fff;margin:0}main{max-width:980px;margin:auto;padding:20px}p,li{overflow-wrap:anywhere}h2,h3{color:#183b56}h3{font-size:1.05rem}pre{padding:14px;background:#eef3f7;border:1px solid #d5e0e9;white-space:pre;overflow:auto;line-height:1.5;tab-size:4}code{font-family:Consolas,monospace}p code,li code{background:#edf2f5;padding:2px 4px}table{border-collapse:collapse;width:100%;margin:16px 0}th,td{border:1px solid #aebfca;padding:8px;text-align:left}th{background:#edf3f7}.table-scroll{overflow:auto}figure{margin:20px 0}figure img{display:block;width:100%;height:auto;min-width:0}figcaption{font-size:.92rem;color:#536576;margin-top:8px}details{border:1px solid #bbcbd5;padding:12px 15px;margin:18px 0}summary{cursor:pointer;color:#174c79}.python-alternative{background:#fafcfd}.code-grid{display:block}.note,.example,.core,.online-input,.contract{padding:12px 16px;background:#f3f7fa;border-left:4px solid #52738a;margin:16px 0}.sample-input,.output{background:#f8fafb}a{color:#174c79;text-underline-offset:3px}li{margin:7px 0}@media(max-width:700px){main{padding:14px}pre{padding:10px}th,td{padding:6px}}</style></head><body><main><p>Квадратните скоби с изброени стойности създават Python списък. C# int[] означава масив от цели числа; new създава масива. <code>len(...)</code> е функция за дължината на Python списъка. В C# <strong>свойство</strong> е именувана характеристика; тук я прочитаме чрез точка след името на масива. Свойството <code>values.Length</code> дава броя елементи на масива. Length няма скоби за извикване.</p><div class=\"code-grid main-language\"><div><h3>C#</h3><pre><code data-language=\"csharp\">using System;\n\nint[] values = new int[] { 4, 7, 2 };\nint[] empty = new int[0];\nConsole.WriteLine(values.Length);\nConsole.WriteLine(empty.Length);</code></pre></div></div><details class=\"python-alternative\"><summary>Алтернатива: Python</summary><pre><code data-language=\"python\">values = [4, 7, 2]\nempty = []\nprint(len(values))\nprint(len(empty))</code></pre></details><p><strong>Изход на програмата (Python и C#):</strong></p><pre class=\"output\">3\n0</pre><details class=\"python-alternative\"><summary>Сравнение с Python списък</summary><div class=\"table-scroll\"><figure><img style=\"width:100%;height:auto\" alt=\"Таблица: Особеност | Python list | C# int[]; Ред на елементите | Запазва се | Запазва се; Повторени стойности | Допустими | Допустими; Тип на стойностите | Може да е различен, но тук използваме само int | Всички елементи са int; Дължина | Може да се променя | Фиксирана за създадения масив\" src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/programming/assets/71a2f2a14cd55c646949.svg\"><figcaption>Сравни данните по редове и колони.</figcaption></figure></div><p>Python списъкът може да расте чрез добавяне, което ще използваме при въвеждането. C# масивът се създава с определена дължина; промяната на съдържание не променя автоматично дължината.</p></details></main></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true
+        }
+      },
+      {
+        "id": "step-5",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Проследи конкретния вариант",
+          "instruction": "<p>Проследи този вариант, преди да го изпълниш. Запиши точните изходни редове и обясни кои промени или проверки ги получават.</p><p><strong>C#:</strong></p><pre><code data-language=\"csharp\">using System;\n\nint[] values = new int[] { 4, 7, 2, 0 };\nint[] empty = new int[0];\nConsole.WriteLine(values.Length);\nConsole.WriteLine(empty.Length);</code></pre><details><summary>Алтернатива: Python</summary><pre><code data-language=\"python\">values = [4, 7, 2, 0]\nempty = []\nprint(len(values))\nprint(len(empty))</code></pre></details><p>Няма вход от клавиатурата.</p>",
+          "instruction_format": "html",
+          "reference_answer": "<p><strong>Очакван изход:</strong></p><pre>4\n0</pre><p>В първата структура вече има четири позиции, включително последната нула. Празната структура остава с дължина 0.</p>"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true,
+          "ai_feedback": false,
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "step-6",
+        "step_content": {
+          "type": "information",
+          "title": "Кога е нужна цялата поредица?",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><style>*{box-sizing:border-box}html{color-scheme:light}body{font-family:Arial,sans-serif;line-height:1.6;color:#202b33;background:#fff;margin:0}main{max-width:980px;margin:auto;padding:20px}p,li{overflow-wrap:anywhere}h2,h3{color:#183b56}h3{font-size:1.05rem}pre{padding:14px;background:#eef3f7;border:1px solid #d5e0e9;white-space:pre;overflow:auto;line-height:1.5;tab-size:4}code{font-family:Consolas,monospace}p code,li code{background:#edf2f5;padding:2px 4px}table{border-collapse:collapse;width:100%;margin:16px 0}th,td{border:1px solid #aebfca;padding:8px;text-align:left}th{background:#edf3f7}.table-scroll{overflow:auto}figure{margin:20px 0}figure img{display:block;width:100%;height:auto;min-width:0}figcaption{font-size:.92rem;color:#536576;margin-top:8px}details{border:1px solid #bbcbd5;padding:12px 15px;margin:18px 0}summary{cursor:pointer;color:#174c79}.python-alternative{background:#fafcfd}.code-grid{display:block}.note,.example,.core,.online-input,.contract{padding:12px 16px;background:#f3f7fa;border-left:4px solid #52738a;margin:16px 0}.sample-input,.output{background:#f8fafb}a{color:#174c79;text-underline-offset:3px}li{margin:7px 0}@media(max-width:700px){main{padding:14px}pre{padding:10px}th,td{padding:6px}}</style></head><body><main><p>За еднократно намиране на сума е достатъчна натрупваща променлива. За повторно показване, промяна на определен елемент или търсене след приключване на входа е нужна запазена структура. Изборът следва какво ще правим по-късно с данните.</p><p>Не бъркай празен списък с масив от три нули: първият има дължина 0, а вторият — 3 и съдържа действителни стойности. Индексът ще ни позволява да избираме конкретна позиция.</p><figure><img style=\"width:100%;height:auto\" alt=\"Опорни понятия: Кога е нужна цялата поредица?; За еднократно намиране на сума е достатъчна натрупваща променлива. За повторно показване, промяна на определен елемент или търсене след приключване на…\" src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/programming/assets/b9bccb316601e7edb6ef.svg\"><figcaption>Свържи опорните понятия с обяснението.</figcaption></figure><details><summary>Справка за конструкциите</summary><p><a href=\"https://docs.python.org/3/tutorial/datastructures.html\">Python: официална документация</a> · <a href=\"https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/builtin-types/arrays\">C#: официална документация</a></p></details></main></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true
+        }
+      },
+      {
+        "id": "step-7",
+        "step_content": {
+          "type": "multiple_choice",
+          "title": "Избери какво да съхраниш",
+          "instruction": "<p>Кога запазените елементи са полезни?</p><p>Избери всички верни твърдения.</p>",
+          "instruction_format": "html",
+          "options": [
+            {
+              "id": "option-1",
+              "text": "Когато ще ги покажем отново след входа."
+            },
+            {
+              "id": "option-2",
+              "text": "Когато ще променим определен елемент."
+            },
+            {
+              "id": "option-3",
+              "text": "Когато ще търсим сред тях след приключване на четенето."
+            },
+            {
+              "id": "option-4",
+              "text": "За еднократно намиране на сума може да стигне натрупваща променлива."
+            },
+            {
+              "id": "option-5",
+              "text": "Сумата определя еднозначно всяка първоначална стойност."
+            },
+            {
+              "id": "option-6",
+              "text": "Празен списък и масив от три нули имат еднаква дължина."
+            }
+          ],
+          "correct_option_ids": [
+            "option-1",
+            "option-2",
+            "option-3",
+            "option-4"
+          ],
+          "feedback": "Съхранението се избира според следващите действия. Сумата е обобщение и не възстановява цялата поредица. Празната структура е с дължина 0, а трите нули са три елемента."
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true
+        }
+      },
+      {
+        "id": "step-8",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Самостоятелни задачи — задача 1",
+          "instruction": "<p>Създай поредица от 5, 5, 0 и покажи дължината.</p>",
+          "instruction_format": "html",
+          "reference_answer": "<p>Двете срещания на 5 заемат две различни позиции. Показваме броя позиции, а не броя различни стойности.</p><p><strong>C#:</strong></p><pre><code data-language=\"csharp\">using System;\nint[] values = new int[] { 5, 5, 0 };\nConsole.WriteLine(values.Length);</code></pre><details><summary>Алтернатива: Python</summary><pre><code data-language=\"python\">values = [5, 5, 0]\nprint(len(values))</code></pre></details><p><strong>Самопроверка:</strong> Точният изход е 3.</p>"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true,
+          "ai_feedback": false,
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "step-9",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Самостоятелни задачи — задача 2",
+          "instruction": "<p>Каква е дължината на празната структура?</p>",
+          "instruction_format": "html",
+          "reference_answer": "<p>0.</p>"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true,
+          "ai_feedback": false,
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "step-10",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Самостоятелни задачи — задача 3",
+          "instruction": "<p>Защо повторенията не се премахват автоматично?</p>",
+          "instruction_format": "html",
+          "reference_answer": "<p>Всяка позиция пази своя елемент; не се изисква стойностите на различните позиции да са различни.</p>"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true,
+          "ai_feedback": false,
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "step-11",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Самостоятелни задачи — задача 4",
+          "instruction": "<p>За намиране на сума само веднъж задължителен ли е масив?</p>",
+          "instruction_format": "html",
+          "reference_answer": "<p>Не, може да се натрупва при прочитане.</p>"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true,
+          "ai_feedback": false,
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "step-12",
+        "step_content": {
+          "type": "information",
+          "title": "Какво да запомниш",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><style>*{box-sizing:border-box}html{color-scheme:light}body{font-family:Arial,sans-serif;line-height:1.6;color:#202b33;background:#fff;margin:0}main{max-width:980px;margin:auto;padding:20px}p,li{overflow-wrap:anywhere}h2,h3{color:#183b56}h3{font-size:1.05rem}pre{padding:14px;background:#eef3f7;border:1px solid #d5e0e9;white-space:pre;overflow:auto;line-height:1.5;tab-size:4}code{font-family:Consolas,monospace}p code,li code{background:#edf2f5;padding:2px 4px}table{border-collapse:collapse;width:100%;margin:16px 0}th,td{border:1px solid #aebfca;padding:8px;text-align:left}th{background:#edf3f7}.table-scroll{overflow:auto}figure{margin:20px 0}figure img{display:block;width:100%;height:auto;min-width:0}figcaption{font-size:.92rem;color:#536576;margin-top:8px}details{border:1px solid #bbcbd5;padding:12px 15px;margin:18px 0}summary{cursor:pointer;color:#174c79}.python-alternative{background:#fafcfd}.code-grid{display:block}.note,.example,.core,.online-input,.contract{padding:12px 16px;background:#f3f7fa;border-left:4px solid #52738a;margin:16px 0}.sample-input,.output{background:#f8fafb}a{color:#174c79;text-underline-offset:3px}li{margin:7px 0}@media(max-width:700px){main{padding:14px}pre{padding:10px}th,td{padding:6px}}</style></head><body><main><ol><li>Поредицата пази отделни стойности.</li><li>Елемент, индекс и дължина са различни.</li><li>Повторенията са допустими.</li><li>Избери съхранение според бъдещото действие.</li></ol><figure><img style=\"width:100%;height:auto\" alt=\"Измервания → Запазени клетки → Повторно използване\" src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/programming/assets/a8218cf1d8da77c65730.svg\"><figcaption>Свържи наученото в една обща картина.</figcaption></figure></main></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true
+        }
+      }
+    ]
+  },
+  "mission_rules": {
+    "allow_back_navigation": true,
+    "show_progress_panel": true
+  }
+}

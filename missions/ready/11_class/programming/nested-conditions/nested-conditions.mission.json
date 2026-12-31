@@ -1,0 +1,212 @@
+{
+  "mission_version": 4,
+  "mission_id": "e0eb6ad5-8b30-4f16-b6dd-e6b37299f08c",
+  "next_mission_id": "12a12646-a4f0-4479-9220-15e27653662e",
+  "mission_content": {
+    "title": "Вложени условни конструкции",
+    "description": "Учебна мисия с обяснения, конкретни проверки и предварително зададена обратна връзка. C# е основен език, Python е алтернатива.",
+    "class_name": "11. клас",
+    "subject": "Програмиране",
+    "category": "Основи на програмирането",
+    "lesson": "37. Вложени условни конструкции",
+    "content_format": "html",
+    "steps": [
+      {
+        "id": "step-1",
+        "step_content": {
+          "type": "information",
+          "title": "За какво е този урок?",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><style>*{box-sizing:border-box}html{color-scheme:light}body{font-family:Arial,sans-serif;line-height:1.6;color:#202b33;background:#fff;margin:0}main{max-width:980px;margin:auto;padding:20px}p,li{overflow-wrap:anywhere}h2,h3{color:#183b56}h3{font-size:1.05rem}pre{padding:14px;background:#eef3f7;border:1px solid #d5e0e9;white-space:pre;overflow:auto;line-height:1.5;tab-size:4}code{font-family:Consolas,monospace}p code,li code{background:#edf2f5;padding:2px 4px}table{border-collapse:collapse;width:100%;margin:16px 0}th,td{border:1px solid #aebfca;padding:8px;text-align:left}th{background:#edf3f7}.table-scroll{overflow:auto}figure{margin:20px 0}figure img{display:block;width:100%;height:auto;min-width:0}figcaption{font-size:.92rem;color:#536576;margin-top:8px}details{border:1px solid #bbcbd5;padding:12px 15px;margin:18px 0}summary{cursor:pointer;color:#174c79}.python-alternative{background:#fafcfd}.code-grid{display:block}.note,.example,.core,.online-input,.contract{padding:12px 16px;background:#f3f7fa;border-left:4px solid #52738a;margin:16px 0}.sample-input,.output{background:#f8fafb}a{color:#174c79;text-underline-offset:3px}li{margin:7px 0}@media(max-width:700px){main{padding:14px}pre{padding:10px}th,td{padding:6px}}</style></head><body><main><p class=\"lead\">Ще правим втора проверка само по пътя, по който тя има смисъл.</p><aside class=\"online-lab\" aria-label=\"Работа онлайн\"><p><strong>Основна работа:</strong> <a href=\"https://dotnetfiddle.net/\">C# — .NET Fiddle</a>. <strong>Алтернатива:</strong> <a href=\"https://www.programiz.com/python-programming/online-compiler/\">Python — Programiz</a>.</p><details><summary>Как да изпълниш пример</summary><p>Замени целия код в съответния редактор с примера за избрания език и натисни Run. В .NET Fiddle избери Language: C#, Project Type: Console, съвременна .NET версия и Auto Run: No. Примерите използват кратък C# запис; не ги вмъквай в предварителния Main. В Programiz използвай main.py и Output. При вход въвеждай всяка стойност в конзолата на отделен ред с Enter.</p></details></aside><p><strong>Опитай първо:</strong> Първо допускаме само неотрицателни числа. Нужно ли е да проверяваме четността на −1 в тази задача?</p><figure><img style=\"width:100%;height:auto\" alt=\"n = −1 → n &gt;= 0 е False → Вътрешният if се пропуска\" src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/programming/assets/303e878a2003194d2c9f.svg\"><figcaption>Проследи основната връзка в темата.</figcaption></figure></main></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true
+        }
+      },
+      {
+        "id": "step-2",
+        "step_content": {
+          "type": "information",
+          "title": "Път до вътрешното условие",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><style>*{box-sizing:border-box}html{color-scheme:light}body{font-family:Arial,sans-serif;line-height:1.6;color:#202b33;background:#fff;margin:0}main{max-width:980px;margin:auto;padding:20px}p,li{overflow-wrap:anywhere}h2,h3{color:#183b56}h3{font-size:1.05rem}pre{padding:14px;background:#eef3f7;border:1px solid #d5e0e9;white-space:pre;overflow:auto;line-height:1.5;tab-size:4}code{font-family:Consolas,monospace}p code,li code{background:#edf2f5;padding:2px 4px}table{border-collapse:collapse;width:100%;margin:16px 0}th,td{border:1px solid #aebfca;padding:8px;text-align:left}th{background:#edf3f7}.table-scroll{overflow:auto}figure{margin:20px 0}figure img{display:block;width:100%;height:auto;min-width:0}figcaption{font-size:.92rem;color:#536576;margin-top:8px}details{border:1px solid #bbcbd5;padding:12px 15px;margin:18px 0}summary{cursor:pointer;color:#174c79}.python-alternative{background:#fafcfd}.code-grid{display:block}.note,.example,.core,.online-input,.contract{padding:12px 16px;background:#f3f7fa;border-left:4px solid #52738a;margin:16px 0}.sample-input,.output{background:#f8fafb}a{color:#174c79;text-underline-offset:3px}li{margin:7px 0}@media(max-width:700px){main{padding:14px}pre{padding:10px}th,td{padding:6px}}</style></head><body><main><p><strong>Външно условие</strong> избира по-голяма група случаи. <strong>Вътрешно условие</strong> разделя тази група допълнително. В Python второто if има още едно ниво отстъп, а в C# — свои фигурни скоби в блока. Вътрешният else принадлежи на вътрешното if.</p><h3>Първо допустимост, после четност</h3><p>За отрицателна стойност проверката за четност вътре не е нужна за тази задача и се пропуска. Нулата е допустима и четна.</p><div class=\"online-input\"><p><strong>Вход за този тест — по един ред:</strong></p><pre class=\"sample-input\">0</pre><p>След Run въведи редовете последователно в конзолата и натискай Enter. Ако програмата чака без съобщение, щракни след знака &gt; в .NET Fiddle; за Python използвай Output на Programiz. Показаните по-долу изходни редове не включват въведения от теб текст.</p></div><div class=\"code-grid main-language\"><div><h3>C#</h3><pre><code data-language=\"csharp\">using System;\n\nint n = int.Parse(Console.ReadLine() ?? \"\");\nif (n &gt;= 0)\n{\n    if (n % 2 == 0)\n    {\n        Console.WriteLine(\"Неотрицателно четно\");\n    }\n    else\n    {\n        Console.WriteLine(\"Неотрицателно нечетно\");\n    }\n}\nelse\n{\n    Console.WriteLine(\"Недопустимо\");\n}</code></pre></div></div><details class=\"python-alternative\"><summary>Алтернатива: Python</summary><pre><code data-language=\"python\">n = int(input())\nif n &gt;= 0:\n    if n % 2 == 0:\n        print(\"Неотрицателно четно\")\n    else:\n        print(\"Неотрицателно нечетно\")\nelse:\n    print(\"Недопустимо\")</code></pre></details><p><strong>Изход на програмата (Python и C#):</strong></p><pre class=\"output\">Неотрицателно четно</pre><figure class=\"teaching-figure\"><img src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/programming/assets/3226f3766f664efc1475.svg\" alt=\"Вътрешната проверка за четност е в клона n≥0.\" loading=\"lazy\" width=\"880\"><figcaption>Вложената проверка се достига само по подходящия външен път.</figcaption></figure></main></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true
+        }
+      },
+      {
+        "id": "step-3",
+        "step_content": {
+          "type": "multiple_choice",
+          "title": "Достигната ли е проверката?",
+          "instruction": "<p>Вътрешно if е поставено в допустимия клон на външно if. Кои твърдения са верни?</p><p>Избери всички верни твърдения.</p>",
+          "instruction_format": "html",
+          "options": [
+            {
+              "id": "option-1",
+              "text": "До вътрешната проверка стигаме само по избрания външен път."
+            },
+            {
+              "id": "option-2",
+              "text": "Вътрешната проверка се извършва и когато външният клон е пропуснат."
+            },
+            {
+              "id": "option-3",
+              "text": "Вътрешното else принадлежи на вътрешното if."
+            },
+            {
+              "id": "option-4",
+              "text": "„Не се проверява“ е различно от „проверено и невярно“."
+            },
+            {
+              "id": "option-5",
+              "text": "В C# фигурните скоби не влияят на принадлежността на блоковете."
+            },
+            {
+              "id": "option-6",
+              "text": "Изместването на else на друго ниво запазва всички пътища."
+            }
+          ],
+          "correct_option_ids": [
+            "option-1",
+            "option-3",
+            "option-4"
+          ],
+          "feedback": "Вложената конструкция е част от конкретен външен блок. Ако той е пропуснат, няма резултат от вътрешната проверка за това изпълнение."
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true
+        }
+      },
+      {
+        "id": "step-4",
+        "step_content": {
+          "type": "information",
+          "title": "Таблица на пътищата",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><style>*{box-sizing:border-box}html{color-scheme:light}body{font-family:Arial,sans-serif;line-height:1.6;color:#202b33;background:#fff;margin:0}main{max-width:980px;margin:auto;padding:20px}p,li{overflow-wrap:anywhere}h2,h3{color:#183b56}h3{font-size:1.05rem}pre{padding:14px;background:#eef3f7;border:1px solid #d5e0e9;white-space:pre;overflow:auto;line-height:1.5;tab-size:4}code{font-family:Consolas,monospace}p code,li code{background:#edf2f5;padding:2px 4px}table{border-collapse:collapse;width:100%;margin:16px 0}th,td{border:1px solid #aebfca;padding:8px;text-align:left}th{background:#edf3f7}.table-scroll{overflow:auto}figure{margin:20px 0}figure img{display:block;width:100%;height:auto;min-width:0}figcaption{font-size:.92rem;color:#536576;margin-top:8px}details{border:1px solid #bbcbd5;padding:12px 15px;margin:18px 0}summary{cursor:pointer;color:#174c79}.python-alternative{background:#fafcfd}.code-grid{display:block}.note,.example,.core,.online-input,.contract{padding:12px 16px;background:#f3f7fa;border-left:4px solid #52738a;margin:16px 0}.sample-input,.output{background:#f8fafb}a{color:#174c79;text-underline-offset:3px}li{margin:7px 0}@media(max-width:700px){main{padding:14px}pre{padding:10px}th,td{padding:6px}}</style></head><body><main><div class=\"table-scroll\"><figure><img style=\"width:100%;height:auto\" alt=\"Таблица: n | n &gt;= 0 | n % 2 == 0 | Избран път; -1 | False | Не се проверява | Външен else; 0 | True | True | Вътрешен if; 3 | True | False | Вътрешен else\" src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/programming/assets/2c81877481339116e452.svg\"><figcaption>Сравни данните по редове и колони.</figcaption></figure></div><p>„Не се проверява“ не е същото като False: изпълнението не достига тази част. При проследяване записвай само действително изпълнените проверки.</p></main></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true
+        }
+      },
+      {
+        "id": "step-5",
+        "step_content": {
+          "type": "information",
+          "title": "Вложен избор или съставно условие?",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><style>*{box-sizing:border-box}html{color-scheme:light}body{font-family:Arial,sans-serif;line-height:1.6;color:#202b33;background:#fff;margin:0}main{max-width:980px;margin:auto;padding:20px}p,li{overflow-wrap:anywhere}h2,h3{color:#183b56}h3{font-size:1.05rem}pre{padding:14px;background:#eef3f7;border:1px solid #d5e0e9;white-space:pre;overflow:auto;line-height:1.5;tab-size:4}code{font-family:Consolas,monospace}p code,li code{background:#edf2f5;padding:2px 4px}table{border-collapse:collapse;width:100%;margin:16px 0}th,td{border:1px solid #aebfca;padding:8px;text-align:left}th{background:#edf3f7}.table-scroll{overflow:auto}figure{margin:20px 0}figure img{display:block;width:100%;height:auto;min-width:0}figcaption{font-size:.92rem;color:#536576;margin-top:8px}details{border:1px solid #bbcbd5;padding:12px 15px;margin:18px 0}summary{cursor:pointer;color:#174c79}.python-alternative{background:#fafcfd}.code-grid{display:block}.note,.example,.core,.online-input,.contract{padding:12px 16px;background:#f3f7fa;border-left:4px solid #52738a;margin:16px 0}.sample-input,.output{background:#f8fafb}a{color:#174c79;text-underline-offset:3px}li{margin:7px 0}@media(max-width:700px){main{padding:14px}pre{padding:10px}th,td{padding:6px}}</style></head><body><main><p>Ако е нужно само действие при две едновременно верни условия, И може да даде по-кратък запис. Ако са нужни различни съобщения за провала на първото и второто условие, вложените конструкции запазват разграничението.</p><p>Например при проверка на две положителни страни можем първо да проверим a, после b. Така съобщението уточнява коя страна е недопустима. Използвай толкова нива, колкото са нужни за смисъла; при много категории верига от последователни проверки често е по-четима.</p><figure><img style=\"width:100%;height:auto\" alt=\"Опорни понятия: Вложен избор или съставно условие?; Ако е нужно само действие при две едновременно верни условия, И може да даде по-кратък запис. Ако са нужни различни съобщения за провала на първото и …\" src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/programming/assets/405da7e5955abd3bf75a.svg\"><figcaption>Свържи опорните понятия с обяснението.</figcaption></figure></main></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true
+        }
+      },
+      {
+        "id": "step-6",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Обща проверка или различни причини?",
+          "instruction": "<p>За две страни a и b трябва да различаваме „невалидна първа страна“ от „невалидна втора страна“. Защо само <code>(a &gt; 0) И (b &gt; 0)</code> с едно общо съобщение не е достатъчно? Какъв ред на проверките запазва причината?</p>",
+          "instruction_format": "html",
+          "reference_answer": "<p>Общият False не посочва коя страна е невалидна. Първо проверяваме a. Ако a не е положителна, съобщаваме за първата страна; само при положителна a проверяваме b. При b≤0 съобщаваме за втората. Ако е нужно само едно общо действие при две валидни страни, И е достатъчно.</p>"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true,
+          "ai_feedback": false,
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "step-7",
+        "step_content": {
+          "type": "information",
+          "title": "Към кое if принадлежи else?",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><style>*{box-sizing:border-box}html{color-scheme:light}body{font-family:Arial,sans-serif;line-height:1.6;color:#202b33;background:#fff;margin:0}main{max-width:980px;margin:auto;padding:20px}p,li{overflow-wrap:anywhere}h2,h3{color:#183b56}h3{font-size:1.05rem}pre{padding:14px;background:#eef3f7;border:1px solid #d5e0e9;white-space:pre;overflow:auto;line-height:1.5;tab-size:4}code{font-family:Consolas,monospace}p code,li code{background:#edf2f5;padding:2px 4px}table{border-collapse:collapse;width:100%;margin:16px 0}th,td{border:1px solid #aebfca;padding:8px;text-align:left}th{background:#edf3f7}.table-scroll{overflow:auto}figure{margin:20px 0}figure img{display:block;width:100%;height:auto;min-width:0}figcaption{font-size:.92rem;color:#536576;margin-top:8px}details{border:1px solid #bbcbd5;padding:12px 15px;margin:18px 0}summary{cursor:pointer;color:#174c79}.python-alternative{background:#fafcfd}.code-grid{display:block}.note,.example,.core,.online-input,.contract{padding:12px 16px;background:#f3f7fa;border-left:4px solid #52738a;margin:16px 0}.sample-input,.output{background:#f8fafb}a{color:#174c79;text-underline-offset:3px}li{margin:7px 0}@media(max-width:700px){main{padding:14px}pre{padding:10px}th,td{padding:6px}}</style></head><body><main><p>В Python това се определя от отстъпа: else е подравнен със своето if. В C# изричните скоби премахват двусмислието. Първо оформи блоковете и едва после добавяй действията в тях. Не мести else на друго ниво, без да промениш очакваните пътища.</p><figure><img style=\"width:100%;height:auto\" alt=\"Опорни понятия: Към кое if принадлежи else?; В Python това се определя от отстъпа: else е подравнен със своето if. В C# изричните скоби премахват двусмислието. Първо оформи блоковете и едва после…\" src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/programming/assets/32e4270e16cd627519e2.svg\"><figcaption>Свържи опорните понятия с обяснението.</figcaption></figure><details><summary>Справка за конструкциите</summary><p><a href=\"https://docs.python.org/3/tutorial/controlflow.html\">Python: официална документация</a> · <a href=\"https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/statements/selection-statements\">C#: официална документация</a></p></details></main></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true
+        }
+      },
+      {
+        "id": "step-8",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Самостоятелни задачи — задача 1",
+          "instruction": "<h3>C#</h3><pre><code data-language=\"csharp\">using System;\n\nint n = int.Parse(Console.ReadLine() ?? &quot;&quot;);\nif (n &gt;= 0)\n{\n    if (n % 2 == 0)\n    {\n        Console.WriteLine(&quot;Неотрицателно четно&quot;);\n    }\n    else\n    {\n        Console.WriteLine(&quot;Неотрицателно нечетно&quot;);\n    }\n}\nelse\n{\n    Console.WriteLine(&quot;Недопустимо&quot;);\n}</code></pre><details class=\"python-alternative\"><summary>Алтернатива: Python</summary><pre><code data-language=\"python\">n = int(input())\nif n &gt;= 0:\n    if n % 2 == 0:\n        print(&quot;Неотрицателно четно&quot;)\n    else:\n        print(&quot;Неотрицателно нечетно&quot;)\nelse:\n    print(&quot;Недопустимо&quot;)</code></pre></details><p>Проследи програмата поотделно при −4, 1 и 2. Запиши съобщението и кои проверки се достигат за всеки вход.</p>",
+          "instruction_format": "html",
+          "reference_answer": "<p>−4: n&gt;=0 е False, вътрешният if не се достига, изход Недопустимо. 1: външното е True, 1%2==0 е False, изход Неотрицателно нечетно. 2: двете проверки са True, изход Неотрицателно четно.</p>"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true,
+          "ai_feedback": false,
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "step-9",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Самостоятелни задачи — задача 2",
+          "instruction": "<p>Провери две положителни страни с различни съобщения за грешна първа и грешна втора страна.</p>",
+          "instruction_format": "html",
+          "reference_answer": "<p>Първо проверяваме a. Само в допустимия път проверяваме b; така съобщението показва коя страна е недопустима.</p><h3>Пример на C#</h3><pre><code data-language=\"csharp\">using System;\nusing System.Globalization;\ndouble a = double.Parse(Console.ReadLine() ?? &quot;&quot;, NumberStyles.Float, CultureInfo.InvariantCulture);\ndouble b = double.Parse(Console.ReadLine() ?? &quot;&quot;, NumberStyles.Float, CultureInfo.InvariantCulture);\nif (a &gt; 0)\n{\n    if (b &gt; 0) { Console.WriteLine(&quot;Допустими страни&quot;); }\n    else { Console.WriteLine(&quot;Невалидна втора страна&quot;); }\n}\nelse { Console.WriteLine(&quot;Невалидна първа страна&quot;); }</code></pre><h3>Python алтернатива</h3><pre><code data-language=\"python\">a = float(input())\nb = float(input())\nif a &gt; 0:\n    if b &gt; 0:\n        print(&quot;Допустими страни&quot;)\n    else:\n        print(&quot;Невалидна втора страна&quot;)\nelse:\n    print(&quot;Невалидна първа страна&quot;)</code></pre><p><strong>Самопроверка:</strong> За −1,2 не стигаме до проверката за b. За 1,0 получаваме съобщение за втората страна.</p>"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true,
+          "ai_feedback": false,
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "step-11",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Самостоятелни задачи — задача 4",
+          "instruction": "<p>Опиши кога съставно условие с И може да замени двете проверки.</p>",
+          "instruction_format": "html",
+          "reference_answer": "<p>Когато е нужно само общо действие при две верни условия и отделните причини не се извеждат.</p>"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true,
+          "ai_feedback": false,
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "step-12",
+        "step_content": {
+          "type": "information",
+          "title": "Какво да запомниш",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><style>*{box-sizing:border-box}html{color-scheme:light}body{font-family:Arial,sans-serif;line-height:1.6;color:#202b33;background:#fff;margin:0}main{max-width:980px;margin:auto;padding:20px}p,li{overflow-wrap:anywhere}h2,h3{color:#183b56}h3{font-size:1.05rem}pre{padding:14px;background:#eef3f7;border:1px solid #d5e0e9;white-space:pre;overflow:auto;line-height:1.5;tab-size:4}code{font-family:Consolas,monospace}p code,li code{background:#edf2f5;padding:2px 4px}table{border-collapse:collapse;width:100%;margin:16px 0}th,td{border:1px solid #aebfca;padding:8px;text-align:left}th{background:#edf3f7}.table-scroll{overflow:auto}figure{margin:20px 0}figure img{display:block;width:100%;height:auto;min-width:0}figcaption{font-size:.92rem;color:#536576;margin-top:8px}details{border:1px solid #bbcbd5;padding:12px 15px;margin:18px 0}summary{cursor:pointer;color:#174c79}.python-alternative{background:#fafcfd}.code-grid{display:block}.note,.example,.core,.online-input,.contract{padding:12px 16px;background:#f3f7fa;border-left:4px solid #52738a;margin:16px 0}.sample-input,.output{background:#f8fafb}a{color:#174c79;text-underline-offset:3px}li{margin:7px 0}@media(max-width:700px){main{padding:14px}pre{padding:10px}th,td{padding:6px}}</style></head><body><main><ol><li>Вътрешната проверка се достига само по подходящия външен път.</li><li>Неизвършената проверка не е равна на False.</li><li>Пази ясна принадлежността на else.</li><li>Избери вложение, когато отделните причини трябва да се разграничат.</li></ol><figure><img style=\"width:100%;height:auto\" alt=\"n = −1 → n &gt;= 0 е False → Вътрешният if се пропуска\" src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/programming/assets/303e878a2003194d2c9f.svg\"><figcaption>Свържи наученото в една обща картина.</figcaption></figure></main></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true
+        }
+      }
+    ]
+  },
+  "mission_rules": {
+    "allow_back_navigation": true,
+    "show_progress_panel": true
+  }
+}

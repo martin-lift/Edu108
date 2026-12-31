@@ -1,0 +1,233 @@
+{
+  "mission_version": 4,
+  "mission_id": "2a4f7d06-f1e5-405a-9aa6-8a3d5addc8d3",
+  "next_mission_id": "0f405bf1-0a38-43b3-8d8c-89325134b4a7",
+  "mission_content": {
+    "title": "Циклични конструкции. Повтарящи се действия",
+    "description": "Учебна мисия с обяснения, конкретни проверки и предварително зададена обратна връзка. C# е основен език, Python е алтернатива.",
+    "class_name": "11. клас",
+    "subject": "Програмиране",
+    "category": "Основи на програмирането",
+    "lesson": "45. Циклични конструкции. Повтарящи се действия",
+    "content_format": "html",
+    "steps": [
+      {
+        "id": "step-1",
+        "step_content": {
+          "type": "information",
+          "title": "За какво е този урок?",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><style>*{box-sizing:border-box}html{color-scheme:light}body{font-family:Arial,sans-serif;line-height:1.6;color:#202b33;background:#fff;margin:0}main{max-width:980px;margin:auto;padding:20px}p,li{overflow-wrap:anywhere}h2,h3{color:#183b56}h3{font-size:1.05rem}pre{padding:14px;background:#eef3f7;border:1px solid #d5e0e9;white-space:pre;overflow:auto;line-height:1.5;tab-size:4}code{font-family:Consolas,monospace}p code,li code{background:#edf2f5;padding:2px 4px}table{border-collapse:collapse;width:100%;margin:16px 0}th,td{border:1px solid #aebfca;padding:8px;text-align:left}th{background:#edf3f7}.table-scroll{overflow:auto}figure{margin:20px 0}figure img{display:block;width:100%;height:auto;min-width:0}figcaption{font-size:.92rem;color:#536576;margin-top:8px}details{border:1px solid #bbcbd5;padding:12px 15px;margin:18px 0}summary{cursor:pointer;color:#174c79}.python-alternative{background:#fafcfd}.code-grid{display:block}.note,.example,.core,.online-input,.contract{padding:12px 16px;background:#f3f7fa;border-left:4px solid #52738a;margin:16px 0}.sample-input,.output{background:#f8fafb}a{color:#174c79;text-underline-offset:3px}li{margin:7px 0}@media(max-width:700px){main{padding:14px}pre{padding:10px}th,td{padding:6px}}</style></head><body><main><p class=\"lead\">Повтарящите се действия могат да се опишат с кратка програма. Ще следим кога се проверява условието и как се променят данните.</p><aside class=\"online-lab\" aria-label=\"Работа онлайн\"><p><strong>Основна работа:</strong> <a href=\"https://dotnetfiddle.net/\">C# — .NET Fiddle</a>. <strong>Алтернатива:</strong> <a href=\"https://www.programiz.com/python-programming/online-compiler/\">Python — Programiz</a>.</p><details><summary>Как да изпълниш пример</summary><p>Замени целия код в съответния редактор с примера за избрания език и натисни Run. В .NET Fiddle избери Language: C#, Project Type: Console, съвременна .NET версия и Auto Run: No. Примерите използват кратък C# запис; не ги вмъквай в предварителния Main. В Programiz използвай main.py и Output. При вход въвеждай всяка стойност в конзолата на отделен ред с Enter.</p></details></aside><p><strong>Цел:</strong> Да запишеш повторение и да обясниш защо то приключва.</p><figure><img style=\"width:100%;height:auto\" alt=\"Начало → Проверка → Тяло и промяна → Край\" src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/programming/assets/391c4b588d01654379e9.svg\"><figcaption>Проследи основната връзка в темата.</figcaption></figure></main></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true
+        }
+      },
+      {
+        "id": "step-2",
+        "step_content": {
+          "type": "information",
+          "title": "Защо е нужен цикъл?",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><style>*{box-sizing:border-box}html{color-scheme:light}body{font-family:Arial,sans-serif;line-height:1.6;color:#202b33;background:#fff;margin:0}main{max-width:980px;margin:auto;padding:20px}p,li{overflow-wrap:anywhere}h2,h3{color:#183b56}h3{font-size:1.05rem}pre{padding:14px;background:#eef3f7;border:1px solid #d5e0e9;white-space:pre;overflow:auto;line-height:1.5;tab-size:4}code{font-family:Consolas,monospace}p code,li code{background:#edf2f5;padding:2px 4px}table{border-collapse:collapse;width:100%;margin:16px 0}th,td{border:1px solid #aebfca;padding:8px;text-align:left}th{background:#edf3f7}.table-scroll{overflow:auto}figure{margin:20px 0}figure img{display:block;width:100%;height:auto;min-width:0}figcaption{font-size:.92rem;color:#536576;margin-top:8px}details{border:1px solid #bbcbd5;padding:12px 15px;margin:18px 0}summary{cursor:pointer;color:#174c79}.python-alternative{background:#fafcfd}.code-grid{display:block}.note,.example,.core,.online-input,.contract{padding:12px 16px;background:#f3f7fa;border-left:4px solid #52738a;margin:16px 0}.sample-input,.output{background:#f8fafb}a{color:#174c79;text-underline-offset:3px}li{margin:7px 0}@media(max-width:700px){main{padding:14px}pre{padding:10px}th,td{padding:6px}}</style></head><body><main><p>Ако трябва да покажем числата от 1 до 100, сто отделни извеждания ще са трудни за поправяне. <strong>Цикъл</strong> повтаря свой блок, наречен тяло. Едно изпълнение на тялото е итерация. Управляващата променлива и условието определят кога повторението приключва.</p><p>Ще започнем с <code>while</code> — „докато“. В C# условието е в скоби, а тялото — във фигурни скоби. В Python след условието има двоеточие и отстъп.</p><figure><img style=\"width:100%;height:auto\" alt=\"Опорни понятия: Защо е нужен цикъл?; Ако трябва да покажем числата от 1 до 100, сто отделни извеждания ще са трудни за поправяне. Цикъл повтаря свой блок, наречен тяло. Едно изпълнение на…\" src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/programming/assets/04ff8c90be7d06598aef.svg\"><figcaption>Свържи опорните понятия с обяснението.</figcaption></figure></main></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true
+        }
+      },
+      {
+        "id": "step-3",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Един блок вместо сто извеждания",
+          "instruction": "<p>Вместо числата от 1 до 3 искаме числата от 1 до 100. Какво променяме в цикъла с начално i = 1 и увеличение с 1? Колко итерации ще има? Защо не са нужни сто отделни инструкции за извеждане?</p>",
+          "instruction_format": "html",
+          "reference_answer": "<p>Променяме горната граница от 3 на 100: условието е i &lt;= 100. Тялото се изпълнява 100 пъти. Една инструкция за извеждане в тялото се използва повторно при всяка стойност на i; не копираме инструкцията сто пъти.</p>"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true,
+          "ai_feedback": false,
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "step-4",
+        "step_content": {
+          "type": "information",
+          "title": "Повтори извеждането три пъти",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><style>*{box-sizing:border-box}html{color-scheme:light}body{font-family:Arial,sans-serif;line-height:1.6;color:#202b33;background:#fff;margin:0}main{max-width:980px;margin:auto;padding:20px}p,li{overflow-wrap:anywhere}h2,h3{color:#183b56}h3{font-size:1.05rem}pre{padding:14px;background:#eef3f7;border:1px solid #d5e0e9;white-space:pre;overflow:auto;line-height:1.5;tab-size:4}code{font-family:Consolas,monospace}p code,li code{background:#edf2f5;padding:2px 4px}table{border-collapse:collapse;width:100%;margin:16px 0}th,td{border:1px solid #aebfca;padding:8px;text-align:left}th{background:#edf3f7}.table-scroll{overflow:auto}figure{margin:20px 0}figure img{display:block;width:100%;height:auto;min-width:0}figcaption{font-size:.92rem;color:#536576;margin-top:8px}details{border:1px solid #bbcbd5;padding:12px 15px;margin:18px 0}summary{cursor:pointer;color:#174c79}.python-alternative{background:#fafcfd}.code-grid{display:block}.note,.example,.core,.online-input,.contract{padding:12px 16px;background:#f3f7fa;border-left:4px solid #52738a;margin:16px 0}.sample-input,.output{background:#f8fafb}a{color:#174c79;text-underline-offset:3px}li{margin:7px 0}@media(max-width:700px){main{padding:14px}pre{padding:10px}th,td{padding:6px}}</style></head><body><main><p>Началната стойност е 1. След всяко извеждане броячът нараства с 1. Когато стане 4, проверката е невярна и продължаваме след цикъла.</p><div class=\"code-grid main-language\"><div><h3>C#</h3><pre><code data-language=\"csharp\">using System;\n\nint i = 1;\nwhile (i &lt;= 3)\n{\n    Console.WriteLine(i);\n    i = i + 1;\n}\nConsole.WriteLine(\"Край\");</code></pre></div></div><details class=\"python-alternative\"><summary>Алтернатива: Python</summary><pre><code data-language=\"python\">i = 1\nwhile i &lt;= 3:\n    print(i)\n    i = i + 1\nprint(\"Край\")</code></pre></details><p><strong>Изход на програмата (Python и C#):</strong></p><pre class=\"output\">1\n2\n3\nКрай</pre><figure><img style=\"width:100%;height:auto\" alt=\"Стойности в кода → Повтори извеждането три пъти → Изход: 1 2 3 Край\" src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/programming/assets/cbaa02bdf8c28b6ffb84.svg\"><figcaption>Входът преминава през действията в програмата до показания изход.</figcaption></figure></main></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true
+        }
+      },
+      {
+        "id": "step-5",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Проследи конкретния вариант",
+          "instruction": "<p>Проследи този вариант, преди да го изпълниш. Запиши точните изходни редове и обясни кои промени или проверки ги получават.</p><p><strong>C#:</strong></p><pre><code data-language=\"csharp\">using System;\n\nint i = 0;\nwhile (i &lt;= 3)\n{\n    Console.WriteLine(i);\n    i = i + 1;\n}\nConsole.WriteLine(&quot;Край&quot;);</code></pre><details><summary>Алтернатива: Python</summary><pre><code data-language=\"python\">i = 0\nwhile i &lt;= 3:\n    print(i)\n    i = i + 1\nprint(&quot;Край&quot;)</code></pre></details><p>Няма вход от клавиатурата.</p>",
+          "instruction_format": "html",
+          "reference_answer": "<p><strong>Очакван изход:</strong></p><pre>0\n1\n2\n3\nКрай</pre><p>Тялото посещава 0, 1, 2 и 3. След увеличението до 4 условието е невярно. „Край“ е извън цикъла и се показва веднъж.</p>"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true,
+          "ai_feedback": false,
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "step-6",
+        "step_content": {
+          "type": "information",
+          "title": "Начало, проверка, тяло, промяна",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><style>*{box-sizing:border-box}html{color-scheme:light}body{font-family:Arial,sans-serif;line-height:1.6;color:#202b33;background:#fff;margin:0}main{max-width:980px;margin:auto;padding:20px}p,li{overflow-wrap:anywhere}h2,h3{color:#183b56}h3{font-size:1.05rem}pre{padding:14px;background:#eef3f7;border:1px solid #d5e0e9;white-space:pre;overflow:auto;line-height:1.5;tab-size:4}code{font-family:Consolas,monospace}p code,li code{background:#edf2f5;padding:2px 4px}table{border-collapse:collapse;width:100%;margin:16px 0}th,td{border:1px solid #aebfca;padding:8px;text-align:left}th{background:#edf3f7}.table-scroll{overflow:auto}figure{margin:20px 0}figure img{display:block;width:100%;height:auto;min-width:0}figcaption{font-size:.92rem;color:#536576;margin-top:8px}details{border:1px solid #bbcbd5;padding:12px 15px;margin:18px 0}summary{cursor:pointer;color:#174c79}.python-alternative{background:#fafcfd}.code-grid{display:block}.note,.example,.core,.online-input,.contract{padding:12px 16px;background:#f3f7fa;border-left:4px solid #52738a;margin:16px 0}.sample-input,.output{background:#f8fafb}a{color:#174c79;text-underline-offset:3px}li{margin:7px 0}@media(max-width:700px){main{padding:14px}pre{padding:10px}th,td{padding:6px}}</style></head><body><main><div class=\"table-scroll\"><figure><img style=\"width:100%;height:auto\" alt=\"Таблица: Преди проверката | i &lt;= 3 | Изход | След промяната; 1 | True | 1 | 2; 2 | True | 2 | 3; 3 | True | 3 | 4; 4 | False | Няма | Цикълът приключва\" src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/programming/assets/168aeb8c8563c25aee44.svg\"><figcaption>Сравни данните по редове и колони.</figcaption></figure></div><p>Промяната на i е в тялото. Ако я поставим след цикъла, при i = 1 условието ще остава вярно безкрайно. Извеждането „Край“ е след тялото и се изпълнява веднъж.</p><h3>Безкраен цикъл и безопасно проследяване</h3><p><strong>Безкраен цикъл</strong> продължава без край. В показания модел while той възниква, ако изпълнението отново и отново достига проверката с вярно условие. Преди стартиране провери началната стойност, посоката на промяната и крайната граница. При случайно безкрайно изпълнение използвай контролата за спиране, ако онлайн средата я показва. Ако страницата не се връща в готовност, съхрани кода, презареди редактора и поправи условието или промяната, преди да натиснеш Run отново.</p><p>Не е достатъчно променливата просто да се променя: ако при условие i &lt;= 3 я намаляваме от 1, тя се отдалечава от края. Нужно е промяната да води към прекратяване за допустимите данни.</p><details><summary>Справка за конструкциите</summary><p><a href=\"https://docs.python.org/3/tutorial/controlflow.html\">Python: официална документация</a> · <a href=\"https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/statements/iteration-statements\">C#: официална документация</a></p></details></main></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true
+        }
+      },
+      {
+        "id": "step-7",
+        "step_content": {
+          "type": "multiple_choice",
+          "title": "Проследи трите повторения",
+          "instruction": "<p>Използвай таблицата за i от 1 до 3. Кои твърдения са верни?</p><p>Избери всички верни твърдения.</p>",
+          "instruction_format": "html",
+          "options": [
+            {
+              "id": "option-1",
+              "text": "При i = 3 тялото се изпълнява."
+            },
+            {
+              "id": "option-2",
+              "text": "След промяната от i = 3 получаваме i = 4."
+            },
+            {
+              "id": "option-3",
+              "text": "При невярната проверка за i = 4 се извежда още едно число."
+            },
+            {
+              "id": "option-4",
+              "text": "Надписът „Край“ след цикъла се извежда веднъж."
+            },
+            {
+              "id": "option-5",
+              "text": "Ако преместваме увеличението след цикъла, то ще управлява повторенията."
+            },
+            {
+              "id": "option-6",
+              "text": "Всяка проверка е и изпълнение на тялото."
+            }
+          ],
+          "correct_option_ids": [
+            "option-1",
+            "option-2",
+            "option-4"
+          ],
+          "feedback": "При 1, 2 и 3 условието е вярно. След третото тяло броячът става 4; проверката е невярна и тялото се пропуска. „Край“ е извън тялото."
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true
+        }
+      },
+      {
+        "id": "step-8",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Самостоятелни задачи — задача 1",
+          "instruction": "<p>Началното i е 1, условието е i &lt;= 3, а стъпката е +1. Промени само условието, за да се показват числата от 1 до 5. Запиши новото условие и редицата.</p>",
+          "instruction_format": "html",
+          "reference_answer": "<p>Условието е i &lt;= 5. Показват се 1, 2, 3, 4, 5, всяко на отделен ред. След промяната до i = 6 условието става невярно.</p>"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true,
+          "ai_feedback": false,
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "step-9",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Самостоятелни задачи — задача 2",
+          "instruction": "<p>В цикъла с условие i &lt;= 3 и стъпка +1 началното i е променено на 4. След цикъла има Console.WriteLine(\"Край\"). Запиши целия изход и броя итерации.</p>",
+          "instruction_format": "html",
+          "reference_answer": "<p>Няма итерации, защото първата проверка 4 &lt;= 3 е невярна. Единственият изходен ред е „Край“.</p>"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true,
+          "ai_feedback": false,
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "step-10",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Самостоятелни задачи — задача 3",
+          "instruction": "<p>В while с условие i &lt;= 3 тялото съдържа Console.WriteLine(i); и i = i + 1;. След затварящата скоба е Console.WriteLine(\"Край\");. Кои действия се повтарят и кое е веднъж?</p>",
+          "instruction_format": "html",
+          "reference_answer": "<p>Извеждането на i и увеличението му се повтарят като две инструкции в тялото. „Край“ е след тялото и се показва веднъж.</p>"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true,
+          "ai_feedback": false,
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "step-11",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Самостоятелни задачи — задача 4",
+          "instruction": "<p>Началното i е 1, условието е i &lt;= 3. Ако промяната стане i = i - 1, запиши първите четири стойности на i и обясни защо цикълът е неправилен. Проследявай на хартия.</p>",
+          "instruction_format": "html",
+          "reference_answer": "<p>Стойностите започват 1, 0, −1, −2. Те се отдалечават от горната граница; условието продължава да е вярно. Промяната не води към предвидения край и трябва да се поправи преди изпълнение.</p>"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true,
+          "ai_feedback": false,
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "step-12",
+        "step_content": {
+          "type": "information",
+          "title": "Какво да запомниш",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><style>*{box-sizing:border-box}html{color-scheme:light}body{font-family:Arial,sans-serif;line-height:1.6;color:#202b33;background:#fff;margin:0}main{max-width:980px;margin:auto;padding:20px}p,li{overflow-wrap:anywhere}h2,h3{color:#183b56}h3{font-size:1.05rem}pre{padding:14px;background:#eef3f7;border:1px solid #d5e0e9;white-space:pre;overflow:auto;line-height:1.5;tab-size:4}code{font-family:Consolas,monospace}p code,li code{background:#edf2f5;padding:2px 4px}table{border-collapse:collapse;width:100%;margin:16px 0}th,td{border:1px solid #aebfca;padding:8px;text-align:left}th{background:#edf3f7}.table-scroll{overflow:auto}figure{margin:20px 0}figure img{display:block;width:100%;height:auto;min-width:0}figcaption{font-size:.92rem;color:#536576;margin-top:8px}details{border:1px solid #bbcbd5;padding:12px 15px;margin:18px 0}summary{cursor:pointer;color:#174c79}.python-alternative{background:#fafcfd}.code-grid{display:block}.note,.example,.core,.online-input,.contract{padding:12px 16px;background:#f3f7fa;border-left:4px solid #52738a;margin:16px 0}.sample-input,.output{background:#f8fafb}a{color:#174c79;text-underline-offset:3px}li{margin:7px 0}@media(max-width:700px){main{padding:14px}pre{padding:10px}th,td{padding:6px}}</style></head><body><main><ol><li>Цикълът повтаря тяло.</li><li>Началото е преди първата проверка.</li><li>Промяната трябва да води към край.</li><li>Проверката може да е невярна.</li></ol><figure><img style=\"width:100%;height:auto\" alt=\"Начало → Проверка → Тяло и промяна → Край\" src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/programming/assets/391c4b588d01654379e9.svg\"><figcaption>Свържи наученото в една обща картина.</figcaption></figure></main></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true
+        }
+      }
+    ]
+  },
+  "mission_rules": {
+    "allow_back_navigation": true,
+    "show_progress_panel": true
+  }
+}

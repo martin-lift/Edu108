@@ -1,0 +1,359 @@
+{
+  "mission_version": 4,
+  "mission_id": "7ee48535-5056-483b-b7f3-d981e3193c40",
+  "next_mission_id": "2d488710-c7bb-438d-b972-84278f169865",
+  "mission_content": {
+    "title": "Логически оператори. Съставни условия",
+    "description": "Учебна мисия с обяснения, конкретни проверки и предварително зададена обратна връзка. C# е основен език, Python е алтернатива.",
+    "class_name": "11. клас",
+    "subject": "Програмиране",
+    "category": "Основи на програмирането",
+    "lesson": "32. Логически оператори. Съставни условия",
+    "content_format": "html",
+    "steps": [
+      {
+        "id": "step-1",
+        "step_content": {
+          "type": "information",
+          "title": "За какво е този урок?",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><style>*{box-sizing:border-box}html{color-scheme:light}body{font-family:Arial,sans-serif;line-height:1.6;color:#202b33;background:#fff;margin:0}main{max-width:980px;margin:auto;padding:20px}p,li{overflow-wrap:anywhere}h2,h3{color:#183b56}h3{font-size:1.05rem}pre{padding:14px;background:#eef3f7;border:1px solid #d5e0e9;white-space:pre;overflow:auto;line-height:1.5;tab-size:4}code{font-family:Consolas,monospace}p code,li code{background:#edf2f5;padding:2px 4px}table{border-collapse:collapse;width:100%;margin:16px 0}th,td{border:1px solid #aebfca;padding:8px;text-align:left}th{background:#edf3f7}.table-scroll{overflow:auto}figure{margin:20px 0}figure img{display:block;width:100%;height:auto;min-width:0}figcaption{font-size:.92rem;color:#536576;margin-top:8px}details{border:1px solid #bbcbd5;padding:12px 15px;margin:18px 0}summary{cursor:pointer;color:#174c79}.python-alternative{background:#fafcfd}.code-grid{display:block}.note,.example,.core,.online-input,.contract{padding:12px 16px;background:#f3f7fa;border-left:4px solid #52738a;margin:16px 0}.sample-input,.output{background:#f8fafb}a{color:#174c79;text-underline-offset:3px}li{margin:7px 0}@media(max-width:700px){main{padding:14px}pre{padding:10px}th,td{padding:6px}}</style></head><body><main><p class=\"lead\">Ще съединим познати сравнения, когато една стойност трябва да изпълнява повече от едно изискване.</p><aside class=\"online-lab\" aria-label=\"Работа онлайн\"><p><strong>Основна работа:</strong> <a href=\"https://dotnetfiddle.net/\">C# — .NET Fiddle</a>. <strong>Алтернатива:</strong> <a href=\"https://www.programiz.com/python-programming/online-compiler/\">Python — Programiz</a>.</p><details><summary>Как да изпълниш пример</summary><p>Замени целия код в съответния редактор с примера за избрания език и натисни Run. В .NET Fiddle избери Language: C#, Project Type: Console, съвременна .NET версия и Auto Run: No. Примерите използват кратък C# запис; не ги вмъквай в предварителния Main. В Programiz използвай main.py и Output. При вход въвеждай всяка стойност в конзолата на отделен ред с Enter.</p></details></aside><aside class=\"recall\"><p>Преди операторите попълни последната колона:</p><div class=\"table-scroll\"><table><thead><tr><th>x</th><th>x &gt;= 10</th><th>x &lt;= 20</th><th>И двете?</th></tr></thead><tbody><tr><td>9</td><td>False</td><td>True</td><td>…</td></tr><tr><td>10</td><td>True</td><td>True</td><td>…</td></tr><tr><td>15</td><td>True</td><td>True</td><td>…</td></tr><tr><td>20</td><td>True</td><td>True</td><td>…</td></tr><tr><td>21</td><td>True</td><td>False</td><td>…</td></tr></tbody></table></div></aside><p><strong>Опитай първо:</strong> Избери кои от 9, 10, 15, 20 и 21 са от 10 до 20 включително. За всяко число провери отделно двете граници.</p><figure><img style=\"width:100%;height:auto\" alt=\"x = 15 → 15 &gt;= 10 и 15 &lt;= 20 → И дава True\" src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/programming/assets/455c6d80386eeb02a201.svg\"><figcaption>Проследи основната връзка в темата.</figcaption></figure></main></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true
+        }
+      },
+      {
+        "id": "step-2",
+        "step_content": {
+          "type": "information",
+          "title": "И, ИЛИ и НЕ",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><style>*{box-sizing:border-box}html{color-scheme:light}body{font-family:Arial,sans-serif;line-height:1.6;color:#202b33;background:#fff;margin:0}main{max-width:980px;margin:auto;padding:20px}p,li{overflow-wrap:anywhere}h2,h3{color:#183b56}h3{font-size:1.05rem}pre{padding:14px;background:#eef3f7;border:1px solid #d5e0e9;white-space:pre;overflow:auto;line-height:1.5;tab-size:4}code{font-family:Consolas,monospace}p code,li code{background:#edf2f5;padding:2px 4px}table{border-collapse:collapse;width:100%;margin:16px 0}th,td{border:1px solid #aebfca;padding:8px;text-align:left}th{background:#edf3f7}.table-scroll{overflow:auto}figure{margin:20px 0}figure img{display:block;width:100%;height:auto;min-width:0}figcaption{font-size:.92rem;color:#536576;margin-top:8px}details{border:1px solid #bbcbd5;padding:12px 15px;margin:18px 0}summary{cursor:pointer;color:#174c79}.python-alternative{background:#fafcfd}.code-grid{display:block}.note,.example,.core,.online-input,.contract{padding:12px 16px;background:#f3f7fa;border-left:4px solid #52738a;margin:16px 0}.sample-input,.output{background:#f8fafb}a{color:#174c79;text-underline-offset:3px}li{margin:7px 0}@media(max-width:700px){main{padding:14px}pre{padding:10px}th,td{padding:6px}}</style></head><body><main><p><strong>Съставно условие</strong> е логически израз, получен чрез свързване или отрицание на условия. В този урок работим с операнди от типа bool.</p><div class=\"table-scroll\"><figure><img style=\"width:100%;height:auto\" alt=\"Таблица: Действие | C# | Python | Кога е вярно?; Логическо И | &amp;&amp; | and | Когато и двете условия са верни.; Логическо ИЛИ | || | or | Когато поне едно условие е вярно.; Логическо НЕ | ! | not | Когато условието след него е невярно.\" src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/programming/assets/6f455e536b7935d86b13.svg\"><figcaption>Сравни данните по редове и колони.</figcaption></figure></div><p>„ИЛИ“ тук е включващо: ако и двете условия са верни, резултатът също е вярно. „НЕ“ има един операнд и обръща логическата му стойност.</p></main></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true
+        }
+      },
+      {
+        "id": "step-3",
+        "step_content": {
+          "type": "multiple_choice",
+          "title": "Свържи двете проверки",
+          "instruction": "<p>За x = 15 проверяваме x &gt;= 10 и x &lt;= 20. Кои обяснения на логическите действия са верни?</p><p>Избери всички верни твърдения.</p>",
+          "instruction_format": "html",
+          "options": [
+            {
+              "id": "option-1",
+              "text": "И изисква и двете проверки да са верни."
+            },
+            {
+              "id": "option-2",
+              "text": "ИЛИ допуска поне една вярна проверка."
+            },
+            {
+              "id": "option-3",
+              "text": "НЕ обръща логическата стойност."
+            },
+            {
+              "id": "option-4",
+              "text": "ИЛИ става невярно, ако и двете проверки са верни."
+            },
+            {
+              "id": "option-5",
+              "text": "При тези две верни проверки И дава вярно."
+            },
+            {
+              "id": "option-6",
+              "text": "НЕ запазва стойността на проверката без промяна."
+            }
+          ],
+          "correct_option_ids": [
+            "option-1",
+            "option-2",
+            "option-3",
+            "option-5"
+          ],
+          "feedback": "При 15 и двете проверки са верни, затова И и включващото ИЛИ дават вярно. НЕ обръща получения логически резултат."
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true
+        }
+      },
+      {
+        "id": "step-4",
+        "step_content": {
+          "type": "information",
+          "title": "Число в затворен интервал",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><style>*{box-sizing:border-box}html{color-scheme:light}body{font-family:Arial,sans-serif;line-height:1.6;color:#202b33;background:#fff;margin:0}main{max-width:980px;margin:auto;padding:20px}p,li{overflow-wrap:anywhere}h2,h3{color:#183b56}h3{font-size:1.05rem}pre{padding:14px;background:#eef3f7;border:1px solid #d5e0e9;white-space:pre;overflow:auto;line-height:1.5;tab-size:4}code{font-family:Consolas,monospace}p code,li code{background:#edf2f5;padding:2px 4px}table{border-collapse:collapse;width:100%;margin:16px 0}th,td{border:1px solid #aebfca;padding:8px;text-align:left}th{background:#edf3f7}.table-scroll{overflow:auto}figure{margin:20px 0}figure img{display:block;width:100%;height:auto;min-width:0}figcaption{font-size:.92rem;color:#536576;margin-top:8px}details{border:1px solid #bbcbd5;padding:12px 15px;margin:18px 0}summary{cursor:pointer;color:#174c79}.python-alternative{background:#fafcfd}.code-grid{display:block}.note,.example,.core,.online-input,.contract{padding:12px 16px;background:#f3f7fa;border-left:4px solid #52738a;margin:16px 0}.sample-input,.output{background:#f8fafb}a{color:#174c79;text-underline-offset:3px}li{margin:7px 0}@media(max-width:700px){main{padding:14px}pre{padding:10px}th,td{padding:6px}}</style></head><body><main><p><strong>Интервал</strong> е множество от числови стойности между граници. В <strong>затворен интервал</strong> границите се включват. За интервала [10, 20] условието е едновременно x &gt;= 10 и x &lt;= 20.</p><figure><img style=\"width:100%;height:auto\" alt=\"Опорни понятия: Интервал; затворен интервал\" src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/programming/assets/d71a41558ff9e724a864.svg\"><figcaption>Свържи опорните понятия с обяснението.</figcaption></figure></main></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true
+        }
+      },
+      {
+        "id": "step-5",
+        "step_content": {
+          "type": "information",
+          "title": "Провери двете граници",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><style>*{box-sizing:border-box}html{color-scheme:light}body{font-family:Arial,sans-serif;line-height:1.6;color:#202b33;background:#fff;margin:0}main{max-width:980px;margin:auto;padding:20px}p,li{overflow-wrap:anywhere}h2,h3{color:#183b56}h3{font-size:1.05rem}pre{padding:14px;background:#eef3f7;border:1px solid #d5e0e9;white-space:pre;overflow:auto;line-height:1.5;tab-size:4}code{font-family:Consolas,monospace}p code,li code{background:#edf2f5;padding:2px 4px}table{border-collapse:collapse;width:100%;margin:16px 0}th,td{border:1px solid #aebfca;padding:8px;text-align:left}th{background:#edf3f7}.table-scroll{overflow:auto}figure{margin:20px 0}figure img{display:block;width:100%;height:auto;min-width:0}figcaption{font-size:.92rem;color:#536576;margin-top:8px}details{border:1px solid #bbcbd5;padding:12px 15px;margin:18px 0}summary{cursor:pointer;color:#174c79}.python-alternative{background:#fafcfd}.code-grid{display:block}.note,.example,.core,.online-input,.contract{padding:12px 16px;background:#f3f7fa;border-left:4px solid #52738a;margin:16px 0}.sample-input,.output{background:#f8fafb}a{color:#174c79;text-underline-offset:3px}li{margin:7px 0}@media(max-width:700px){main{padding:14px}pre{padding:10px}th,td{padding:6px}}</style></head><body><main><p>И двете сравнения трябва да са верни. При 10 и 20 условието е изпълнено, а при 9 и 21 — не. Скобите ясно отделят двете проверки.</p><div class=\"online-input\"><p><strong>Вход за този тест — по един ред:</strong></p><pre class=\"sample-input\">10</pre><p>След Run въведи редовете последователно в конзолата и натискай Enter. Ако програмата чака без съобщение, щракни след знака &gt; в .NET Fiddle; за Python използвай Output на Programiz. Показаните по-долу изходни редове не включват въведения от теб текст.</p></div><div class=\"code-grid main-language\"><div><h3>C#</h3><pre><code data-language=\"csharp\">using System;\n\nint x = int.Parse(Console.ReadLine() ?? \"\");\nbool isInside = (x &gt;= 10) &amp;&amp; (x &lt;= 20);\nConsole.WriteLine(isInside);</code></pre></div></div><details class=\"python-alternative\"><summary>Алтернатива: Python</summary><pre><code data-language=\"python\">x = int(input())\nis_inside = (x &gt;= 10) and (x &lt;= 20)\nprint(is_inside)</code></pre></details><p><strong>Изход на програмата (Python и C#):</strong></p><pre class=\"output\">True</pre><details class=\"extra-practice\"><summary>Кратък запис на интервал в Python</summary><p>В Python е допустим и краткият запис <code>10 &lt;= x &lt;= 20</code>. C# не поддържа тази верига от сравнения като проверка за интервал; там изписваме двете сравнения с &amp;&amp;. Общият запис чрез две проверки е удобен за сравнение на езиците.</p></details><p>Ако условието изисква <strong>отворен интервал</strong> (10, 20), границите не се включват: използвай x &gt; 10 и x &lt; 20. Тогава 10 и 20 вече дават False.</p><figure><img style=\"width:100%;height:auto\" alt=\"Вход: 10 → Провери двете граници → Изход: True\" src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/programming/assets/8be833067b6c6f120cf1.svg\"><figcaption>Входът преминава през действията в програмата до показания изход.</figcaption></figure></main></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true
+        }
+      },
+      {
+        "id": "step-6",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Кога и двете граници са изпълнени?",
+          "instruction": "<p>За x=9, 10, 15, 20 и 21 запиши три стойности на всеки ред: <code>x &gt;= 10</code>, <code>x &lt;= 20</code> и дали и двете са верни. Кои числа са в затворения интервал [10,20]?</p>",
+          "instruction_format": "html",
+          "reference_answer": "<table><tr><th>x</th><th>x &gt;= 10</th><th>x &lt;= 20</th><th>И двете</th></tr><tr><td>9</td><td>False</td><td>True</td><td>False</td></tr><tr><td>10</td><td>True</td><td>True</td><td>True</td></tr><tr><td>15</td><td>True</td><td>True</td><td>True</td></tr><tr><td>20</td><td>True</td><td>True</td><td>True</td></tr><tr><td>21</td><td>True</td><td>False</td><td>False</td></tr></table><p>В интервала са 10, 15 и 20. И изисква двете проверки да са верни; границите се включват.</p>"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true,
+          "ai_feedback": false,
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "step-7",
+        "step_content": {
+          "type": "information",
+          "title": "Поне една възможност и отрицание",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><style>*{box-sizing:border-box}html{color-scheme:light}body{font-family:Arial,sans-serif;line-height:1.6;color:#202b33;background:#fff;margin:0}main{max-width:980px;margin:auto;padding:20px}p,li{overflow-wrap:anywhere}h2,h3{color:#183b56}h3{font-size:1.05rem}pre{padding:14px;background:#eef3f7;border:1px solid #d5e0e9;white-space:pre;overflow:auto;line-height:1.5;tab-size:4}code{font-family:Consolas,monospace}p code,li code{background:#edf2f5;padding:2px 4px}table{border-collapse:collapse;width:100%;margin:16px 0}th,td{border:1px solid #aebfca;padding:8px;text-align:left}th{background:#edf3f7}.table-scroll{overflow:auto}figure{margin:20px 0}figure img{display:block;width:100%;height:auto;min-width:0}figcaption{font-size:.92rem;color:#536576;margin-top:8px}details{border:1px solid #bbcbd5;padding:12px 15px;margin:18px 0}summary{cursor:pointer;color:#174c79}.python-alternative{background:#fafcfd}.code-grid{display:block}.note,.example,.core,.online-input,.contract{padding:12px 16px;background:#f3f7fa;border-left:4px solid #52738a;margin:16px 0}.sample-input,.output{background:#f8fafb}a{color:#174c79;text-underline-offset:3px}li{margin:7px 0}@media(max-width:700px){main{padding:14px}pre{padding:10px}th,td{padding:6px}}</style></head><body><main><p>Можем да прочетем учебен текст, ако имаме печатен екземпляр или електронен достъп. Достатъчна е поне една от двете възможности; и двете едновременно също са достатъчни.</p><figure><img style=\"width:100%;height:auto\" alt=\"Опорни понятия: Поне една възможност и отрицание; Можем да прочетем учебен текст, ако имаме печатен екземпляр или електронен достъп. Достатъчна е поне една от двете възможности; и двете едновременно с…\" src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/programming/assets/d827ad44bcb368a17dbc.svg\"><figcaption>Свържи опорните понятия с обяснението.</figcaption></figure></main></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true
+        }
+      },
+      {
+        "id": "step-8",
+        "step_content": {
+          "type": "information",
+          "title": "Съчети две възможности",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><style>*{box-sizing:border-box}html{color-scheme:light}body{font-family:Arial,sans-serif;line-height:1.6;color:#202b33;background:#fff;margin:0}main{max-width:980px;margin:auto;padding:20px}p,li{overflow-wrap:anywhere}h2,h3{color:#183b56}h3{font-size:1.05rem}pre{padding:14px;background:#eef3f7;border:1px solid #d5e0e9;white-space:pre;overflow:auto;line-height:1.5;tab-size:4}code{font-family:Consolas,monospace}p code,li code{background:#edf2f5;padding:2px 4px}table{border-collapse:collapse;width:100%;margin:16px 0}th,td{border:1px solid #aebfca;padding:8px;text-align:left}th{background:#edf3f7}.table-scroll{overflow:auto}figure{margin:20px 0}figure img{display:block;width:100%;height:auto;min-width:0}figcaption{font-size:.92rem;color:#536576;margin-top:8px}details{border:1px solid #bbcbd5;padding:12px 15px;margin:18px 0}summary{cursor:pointer;color:#174c79}.python-alternative{background:#fafcfd}.code-grid{display:block}.note,.example,.core,.online-input,.contract{padding:12px 16px;background:#f3f7fa;border-left:4px solid #52738a;margin:16px 0}.sample-input,.output{background:#f8fafb}a{color:#174c79;text-underline-offset:3px}li{margin:7px 0}@media(max-width:700px){main{padding:14px}pre{padding:10px}th,td{padding:6px}}</style></head><body><main><p>ИЛИ дава True, защото има електронен достъп. Отрицанието на получения True е False. Имената пазят смисъла на всяка логическа стойност.</p><div class=\"code-grid main-language\"><div><h3>C#</h3><pre><code data-language=\"csharp\">using System;\n\nbool hasBook = false;\nbool hasDigitalAccess = true;\nbool canRead = hasBook || hasDigitalAccess;\nConsole.WriteLine(canRead);\nConsole.WriteLine(!canRead);</code></pre></div></div><details class=\"python-alternative\"><summary>Алтернатива: Python</summary><pre><code data-language=\"python\">has_book = False\nhas_digital_access = True\ncan_read = has_book or has_digital_access\nprint(can_read)\nprint(not can_read)</code></pre></details><p><strong>Изход на програмата (Python и C#):</strong></p><pre class=\"output\">True\nFalse</pre><figure><img style=\"width:100%;height:auto\" alt=\"Стойности в кода → Съчети две възможности → Изход: True False\" src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/programming/assets/4374a1ebef45a88d972a.svg\"><figcaption>Входът преминава през действията в програмата до показания изход.</figcaption></figure></main></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true
+        }
+      },
+      {
+        "id": "step-10",
+        "step_content": {
+          "type": "information",
+          "title": "Извън интервала",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><style>*{box-sizing:border-box}html{color-scheme:light}body{font-family:Arial,sans-serif;line-height:1.6;color:#202b33;background:#fff;margin:0}main{max-width:980px;margin:auto;padding:20px}p,li{overflow-wrap:anywhere}h2,h3{color:#183b56}h3{font-size:1.05rem}pre{padding:14px;background:#eef3f7;border:1px solid #d5e0e9;white-space:pre;overflow:auto;line-height:1.5;tab-size:4}code{font-family:Consolas,monospace}p code,li code{background:#edf2f5;padding:2px 4px}table{border-collapse:collapse;width:100%;margin:16px 0}th,td{border:1px solid #aebfca;padding:8px;text-align:left}th{background:#edf3f7}.table-scroll{overflow:auto}figure{margin:20px 0}figure img{display:block;width:100%;height:auto;min-width:0}figcaption{font-size:.92rem;color:#536576;margin-top:8px}details{border:1px solid #bbcbd5;padding:12px 15px;margin:18px 0}summary{cursor:pointer;color:#174c79}.python-alternative{background:#fafcfd}.code-grid{display:block}.note,.example,.core,.online-input,.contract{padding:12px 16px;background:#f3f7fa;border-left:4px solid #52738a;margin:16px 0}.sample-input,.output{background:#f8fafb}a{color:#174c79;text-underline-offset:3px}li{margin:7px 0}@media(max-width:700px){main{padding:14px}pre{padding:10px}th,td{padding:6px}}</style></head><body><main><p>За число извън [10, 20] е достатъчно да е под долната граница <strong>или</strong> над горната. Това е x &lt; 10 или x &gt; 20. Същото получаваме, като отречем цялото условие за принадлежност.</p><figure><img style=\"width:100%;height:auto\" alt=\"Опорни понятия: Извън интервала; За число извън [10, 20] е достатъчно да е под долната граница или над горната. Това е x &lt; 10 или x &gt; 20. Същото получаваме, като отречем цялото услови…\" src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/programming/assets/05b199688a85a9bc06c9.svg\"><figcaption>Свържи опорните понятия с обяснението.</figcaption></figure></main></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true
+        }
+      },
+      {
+        "id": "step-11",
+        "step_content": {
+          "type": "information",
+          "title": "Провери извън границите по два начина",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><style>*{box-sizing:border-box}html{color-scheme:light}body{font-family:Arial,sans-serif;line-height:1.6;color:#202b33;background:#fff;margin:0}main{max-width:980px;margin:auto;padding:20px}p,li{overflow-wrap:anywhere}h2,h3{color:#183b56}h3{font-size:1.05rem}pre{padding:14px;background:#eef3f7;border:1px solid #d5e0e9;white-space:pre;overflow:auto;line-height:1.5;tab-size:4}code{font-family:Consolas,monospace}p code,li code{background:#edf2f5;padding:2px 4px}table{border-collapse:collapse;width:100%;margin:16px 0}th,td{border:1px solid #aebfca;padding:8px;text-align:left}th{background:#edf3f7}.table-scroll{overflow:auto}figure{margin:20px 0}figure img{display:block;width:100%;height:auto;min-width:0}figcaption{font-size:.92rem;color:#536576;margin-top:8px}details{border:1px solid #bbcbd5;padding:12px 15px;margin:18px 0}summary{cursor:pointer;color:#174c79}.python-alternative{background:#fafcfd}.code-grid{display:block}.note,.example,.core,.online-input,.contract{padding:12px 16px;background:#f3f7fa;border-left:4px solid #52738a;margin:16px 0}.sample-input,.output{background:#f8fafb}a{color:#174c79;text-underline-offset:3px}li{margin:7px 0}@media(max-width:700px){main{padding:14px}pre{padding:10px}th,td{padding:6px}}</style></head><body><main><p>При x = 21 числото е над горната граница. Ако замениш 21 с 10 или 20, и двата изходни реда трябва да станат False. Отрицанието се отнася за целия логически резултат, а не само за една от проверките.</p><div class=\"code-grid main-language\"><div><h3>C#</h3><pre><code data-language=\"csharp\">using System;\n\nint x = 21;\nbool isInside = (x &gt;= 10) &amp;&amp; (x &lt;= 20);\nbool isOutside = (x &lt; 10) || (x &gt; 20);\nConsole.WriteLine(isOutside);\nConsole.WriteLine(!isInside);</code></pre></div></div><details class=\"python-alternative\"><summary>Алтернатива: Python</summary><pre><code data-language=\"python\">x = 21\nis_inside = (x &gt;= 10) and (x &lt;= 20)\nis_outside = (x &lt; 10) or (x &gt; 20)\nprint(is_outside)\nprint(not is_inside)</code></pre></details><p><strong>Изход на програмата (Python и C#):</strong></p><pre class=\"output\">True\nTrue</pre><figure><img style=\"width:100%;height:auto\" alt=\"Стойности в кода → Провери извън границите по два начина → Изход: True True\" src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/programming/assets/2078d2d24584238c4ed5.svg\"><figcaption>Входът преминава през действията в програмата до показания изход.</figcaption></figure></main></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true
+        }
+      },
+      {
+        "id": "step-13",
+        "step_content": {
+          "type": "information",
+          "title": "Таблици на истинност",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><style>*{box-sizing:border-box}html{color-scheme:light}body{font-family:Arial,sans-serif;line-height:1.6;color:#202b33;background:#fff;margin:0}main{max-width:980px;margin:auto;padding:20px}p,li{overflow-wrap:anywhere}h2,h3{color:#183b56}h3{font-size:1.05rem}pre{padding:14px;background:#eef3f7;border:1px solid #d5e0e9;white-space:pre;overflow:auto;line-height:1.5;tab-size:4}code{font-family:Consolas,monospace}p code,li code{background:#edf2f5;padding:2px 4px}table{border-collapse:collapse;width:100%;margin:16px 0}th,td{border:1px solid #aebfca;padding:8px;text-align:left}th{background:#edf3f7}.table-scroll{overflow:auto}figure{margin:20px 0}figure img{display:block;width:100%;height:auto;min-width:0}figcaption{font-size:.92rem;color:#536576;margin-top:8px}details{border:1px solid #bbcbd5;padding:12px 15px;margin:18px 0}summary{cursor:pointer;color:#174c79}.python-alternative{background:#fafcfd}.code-grid{display:block}.note,.example,.core,.online-input,.contract{padding:12px 16px;background:#f3f7fa;border-left:4px solid #52738a;margin:16px 0}.sample-input,.output{background:#f8fafb}a{color:#174c79;text-underline-offset:3px}li{margin:7px 0}@media(max-width:700px){main{padding:14px}pre{padding:10px}th,td{padding:6px}}</style></head><body><main><p><strong>Таблица на истинност</strong> показва резултата за всички възможни съчетания на логическите стойности. Нека A и B са две условия.</p><div class=\"table-scroll\"><figure><img style=\"width:100%;height:auto\" alt=\"Таблица: A | B | A И B | A ИЛИ B; False | False | False | False; False | True | False | True; True | False | False | True; True | True | True | True\" src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/programming/assets/901d1d20574a9a5a8103.svg\"><figcaption>Сравни данните по редове и колони.</figcaption></figure></div><div class=\"table-scroll\"><figure><img style=\"width:100%;height:auto\" alt=\"Таблица: A | НЕ A; False | True; True | False\" src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/programming/assets/7f60ef272861ffd7cbdd.svg\"><figcaption>Сравни данните по редове и колони.</figcaption></figure></div><p>За използваните логически проверки двата езика дават еднакъв резултат.</p></main></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true
+        }
+      },
+      {
+        "id": "step-14",
+        "step_content": {
+          "type": "information",
+          "title": "Скоби и приоритет",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><style>*{box-sizing:border-box}html{color-scheme:light}body{font-family:Arial,sans-serif;line-height:1.6;color:#202b33;background:#fff;margin:0}main{max-width:980px;margin:auto;padding:20px}p,li{overflow-wrap:anywhere}h2,h3{color:#183b56}h3{font-size:1.05rem}pre{padding:14px;background:#eef3f7;border:1px solid #d5e0e9;white-space:pre;overflow:auto;line-height:1.5;tab-size:4}code{font-family:Consolas,monospace}p code,li code{background:#edf2f5;padding:2px 4px}table{border-collapse:collapse;width:100%;margin:16px 0}th,td{border:1px solid #aebfca;padding:8px;text-align:left}th{background:#edf3f7}.table-scroll{overflow:auto}figure{margin:20px 0}figure img{display:block;width:100%;height:auto;min-width:0}figcaption{font-size:.92rem;color:#536576;margin-top:8px}details{border:1px solid #bbcbd5;padding:12px 15px;margin:18px 0}summary{cursor:pointer;color:#174c79}.python-alternative{background:#fafcfd}.code-grid{display:block}.note,.example,.core,.online-input,.contract{padding:12px 16px;background:#f3f7fa;border-left:4px solid #52738a;margin:16px 0}.sample-input,.output{background:#f8fafb}a{color:#174c79;text-underline-offset:3px}li{margin:7px 0}@media(max-width:700px){main{padding:14px}pre{padding:10px}th,td{padding:6px}}</style></head><body><main><p>Когато операндите вече са логически стойности, НЕ е с по-висок приоритет от И, а И — от ИЛИ. За яснота отделяй сравненията със скоби и ограждай целия израз, който отричаш: <code>not (x == 5)</code> в Python и <code>!(x == 5)</code> в C#. Приоритетът на not спрямо сравненията в Python и на ! в C# не е еднакъв, затова този изричен запис е по-ясен.</p><figure><img style=\"width:100%;height:auto\" alt=\"Опорни понятия: Скоби и приоритет; Когато операндите вече са логически стойности, НЕ е с по-висок приоритет от И, а И — от ИЛИ. За яснота отделяй сравненията със скоби и ограждай целия …\" src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/programming/assets/d4edb898fd51b321cc18.svg\"><figcaption>Свържи опорните понятия с обяснението.</figcaption></figure></main></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true
+        }
+      },
+      {
+        "id": "step-15",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Постави скобите при отрицание",
+          "instruction": "<p>За x=5 сравни <code>!(x == 5)</code> в C# и <code>not (x == 5)</code> в Python. Коя проверка се извършва първо и какъв е крайният резултат? Защо скобите са полезни?</p>",
+          "instruction_format": "html",
+          "reference_answer": "<p>Първо x==5 е вярно, после НЕ го превръща в невярно. И в двата записа резултатът е False. Скобите ясно показват, че отричаме цялото сравнение, и избягват различията в приоритета на операторите между двата езика.</p>"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true,
+          "ai_feedback": false,
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "step-16",
+        "step_content": {
+          "type": "information",
+          "title": "Различи две групирания",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><style>*{box-sizing:border-box}html{color-scheme:light}body{font-family:Arial,sans-serif;line-height:1.6;color:#202b33;background:#fff;margin:0}main{max-width:980px;margin:auto;padding:20px}p,li{overflow-wrap:anywhere}h2,h3{color:#183b56}h3{font-size:1.05rem}pre{padding:14px;background:#eef3f7;border:1px solid #d5e0e9;white-space:pre;overflow:auto;line-height:1.5;tab-size:4}code{font-family:Consolas,monospace}p code,li code{background:#edf2f5;padding:2px 4px}table{border-collapse:collapse;width:100%;margin:16px 0}th,td{border:1px solid #aebfca;padding:8px;text-align:left}th{background:#edf3f7}.table-scroll{overflow:auto}figure{margin:20px 0}figure img{display:block;width:100%;height:auto;min-width:0}figcaption{font-size:.92rem;color:#536576;margin-top:8px}details{border:1px solid #bbcbd5;padding:12px 15px;margin:18px 0}summary{cursor:pointer;color:#174c79}.python-alternative{background:#fafcfd}.code-grid{display:block}.note,.example,.core,.online-input,.contract{padding:12px 16px;background:#f3f7fa;border-left:4px solid #52738a;margin:16px 0}.sample-input,.output{background:#f8fafb}a{color:#174c79;text-underline-offset:3px}li{margin:7px 0}@media(max-width:700px){main{padding:14px}pre{padding:10px}th,td{padding:6px}}</style></head><body><main><p>Първият израз е a ИЛИ (b И c), затова дава True. Вторият изисква резултатът от (a ИЛИ b) да е едновременно верен с c; понеже c е False, резултатът е False.</p><div class=\"code-grid main-language\"><div><h3>C#</h3><pre><code data-language=\"csharp\">using System;\n\nbool a = true;\nbool b = false;\nbool c = false;\nConsole.WriteLine(a || b &amp;&amp; c);\nConsole.WriteLine((a || b) &amp;&amp; c);</code></pre></div></div><details class=\"python-alternative\"><summary>Алтернатива: Python</summary><pre><code data-language=\"python\">a = True\nb = False\nc = False\nprint(a or b and c)\nprint((a or b) and c)</code></pre></details><p><strong>Изход на програмата (Python и C#):</strong></p><pre class=\"output\">True\nFalse</pre><figure><img style=\"width:100%;height:auto\" alt=\"Стойности в кода → Различи две групирания → Изход: True False\" src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/programming/assets/fb989f513e63ef761738.svg\"><figcaption>Входът преминава през действията в програмата до показания изход.</figcaption></figure><details><summary>Справка</summary><p><a href=\"https://docs.python.org/3/library/stdtypes.html#boolean-operations-and-or-not\">Python: логически операции</a> · <a href=\"https://docs.python.org/3/reference/expressions.html#comparisons\">Python: свързани сравнения</a> · <a href=\"https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/operators/boolean-logical-operators\">C#: логически оператори</a></p></details></main></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true
+        }
+      },
+      {
+        "id": "step-18",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Упражнения — задача 1",
+          "instruction": "<p>Запиши в избрания език условие за x в затворения интервал [0, 100]. Провери −1, 0, 100 и 101.</p>",
+          "instruction_format": "html",
+          "reference_answer": "<p>За затворения интервал [0,100] и двете граници се включват.</p><pre><code data-language=\"csharp\">bool inside = (x &gt;= 0) &amp;&amp; (x &lt;= 100);</code></pre><pre><code data-language=\"python\">inside = (x &gt;= 0) and (x &lt;= 100)</code></pre><p>За −1, 0, 100, 101 резултатите са False, True, True, False. За отворен интервал заменяме &gt;= и &lt;= със строги сравнения.</p>"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true,
+          "ai_feedback": false,
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "step-19",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Упражнения — задача 2",
+          "instruction": "<p>Запиши в избрания език условие за x в отворения интервал (0,100). Провери 0, 50 и 100 и сравни с включването на границите при затворен интервал.</p>",
+          "instruction_format": "html",
+          "reference_answer": "<p>C#: <code>(x &gt; 0) &amp;&amp; (x &lt; 100)</code>. Python: <code>(x &gt; 0) and (x &lt; 100)</code>. За 0, 50 и 100 резултатите са False, True, False. При затворения интервал 0 и 100 се включват чрез &gt;= и &lt;=.</p>"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true,
+          "ai_feedback": false,
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "step-20",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Упражнения — задача 3",
+          "instruction": "<p>Предвиди: True И False; True ИЛИ False; НЕ False.</p>",
+          "instruction_format": "html",
+          "reference_answer": "<p>False; True; True.</p>"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true,
+          "ai_feedback": false,
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "step-21",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Упражнения — задача 4",
+          "instruction": "<p>Условие за извън [0, 100] е записано като x &lt; 0 И x &gt; 100. Защо то не може да е вярно за едно обикновено цяло число? Поправи го.</p>",
+          "instruction_format": "html",
+          "reference_answer": "<p>Едно число не може едновременно да е под 0 и над 100. Трябва or в Python или || в C#.</p>"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true,
+          "ai_feedback": false,
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "step-22",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Допълнително: безопасен ред на проверките",
+          "instruction": "<p>При И второто условие не се пресмята, ако първото вече е False. Проследи израза по-долу при divisor=0, 3 и 6. За всеки вход запиши резултата и дали се достига делението. Защо не разменяме двете части?</p><h3>C#</h3><pre><code data-language=\"csharp\">bool result = (divisor != 0) &amp;&amp; (12 / divisor &gt; 2);</code></pre><details class=\"python-alternative\"><summary>Алтернатива: Python</summary><pre><code data-language=\"python\">result = (divisor != 0) and (12 // divisor &gt; 2)</code></pre></details>",
+          "instruction_format": "html",
+          "reference_answer": "<p>При 0 първата част е False, делението не се извършва и резултатът е False. При 3 делението 12/3=4 се извършва и 4&gt;2 е True. При 6 делението 12/6=2 се извършва, но 2&gt;2 е False. Ако поставим делението първо, при 0 ще го изчислим преди защитната проверка.</p>"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true,
+          "ai_feedback": false,
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "step-23",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Упражнения — задача 6",
+          "instruction": "<p>Покажи с пример, че „ИЛИ“ допуска и двете условия да са верни.</p>",
+          "instruction_format": "html",
+          "reference_answer": "<p>True or True и true || true дават вярно.</p>"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true,
+          "ai_feedback": false,
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "step-24",
+        "step_content": {
+          "type": "information",
+          "title": "Какво да запомниш",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><style>*{box-sizing:border-box}html{color-scheme:light}body{font-family:Arial,sans-serif;line-height:1.6;color:#202b33;background:#fff;margin:0}main{max-width:980px;margin:auto;padding:20px}p,li{overflow-wrap:anywhere}h2,h3{color:#183b56}h3{font-size:1.05rem}pre{padding:14px;background:#eef3f7;border:1px solid #d5e0e9;white-space:pre;overflow:auto;line-height:1.5;tab-size:4}code{font-family:Consolas,monospace}p code,li code{background:#edf2f5;padding:2px 4px}table{border-collapse:collapse;width:100%;margin:16px 0}th,td{border:1px solid #aebfca;padding:8px;text-align:left}th{background:#edf3f7}.table-scroll{overflow:auto}figure{margin:20px 0}figure img{display:block;width:100%;height:auto;min-width:0}figcaption{font-size:.92rem;color:#536576;margin-top:8px}details{border:1px solid #bbcbd5;padding:12px 15px;margin:18px 0}summary{cursor:pointer;color:#174c79}.python-alternative{background:#fafcfd}.code-grid{display:block}.note,.example,.core,.online-input,.contract{padding:12px 16px;background:#f3f7fa;border-left:4px solid #52738a;margin:16px 0}.sample-input,.output{background:#f8fafb}a{color:#174c79;text-underline-offset:3px}li{margin:7px 0}@media(max-width:700px){main{padding:14px}pre{padding:10px}th,td{padding:6px}}</style></head><body><main><ol><li>И изисква всички свързани условия.</li><li>ИЛИ изисква поне едно и допуска и двете.</li><li>НЕ обръща логическата стойност.</li><li>Скобите уточняват кое условие отричаме.</li><li>Граничните тестове проверяват смисъла на интервала.</li></ol><figure><img style=\"width:100%;height:auto\" alt=\"x = 15 → 15 &gt;= 10 и 15 &lt;= 20 → И дава True\" src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/programming/assets/455c6d80386eeb02a201.svg\"><figcaption>Свържи наученото в една обща картина.</figcaption></figure></main></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true
+        }
+      }
+    ]
+  },
+  "mission_rules": {
+    "allow_back_navigation": true,
+    "show_progress_panel": true
+  }
+}

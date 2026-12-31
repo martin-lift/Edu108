@@ -1,0 +1,277 @@
+{
+  "mission_version": 4,
+  "mission_id": "21fbfac4-5e1a-4574-8182-2fa996ab2be3",
+  "next_mission_id": "d5f7adc4-470e-4e90-aace-1888eae587db",
+  "mission_content": {
+    "title": "Повторно въвеждане до получаване на допустима стойност. Упражнение",
+    "description": "Учебна мисия с обяснения, конкретни проверки и предварително зададена обратна връзка. C# е основен език, Python е алтернатива.",
+    "class_name": "11. клас",
+    "subject": "Програмиране",
+    "category": "Основи на програмирането",
+    "lesson": "54. Повторно въвеждане до получаване на допустима стойност. Упражнение",
+    "content_format": "html",
+    "steps": [
+      {
+        "id": "step-1",
+        "step_content": {
+          "type": "information",
+          "title": "За какво е този урок?",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><style>*{box-sizing:border-box}html{color-scheme:light}body{font-family:Arial,sans-serif;line-height:1.6;color:#202b33;background:#fff;margin:0}main{max-width:980px;margin:auto;padding:20px}p,li{overflow-wrap:anywhere}h2,h3{color:#183b56}h3{font-size:1.05rem}pre{padding:14px;background:#eef3f7;border:1px solid #d5e0e9;white-space:pre;overflow:auto;line-height:1.5;tab-size:4}code{font-family:Consolas,monospace}p code,li code{background:#edf2f5;padding:2px 4px}table{border-collapse:collapse;width:100%;margin:16px 0}th,td{border:1px solid #aebfca;padding:8px;text-align:left}th{background:#edf3f7}.table-scroll{overflow:auto}figure{margin:20px 0}figure img{display:block;width:100%;height:auto;min-width:0}figcaption{font-size:.92rem;color:#536576;margin-top:8px}details{border:1px solid #bbcbd5;padding:12px 15px;margin:18px 0}summary{cursor:pointer;color:#174c79}.python-alternative{background:#fafcfd}.code-grid{display:block}.note,.example,.core,.online-input,.contract{padding:12px 16px;background:#f3f7fa;border-left:4px solid #52738a;margin:16px 0}.sample-input,.output{background:#f8fafb}a{color:#174c79;text-underline-offset:3px}li{margin:7px 0}@media(max-width:700px){main{padding:14px}pre{padding:10px}th,td{padding:6px}}</style></head><body><main><p class=\"lead\">Ще развием познатата проверка на положително число: първо ще позволим нов опит, после ще добавим обработка на текст, който не е число.</p><aside class=\"online-lab\" aria-label=\"Работа онлайн\"><p><strong>Основна работа:</strong> <a href=\"https://dotnetfiddle.net/\">C# — .NET Fiddle</a>. <strong>Алтернатива:</strong> <a href=\"https://www.programiz.com/python-programming/online-compiler/\">Python — Programiz</a>.</p><details><summary>Как да изпълниш пример</summary><p>Замени целия код в съответния редактор с примера за избрания език и натисни Run. В .NET Fiddle избери Language: C#, Project Type: Console, съвременна .NET версия и Auto Run: No. Примерите използват кратък C# запис; не ги вмъквай в предварителния Main. В Programiz използвай main.py и Output. При вход въвеждай всяка стойност в конзолата на отделен ред с Enter.</p></details></aside><p><strong>Ще можеш:</strong> да повтаряш прочитането, докато данните станат подходящи.</p><figure><img style=\"width:100%;height:auto\" alt=\"Прочети текст → Провери записа → Провери стойността → Приеми или повтори\" src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/programming/assets/db070e2c2071f22dfc09.svg\"><figcaption>Проследи основната връзка в темата.</figcaption></figure></main></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true
+        }
+      },
+      {
+        "id": "step-2",
+        "step_content": {
+          "type": "information",
+          "title": "Първо повторение при неподходящо число",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><style>*{box-sizing:border-box}html{color-scheme:light}body{font-family:Arial,sans-serif;line-height:1.6;color:#202b33;background:#fff;margin:0}main{max-width:980px;margin:auto;padding:20px}p,li{overflow-wrap:anywhere}h2,h3{color:#183b56}h3{font-size:1.05rem}pre{padding:14px;background:#eef3f7;border:1px solid #d5e0e9;white-space:pre;overflow:auto;line-height:1.5;tab-size:4}code{font-family:Consolas,monospace}p code,li code{background:#edf2f5;padding:2px 4px}table{border-collapse:collapse;width:100%;margin:16px 0}th,td{border:1px solid #aebfca;padding:8px;text-align:left}th{background:#edf3f7}.table-scroll{overflow:auto}figure{margin:20px 0}figure img{display:block;width:100%;height:auto;min-width:0}figcaption{font-size:.92rem;color:#536576;margin-top:8px}details{border:1px solid #bbcbd5;padding:12px 15px;margin:18px 0}summary{cursor:pointer;color:#174c79}.python-alternative{background:#fafcfd}.code-grid{display:block}.note,.example,.core,.online-input,.contract{padding:12px 16px;background:#f3f7fa;border-left:4px solid #52738a;margin:16px 0}.sample-input,.output{background:#f8fafb}a{color:#174c79;text-underline-offset:3px}li{margin:7px 0}@media(max-width:700px){main{padding:14px}pre{padding:10px}th,td{padding:6px}}</style></head><body><main><p>Започваме с коректни числови записи. Прочитаме число и проверяваме положителността. Докато стойността е неположителна, искаме и прочитаме нова.</p><figure><img style=\"width:100%;height:auto\" alt=\"Опорни понятия: Първо повторение при неподходящо число; Започваме с коректни числови записи. Прочитаме число и проверяваме положителността. Докато стойността е неположителна, искаме и прочитаме нова.\" src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/programming/assets/f072ca4cb4b60fe8c03b.svg\"><figcaption>Свържи опорните понятия с обяснението.</figcaption></figure></main></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true
+        }
+      },
+      {
+        "id": "step-3",
+        "step_content": {
+          "type": "information",
+          "title": "Нов опит след 0 или отрицателно число",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><style>*{box-sizing:border-box}html{color-scheme:light}body{font-family:Arial,sans-serif;line-height:1.6;color:#202b33;background:#fff;margin:0}main{max-width:980px;margin:auto;padding:20px}p,li{overflow-wrap:anywhere}h2,h3{color:#183b56}h3{font-size:1.05rem}pre{padding:14px;background:#eef3f7;border:1px solid #d5e0e9;white-space:pre;overflow:auto;line-height:1.5;tab-size:4}code{font-family:Consolas,monospace}p code,li code{background:#edf2f5;padding:2px 4px}table{border-collapse:collapse;width:100%;margin:16px 0}th,td{border:1px solid #aebfca;padding:8px;text-align:left}th{background:#edf3f7}.table-scroll{overflow:auto}figure{margin:20px 0}figure img{display:block;width:100%;height:auto;min-width:0}figcaption{font-size:.92rem;color:#536576;margin-top:8px}details{border:1px solid #bbcbd5;padding:12px 15px;margin:18px 0}summary{cursor:pointer;color:#174c79}.python-alternative{background:#fafcfd}.code-grid{display:block}.note,.example,.core,.online-input,.contract{padding:12px 16px;background:#f3f7fa;border-left:4px solid #52738a;margin:16px 0}.sample-input,.output{background:#f8fafb}a{color:#174c79;text-underline-offset:3px}li{margin:7px 0}@media(max-width:700px){main{padding:14px}pre{padding:10px}th,td{padding:6px}}</style></head><body><main><p>Тук подавай само цели числа в диапазона на int. Думата „три“ още не се обработва.</p><div class=\"online-input\"><p><strong>Вход — по един ред с Enter:</strong></p><pre class=\"sample-input\">0\n-2\n3</pre></div><div class=\"code-grid main-language\"><div><h3>C#</h3><pre><code data-language=\"csharp\">using System;\nConsole.WriteLine(\"Въведи положително цяло число\");\nint n = int.Parse(Console.ReadLine() ?? \"\");\nwhile (n &lt;= 0)\n{\n    Console.WriteLine(\"Опитай отново\");\n    n = int.Parse(Console.ReadLine() ?? \"\");\n}\nConsole.WriteLine(\"Прието: \" + n);</code></pre></div></div><details class=\"python-alternative\"><summary>Алтернатива: Python</summary><pre><code data-language=\"python\">print(\"Въведи положително цяло число\")\nn = int(input())\nwhile n &lt;= 0:\n    print(\"Опитай отново\")\n    n = int(input())\nprint(\"Прието:\", n)</code></pre></details><p><strong>Очакван изход:</strong></p><pre class=\"output\">Въведи положително цяло число\nОпитай отново\nОпитай отново\nПрието: 3</pre><div class=\"table-scroll\"><figure><img style=\"width:100%;height:auto\" alt=\"Таблица: Прочетено | n &lt;= 0 | Следващо действие; 0 | Вярно | Прочети ново; −2 | Вярно | Прочети ново; 3 | Невярно | Излез от цикъла\" src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/programming/assets/27494c0e352843e6eb5d.svg\"><figcaption>Сравни данните по редове и колони.</figcaption></figure></div></main></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true
+        }
+      },
+      {
+        "id": "step-4",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Проследи конкретния вариант",
+          "instruction": "<p>Проследи този вариант, преди да го изпълниш. Запиши точните изходни редове и обясни кои промени или проверки ги получават.</p><p><strong>C#:</strong></p><pre><code data-language=\"csharp\">using System;\nConsole.WriteLine(&quot;Въведи положително цяло число&quot;);\nint n = int.Parse(Console.ReadLine() ?? &quot;&quot;);\nwhile (n &lt;= 0)\n{\n    Console.WriteLine(&quot;Опитай отново&quot;);\n    n = int.Parse(Console.ReadLine() ?? &quot;&quot;);\n}\nConsole.WriteLine(&quot;Прието: &quot; + n);</code></pre><details><summary>Алтернатива: Python</summary><pre><code data-language=\"python\">print(&quot;Въведи положително цяло число&quot;)\nn = int(input())\nwhile n &lt;= 0:\n    print(&quot;Опитай отново&quot;)\n    n = int(input())\nprint(&quot;Прието:&quot;, n)</code></pre></details><p><strong>Вход — всеки ред отделно:</strong></p><pre>1</pre>",
+          "instruction_format": "html",
+          "reference_answer": "<p><strong>Очакван изход:</strong></p><pre>Въведи положително цяло число\nПрието: 1</pre><p>Програмата първо извежда поканата. Първият вход 1 е положителен, така че няма отказ и се показва приемането му.</p>"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true,
+          "ai_feedback": false,
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "step-5",
+        "step_content": {
+          "type": "information",
+          "title": "А ако въведем дума?",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><style>*{box-sizing:border-box}html{color-scheme:light}body{font-family:Arial,sans-serif;line-height:1.6;color:#202b33;background:#fff;margin:0}main{max-width:980px;margin:auto;padding:20px}p,li{overflow-wrap:anywhere}h2,h3{color:#183b56}h3{font-size:1.05rem}pre{padding:14px;background:#eef3f7;border:1px solid #d5e0e9;white-space:pre;overflow:auto;line-height:1.5;tab-size:4}code{font-family:Consolas,monospace}p code,li code{background:#edf2f5;padding:2px 4px}table{border-collapse:collapse;width:100%;margin:16px 0}th,td{border:1px solid #aebfca;padding:8px;text-align:left}th{background:#edf3f7}.table-scroll{overflow:auto}figure{margin:20px 0}figure img{display:block;width:100%;height:auto;min-width:0}figcaption{font-size:.92rem;color:#536576;margin-top:8px}details{border:1px solid #bbcbd5;padding:12px 15px;margin:18px 0}summary{cursor:pointer;color:#174c79}.python-alternative{background:#fafcfd}.code-grid{display:block}.note,.example,.core,.online-input,.contract{padding:12px 16px;background:#f3f7fa;border-left:4px solid #52738a;margin:16px 0}.sample-input,.output{background:#f8fafb}a{color:#174c79;text-underline-offset:3px}li{margin:7px 0}@media(max-width:700px){main{padding:14px}pre{padding:10px}th,td{padding:6px}}</style></head><body><main><p>Проверката n &lt;= 0 е възможна, когато вече имаме число. За текст „abc“ първо трябва да установим дали преобразуването е успешно.</p><p>В C# <code>int.TryParse(text, out n)</code> връща bool за успех и записва числото в n. out показва, че методът задава стойност на променливата. После проверяваме и положителността.</p><details class=\"python-alternative\"><summary>Как Python обработва нечисловия текст?</summary><p>try огражда преобразуването, а except ValueError обработва конкретно невалиден числов запис. Други грешки не се скриват с този запис.</p></details><figure><img style=\"width:100%;height:auto\" alt=\"Опорни понятия: А ако въведем дума?; Проверката n &lt;= 0 е възможна, когато вече имаме число. За текст „abc“ първо трябва да установим дали преобразуването е успешно.\" src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/programming/assets/fc1d95fcbf2d74d24b4d.svg\"><figcaption>Свържи опорните понятия с обяснението.</figcaption></figure></main></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true
+        }
+      },
+      {
+        "id": "step-6",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Числов запис и подходяща стойност",
+          "instruction": "<p>В C# valid = int.TryParse(text, out n). При текст abc каква е valid? А при текст 0? Приема ли вторият случай автоматично положително число? Раздели двете проверки.</p>",
+          "instruction_format": "html",
+          "reference_answer": "<p>За abc преобразуването е неуспешно и valid е false. За 0 преобразуването е успешно и valid е true, но n = 0 не е положително. За приемане трябва едновременно успешен целочислен запис и n &gt; 0.</p>"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true,
+          "ai_feedback": false,
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "step-7",
+        "step_content": {
+          "type": "information",
+          "title": "Съчетай проверка на записа и стойността",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><style>*{box-sizing:border-box}html{color-scheme:light}body{font-family:Arial,sans-serif;line-height:1.6;color:#202b33;background:#fff;margin:0}main{max-width:980px;margin:auto;padding:20px}p,li{overflow-wrap:anywhere}h2,h3{color:#183b56}h3{font-size:1.05rem}pre{padding:14px;background:#eef3f7;border:1px solid #d5e0e9;white-space:pre;overflow:auto;line-height:1.5;tab-size:4}code{font-family:Consolas,monospace}p code,li code{background:#edf2f5;padding:2px 4px}table{border-collapse:collapse;width:100%;margin:16px 0}th,td{border:1px solid #aebfca;padding:8px;text-align:left}th{background:#edf3f7}.table-scroll{overflow:auto}figure{margin:20px 0}figure img{display:block;width:100%;height:auto;min-width:0}figcaption{font-size:.92rem;color:#536576;margin-top:8px}details{border:1px solid #bbcbd5;padding:12px 15px;margin:18px 0}summary{cursor:pointer;color:#174c79}.python-alternative{background:#fafcfd}.code-grid{display:block}.note,.example,.core,.online-input,.contract{padding:12px 16px;background:#f3f7fa;border-left:4px solid #52738a;margin:16px 0}.sample-input,.output{background:#f8fafb}a{color:#174c79;text-underline-offset:3px}li{margin:7px 0}@media(max-width:700px){main{padding:14px}pre{padding:10px}th,td{padding:6px}}</style></head><body><main><p>Подай достатъчно редове до валиден вход. При приключване на потока без такъв вход тези начални конзолни упражнения не решават задачата за повторна заявка. Използваме стойности, които се побират в C# int.</p><div class=\"online-input\"><p><strong>Вход за този тест — по един ред:</strong></p><pre class=\"sample-input\">abc\n0\n3</pre><p>След Run въведи редовете последователно в конзолата и натискай Enter. Ако програмата чака без съобщение, щракни след знака &gt; в .NET Fiddle; за Python използвай Output на Programiz. Показаните по-долу изходни редове не включват въведения от теб текст.</p></div><div class=\"code-grid main-language\"><div><h3>C#</h3><pre><code data-language=\"csharp\">using System;\n\nint n = 0;\nbool valid = false;\nConsole.WriteLine(\"Въведи положително цяло число\");\nwhile ((!valid) || (n &lt;= 0))\n{\n    string text = Console.ReadLine() ?? \"\";\n    valid = int.TryParse(text, out n);\n    if ((!valid) || (n &lt;= 0))\n    {\n        Console.WriteLine(\"Опитай отново\");\n    }\n}\nConsole.Write(\"Прието: \");\nConsole.WriteLine(n);</code></pre></div></div><details class=\"python-alternative\"><summary>Алтернатива: Python</summary><pre><code data-language=\"python\">n = 0\nvalid = False\nprint(\"Въведи положително цяло число\")\nwhile (not valid) or (n &lt;= 0):\n    text = input()\n    try:\n        n = int(text)\n        valid = True\n    except ValueError:\n        valid = False\n    if (not valid) or (n &lt;= 0):\n        print(\"Опитай отново\")\nprint(\"Прието:\", n)</code></pre></details><p><strong>Изход на програмата (Python и C#):</strong></p><pre class=\"output\">Въведи положително цяло число\nОпитай отново\nОпитай отново\nПрието: 3</pre><figure><img style=\"width:100%;height:auto\" alt=\"Вход: abc, 0, 3 → Съчетай проверка на записа и стойността → Изход: Въведи положително цяло число Опитай отново Опитай отново Прието: 3\" src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/programming/assets/09d7f8ae2d6899e6dca1.svg\"><figcaption>Входът преминава през действията в програмата до показания изход.</figcaption></figure></main></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true
+        }
+      },
+      {
+        "id": "step-8",
+        "step_content": {
+          "type": "multiple_choice",
+          "title": "Две причини за нов опит",
+          "instruction": "<p>В разширения пример искаме положително цяло число, включително след нечислов текст. Кои обяснения са верни?</p><p>Избери всички верни твърдения.</p>",
+          "instruction_format": "html",
+          "options": [
+            {
+              "id": "option-1",
+              "text": "След abc трябва ново прочитане, защото преобразуването е неуспешно."
+            },
+            {
+              "id": "option-2",
+              "text": "0 е числов запис, но не е положителна стойност."
+            },
+            {
+              "id": "option-3",
+              "text": "valid сама по себе си проверява положителността."
+            },
+            {
+              "id": "option-4",
+              "text": "Новото прочитане е вътре в цикъла, за да получим нови данни след отказ."
+            },
+            {
+              "id": "option-5",
+              "text": "При успешно преобразуване до 3 условието за продължаване става невярно."
+            },
+            {
+              "id": "option-6",
+              "text": "Достатъчно е многократно да проверяваме стария текст без нов вход."
+            }
+          ],
+          "correct_option_ids": [
+            "option-1",
+            "option-2",
+            "option-4",
+            "option-5"
+          ],
+          "feedback": "Приемат се данни само при успешен числов запис и подходяща стойност. abc нарушава първата проверка, а 0 — втората. След отказ трябва нов вход; valid пази само успеха на преобразуването."
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true
+        }
+      },
+      {
+        "id": "step-9",
+        "step_content": {
+          "type": "information",
+          "title": "Обясни условието за продължаване",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><style>*{box-sizing:border-box}html{color-scheme:light}body{font-family:Arial,sans-serif;line-height:1.6;color:#202b33;background:#fff;margin:0}main{max-width:980px;margin:auto;padding:20px}p,li{overflow-wrap:anywhere}h2,h3{color:#183b56}h3{font-size:1.05rem}pre{padding:14px;background:#eef3f7;border:1px solid #d5e0e9;white-space:pre;overflow:auto;line-height:1.5;tab-size:4}code{font-family:Consolas,monospace}p code,li code{background:#edf2f5;padding:2px 4px}table{border-collapse:collapse;width:100%;margin:16px 0}th,td{border:1px solid #aebfca;padding:8px;text-align:left}th{background:#edf3f7}.table-scroll{overflow:auto}figure{margin:20px 0}figure img{display:block;width:100%;height:auto;min-width:0}figcaption{font-size:.92rem;color:#536576;margin-top:8px}details{border:1px solid #bbcbd5;padding:12px 15px;margin:18px 0}summary{cursor:pointer;color:#174c79}.python-alternative{background:#fafcfd}.code-grid{display:block}.note,.example,.core,.online-input,.contract{padding:12px 16px;background:#f3f7fa;border-left:4px solid #52738a;margin:16px 0}.sample-input,.output{background:#f8fafb}a{color:#174c79;text-underline-offset:3px}li{margin:7px 0}@media(max-width:700px){main{padding:14px}pre{padding:10px}th,td{padding:6px}}</style></head><body><main><p>Продължаваме, когато преобразуването е неуспешно или числото е неположително. Спираме само когато и двете проверки са успешни. Променливата valid пази резултата от преобразуването; сама по себе си тя не проверява положителност.</p><details><summary>Област на входа</summary><p>За сравними тестове използвай обикновени десетични записи в диапазона на C# int. Python int има различни граници. Подай достатъчно редове до допустима стойност; примерът не обработва отделно край на входния поток.</p></details><figure><img style=\"width:100%;height:auto\" alt=\"Опорни понятия: Обясни условието за продължаване; Продължаваме, когато преобразуването е неуспешно или числото е неположително. Спираме само когато и двете проверки са успешни. Променливата valid пази…\" src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/programming/assets/277e95b27c047c0a146c.svg\"><figcaption>Свържи опорните понятия с обяснението.</figcaption></figure></main></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true
+        }
+      },
+      {
+        "id": "step-10",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Кога повторението спира",
+          "instruction": "<p>Проверяваме (!valid) || (n &lt;= 0). Определи дали е нужен нов опит в три случая: valid = false; valid = true и n = 0; valid = true и n = 3. Защо между причините за нов опит има ИЛИ?</p>",
+          "instruction_format": "html",
+          "reference_answer": "<p>При valid = false е нужен нов опит независимо от стойността на n. При valid = true и n = 0 също е нужен нов опит. Само valid = true и n = 3 прави двете причини неверни и цикълът приключва. Достатъчна е която и да е причина за отказ, затова използваме ИЛИ.</p>"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true,
+          "ai_feedback": false,
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "step-11",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Предвиди",
+          "instruction": "<p>Приемаме само положително цяло число. Първият модел получава само коректни целочислени записи и повтаря при <code>n &lt;= 0</code>. Вторият приема и нечислов текст и повтаря при неуспешно преобразуване или <code>n &lt;= 0</code>.</p><p>Колко отказа има при последователността <code>0, −2, 3</code> в първия модел и <code>abc, 0, 3</code> във втория? За всеки отказ посочи причината.</p>",
+          "instruction_format": "html",
+          "reference_answer": "<p>И в двата примера има <strong>два отказа</strong>. В първия 0 и −2 не са положителни, а 3 се приема. Във втория abc не е числов запис, 0 не е положително, а 3 преминава и двете проверки.</p>"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true,
+          "ai_feedback": false,
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "step-12",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Поправи преди изпълнение",
+          "instruction": "<p>В тялото по-долу няма ново прочитане. Добави го, за да се променя условието:</p><pre><code data-language=\"csharp\">while (n &lt;= 0)\n{\n    Console.WriteLine(\"Опитай отново\");\n}</code></pre>",
+          "instruction_format": "html",
+          "reference_answer": "<p>Добави ново прочитане и преобразуване в n вътре в тялото. Този първи вариант приема само коректни целочислени записи:</p><pre><code data-language=\"csharp\">while (n &lt;= 0)\n{\n    Console.WriteLine(&quot;Опитай отново&quot;);\n    n = int.Parse(Console.ReadLine() ?? &quot;&quot;);\n}</code></pre><details><summary>Алтернатива: Python</summary><pre><code data-language=\"python\">while n &lt;= 0:\n    print(&quot;Опитай отново&quot;)\n    n = int(input())</code></pre></details><p>За 0, −2, 3 новото прочитане позволява условието да стане невярно. Без него се проверява една и съща неподходяща стойност.</p>"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true,
+          "ai_feedback": false,
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "step-13",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Допълни",
+          "instruction": "<p>В C# условието за повторение е <code>(!valid) || (n &lt;= 0)</code>, където <code>valid</code> означава успешно преобразуване към цяло число. То отхвърля нечислов текст и неположителни стойности. Разшири условието така, че да се приемат само числата от 1 до 10 включително. Запиши цялото ново условие на своя език.</p><details><summary>Алтернатива: Python</summary><p>Изходното условие е <code>(not valid) or (n &lt;= 0)</code>.</p></details>",
+          "instruction_format": "html",
+          "reference_answer": "<p>Към причините за продължаване добави и <strong>n&gt;10</strong>. В разширения C# пример условието става <code>(!valid) || (n &lt; 1) || (n &gt; 10)</code>. При първия вариант с коректен числов запис е достатъчно <code>(n &lt;= 0) || (n &gt; 10)</code>. Допустими са 1 и 10, но не 0 и 11.</p>"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true,
+          "ai_feedback": false,
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "step-14",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Реши сам",
+          "instruction": "<p>Чети до цяло число от 1 до 5 включително, включително след нечислов текст. Без съобщения при отказ; при успех покажи „Прието: “ и числото. Работи на C# или Python.</p><div class=\"contract\"><p><strong>Вход:</strong></p><pre>0\nabc\n5</pre><p><strong>Изход:</strong></p><pre>Прието: 5</pre></div><p>Предай целия код в полето за отговор — основно на C# или на Python, ако избираш алтернативата. Добави резултата от проверката.</p>",
+          "instruction_format": "html",
+          "reference_answer": "<p><strong>C#:</strong></p><pre><code data-language=\"csharp\">using System;\nint n = 0;\nbool valid = false;\nwhile ((!valid) || (n &lt; 1) || (n &gt; 5))\n{\n    string text = Console.ReadLine() ?? &quot;&quot;;\n    valid = int.TryParse(text, out n);\n}\nConsole.WriteLine(&quot;Прието: &quot; + n);</code></pre><details><summary>Алтернатива: Python</summary><pre><code data-language=\"python\">n = 0\nvalid = False\nwhile (not valid) or (n &lt; 1) or (n &gt; 5):\n    text = input()\n    try:\n        n = int(text)\n        valid = True\n    except ValueError:\n        valid = False\nprint(&quot;Прието:&quot;, n)</code></pre></details><p>При входни редове 0, abc, 5 единственият изходен ред е Прието: 5. В тялото няма извеждане, затова двата отказа са без съобщения. Допустими са 1 и 5; 0 и 6 се отхвърлят. Подай достатъчно редове до допустима стойност, както е зададено в урока.</p>"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true,
+          "ai_feedback": false,
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "step-15",
+        "step_content": {
+          "type": "information",
+          "title": "Какво да запомниш",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><style>*{box-sizing:border-box}html{color-scheme:light}body{font-family:Arial,sans-serif;line-height:1.6;color:#202b33;background:#fff;margin:0}main{max-width:980px;margin:auto;padding:20px}p,li{overflow-wrap:anywhere}h2,h3{color:#183b56}h3{font-size:1.05rem}pre{padding:14px;background:#eef3f7;border:1px solid #d5e0e9;white-space:pre;overflow:auto;line-height:1.5;tab-size:4}code{font-family:Consolas,monospace}p code,li code{background:#edf2f5;padding:2px 4px}table{border-collapse:collapse;width:100%;margin:16px 0}th,td{border:1px solid #aebfca;padding:8px;text-align:left}th{background:#edf3f7}.table-scroll{overflow:auto}figure{margin:20px 0}figure img{display:block;width:100%;height:auto;min-width:0}figcaption{font-size:.92rem;color:#536576;margin-top:8px}details{border:1px solid #bbcbd5;padding:12px 15px;margin:18px 0}summary{cursor:pointer;color:#174c79}.python-alternative{background:#fafcfd}.code-grid{display:block}.note,.example,.core,.online-input,.contract{padding:12px 16px;background:#f3f7fa;border-left:4px solid #52738a;margin:16px 0}.sample-input,.output{background:#f8fafb}a{color:#174c79;text-underline-offset:3px}li{margin:7px 0}@media(max-width:700px){main{padding:14px}pre{padding:10px}th,td{padding:6px}}</style></head><body><main><ol><li>Отделяй невалидния запис от неподходящата числова стойност.</li><li>Проверката на стойността следва успешното преобразуване.</li><li>След всеки отказ прочитай нови данни.</li><li>Продължавай, докато всички условия за допустимост са изпълнени.</li><li>Извеждай само поисканите съобщения и крайния резултат.</li></ol><figure><img style=\"width:100%;height:auto\" alt=\"Прочети текст → Провери записа → Провери стойността → Приеми или повтори\" src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/programming/assets/db070e2c2071f22dfc09.svg\"><figcaption>Свържи наученото в една обща картина.</figcaption></figure></main></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true
+        }
+      }
+    ]
+  },
+  "mission_rules": {
+    "allow_back_navigation": true,
+    "show_progress_panel": true
+  }
+}

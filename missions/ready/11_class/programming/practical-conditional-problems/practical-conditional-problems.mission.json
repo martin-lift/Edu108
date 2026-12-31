@@ -1,0 +1,263 @@
+{
+  "mission_version": 4,
+  "mission_id": "0e343bc8-cf2b-456b-8515-925196fa6b9a",
+  "next_mission_id": "fdd7dc68-87f9-4e32-bef2-6dfa3609330e",
+  "mission_content": {
+    "title": "Решаване на практически задачи с условни конструкции. Упражнение",
+    "description": "Учебна мисия с обяснения, конкретни проверки и предварително зададена обратна връзка. C# е основен език, Python е алтернатива.",
+    "class_name": "11. клас",
+    "subject": "Програмиране",
+    "category": "Основи на програмирането",
+    "lesson": "39. Решаване на практически задачи с условни конструкции. Упражнение",
+    "content_format": "html",
+    "steps": [
+      {
+        "id": "step-1",
+        "step_content": {
+          "type": "information",
+          "title": "За какво е този урок?",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><style>*{box-sizing:border-box}html{color-scheme:light}body{font-family:Arial,sans-serif;line-height:1.6;color:#202b33;background:#fff;margin:0}main{max-width:980px;margin:auto;padding:20px}p,li{overflow-wrap:anywhere}h2,h3{color:#183b56}h3{font-size:1.05rem}pre{padding:14px;background:#eef3f7;border:1px solid #d5e0e9;white-space:pre;overflow:auto;line-height:1.5;tab-size:4}code{font-family:Consolas,monospace}p code,li code{background:#edf2f5;padding:2px 4px}table{border-collapse:collapse;width:100%;margin:16px 0}th,td{border:1px solid #aebfca;padding:8px;text-align:left}th{background:#edf3f7}.table-scroll{overflow:auto}figure{margin:20px 0}figure img{display:block;width:100%;height:auto;min-width:0}figcaption{font-size:.92rem;color:#536576;margin-top:8px}details{border:1px solid #bbcbd5;padding:12px 15px;margin:18px 0}summary{cursor:pointer;color:#174c79}.python-alternative{background:#fafcfd}.code-grid{display:block}.note,.example,.core,.online-input,.contract{padding:12px 16px;background:#f3f7fa;border-left:4px solid #52738a;margin:16px 0}.sample-input,.output{background:#f8fafb}a{color:#174c79;text-underline-offset:3px}li{margin:7px 0}@media(max-width:700px){main{padding:14px}pre{padding:10px}th,td{padding:6px}}</style></head><body><main><p class=\"lead\">Ще превръщаме текстови правила за цени в проверки и формули.</p><aside class=\"online-lab\" aria-label=\"Работа онлайн\"><p><strong>Основна работа:</strong> <a href=\"https://dotnetfiddle.net/\">C# — .NET Fiddle</a>. <strong>Алтернатива:</strong> <a href=\"https://www.programiz.com/python-programming/online-compiler/\">Python — Programiz</a>.</p><details><summary>Как да изпълниш пример</summary><p>Замени целия код в съответния редактор с примера за избрания език и натисни Run. В .NET Fiddle избери Language: C#, Project Type: Console, съвременна .NET версия и Auto Run: No. Примерите използват кратък C# запис; не ги вмъквай в предварителния Main. В Programiz използвай main.py и Output. При вход въвеждай всяка стойност в конзолата на отделен ред с Enter.</p></details></aside><p><strong>Опитай първо:</strong> Пратка с тегло точно 5 кг е в диапазона „над 1 до 5 включително“. Коя дума определя към коя такса принадлежи границата?</p><figure><img style=\"width:100%;height:auto\" alt=\"Тегло 5 кг → Над 1 до 5 включително → Една такса 8\" src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/programming/assets/d4fdce1d77f98a158956.svg\"><figcaption>Проследи основната връзка в темата.</figcaption></figure></main></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true
+        }
+      },
+      {
+        "id": "step-2",
+        "step_content": {
+          "type": "information",
+          "title": "Уточни какво означава всеки диапазон",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><style>*{box-sizing:border-box}html{color-scheme:light}body{font-family:Arial,sans-serif;line-height:1.6;color:#202b33;background:#fff;margin:0}main{max-width:980px;margin:auto;padding:20px}p,li{overflow-wrap:anywhere}h2,h3{color:#183b56}h3{font-size:1.05rem}pre{padding:14px;background:#eef3f7;border:1px solid #d5e0e9;white-space:pre;overflow:auto;line-height:1.5;tab-size:4}code{font-family:Consolas,monospace}p code,li code{background:#edf2f5;padding:2px 4px}table{border-collapse:collapse;width:100%;margin:16px 0}th,td{border:1px solid #aebfca;padding:8px;text-align:left}th{background:#edf3f7}.table-scroll{overflow:auto}figure{margin:20px 0}figure img{display:block;width:100%;height:auto;min-width:0}figcaption{font-size:.92rem;color:#536576;margin-top:8px}details{border:1px solid #bbcbd5;padding:12px 15px;margin:18px 0}summary{cursor:pointer;color:#174c79}.python-alternative{background:#fafcfd}.code-grid{display:block}.note,.example,.core,.online-input,.contract{padding:12px 16px;background:#f3f7fa;border-left:4px solid #52738a;margin:16px 0}.sample-input,.output{background:#f8fafb}a{color:#174c79;text-underline-offset:3px}li{margin:7px 0}@media(max-width:700px){main{padding:14px}pre{padding:10px}th,td{padding:6px}}</style></head><body><main><p>Нека доставка на пратка с положително цяло тегло струва 5 единици до 1 кг включително, 8 единици над 1 до 5 кг включително и 12 единици над 5 кг. Първо отхвърляме нулата и отрицателните стойности. После всеки следващ клон работи само с останалите допустими данни.</p><h3>Избери фиксирана такса по тегло</h3><p>Това е една такса за цялата пратка, избрана по диапазон. Не умножаваме таксата по теглото.</p><div class=\"online-input\"><p><strong>Вход за този тест — по един ред:</strong></p><pre class=\"sample-input\">5</pre><p>След Run въведи редовете последователно в конзолата и натискай Enter. Ако програмата чака без съобщение, щракни след знака &gt; в .NET Fiddle; за Python използвай Output на Programiz. Показаните по-долу изходни редове не включват въведения от теб текст.</p></div><div class=\"code-grid main-language\"><div><h3>C#</h3><pre><code data-language=\"csharp\">using System;\n\nint weight = int.Parse(Console.ReadLine() ?? \"\");\nif (weight &lt;= 0)\n{\n    Console.WriteLine(\"Недопустимо тегло\");\n}\nelse if (weight &lt;= 1)\n{\n    Console.WriteLine(5);\n}\nelse if (weight &lt;= 5)\n{\n    Console.WriteLine(8);\n}\nelse\n{\n    Console.WriteLine(12);\n}</code></pre></div></div><details class=\"python-alternative\"><summary>Алтернатива: Python</summary><pre><code data-language=\"python\">weight = int(input())\nif weight &lt;= 0:\n    print(\"Недопустимо тегло\")\nelif weight &lt;= 1:\n    print(5)\nelif weight &lt;= 5:\n    print(8)\nelse:\n    print(12)</code></pre></details><p><strong>Изход на програмата (Python и C#):</strong></p><pre class=\"output\">8</pre><figure><img style=\"width:100%;height:auto\" alt=\"Опорни понятия: Уточни какво означава всеки диапазон; Нека доставка на пратка с положително цяло тегло струва 5 единици до 1 кг включително, 8 единици над 1 до 5 кг включително и 12 единици над 5 кг. Първ…\" src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/programming/assets/898d7052807f5f37ca13.svg\"><figcaption>Свържи опорните понятия с обяснението.</figcaption></figure></main></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true
+        }
+      },
+      {
+        "id": "step-3",
+        "step_content": {
+          "type": "multiple_choice",
+          "title": "Една такса за пратката",
+          "instruction": "<p>До 1 кг включително таксата е 5; над 1 до 5 кг включително е 8; над 5 кг е 12. Теглото е положително цяло. Кои твърдения са верни?</p><p>Избери всички верни твърдения.</p>",
+          "instruction_format": "html",
+          "options": [
+            {
+              "id": "option-1",
+              "text": "За тегло 1 таксата е 5."
+            },
+            {
+              "id": "option-2",
+              "text": "За тегло 5 таксата е 8."
+            },
+            {
+              "id": "option-3",
+              "text": "За тегло 6 таксата е 12."
+            },
+            {
+              "id": "option-4",
+              "text": "Таксата 8 за тегло 5 трябва да се умножи по 5."
+            },
+            {
+              "id": "option-5",
+              "text": "Нулевото тегло е допустима положителна стойност."
+            },
+            {
+              "id": "option-6",
+              "text": "Границата 5 трябва да получи такса 12."
+            }
+          ],
+          "correct_option_ids": [
+            "option-1",
+            "option-2",
+            "option-3"
+          ],
+          "feedback": "Думата „включително“ определя къде е границата. Това е фиксирана такса за цялата пратка, избрана по диапазон, а не цена за всеки килограм."
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true
+        }
+      },
+      {
+        "id": "step-4",
+        "step_content": {
+          "type": "information",
+          "title": "Когато цената е по части",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><style>*{box-sizing:border-box}html{color-scheme:light}body{font-family:Arial,sans-serif;line-height:1.6;color:#202b33;background:#fff;margin:0}main{max-width:980px;margin:auto;padding:20px}p,li{overflow-wrap:anywhere}h2,h3{color:#183b56}h3{font-size:1.05rem}pre{padding:14px;background:#eef3f7;border:1px solid #d5e0e9;white-space:pre;overflow:auto;line-height:1.5;tab-size:4}code{font-family:Consolas,monospace}p code,li code{background:#edf2f5;padding:2px 4px}table{border-collapse:collapse;width:100%;margin:16px 0}th,td{border:1px solid #aebfca;padding:8px;text-align:left}th{background:#edf3f7}.table-scroll{overflow:auto}figure{margin:20px 0}figure img{display:block;width:100%;height:auto;min-width:0}figcaption{font-size:.92rem;color:#536576;margin-top:8px}details{border:1px solid #bbcbd5;padding:12px 15px;margin:18px 0}summary{cursor:pointer;color:#174c79}.python-alternative{background:#fafcfd}.code-grid{display:block}.note,.example,.core,.online-input,.contract{padding:12px 16px;background:#f3f7fa;border-left:4px solid #52738a;margin:16px 0}.sample-input,.output{background:#f8fafb}a{color:#174c79;text-underline-offset:3px}li{margin:7px 0}@media(max-width:700px){main{padding:14px}pre{padding:10px}th,td{padding:6px}}</style></head><body><main><p>Друга задача може да има различен смисъл: първите три бройки струват по 10, а всяка следваща — по 7. За 4 бройки сумата е 3 × 10 + 1 × 7 = 37. Не прилагаме 7 върху всичките четири бройки.</p><figure><img style=\"width:100%;height:auto\" alt=\"Опорни понятия: Когато цената е по части; Друга задача може да има различен смисъл: първите три бройки струват по 10, а всяка следваща — по 7. За 4 бройки сумата е 3 × 10 + 1 × 7 = 37. Не прил…\" src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/programming/assets/e3d1e08aeb6a3577cd04.svg\"><figcaption>Свържи опорните понятия с обяснението.</figcaption></figure></main></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true
+        }
+      },
+      {
+        "id": "step-5",
+        "step_content": {
+          "type": "information",
+          "title": "Изчисли цена на две части",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><style>*{box-sizing:border-box}html{color-scheme:light}body{font-family:Arial,sans-serif;line-height:1.6;color:#202b33;background:#fff;margin:0}main{max-width:980px;margin:auto;padding:20px}p,li{overflow-wrap:anywhere}h2,h3{color:#183b56}h3{font-size:1.05rem}pre{padding:14px;background:#eef3f7;border:1px solid #d5e0e9;white-space:pre;overflow:auto;line-height:1.5;tab-size:4}code{font-family:Consolas,monospace}p code,li code{background:#edf2f5;padding:2px 4px}table{border-collapse:collapse;width:100%;margin:16px 0}th,td{border:1px solid #aebfca;padding:8px;text-align:left}th{background:#edf3f7}.table-scroll{overflow:auto}figure{margin:20px 0}figure img{display:block;width:100%;height:auto;min-width:0}figcaption{font-size:.92rem;color:#536576;margin-top:8px}details{border:1px solid #bbcbd5;padding:12px 15px;margin:18px 0}summary{cursor:pointer;color:#174c79}.python-alternative{background:#fafcfd}.code-grid{display:block}.note,.example,.core,.online-input,.contract{padding:12px 16px;background:#f3f7fa;border-left:4px solid #52738a;margin:16px 0}.sample-input,.output{background:#f8fafb}a{color:#174c79;text-underline-offset:3px}li{margin:7px 0}@media(max-width:700px){main{padding:14px}pre{padding:10px}th,td{padding:6px}}</style></head><body><main><p>Броят е цяло число. Нулев брой е допустим и дава нулева сума. Проверяваме и стойности непосредствено около границата 3.</p><div class=\"online-input\"><p><strong>Вход за този тест — по един ред:</strong></p><pre class=\"sample-input\">4</pre><p>След Run въведи редовете последователно в конзолата и натискай Enter. Ако програмата чака без съобщение, щракни след знака &gt; в .NET Fiddle; за Python използвай Output на Programiz. Показаните по-долу изходни редове не включват въведения от теб текст.</p></div><div class=\"code-grid main-language\"><div><h3>C#</h3><pre><code data-language=\"csharp\">using System;\n\nint count = int.Parse(Console.ReadLine() ?? \"\");\nif (count &lt; 0)\n{\n    Console.WriteLine(\"Невалиден брой\");\n}\nelse if (count &lt;= 3)\n{\n    Console.WriteLine(count * 10);\n}\nelse\n{\n    Console.WriteLine(30 + (count - 3) * 7);\n}</code></pre></div></div><details class=\"python-alternative\"><summary>Алтернатива: Python</summary><pre><code data-language=\"python\">count = int(input())\nif count &lt; 0:\n    print(\"Невалиден брой\")\nelif count &lt;= 3:\n    print(count * 10)\nelse:\n    print(30 + (count - 3) * 7)</code></pre></details><p><strong>Изход на програмата (Python и C#):</strong></p><pre class=\"output\">37</pre><figure><img style=\"width:100%;height:auto\" alt=\"Вход: 4 → Изчисли цена на две части → Изход: 37\" src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/programming/assets/df660b4add333e428ed0.svg\"><figcaption>Входът преминава през действията в програмата до показания изход.</figcaption></figure></main></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true
+        }
+      },
+      {
+        "id": "step-6",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Проследи новия тест",
+          "instruction": "<h3>C#</h3><pre><code data-language=\"csharp\">using System;\n\nint count = int.Parse(Console.ReadLine() ?? &quot;&quot;);\nif (count &lt; 0)\n{\n    Console.WriteLine(&quot;Невалиден брой&quot;);\n}\nelse if (count &lt;= 3)\n{\n    Console.WriteLine(count * 10);\n}\nelse\n{\n    Console.WriteLine(30 + (count - 3) * 7);\n}</code></pre><details class=\"python-alternative\"><summary>Алтернатива: Python</summary><pre><code data-language=\"python\">count = int(input())\nif count &lt; 0:\n    print(&quot;Невалиден брой&quot;)\nelif count &lt;= 3:\n    print(count * 10)\nelse:\n    print(30 + (count - 3) * 7)</code></pre></details><p>Проследи показаната програма при този вход, подаван по един ред:</p><pre>0</pre><p>Запиши очаквания изход и обясни кои изчисления или проверки водят до него.</p>",
+          "instruction_format": "html",
+          "reference_answer": "<p><strong>Очакван изход:</strong></p><pre>0</pre><p>0 не е отрицателно и е най-много 3. Избира се вторият клон и се пресмята 0×10=0.</p>"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true,
+          "ai_feedback": false,
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "step-7",
+        "step_content": {
+          "type": "information",
+          "title": "От условието към проверките",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><style>*{box-sizing:border-box}html{color-scheme:light}body{font-family:Arial,sans-serif;line-height:1.6;color:#202b33;background:#fff;margin:0}main{max-width:980px;margin:auto;padding:20px}p,li{overflow-wrap:anywhere}h2,h3{color:#183b56}h3{font-size:1.05rem}pre{padding:14px;background:#eef3f7;border:1px solid #d5e0e9;white-space:pre;overflow:auto;line-height:1.5;tab-size:4}code{font-family:Consolas,monospace}p code,li code{background:#edf2f5;padding:2px 4px}table{border-collapse:collapse;width:100%;margin:16px 0}th,td{border:1px solid #aebfca;padding:8px;text-align:left}th{background:#edf3f7}.table-scroll{overflow:auto}figure{margin:20px 0}figure img{display:block;width:100%;height:auto;min-width:0}figcaption{font-size:.92rem;color:#536576;margin-top:8px}details{border:1px solid #bbcbd5;padding:12px 15px;margin:18px 0}summary{cursor:pointer;color:#174c79}.python-alternative{background:#fafcfd}.code-grid{display:block}.note,.example,.core,.online-input,.contract{padding:12px 16px;background:#f3f7fa;border-left:4px solid #52738a;margin:16px 0}.sample-input,.output{background:#f8fafb}a{color:#174c79;text-underline-offset:3px}li{margin:7px 0}@media(max-width:700px){main{padding:14px}pre{padding:10px}th,td{padding:6px}}</style></head><body><main><p>Подчертай границите и думите „включително“, „над“, „всяка следваща“. Запиши формула за всеки клон, преди да пишеш код. След това избери дали една категория определя целия резултат или различни части от количеството се пресмятат по различен начин.</p><figure><img style=\"width:100%;height:auto\" alt=\"Опорни понятия: От условието към проверките; Подчертай границите и думите „включително“, „над“, „всяка следваща“. Запиши формула за всеки клон, преди да пишеш код. След това избери дали една кате…\" src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/programming/assets/e9e4dbcc2ff621a3b22d.svg\"><figcaption>Свържи опорните понятия с обяснението.</figcaption></figure><details><summary>Справка за конструкциите</summary><p><a href=\"https://docs.python.org/3/tutorial/controlflow.html\">Python: официална документация</a> · <a href=\"https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/statements/selection-statements\">C#: официална документация</a></p></details></main></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true
+        }
+      },
+      {
+        "id": "step-8",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Предвиди резултата",
+          "instruction": "<p>Работи на C#; ако избираш Python, използвай неговия вариант. Първо запиши очакването си, после провери.</p><p>За 6 бройки в тарифата „първите 3 по 10, останалите по 7“ пресметни общата цена.</p>",
+          "instruction_format": "html",
+          "reference_answer": "<p>За шест бройки първите три струват 30, а останалите три — 21. Общо 51.</p>"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true,
+          "ai_feedback": false,
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "step-9",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Поправи решението",
+          "instruction": "<p>Работи на C#; ако избираш Python, използвай неговия вариант. Първо запиши очакването си, после провери.</p><p>Разгледай умишлено грешния фрагмент:</p><pre><code>int count = 4;\nConsole.WriteLine(count * 7);</code></pre><p>Правилото е „първите 3 по 10, останалите по 7“. При 4 бройки очакваме 37. Посочи кои бройки са таксувани неправилно и запиши правилната формула.</p>",
+          "instruction_format": "html",
+          "reference_answer": "<p>Фрагментът таксува и първите три бройки по 7. За count = 4 правилната сума е 3 × 10 + (4 − 3) × 7 = 37.</p><pre><code data-language=\"csharp\">int count = 4;\nint total = 3 * 10 + (count - 3) * 7;\nConsole.WriteLine(total);</code></pre><p>Тази формула се използва за клона count &gt; 3. Запазваме отделното правило за по-малък брой.</p>"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true,
+          "ai_feedback": false,
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "step-10",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Създай самостоятелно решение",
+          "instruction": "<p>Работи на C#; ако избираш Python, използвай неговия вариант. Първо запиши очакването си, после провери.</p><p>Прочети неотрицателен брой до 100. Първите 2 артикула са по 8, всяка следваща бройка е по 5. Изведи общата цена като цяло число.</p><div class=\"contract\"><p><strong>Вход за проверка:</strong></p><pre>5</pre><p><strong>Очакван изход:</strong></p><pre>31</pre></div><p><strong>Самопроверка:</strong> обясни защо избраните действия решават задачата, сравни точния изход и добави поне един различен допустим случай. В задачите с конзолен вход извеждай само поисканите резултати.</p><p>Предай целия код в полето за отговор — основно на C# или на Python, ако избираш алтернативата. Добави резултата от проверката.</p>",
+          "instruction_format": "html",
+          "reference_answer": "<p>Първите две бройки са по 8, а следващите — по 5.</p><h3>Пример на C#</h3><pre><code data-language=\"csharp\">using System;\nint count = int.Parse(Console.ReadLine() ?? &quot;&quot;);\nint total;\nif (count &lt;= 2) { total = count * 8; }\nelse { total = 16 + (count - 2) * 5; }\nConsole.WriteLine(total);</code></pre><h3>Python алтернатива</h3><pre><code data-language=\"python\">count = int(input())\nif count &lt;= 2:\n    total = count * 8\nelse:\n    total = 16 + (count - 2) * 5\nprint(total)</code></pre><p><strong>Самопроверка:</strong> За 5 → 31; 0 → 0; 2 → 16; 3 → 21. Новата цена не се прилага върху първите две бройки.</p>"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true,
+          "ai_feedback": false,
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "step-11",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Приложи в още ситуации — задача 1",
+          "instruction": "<p>За пратка с положително цяло тегло таксата е 5 до 1 кг включително, 8 над 1 до 5 кг включително и 12 над 5 кг. Намери таксите за 1, 2, 5 и 6 кг. Таксата е за цялата пратка, а не за всеки килограм.</p>",
+          "instruction_format": "html",
+          "reference_answer": "<p>1 кг → 5; 2 кг → 8; 5 кг → 8; 6 кг → 12. Думата „включително“ отнася 1 и 5 към по-ниския диапазон.</p>"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true,
+          "ai_feedback": false,
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "step-12",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Приложи в още ситуации — задача 2",
+          "instruction": "<p>Първите 3 бройки са по 10, а всяка следваща досега е по 7. Промени само цената на следващите на 8. Запиши формулата за count&gt;3 и провери count=4.</p>",
+          "instruction_format": "html",
+          "reference_answer": "<p>Формулата за count&gt;3 става <code>30 + (count - 3) * 8</code>. При 4 бройки: 30+1×8=38. Първите три запазват цената си; не умножаваме целия брой по 8.</p>"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true,
+          "ai_feedback": false,
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "step-13",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Приложи в още ситуации — задача 3",
+          "instruction": "<p>Защо само тест с count = 2 не проверява формулата за повече от 3?</p>",
+          "instruction_format": "html",
+          "reference_answer": "<p>Този вход не достига последния клон.</p>"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true,
+          "ai_feedback": false,
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "step-14",
+        "step_content": {
+          "type": "information",
+          "title": "Какво да запомниш",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><style>*{box-sizing:border-box}html{color-scheme:light}body{font-family:Arial,sans-serif;line-height:1.6;color:#202b33;background:#fff;margin:0}main{max-width:980px;margin:auto;padding:20px}p,li{overflow-wrap:anywhere}h2,h3{color:#183b56}h3{font-size:1.05rem}pre{padding:14px;background:#eef3f7;border:1px solid #d5e0e9;white-space:pre;overflow:auto;line-height:1.5;tab-size:4}code{font-family:Consolas,monospace}p code,li code{background:#edf2f5;padding:2px 4px}table{border-collapse:collapse;width:100%;margin:16px 0}th,td{border:1px solid #aebfca;padding:8px;text-align:left}th{background:#edf3f7}.table-scroll{overflow:auto}figure{margin:20px 0}figure img{display:block;width:100%;height:auto;min-width:0}figcaption{font-size:.92rem;color:#536576;margin-top:8px}details{border:1px solid #bbcbd5;padding:12px 15px;margin:18px 0}summary{cursor:pointer;color:#174c79}.python-alternative{background:#fafcfd}.code-grid{display:block}.note,.example,.core,.online-input,.contract{padding:12px 16px;background:#f3f7fa;border-left:4px solid #52738a;margin:16px 0}.sample-input,.output{background:#f8fafb}a{color:#174c79;text-underline-offset:3px}li{margin:7px 0}@media(max-width:700px){main{padding:14px}pre{padding:10px}th,td{padding:6px}}</style></head><body><main><ol><li>Първо уточни смисъла на тарифата.</li><li>Фиксираната такса за диапазон не е цена за всяка единица.</li><li>При цена по части отделните количества участват в различни формули.</li><li>Думите „включително“ и „всяка следваща“ определят проверките.</li></ol><figure><img style=\"width:100%;height:auto\" alt=\"Тегло 5 кг → Над 1 до 5 включително → Една такса 8\" src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/programming/assets/d4fdce1d77f98a158956.svg\"><figcaption>Свържи наученото в една обща картина.</figcaption></figure></main></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true
+        }
+      }
+    ]
+  },
+  "mission_rules": {
+    "allow_back_navigation": true,
+    "show_progress_panel": true
+  }
+}

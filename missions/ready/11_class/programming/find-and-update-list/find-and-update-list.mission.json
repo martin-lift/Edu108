@@ -1,0 +1,267 @@
+{
+  "mission_version": 4,
+  "mission_id": "e04d5d5d-cf14-4d43-824b-0a9b9fab162f",
+  "next_mission_id": "5ffb3620-126c-4887-9152-46e34d46b8bd",
+  "mission_content": {
+    "title": "Търсене и промяна на данни в списък. Упражнение",
+    "description": "Учебна мисия с обяснения, конкретни проверки и предварително зададена обратна връзка. C# е основен език, Python е алтернатива.",
+    "class_name": "11. клас",
+    "subject": "Програмиране",
+    "category": "Основи на програмирането",
+    "lesson": "69. Търсене и промяна на данни в списък. Упражнение",
+    "content_format": "html",
+    "steps": [
+      {
+        "id": "step-1",
+        "step_content": {
+          "type": "information",
+          "title": "За какво е този урок?",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><style>*{box-sizing:border-box}html{color-scheme:light}body{font-family:Arial,sans-serif;line-height:1.6;color:#202b33;background:#fff;margin:0}main{max-width:980px;margin:auto;padding:20px}p,li{overflow-wrap:anywhere}h2,h3{color:#183b56}h3{font-size:1.05rem}pre{padding:14px;background:#eef3f7;border:1px solid #d5e0e9;white-space:pre;overflow:auto;line-height:1.5;tab-size:4}code{font-family:Consolas,monospace}p code,li code{background:#edf2f5;padding:2px 4px}table{border-collapse:collapse;width:100%;margin:16px 0}th,td{border:1px solid #aebfca;padding:8px;text-align:left}th{background:#edf3f7}.table-scroll{overflow:auto}figure{margin:20px 0}figure img{display:block;width:100%;height:auto;min-width:0}figcaption{font-size:.92rem;color:#536576;margin-top:8px}details{border:1px solid #bbcbd5;padding:12px 15px;margin:18px 0}summary{cursor:pointer;color:#174c79}.python-alternative{background:#fafcfd}.code-grid{display:block}.note,.example,.core,.online-input,.contract{padding:12px 16px;background:#f3f7fa;border-left:4px solid #52738a;margin:16px 0}.sample-input,.output{background:#f8fafb}a{color:#174c79;text-underline-offset:3px}li{margin:7px 0}@media(max-width:700px){main{padding:14px}pre{padding:10px}th,td{padding:6px}}</style></head><body><main><p class=\"lead\">Ще потърсим първото срещане на стойност и ще го заменим. Липсващата стойност трябва да остави структурата непроменена.</p><aside class=\"online-lab\" aria-label=\"Работа онлайн\"><p><strong>Основна работа:</strong> <a href=\"https://dotnetfiddle.net/\">C# — .NET Fiddle</a>. <strong>Алтернатива:</strong> <a href=\"https://www.programiz.com/python-programming/online-compiler/\">Python — Programiz</a>.</p><details><summary>Как да изпълниш пример</summary><p>Замени целия код в съответния редактор с примера за избрания език и натисни Run. В .NET Fiddle избери Language: C#, Project Type: Console, съвременна .NET версия и Auto Run: No. Примерите използват кратък C# запис; не ги вмъквай в предварителния Main. В Programiz използвай main.py и Output. При вход въвеждай всяка стойност в конзолата на отделен ред с Enter.</p></details></aside><p><strong>Цел:</strong> Да съчетаеш търсене и безопасна промяна на точно определено срещане.</p><figure><img style=\"width:100%;height:auto\" alt=\"Търсене → Проверка на индекс → Замяна → Нови данни\" src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/programming/assets/29f5f2ffcedfe3de0831.svg\"><figcaption>Проследи основната връзка в темата.</figcaption></figure></main></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true
+        }
+      },
+      {
+        "id": "step-2",
+        "step_content": {
+          "type": "information",
+          "title": "Раздели намирането от промяната",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><style>*{box-sizing:border-box}html{color-scheme:light}body{font-family:Arial,sans-serif;line-height:1.6;color:#202b33;background:#fff;margin:0}main{max-width:980px;margin:auto;padding:20px}p,li{overflow-wrap:anywhere}h2,h3{color:#183b56}h3{font-size:1.05rem}pre{padding:14px;background:#eef3f7;border:1px solid #d5e0e9;white-space:pre;overflow:auto;line-height:1.5;tab-size:4}code{font-family:Consolas,monospace}p code,li code{background:#edf2f5;padding:2px 4px}table{border-collapse:collapse;width:100%;margin:16px 0}th,td{border:1px solid #aebfca;padding:8px;text-align:left}th{background:#edf3f7}.table-scroll{overflow:auto}figure{margin:20px 0}figure img{display:block;width:100%;height:auto;min-width:0}figcaption{font-size:.92rem;color:#536576;margin-top:8px}details{border:1px solid #bbcbd5;padding:12px 15px;margin:18px 0}summary{cursor:pointer;color:#174c79}.python-alternative{background:#fafcfd}.code-grid{display:block}.note,.example,.core,.online-input,.contract{padding:12px 16px;background:#f3f7fa;border-left:4px solid #52738a;margin:16px 0}.sample-input,.output{background:#f8fafb}a{color:#174c79;text-underline-offset:3px}li{margin:7px 0}@media(max-width:700px){main{padding:14px}pre{padding:10px}th,td{padding:6px}}</style></head><body><main><p>Входът е търсена стойност и нова стойност, всяка на отделен ред. Намираме първия индекс с линейно търсене. След цикъла проверяваме position. Само при успех заменяме точно един елемент.</p><p>Това разделяне позволява да проверим резултата преди достъпа. При position = −1 не изпълняваме values[position]. Индексът 0 означава намерен първи елемент.</p><figure><img style=\"width:100%;height:auto\" alt=\"Опорни понятия: Раздели намирането от промяната; Входът е търсена стойност и нова стойност, всяка на отделен ред. Намираме първия индекс с линейно търсене. След цикъла проверяваме position. Само при …\" src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/programming/assets/ca36a9249177a0caa8e8.svg\"><figcaption>Свържи опорните понятия с обяснението.</figcaption></figure></main></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true
+        }
+      },
+      {
+        "id": "step-3",
+        "step_content": {
+          "type": "information",
+          "title": "Замени първото съвпадение",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><style>*{box-sizing:border-box}html{color-scheme:light}body{font-family:Arial,sans-serif;line-height:1.6;color:#202b33;background:#fff;margin:0}main{max-width:980px;margin:auto;padding:20px}p,li{overflow-wrap:anywhere}h2,h3{color:#183b56}h3{font-size:1.05rem}pre{padding:14px;background:#eef3f7;border:1px solid #d5e0e9;white-space:pre;overflow:auto;line-height:1.5;tab-size:4}code{font-family:Consolas,monospace}p code,li code{background:#edf2f5;padding:2px 4px}table{border-collapse:collapse;width:100%;margin:16px 0}th,td{border:1px solid #aebfca;padding:8px;text-align:left}th{background:#edf3f7}.table-scroll{overflow:auto}figure{margin:20px 0}figure img{display:block;width:100%;height:auto;min-width:0}figcaption{font-size:.92rem;color:#536576;margin-top:8px}details{border:1px solid #bbcbd5;padding:12px 15px;margin:18px 0}summary{cursor:pointer;color:#174c79}.python-alternative{background:#fafcfd}.code-grid{display:block}.note,.example,.core,.online-input,.contract{padding:12px 16px;background:#f3f7fa;border-left:4px solid #52738a;margin:16px 0}.sample-input,.output{background:#f8fafb}a{color:#174c79;text-underline-offset:3px}li{margin:7px 0}@media(max-width:700px){main{padding:14px}pre{padding:10px}th,td{padding:6px}}</style></head><body><main><p>При вход 4 и 6 се променя само индекс 0. Второто срещане на 4 остава. Присвояването по индекс работи еднакво за Python списък и C# масив.</p><div class=\"online-input\"><p><strong>Вход за този тест — по един ред:</strong></p><pre class=\"sample-input\">4\n6</pre><p>След Run въведи редовете последователно в конзолата и натискай Enter. Ако програмата чака без съобщение, щракни след знака &gt; в .NET Fiddle; за Python използвай Output на Programiz. Показаните по-долу изходни редове не включват въведения от теб текст.</p></div><div class=\"code-grid main-language\"><div><h3>C#</h3><pre><code data-language=\"csharp\">using System;\n\nint[] values = new int[] { 4, 7, 4, 9 };\nint target = int.Parse(Console.ReadLine() ?? \"\");\nint replacement = int.Parse(Console.ReadLine() ?? \"\");\nint position = -1;\nfor (int i = 0; i &lt; values.Length; i = i + 1)\n{\n    if (values[i] == target)\n    {\n        position = i;\n        break;\n    }\n}\nif (position == -1)\n{\n    Console.WriteLine(\"Не е намерено\");\n}\nelse\n{\n    values[position] = replacement;\n    Console.Write(\"Индекс: \");\n    Console.WriteLine(position);\n}\nforeach (int value in values)\n{\n    Console.WriteLine(value);\n}</code></pre></div></div><details class=\"python-alternative\"><summary>Алтернатива: Python</summary><pre><code data-language=\"python\">values = [4, 7, 4, 9]\ntarget = int(input())\nreplacement = int(input())\nposition = -1\nfor i in range(len(values)):\n    if values[i] == target:\n        position = i\n        break\nif position == -1:\n    print(\"Не е намерено\")\nelse:\n    values[position] = replacement\n    print(\"Индекс:\", position)\nfor value in values:\n    print(value)</code></pre></details><p><strong>Изход на програмата (Python и C#):</strong></p><pre class=\"output\">Индекс: 0\n6\n7\n4\n9</pre><div class=\"table-scroll\"><figure><img style=\"width:100%;height:auto\" alt=\"Таблица: Индекс | Преди | След замяна на първото 4 с 6; 0 | 4 | 6; 1 | 7 | 7; 2 | 4 | 4; 3 | 9 | 9\" src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/programming/assets/8ed71eff4aaf488639e5.svg\"><figcaption>Сравни данните по редове и колони.</figcaption></figure></div></main></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true
+        }
+      },
+      {
+        "id": "step-4",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Проследи конкретния вариант",
+          "instruction": "<p>Проследи този вариант, преди да го изпълниш. Запиши точните изходни редове и обясни кои промени или проверки ги получават.</p><p><strong>C#:</strong></p><pre><code data-language=\"csharp\">using System;\n\nint[] values = new int[] { 4, 7, 4, 9 };\nint target = int.Parse(Console.ReadLine() ?? &quot;&quot;);\nint replacement = int.Parse(Console.ReadLine() ?? &quot;&quot;);\nint position = -1;\nfor (int i = 0; i &lt; values.Length; i = i + 1)\n{\n    if (values[i] == target)\n    {\n        position = i;\n        break;\n    }\n}\nif (position == -1)\n{\n    Console.WriteLine(&quot;Не е намерено&quot;);\n}\nelse\n{\n    values[position] = replacement;\n    Console.Write(&quot;Индекс: &quot;);\n    Console.WriteLine(position);\n}\nforeach (int value in values)\n{\n    Console.WriteLine(value);\n}</code></pre><details><summary>Алтернатива: Python</summary><pre><code data-language=\"python\">values = [4, 7, 4, 9]\ntarget = int(input())\nreplacement = int(input())\nposition = -1\nfor i in range(len(values)):\n    if values[i] == target:\n        position = i\n        break\nif position == -1:\n    print(&quot;Не е намерено&quot;)\nelse:\n    values[position] = replacement\n    print(&quot;Индекс:&quot;, position)\nfor value in values:\n    print(value)</code></pre></details><p><strong>Вход — всеки ред отделно:</strong></p><pre>9\n1</pre>",
+          "instruction_format": "html",
+          "reference_answer": "<p><strong>Очакван изход:</strong></p><pre>Индекс: 3\n4\n7\n4\n1</pre><p>Търсената 9 е на индекс 3 и става 1. Първо се показва индексът, после крайните 4, 7, 4, 1.</p>"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true,
+          "ai_feedback": false,
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "step-5",
+        "step_content": {
+          "type": "information",
+          "title": "Първо, последно или всички?",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><style>*{box-sizing:border-box}html{color-scheme:light}body{font-family:Arial,sans-serif;line-height:1.6;color:#202b33;background:#fff;margin:0}main{max-width:980px;margin:auto;padding:20px}p,li{overflow-wrap:anywhere}h2,h3{color:#183b56}h3{font-size:1.05rem}pre{padding:14px;background:#eef3f7;border:1px solid #d5e0e9;white-space:pre;overflow:auto;line-height:1.5;tab-size:4}code{font-family:Consolas,monospace}p code,li code{background:#edf2f5;padding:2px 4px}table{border-collapse:collapse;width:100%;margin:16px 0}th,td{border:1px solid #aebfca;padding:8px;text-align:left}th{background:#edf3f7}.table-scroll{overflow:auto}figure{margin:20px 0}figure img{display:block;width:100%;height:auto;min-width:0}figcaption{font-size:.92rem;color:#536576;margin-top:8px}details{border:1px solid #bbcbd5;padding:12px 15px;margin:18px 0}summary{cursor:pointer;color:#174c79}.python-alternative{background:#fafcfd}.code-grid{display:block}.note,.example,.core,.online-input,.contract{padding:12px 16px;background:#f3f7fa;border-left:4px solid #52738a;margin:16px 0}.sample-input,.output{background:#f8fafb}a{color:#174c79;text-underline-offset:3px}li{margin:7px 0}@media(max-width:700px){main{padding:14px}pre{padding:10px}th,td{padding:6px}}</style></head><body><main><p>За първо срещане прекратяваме с break. За последно пазим всеки намерен индекс до края и заменяме след цикъла. За всички срещания можем да заменяме направо при всяко съвпадение и да броим замените. Това са различни изисквания и водят до различни резултати при повторения.</p><h3>Променените данни са ново състояние</h3><p>След замяната следващо търсене работи с новите стойности. Ако заменим първото 4 с 6, следващото търсене на 4 ще намери индекс 2. Ако новата стойност е равна на старата, търсенето е успешно, но видимите стойности не се променят.</p><p>Замяната не променя дължината. При паралелни структури променяй правилната характеристика на намерения индекс и пази общото съответствие.</p><figure><img style=\"width:100%;height:auto\" alt=\"Опорни понятия: Първо, последно или всички?; За първо срещане прекратяваме с break. За последно пазим всеки намерен индекс до края и заменяме след цикъла. За всички срещания можем да заменяме нап…\" src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/programming/assets/97ee7aa783928dddde14.svg\"><figcaption>Свържи опорните понятия с обяснението.</figcaption></figure><details><summary>Справка за конструкциите</summary><p><a href=\"https://docs.python.org/3/tutorial/datastructures.html\">Python: официална документация</a> · <a href=\"https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/builtin-types/arrays\">C#: официална документация</a></p></details></main></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true
+        }
+      },
+      {
+        "id": "step-6",
+        "step_content": {
+          "type": "multiple_choice",
+          "title": "Съобрази броя замени",
+          "instruction": "<p>Кои съответствия са правилни?</p><p>Избери всички верни твърдения.</p>",
+          "instruction_format": "html",
+          "options": [
+            {
+              "id": "option-1",
+              "text": "За първо срещане можем да спрем при успех."
+            },
+            {
+              "id": "option-2",
+              "text": "За последно пазим всеки намерен индекс до края и заменяме след търсенето."
+            },
+            {
+              "id": "option-3",
+              "text": "За всички срещания можем да заменяме при всяко съвпадение."
+            },
+            {
+              "id": "option-4",
+              "text": "За първо срещане трябва да запазим последния намерен индекс."
+            },
+            {
+              "id": "option-5",
+              "text": "Спирането при първото съвпадение намира последното при повторения."
+            },
+            {
+              "id": "option-6",
+              "text": "Замяна само на първия намерен елемент променя всички равни елементи."
+            }
+          ],
+          "correct_option_ids": [
+            "option-1",
+            "option-2",
+            "option-3"
+          ],
+          "feedback": "Първо, последно и всички са различни задачи. При повторения техните резултати се различават и това трябва да се тества."
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true
+        }
+      },
+      {
+        "id": "step-7",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Предвиди резултата",
+          "instruction": "<p>Работи на C#; ако избираш Python, използвай неговия вариант. Първо запиши очакването си, после провери.</p><p>След замяна на първото 4 с 6 в [4,7,4,9] предвиди индекса при ново търсене на 4.</p>",
+          "instruction_format": "html",
+          "reference_answer": "<p>След замяната поредицата е [6, 7, 4, 9]. Ново търсене на 4 намира индекс 2. Търсенето използва текущото състояние.</p>"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true,
+          "ai_feedback": false,
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "step-8",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Поправи решението",
+          "instruction": "<p>Работи на C#; ако избираш Python, използвай неговия вариант. Първо запиши очакването си, после провери.</p><p>При първо съвпадение на индекс 0 замяната не се изпълнява. Поправи проверката така, че да приема 0 и да отхвърля −1.</p><p><strong>Фрагмент с грешка — за поправяне:</strong></p><pre><code data-language=\"csharp\" data-example-intent=\"broken\">if (position &gt; 0)\n{\n    values[position] = replacement;\n}</code></pre><details class=\"python-alternative\"><summary>Алтернатива: Python</summary><pre><code data-language=\"python\" data-example-intent=\"broken\">if position &gt; 0:\n    values[position] = replacement</code></pre></details>",
+          "instruction_format": "html",
+          "reference_answer": "<p>Резултатът от търсенето е −1 или допустим индекс. Проверка != −1 приема и успешния индекс 0, който проверката > 0 пропуска.</p><p><strong>C# — поправеният фрагмент:</strong></p><pre><code data-language=\"csharp\">if (position != -1)\n{\n    values[position] = replacement;\n}</code></pre><details><summary>Алтернатива: Python</summary><pre><code data-language=\"python\">if position != -1:\n    values[position] = replacement</code></pre></details>"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true,
+          "ai_feedback": false,
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "step-9",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Създай самостоятелно решение",
+          "instruction": "<p>Работи на C#; ако избираш Python, използвай неговия вариант. Първо запиши очакването си, после провери.</p><p>За [3,8,3,5] прочети търсена и нова стойност. Замени само последното срещане; ако няма, не променяй данните. Изведи всички елементи на отделни редове.</p><div class=\"contract\"><p><strong>Вход за проверка:</strong></p><pre>3\n1</pre><p><strong>Очакван изход:</strong></p><pre>3\n8\n1\n5</pre></div><p><strong>Самопроверка:</strong> обясни защо избраните действия решават задачата, сравни точния изход и добави поне един различен допустим случай. В задачите с конзолен вход извеждай само поисканите резултати.</p><p>Предай целия код в полето за отговор — основно на C# или на Python, ако избираш алтернативата. Добави резултата от проверката.</p>",
+          "instruction_format": "html",
+          "reference_answer": "<p>Няма break: всеки успех обновява индекса и след цикъла е запазено последното срещане. Заменяме само след проверка за успех.</p><p><strong>C#:</strong></p><pre><code data-language=\"csharp\">using System;\nint[] values = new int[] { 3, 8, 3, 5 };\nint target = int.Parse(Console.ReadLine() ?? &quot;&quot;);\nint replacement = int.Parse(Console.ReadLine() ?? &quot;&quot;);\nint position = -1;\nfor (int i = 0; i &lt; values.Length; i = i + 1)\n{\n    if (values[i] == target) { position = i; }\n}\nif (position != -1) { values[position] = replacement; }\nforeach (int value in values) { Console.WriteLine(value); }</code></pre><details><summary>Алтернатива: Python</summary><pre><code data-language=\"python\">values = [3, 8, 3, 5]\ntarget = int(input())\nreplacement = int(input())\nposition = -1\nfor i in range(len(values)):\n    if values[i] == target:\n        position = i\nif position != -1:\n    values[position] = replacement\nfor value in values:\n    print(value)</code></pre></details><p><strong>Самопроверка:</strong> 3 и 1 → 3, 8, 1, 5. При липсваща цел структурата остава същата. Променяме точно една позиция.</p>"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true,
+          "ai_feedback": false,
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "step-10",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Разшири и провери — задача 1",
+          "instruction": "<p>В началните [4, 7, 4, 9] замени всички срещания на 4 с 0. Запиши условното присвояване, крайните данни и броя замени.</p>",
+          "instruction_format": "html",
+          "reference_answer": "<p>Посещаваме всички индекси. При values[i] == 4 задаваме values[i] = 0 и увеличаваме брояча с 1. Получаваме [0, 7, 0, 9], броят замени е 2; не използваме break.</p>"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true,
+          "ai_feedback": false,
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "step-11",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Разшири и провери — задача 2",
+          "instruction": "<p>В началните [4, 7, 4, 9] трябва да заменим само последното 4 с 0. Кога извършваме замяната и какви са крайните данни?</p>",
+          "instruction_format": "html",
+          "reference_answer": "<p>Без break обхождаме до края и при всяко съвпадение запазваме i. Остава индекс 2. След успешна проверка заменяме само него с 0: [4, 7, 0, 9]. Не заменяме по време на всяко съвпадение.</p>"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true,
+          "ai_feedback": false,
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "step-12",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Разшири и провери — задача 3",
+          "instruction": "<p>В програмата за намиране и замяна началната структура е празна, а целта е 4. Какъв остава position и какъв изход има?</p>",
+          "instruction_format": "html",
+          "reference_answer": "<p>position остава −1. Показва се „Не е намерено“. Не се извършва присвояване по индекс и няма редове за елементи на празната структура.</p>"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true,
+          "ai_feedback": false,
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "step-13",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Разшири и провери — задача 4",
+          "instruction": "<p>Защо условие if position е неправилно за проверка на намерен индекс в Python?</p>",
+          "instruction_format": "html",
+          "reference_answer": "<p>0 е невярно в логически контекст, а −1 е вярно. Използвай изрично position == -1 или position != -1.</p>"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true,
+          "ai_feedback": false,
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "step-14",
+        "step_content": {
+          "type": "information",
+          "title": "Какво да запомниш",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><style>*{box-sizing:border-box}html{color-scheme:light}body{font-family:Arial,sans-serif;line-height:1.6;color:#202b33;background:#fff;margin:0}main{max-width:980px;margin:auto;padding:20px}p,li{overflow-wrap:anywhere}h2,h3{color:#183b56}h3{font-size:1.05rem}pre{padding:14px;background:#eef3f7;border:1px solid #d5e0e9;white-space:pre;overflow:auto;line-height:1.5;tab-size:4}code{font-family:Consolas,monospace}p code,li code{background:#edf2f5;padding:2px 4px}table{border-collapse:collapse;width:100%;margin:16px 0}th,td{border:1px solid #aebfca;padding:8px;text-align:left}th{background:#edf3f7}.table-scroll{overflow:auto}figure{margin:20px 0}figure img{display:block;width:100%;height:auto;min-width:0}figcaption{font-size:.92rem;color:#536576;margin-top:8px}details{border:1px solid #bbcbd5;padding:12px 15px;margin:18px 0}summary{cursor:pointer;color:#174c79}.python-alternative{background:#fafcfd}.code-grid{display:block}.note,.example,.core,.online-input,.contract{padding:12px 16px;background:#f3f7fa;border-left:4px solid #52738a;margin:16px 0}.sample-input,.output{background:#f8fafb}a{color:#174c79;text-underline-offset:3px}li{margin:7px 0}@media(max-width:700px){main{padding:14px}pre{padding:10px}th,td{padding:6px}}</style></head><body><main><ol><li>Уточни кое срещане търсиш.</li><li>Провери успеха преди замяна.</li><li>Липсата запазва данните.</li><li>След промяната търсим в ново състояние.</li></ol><figure><img style=\"width:100%;height:auto\" alt=\"Търсене → Проверка на индекс → Замяна → Нови данни\" src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/programming/assets/29f5f2ffcedfe3de0831.svg\"><figcaption>Свържи наученото в една обща картина.</figcaption></figure></main></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true
+        }
+      }
+    ]
+  },
+  "mission_rules": {
+    "allow_back_navigation": true,
+    "show_progress_panel": true
+  }
+}

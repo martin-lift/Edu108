@@ -1,0 +1,131 @@
+{
+  "mission_version": 4,
+  "mission_id": "79077ccf-d9d8-46d2-94de-bc55118d7852",
+  "next_mission_id": "99dad7c9-87a8-4db4-be52-235d298d0276",
+  "mission_content": {
+    "title": "Контролна работа върху циклични конструкции",
+    "description": "Учебна мисия с обяснения, конкретни проверки и предварително зададена обратна връзка. C# е основен език, Python е алтернатива.",
+    "class_name": "11. клас",
+    "subject": "Програмиране",
+    "category": "Основи на програмирането",
+    "lesson": "58. Контролна работа върху циклични конструкции",
+    "content_format": "html",
+    "steps": [
+      {
+        "id": "step-1",
+        "step_content": {
+          "type": "information",
+          "title": "За какво е този урок?",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><style>*{box-sizing:border-box}html{color-scheme:light}body{font-family:Arial,sans-serif;line-height:1.6;color:#202b33;background:#fff;margin:0}main{max-width:980px;margin:auto;padding:20px}p,li{overflow-wrap:anywhere}h2,h3{color:#183b56}h3{font-size:1.05rem}pre{padding:14px;background:#eef3f7;border:1px solid #d5e0e9;white-space:pre;overflow:auto;line-height:1.5;tab-size:4}code{font-family:Consolas,monospace}p code,li code{background:#edf2f5;padding:2px 4px}table{border-collapse:collapse;width:100%;margin:16px 0}th,td{border:1px solid #aebfca;padding:8px;text-align:left}th{background:#edf3f7}.table-scroll{overflow:auto}figure{margin:20px 0}figure img{display:block;width:100%;height:auto;min-width:0}figcaption{font-size:.92rem;color:#536576;margin-top:8px}details{border:1px solid #bbcbd5;padding:12px 15px;margin:18px 0}summary{cursor:pointer;color:#174c79}.python-alternative{background:#fafcfd}.code-grid{display:block}.note,.example,.core,.online-input,.contract{padding:12px 16px;background:#f3f7fa;border-left:4px solid #52738a;margin:16px 0}.sample-input,.output{background:#f8fafb}a{color:#174c79;text-underline-offset:3px}li{margin:7px 0}@media(max-width:700px){main{padding:14px}pre{padding:10px}th,td{padding:6px}}</style></head><body><main><p class=\"note\"><strong>Време: 80 минути.</strong> Първите 25 минути решавай теоретичните задачи и проследяването писмено, без стартиране на кода. Останалите 55 минути използвай компютър за задача 3 и за тестовете. Разрешени са изучените справочни страници, без готови решения или генериране на отговори. Работи на C# в .NET Fiddle или, ако избираш Python, в Programiz. Всеки пример заменя предишния код в съответния редактор. Съхрани решенията и тестовите резултати в определеното място за предаване, преди да затвориш страниците.</p><p>Точките за общите теоретични задачи се дават веднъж за съответното умение. В програмната задача представи едно решение на избрания език; всички точки се отнасят за него. Правилният алгоритъм получава съответните точки и при единична синтактична грешка; различни коректни решения са равностойни. Обяснена последваща сметка с по-ранна грешна стойност не губи повторно точки за същата причина.</p><p class=\"lead\">Самостоятелна работа върху while, for, натрупване, броене и условия в цикъл. Обработвай всяка въведена стойност веднага и пази само необходимите обобщения.</p><aside class=\"online-lab\" aria-label=\"Работа онлайн\"><p><strong>Основна работа:</strong> <a href=\"https://dotnetfiddle.net/\">C# — .NET Fiddle</a>. <strong>Алтернатива:</strong> <a href=\"https://www.programiz.com/python-programming/online-compiler/\">Python — Programiz</a>.</p><details><summary>Как да изпълниш пример</summary><p>Замени целия код в съответния редактор с примера за избрания език и натисни Run. В .NET Fiddle избери Language: C#, Project Type: Console, съвременна .NET версия и Auto Run: No. Примерите използват кратък C# запис; не ги вмъквай в предварителния Main. В Programiz използвай main.py и Output. При вход въвеждай всяка стойност в конзолата на отделен ред с Enter.</p></details></aside><p><strong>Общо: 30 точки.</strong> Покажи проследяването и обоснови избраните конструкции. При четене на код предвиди резултата, преди да го изпълниш. За задачите за съставяне избери C# или Python и използвай този език последователно.</p><figure><img style=\"width:100%;height:auto\" alt=\"План → Цикъл → Обобщение → Тестове\" src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/programming/assets/6ed87b6f9222fc228faf.svg\"><figcaption>Проследи основната връзка в темата.</figcaption></figure></main></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true
+        }
+      },
+      {
+        "id": "step-2",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Устройство на цикъл — 4 точки",
+          "instruction": "<p>Обясни начална стойност, условие, тяло и промяна на брояча. За всяко понятие дай кратък пример или роля. По 1 т.</p>",
+          "instruction_format": "html",
+          "reference_answer": "<p><strong>Начална стойност:</strong> определя откъде започва управлението, например i = 1. <strong>Условие:</strong> определя дали се изпълнява тялото, например i &lt;= 3. <strong>Тяло:</strong> повтаряните действия, например прибавяне към сума. <strong>Промяна:</strong> обновява брояча, например i = i + 1, и води към невярно условие.</p>"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true,
+          "ai_feedback": false,
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "step-3",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Проследяване на кода — 6 точки",
+          "instruction": "<div class=\"code-grid main-language\"><div><h3>C#</h3><pre><code data-language=\"csharp\">using System;\n\nint total = 0;\nint count = 0;\nfor (int i = 2; i &lt;= 6; i = i + 1)\n{\n    if (i % 2 != 0)\n    {\n        total = total + i;\n        count = count + 1;\n    }\n}\nConsole.WriteLine(total);\nConsole.WriteLine(count);</code></pre></div></div><details class=\"python-alternative\"><summary>Алтернатива: Python</summary><pre><code data-language=\"python\">total = 0\ncount = 0\nfor i in range(2, 7):\n    if i % 2 != 0:\n        total = total + i\n        count = count + 1\nprint(total)\nprint(count)</code></pre></details><p>За показания код запиши i при влизане в тялото и total и count след изпълнение на тялото, преди преминаването към следващата итерация. Запиши и крайния изход. Таблица — 4 т.; изход — 2 т.</p>",
+          "instruction_format": "html",
+          "reference_answer": "<table><thead><tr><th>i в тялото</th><th>total след тялото</th><th>count след тялото</th></tr></thead><tbody><tr><td>2</td><td>0</td><td>0</td></tr><tr><td>3</td><td>3</td><td>1</td></tr><tr><td>4</td><td>3</td><td>1</td></tr><tr><td>5</td><td>8</td><td>2</td></tr><tr><td>6</td><td>8</td><td>2</td></tr></tbody></table><p>Крайният изход е 8 и 2 на отделни редове. Условието избира нечетните 3 и 5; другите итерации оставят обобщенията без промяна.</p>"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true,
+          "ai_feedback": false,
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "step-4",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Състави програма — 12 точки",
+          "instruction": "<p>Въвежда се n от 0 до 100, после n цели числа от −1000 до 1000. Намери сумата и броя на нечетните и тяхното средно. При липса на нечетни изведи съобщение вместо деление. Изведи първо сумата, после броя на отделни редове, след това средното с два дробни знака или съобщението „Няма нечетни“. Представи решение на избрания език: вход и цикъл — 4 т.; правилна сума и брой — 4 т.; проверка и изход — 4 т.</p>",
+          "instruction_format": "html",
+          "reference_answer": "<p>Четем точно n стойности. Само нечетните увеличават сумата и броя. Проверяваме броя преди дробното деление.</p><p><strong>C#:</strong></p><pre><code data-language=\"csharp\">using System;\nusing System.Globalization;\n\nint n = int.Parse(Console.ReadLine() ?? &quot;&quot;);\nint total = 0;\nint count = 0;\nfor (int i = 0; i &lt; n; i = i + 1)\n{\n    int value = int.Parse(Console.ReadLine() ?? &quot;&quot;);\n    if (value % 2 != 0) { total = total + value; count = count + 1; }\n}\nConsole.WriteLine(total);\nConsole.WriteLine(count);\nif (count == 0) { Console.WriteLine(&quot;Няма нечетни&quot;); }\nelse { Console.WriteLine((total * 1.0 / count).ToString(&quot;F2&quot;, CultureInfo.InvariantCulture)); }</code></pre><details><summary>Алтернатива: Python</summary><pre><code data-language=\"python\">n = int(input())\ntotal = 0\ncount = 0\nfor i in range(n):\n    value = int(input())\n    if value % 2 != 0:\n        total = total + value\n        count = count + 1\nprint(total)\nprint(count)\nif count == 0:\n    print(&#x27;Няма нечетни&#x27;)\nelse:\n    print(format(total / count, &#x27;.2f&#x27;))</code></pre></details>"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true,
+          "ai_feedback": false,
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "step-5",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Избор на цикъл — 4 точки",
+          "instruction": "<p>Обясни подходящ цикъл за точно n стойности и за четене до сигнал −1. Посочи къде се прочита новата стойност и дали сигналът участва. По 2 т. за всеки модел.</p>",
+          "instruction_format": "html",
+          "reference_answer": "<p>За точно n стойности е удобен for с n повторения и ново четене в тялото. За сигнал −1 е удобен while: първият вход се чете преди проверката, а следващият — в края на тялото. Сигналът не е обработвана стойност. И двата модела могат да се реализират и с друга конструкция, ако входът и краят са коректни.</p>"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true,
+          "ai_feedback": false,
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "step-6",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Тестове — 4 точки",
+          "instruction": "<p>За програмата за нечетни числа избери свои четири входни набора: празен, без нечетни, с една нечетна стойност и смесен. За всеки запиши всички входни редове, точните изходни редове и кое изискване проверява. Обясни защо само смесен пример не е достатъчен. По 1 точка за всеки коректен различен случай.</p>",
+          "instruction_format": "html",
+          "reference_answer": "<table><thead><tr><th>Случай</th><th>Входни редове</th><th>Очаквани изходни редове</th></tr></thead><tbody><tr><td>Празен</td><td>0</td><td>0; 0; Няма нечетни</td></tr><tr><td>Без нечетни</td><td>2; 2; 4</td><td>0; 0; Няма нечетни</td></tr><tr><td>Една нечетна</td><td>1; −3</td><td>−3; 1; −3.00</td></tr><tr><td>Смесен</td><td>4; −3; 2; 5; 0</td><td>2; 2; 1.00</td></tr></tbody></table><p>Тестовете проверяват липсата на вход, липсата на избрани стойности, отрицателна нечетна стойност и смесване на четни с нечетни.</p><p>Таблицата е един възможен набор, а не изискване за същите числа. Приемат се други собствени данни с правилен очакван изход. Обосновката трябва да различава n = 0 от положителен n без нечетни и да показва, че само смесеният тест не проверява липсата на избрани стойности и делението при брой 0.</p>"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true,
+          "ai_feedback": false,
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "step-7",
+        "step_content": {
+          "type": "information",
+          "title": "Какво да запомниш",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><style>*{box-sizing:border-box}html{color-scheme:light}body{font-family:Arial,sans-serif;line-height:1.6;color:#202b33;background:#fff;margin:0}main{max-width:980px;margin:auto;padding:20px}p,li{overflow-wrap:anywhere}h2,h3{color:#183b56}h3{font-size:1.05rem}pre{padding:14px;background:#eef3f7;border:1px solid #d5e0e9;white-space:pre;overflow:auto;line-height:1.5;tab-size:4}code{font-family:Consolas,monospace}p code,li code{background:#edf2f5;padding:2px 4px}table{border-collapse:collapse;width:100%;margin:16px 0}th,td{border:1px solid #aebfca;padding:8px;text-align:left}th{background:#edf3f7}.table-scroll{overflow:auto}figure{margin:20px 0}figure img{display:block;width:100%;height:auto;min-width:0}figcaption{font-size:.92rem;color:#536576;margin-top:8px}details{border:1px solid #bbcbd5;padding:12px 15px;margin:18px 0}summary{cursor:pointer;color:#174c79}.python-alternative{background:#fafcfd}.code-grid{display:block}.note,.example,.core,.online-input,.contract{padding:12px 16px;background:#f3f7fa;border-left:4px solid #52738a;margin:16px 0}.sample-input,.output{background:#f8fafb}a{color:#174c79;text-underline-offset:3px}li{margin:7px 0}@media(max-width:700px){main{padding:14px}pre{padding:10px}th,td{padding:6px}}</style></head><body><main><ol><li>Началото, условието, тялото и промяната имат различни роли.</li><li>Проверките и итерациите се проследяват отделно.</li><li>Сума, брой и средно използват един критерий.</li><li>Празният случай се проверява преди деление.</li><li>Тестовете проверяват различни изисквания.</li></ol><figure><img style=\"width:100%;height:auto\" alt=\"План → Цикъл → Обобщение → Тестове\" src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/programming/assets/6ed87b6f9222fc228faf.svg\"><figcaption>Свържи наученото в една обща картина.</figcaption></figure></main></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true
+        }
+      }
+    ]
+  },
+  "mission_rules": {
+    "allow_back_navigation": true,
+    "show_progress_panel": true
+  }
+}

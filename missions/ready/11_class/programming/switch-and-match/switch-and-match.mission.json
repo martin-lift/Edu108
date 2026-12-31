@@ -1,0 +1,263 @@
+{
+  "mission_version": 4,
+  "mission_id": "fdd7dc68-87f9-4e32-bef2-6dfa3609330e",
+  "next_mission_id": "fe844956-6950-4cfa-a881-9731b650e941",
+  "mission_content": {
+    "title": "Многовариантен избор. Конструкция SWITCH",
+    "description": "Учебна мисия с обяснения, конкретни проверки и предварително зададена обратна връзка. C# е основен език, Python е алтернатива.",
+    "class_name": "11. клас",
+    "subject": "Програмиране",
+    "category": "Основи на програмирането",
+    "lesson": "40. Многовариантен избор. Конструкция SWITCH",
+    "content_format": "html",
+    "steps": [
+      {
+        "id": "step-1",
+        "step_content": {
+          "type": "information",
+          "title": "За какво е този урок?",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><style>*{box-sizing:border-box}html{color-scheme:light}body{font-family:Arial,sans-serif;line-height:1.6;color:#202b33;background:#fff;margin:0}main{max-width:980px;margin:auto;padding:20px}p,li{overflow-wrap:anywhere}h2,h3{color:#183b56}h3{font-size:1.05rem}pre{padding:14px;background:#eef3f7;border:1px solid #d5e0e9;white-space:pre;overflow:auto;line-height:1.5;tab-size:4}code{font-family:Consolas,monospace}p code,li code{background:#edf2f5;padding:2px 4px}table{border-collapse:collapse;width:100%;margin:16px 0}th,td{border:1px solid #aebfca;padding:8px;text-align:left}th{background:#edf3f7}.table-scroll{overflow:auto}figure{margin:20px 0}figure img{display:block;width:100%;height:auto;min-width:0}figcaption{font-size:.92rem;color:#536576;margin-top:8px}details{border:1px solid #bbcbd5;padding:12px 15px;margin:18px 0}summary{cursor:pointer;color:#174c79}.python-alternative{background:#fafcfd}.code-grid{display:block}.note,.example,.core,.online-input,.contract{padding:12px 16px;background:#f3f7fa;border-left:4px solid #52738a;margin:16px 0}.sample-input,.output{background:#f8fafb}a{color:#174c79;text-underline-offset:3px}li{margin:7px 0}@media(max-width:700px){main{padding:14px}pre{padding:10px}th,td{padding:6px}}</style></head><body><main><p class=\"lead\">Когато действието зависи от конкретен номер, ще съберем случаите в конструкция switch.</p><aside class=\"online-lab\" aria-label=\"Работа онлайн\"><p><strong>Основна работа:</strong> <a href=\"https://dotnetfiddle.net/\">C# — .NET Fiddle</a>. <strong>Алтернатива:</strong> <a href=\"https://www.programiz.com/python-programming/online-compiler/\">Python — Programiz</a>.</p><details><summary>Как да изпълниш пример</summary><p>Замени целия код в съответния редактор с примера за избрания език и натисни Run. В .NET Fiddle избери Language: C#, Project Type: Console, съвременна .NET версия и Auto Run: No. Примерите използват кратък C# запис; не ги вмъквай в предварителния Main. В Programiz използвай main.py и Output. При вход въвеждай всяка стойност в конзолата на отделен ред с Enter.</p></details></aside><p><strong>Опитай първо:</strong> В меню 1 означава събиране, а 2 — изваждане. Какво трябва да направи програмата при избор 7?</p><figure><img style=\"width:100%;height:auto\" alt=\"Избор 2 → case 2 → Изваждане\" src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/programming/assets/f267f203eb4b0683be03.svg\"><figcaption>Проследи основната връзка в темата.</figcaption></figure></main></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true
+        }
+      },
+      {
+        "id": "step-2",
+        "step_content": {
+          "type": "information",
+          "title": "Една стойност, няколко конкретни случая",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><style>*{box-sizing:border-box}html{color-scheme:light}body{font-family:Arial,sans-serif;line-height:1.6;color:#202b33;background:#fff;margin:0}main{max-width:980px;margin:auto;padding:20px}p,li{overflow-wrap:anywhere}h2,h3{color:#183b56}h3{font-size:1.05rem}pre{padding:14px;background:#eef3f7;border:1px solid #d5e0e9;white-space:pre;overflow:auto;line-height:1.5;tab-size:4}code{font-family:Consolas,monospace}p code,li code{background:#edf2f5;padding:2px 4px}table{border-collapse:collapse;width:100%;margin:16px 0}th,td{border:1px solid #aebfca;padding:8px;text-align:left}th{background:#edf3f7}.table-scroll{overflow:auto}figure{margin:20px 0}figure img{display:block;width:100%;height:auto;min-width:0}figcaption{font-size:.92rem;color:#536576;margin-top:8px}details{border:1px solid #bbcbd5;padding:12px 15px;margin:18px 0}summary{cursor:pointer;color:#174c79}.python-alternative{background:#fafcfd}.code-grid{display:block}.note,.example,.core,.online-input,.contract{padding:12px 16px;background:#f3f7fa;border-left:4px solid #52738a;margin:16px 0}.sample-input,.output{background:#f8fafb}a{color:#174c79;text-underline-offset:3px}li{margin:7px 0}@media(max-width:700px){main{padding:14px}pre{padding:10px}th,td{padding:6px}}</style></head><body><main><p>В C# използваме <code>switch (choice)</code>, последван от блок с етикети <code>case</code>. В Python 3.10 и по-нови версии има <code>match choice:</code> с отделни <code>case</code>. <strong>Съпоставяне</strong> означава проверка дали стойността отговаря на описан случай. <strong>Образец</strong> е записът след case, който описва този случай; тук това е конкретно цяло число. <strong>Етикет case</strong> отбелязва началото на действията за съответния случай.</p><p><strong>Случай по подразбиране</strong> обработва непредвидена стойност: default в C#, а case _ в Python. Долната черта в този case е универсален образец, а не променлива за резултата.</p><figure><img style=\"width:100%;height:auto\" alt=\"Опорни понятия: Съпоставяне; Образец; Етикет case\" src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/programming/assets/92f5cc41da99a593480d.svg\"><figcaption>Свържи опорните понятия с обяснението.</figcaption></figure></main></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true
+        }
+      },
+      {
+        "id": "step-3",
+        "step_content": {
+          "type": "multiple_choice",
+          "title": "Избор по номер",
+          "instruction": "<p>В C# switch избира действие според стойността на choice. Кои твърдения са верни?</p><p>Избери всички верни твърдения.</p>",
+          "instruction_format": "html",
+          "options": [
+            {
+              "id": "option-1",
+              "text": "case може да описва конкретна стойност като 1 или 2."
+            },
+            {
+              "id": "option-2",
+              "text": "default обработва стойност, за която няма отделен показан случай."
+            },
+            {
+              "id": "option-3",
+              "text": "За разглежданите примери един номер избира едно съответно действие."
+            },
+            {
+              "id": "option-4",
+              "text": "default превръща нечислов текст в число вместо Parse."
+            },
+            {
+              "id": "option-5",
+              "text": "Случаите се избират според подредбата на надписите на екрана, а не според choice."
+            },
+            {
+              "id": "option-6",
+              "text": "Случай по подразбиране е нужен само за стойността 0."
+            }
+          ],
+          "correct_option_ids": [
+            "option-1",
+            "option-2",
+            "option-3"
+          ],
+          "feedback": "switch съпоставя вече прочетената стойност с case. default обработва непредвиден числов избор; той не извършва преобразуването на нечислов текст."
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true
+        }
+      },
+      {
+        "id": "step-4",
+        "step_content": {
+          "type": "information",
+          "title": "Избери действие по номер",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><style>*{box-sizing:border-box}html{color-scheme:light}body{font-family:Arial,sans-serif;line-height:1.6;color:#202b33;background:#fff;margin:0}main{max-width:980px;margin:auto;padding:20px}p,li{overflow-wrap:anywhere}h2,h3{color:#183b56}h3{font-size:1.05rem}pre{padding:14px;background:#eef3f7;border:1px solid #d5e0e9;white-space:pre;overflow:auto;line-height:1.5;tab-size:4}code{font-family:Consolas,monospace}p code,li code{background:#edf2f5;padding:2px 4px}table{border-collapse:collapse;width:100%;margin:16px 0}th,td{border:1px solid #aebfca;padding:8px;text-align:left}th{background:#edf3f7}.table-scroll{overflow:auto}figure{margin:20px 0}figure img{display:block;width:100%;height:auto;min-width:0}figcaption{font-size:.92rem;color:#536576;margin-top:8px}details{border:1px solid #bbcbd5;padding:12px 15px;margin:18px 0}summary{cursor:pointer;color:#174c79}.python-alternative{background:#fafcfd}.code-grid{display:block}.note,.example,.core,.online-input,.contract{padding:12px 16px;background:#f3f7fa;border-left:4px solid #52738a;margin:16px 0}.sample-input,.output{background:#f8fafb}a{color:#174c79;text-underline-offset:3px}li{margin:7px 0}@media(max-width:700px){main{padding:14px}pre{padding:10px}th,td{padding:6px}}</style></head><body><main><p>Стойността на choice се съпоставя с 1 и 2. При 7 се избира случаят по подразбиране.</p><div class=\"online-input\"><p><strong>Вход за този тест — по един ред:</strong></p><pre class=\"sample-input\">2</pre><p>След Run въведи редовете последователно в конзолата и натискай Enter. Ако програмата чака без съобщение, щракни след знака &gt; в .NET Fiddle; за Python използвай Output на Programiz. Показаните по-долу изходни редове не включват въведения от теб текст.</p></div><div class=\"code-grid main-language\"><div><h3>C#</h3><pre><code data-language=\"csharp\">using System;\n\nint choice = int.Parse(Console.ReadLine() ?? \"\");\nswitch (choice)\n{\n    case 1:\n        Console.WriteLine(\"Събиране\");\n        break;\n    case 2:\n        Console.WriteLine(\"Изваждане\");\n        break;\n    default:\n        Console.WriteLine(\"Непознат избор\");\n        break;\n}</code></pre></div></div><details class=\"python-alternative\"><summary>Алтернатива: Python</summary><pre><code data-language=\"python\">choice = int(input())\nmatch choice:\n    case 1:\n        print(\"Събиране\")\n    case 2:\n        print(\"Изваждане\")\n    case _:\n        print(\"Непознат избор\")</code></pre></details><p><strong>Изход на програмата (Python и C#):</strong></p><pre class=\"output\">Изваждане</pre><figure><img style=\"width:100%;height:auto\" alt=\"Вход: 2 → Избери действие по номер → Изход: Изваждане\" src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/programming/assets/dfb8f5d0bf6fb58509ca.svg\"><figcaption>Входът преминава през действията в програмата до показания изход.</figcaption></figure></main></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true
+        }
+      },
+      {
+        "id": "step-5",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Проследи новия тест",
+          "instruction": "<h3>C#</h3><pre><code data-language=\"csharp\">using System;\n\nint choice = int.Parse(Console.ReadLine() ?? &quot;&quot;);\nswitch (choice)\n{\n    case 1:\n        Console.WriteLine(&quot;Събиране&quot;);\n        break;\n    case 2:\n        Console.WriteLine(&quot;Изваждане&quot;);\n        break;\n    default:\n        Console.WriteLine(&quot;Непознат избор&quot;);\n        break;\n}</code></pre><details class=\"python-alternative\"><summary>Алтернатива: Python</summary><pre><code data-language=\"python\">choice = int(input())\nmatch choice:\n    case 1:\n        print(&quot;Събиране&quot;)\n    case 2:\n        print(&quot;Изваждане&quot;)\n    case _:\n        print(&quot;Непознат избор&quot;)</code></pre></details><p>Проследи показаната програма при този вход, подаван по един ред:</p><pre>1</pre><p>Запиши очаквания изход и обясни кои изчисления или проверки водят до него.</p>",
+          "instruction_format": "html",
+          "reference_answer": "<p><strong>Очакван изход:</strong></p><pre>Събиране</pre><p>Стойността choice=1 съвпада с case 1. Показва се Събиране и break приключва switch. default не се изпълнява.</p>"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true,
+          "ai_feedback": false,
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "step-6",
+        "step_content": {
+          "type": "information",
+          "title": "Защо C# има break тук?",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><style>*{box-sizing:border-box}html{color-scheme:light}body{font-family:Arial,sans-serif;line-height:1.6;color:#202b33;background:#fff;margin:0}main{max-width:980px;margin:auto;padding:20px}p,li{overflow-wrap:anywhere}h2,h3{color:#183b56}h3{font-size:1.05rem}pre{padding:14px;background:#eef3f7;border:1px solid #d5e0e9;white-space:pre;overflow:auto;line-height:1.5;tab-size:4}code{font-family:Consolas,monospace}p code,li code{background:#edf2f5;padding:2px 4px}table{border-collapse:collapse;width:100%;margin:16px 0}th,td{border:1px solid #aebfca;padding:8px;text-align:left}th{background:#edf3f7}.table-scroll{overflow:auto}figure{margin:20px 0}figure img{display:block;width:100%;height:auto;min-width:0}figcaption{font-size:.92rem;color:#536576;margin-top:8px}details{border:1px solid #bbcbd5;padding:12px 15px;margin:18px 0}summary{cursor:pointer;color:#174c79}.python-alternative{background:#fafcfd}.code-grid{display:block}.note,.example,.core,.online-input,.contract{padding:12px 16px;background:#f3f7fa;border-left:4px solid #52738a;margin:16px 0}.sample-input,.output{background:#f8fafb}a{color:#174c79;text-underline-offset:3px}li{margin:7px 0}@media(max-width:700px){main{padding:14px}pre{padding:10px}th,td{padding:6px}}</style></head><body><main><p><code>break;</code> прекратява текущия switch и продължава след неговия блок. Тук не означава край на цялата програма. В C# непразен case не може просто да продължи в следващия; изписваме break, за да завършим случая.</p><p>В Python след изпълнението на съвпадналия case конструкцията match приключва. Не добавяме break в нея. Отстъпите показват кое действие принадлежи на всеки случай.</p><figure><img style=\"width:100%;height:auto\" alt=\"Опорни понятия: Защо C# има break тук?; break; прекратява текущия switch и продължава след неговия блок. Тук не означава край на цялата програма. В C# непразен case не може просто да продълж…\" src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/programming/assets/19487e4848d1db8a1c4c.svg\"><figcaption>Свържи опорните понятия с обяснението.</figcaption></figure></main></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true
+        }
+      },
+      {
+        "id": "step-7",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Къде продължава програмата след break?",
+          "instruction": "<p>В switch е избран case 1. В него се извежда „Събиране“, след което има <code>break;</code>. След целия switch има <code>Console.WriteLine(\"Готово\");</code>. Ще се изведе ли „Готово“ и защо?</p>",
+          "instruction_format": "html",
+          "reference_answer": "<p>Да. Изходът е Събиране, после Готово на отделни редове. break приключва текущия switch; изпълнението продължава след неговия блок. Тук това не е край на цялата програма. В Python match приключва съвпадналия случай без добавяне на break.</p>"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true,
+          "ai_feedback": false,
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "step-8",
+        "step_content": {
+          "type": "information",
+          "title": "Сравнение с верига от условия",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><style>*{box-sizing:border-box}html{color-scheme:light}body{font-family:Arial,sans-serif;line-height:1.6;color:#202b33;background:#fff;margin:0}main{max-width:980px;margin:auto;padding:20px}p,li{overflow-wrap:anywhere}h2,h3{color:#183b56}h3{font-size:1.05rem}pre{padding:14px;background:#eef3f7;border:1px solid #d5e0e9;white-space:pre;overflow:auto;line-height:1.5;tab-size:4}code{font-family:Consolas,monospace}p code,li code{background:#edf2f5;padding:2px 4px}table{border-collapse:collapse;width:100%;margin:16px 0}th,td{border:1px solid #aebfca;padding:8px;text-align:left}th{background:#edf3f7}.table-scroll{overflow:auto}figure{margin:20px 0}figure img{display:block;width:100%;height:auto;min-width:0}figcaption{font-size:.92rem;color:#536576;margin-top:8px}details{border:1px solid #bbcbd5;padding:12px 15px;margin:18px 0}summary{cursor:pointer;color:#174c79}.python-alternative{background:#fafcfd}.code-grid{display:block}.note,.example,.core,.online-input,.contract{padding:12px 16px;background:#f3f7fa;border-left:4px solid #52738a;margin:16px 0}.sample-input,.output{background:#f8fafb}a{color:#174c79;text-underline-offset:3px}li{margin:7px 0}@media(max-width:700px){main{padding:14px}pre{padding:10px}th,td{padding:6px}}</style></head><body><main><div class=\"table-scroll\"><figure><img style=\"width:100%;height:auto\" alt=\"Таблица: Задача | Подходящ запис; Номер 1, 2 или 3 | switch / match с конкретни случаи; Количество в диапазон | if/elif или if/else if; Две независими характеристики | Отделни if\" src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/programming/assets/209b5497071da69e645b.svg\"><figcaption>Сравни данните по редове и колони.</figcaption></figure></div><details class=\"python-alternative\"><summary>Допълнително за Python match</summary><p>Не поставяй име вместо числов литерал в Python case, очаквайки обикновено сравнение с променлива: образците имат свои правила. В началните задачи използвай показаните конкретни стойности и _. За диапазоните запази познатата условна верига.</p></details><details><summary>Справка за конструкциите</summary><p><a href=\"https://docs.python.org/3/tutorial/controlflow.html\">Python: официална документация</a> · <a href=\"https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/statements/selection-statements\">C#: официална документация</a></p></details></main></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true
+        }
+      },
+      {
+        "id": "step-9",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Избери конструкция според условието",
+          "instruction": "<p>Избери подходяща конструкция за всяка задача и обясни: (1) команда с номер 0, 1 или 2; (2) процент според това дали сумата е под 100, от 100 до под 500 или поне 500.</p>",
+          "instruction_format": "html",
+          "reference_answer": "<p>За конкретните номера е подходящ switch в C# или match в Python: сравняваме с фиксирани стойности. За диапазоните е по-ясна if/else if/else верига с неравенства. Възможна е и условна верига за номерата; изборът трябва да съответства на смисъла и да е четим.</p>"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true,
+          "ai_feedback": false,
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "step-10",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Самостоятелни задачи — задача 1",
+          "instruction": "<h3>C#</h3><pre><code data-language=\"csharp\">using System;\n\nint choice = int.Parse(Console.ReadLine() ?? &quot;&quot;);\nswitch (choice)\n{\n    case 1:\n        Console.WriteLine(&quot;Събиране&quot;);\n        break;\n    case 2:\n        Console.WriteLine(&quot;Изваждане&quot;);\n        break;\n    default:\n        Console.WriteLine(&quot;Непознат избор&quot;);\n        break;\n}</code></pre><details class=\"python-alternative\"><summary>Алтернатива: Python</summary><pre><code data-language=\"python\">choice = int(input())\nmatch choice:\n    case 1:\n        print(&quot;Събиране&quot;)\n    case 2:\n        print(&quot;Изваждане&quot;)\n    case _:\n        print(&quot;Непознат избор&quot;)</code></pre></details><p>Добави случай за избор 3, който извежда Умножение. Запази случаите 1 и 2 и съобщението Непознат избор за други цели номера. Предай променения код и провери 3 и −1.</p>",
+          "instruction_format": "html",
+          "reference_answer": "<p>Новият случай е преди default и завършва с break в C#.</p><h3>Пример на C#</h3><pre><code data-language=\"csharp\">using System;\nint choice = int.Parse(Console.ReadLine() ?? &quot;&quot;);\nswitch (choice)\n{\n    case 1: Console.WriteLine(&quot;Събиране&quot;); break;\n    case 2: Console.WriteLine(&quot;Изваждане&quot;); break;\n    case 3: Console.WriteLine(&quot;Умножение&quot;); break;\n    default: Console.WriteLine(&quot;Непознат избор&quot;); break;\n}</code></pre><h3>Python алтернатива</h3><pre><code data-language=\"python\">choice = int(input())\nmatch choice:\n    case 1:\n        print(&quot;Събиране&quot;)\n    case 2:\n        print(&quot;Изваждане&quot;)\n    case 3:\n        print(&quot;Умножение&quot;)\n    case _:\n        print(&quot;Непознат избор&quot;)</code></pre><p><strong>Самопроверка:</strong> 3 → Умножение; −1 → Непознат избор.</p>"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true,
+          "ai_feedback": false,
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "step-11",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Самостоятелни задачи — задача 2",
+          "instruction": "<p>Какво става при −1, ако няма отделен case за него?</p>",
+          "instruction_format": "html",
+          "reference_answer": "<p>Изпълнява се случаят по подразбиране.</p>"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true,
+          "ai_feedback": false,
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "step-12",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Самостоятелни задачи — задача 3",
+          "instruction": "<p>Защо процент според диапазон на сума е по-ясен с if?</p>",
+          "instruction_format": "html",
+          "reference_answer": "<p>Условията са неравенства, а не само съвпадения с конкретни стойности.</p>"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true,
+          "ai_feedback": false,
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "step-13",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Самостоятелни задачи — задача 4",
+          "instruction": "<p>Каква версия на Python е нужна за match?</p>",
+          "instruction_format": "html",
+          "reference_answer": "<p>Python 3.10 или по-нова.</p>"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true,
+          "ai_feedback": false,
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "step-14",
+        "step_content": {
+          "type": "information",
+          "title": "Какво да запомниш",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><style>*{box-sizing:border-box}html{color-scheme:light}body{font-family:Arial,sans-serif;line-height:1.6;color:#202b33;background:#fff;margin:0}main{max-width:980px;margin:auto;padding:20px}p,li{overflow-wrap:anywhere}h2,h3{color:#183b56}h3{font-size:1.05rem}pre{padding:14px;background:#eef3f7;border:1px solid #d5e0e9;white-space:pre;overflow:auto;line-height:1.5;tab-size:4}code{font-family:Consolas,monospace}p code,li code{background:#edf2f5;padding:2px 4px}table{border-collapse:collapse;width:100%;margin:16px 0}th,td{border:1px solid #aebfca;padding:8px;text-align:left}th{background:#edf3f7}.table-scroll{overflow:auto}figure{margin:20px 0}figure img{display:block;width:100%;height:auto;min-width:0}figcaption{font-size:.92rem;color:#536576;margin-top:8px}details{border:1px solid #bbcbd5;padding:12px 15px;margin:18px 0}summary{cursor:pointer;color:#174c79}.python-alternative{background:#fafcfd}.code-grid{display:block}.note,.example,.core,.online-input,.contract{padding:12px 16px;background:#f3f7fa;border-left:4px solid #52738a;margin:16px 0}.sample-input,.output{background:#f8fafb}a{color:#174c79;text-underline-offset:3px}li{margin:7px 0}@media(max-width:700px){main{padding:14px}pre{padding:10px}th,td{padding:6px}}</style></head><body><main><ol><li>switch избира конкретен случай по стойност.</li><li>default обработва непредвидена стойност.</li><li>В C# break завършва разглеждания случай.</li><li>За диапазони използвай подходящи сравнения.</li></ol><figure><img style=\"width:100%;height:auto\" alt=\"Избор 2 → case 2 → Изваждане\" src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/programming/assets/f267f203eb4b0683be03.svg\"><figcaption>Свържи наученото в една обща картина.</figcaption></figure></main></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true
+        }
+      }
+    ]
+  },
+  "mission_rules": {
+    "allow_back_navigation": true,
+    "show_progress_panel": true
+  }
+}

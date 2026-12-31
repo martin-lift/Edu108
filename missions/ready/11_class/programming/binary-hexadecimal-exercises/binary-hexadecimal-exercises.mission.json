@@ -1,0 +1,348 @@
+{
+  "mission_version": 4,
+  "mission_id": "77333727-8c5c-471e-b808-6826f0c57c43",
+  "next_mission_id": "b2209962-780b-462b-8f2b-7bc265a0410c",
+  "mission_content": {
+    "title": "Упражнения: двоична и шестнадесетична система",
+    "description": "Учебна мисия с обяснения, конкретни проверки и предварително зададена обратна връзка. C# е основен език, Python е алтернатива.",
+    "class_name": "11. клас",
+    "subject": "Програмиране",
+    "category": "Бройни системи",
+    "lesson": "8. Упражнения: двоична и шестнадесетична система",
+    "content_format": "html",
+    "steps": [
+      {
+        "id": "step-1",
+        "step_content": {
+          "type": "information",
+          "title": "За какво е този урок?",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><style>*{box-sizing:border-box}html{color-scheme:light}body{font-family:Arial,sans-serif;line-height:1.6;color:#202b33;background:#fff;margin:0}main{max-width:980px;margin:auto;padding:20px}p,li{overflow-wrap:anywhere}h2,h3{color:#183b56}h3{font-size:1.05rem}pre{padding:14px;background:#eef3f7;border:1px solid #d5e0e9;white-space:pre;overflow:auto;line-height:1.5;tab-size:4}code{font-family:Consolas,monospace}p code,li code{background:#edf2f5;padding:2px 4px}table{border-collapse:collapse;width:100%;margin:16px 0}th,td{border:1px solid #aebfca;padding:8px;text-align:left}th{background:#edf3f7}.table-scroll{overflow:auto}figure{margin:20px 0}figure img{display:block;width:100%;height:auto;min-width:0}figcaption{font-size:.92rem;color:#536576;margin-top:8px}details{border:1px solid #bbcbd5;padding:12px 15px;margin:18px 0}summary{cursor:pointer;color:#174c79}.python-alternative{background:#fafcfd}.code-grid{display:block}.note,.example,.core,.online-input,.contract{padding:12px 16px;background:#f3f7fa;border-left:4px solid #52738a;margin:16px 0}.sample-input,.output{background:#f8fafb}a{color:#174c79;text-underline-offset:3px}li{margin:7px 0}@media(max-width:700px){main{padding:14px}pre{padding:10px}th,td{padding:6px}}</style></head><body><main><p class=\"lead\">Ще използваш разрядите и операциите, за да довършваш решения, да откриваш грешки и накрая да преобразуваш число самостоятелно. Показвай стъпките преди проверката.</p><p><strong>Цел:</strong> Да поправиш разрядна грешка и да защитиш самостоятелно решение с проверка.</p><figure><img style=\"width:100%;height:auto\" alt=\"Предвиди → Поправи → Реши сам → Провери\" src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/programming/assets/ce7c2a6b0f4e2ec1fef8.svg\"><figcaption>Проследи основната връзка в темата.</figcaption></figure></main></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true
+        }
+      },
+      {
+        "id": "step-2",
+        "step_content": {
+          "type": "information",
+          "title": "Решен пример",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><style>*{box-sizing:border-box}html{color-scheme:light}body{font-family:Arial,sans-serif;line-height:1.6;color:#202b33;background:#fff;margin:0}main{max-width:980px;margin:auto;padding:20px}p,li{overflow-wrap:anywhere}h2,h3{color:#183b56}h3{font-size:1.05rem}pre{padding:14px;background:#eef3f7;border:1px solid #d5e0e9;white-space:pre;overflow:auto;line-height:1.5;tab-size:4}code{font-family:Consolas,monospace}p code,li code{background:#edf2f5;padding:2px 4px}table{border-collapse:collapse;width:100%;margin:16px 0}th,td{border:1px solid #aebfca;padding:8px;text-align:left}th{background:#edf3f7}.table-scroll{overflow:auto}figure{margin:20px 0}figure img{display:block;width:100%;height:auto;min-width:0}figcaption{font-size:.92rem;color:#536576;margin-top:8px}details{border:1px solid #bbcbd5;padding:12px 15px;margin:18px 0}summary{cursor:pointer;color:#174c79}.python-alternative{background:#fafcfd}.code-grid{display:block}.note,.example,.core,.online-input,.contract{padding:12px 16px;background:#f3f7fa;border-left:4px solid #52738a;margin:16px 0}.sample-input,.output{background:#f8fafb}a{color:#174c79;text-underline-offset:3px}li{margin:7px 0}@media(max-width:700px){main{padding:14px}pre{padding:10px}th,td{padding:6px}}</style></head><body><main><div class=\"example\"><p>Събери 1101₂ + 1011₂. Отдясно: 1+1 → 0 с пренос 1; 0+1+1 → 0 с пренос 1; 1+0+1 → 0 с пренос 1; 1+1+1 → 1 с пренос 1. Получаваме 11000₂. Проверка: 13+11=24.</p></div><figure><img style=\"width:100%;height:auto\" alt=\"Опорни понятия: Решен пример; Събери 1101₂ + 1011₂. Отдясно: 1+1 → 0 с пренос 1; 0+1+1 → 0 с пренос 1; 1+0+1 → 0 с пренос 1; 1+1+1 → 1 с пренос 1. Получаваме 11000₂. Проверка: 13+1…\" src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/programming/assets/ab94c504a709a057194b.svg\"><figcaption>Свържи опорните понятия с обяснението.</figcaption></figure></main></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true
+        }
+      },
+      {
+        "id": "step-3",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Предвиди резултата",
+          "instruction": "<p>Покажи стъпките на ръка. Първо запиши очакването си, после провери.</p><p>За 1110₂ + 0011₂ предвиди математическия резултат и запазените 4 бита без знак.</p>",
+          "instruction_format": "html",
+          "reference_answer": "<p>1110₂ + 0011₂ = 10001₂ = 17₁₀. Ако запазим само четири бита без знак, остават <strong>0001</strong>. Има препълване, защото 17 е над максимума 15.</p>"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true,
+          "ai_feedback": false,
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "step-4",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Поправи решението",
+          "instruction": "<p>Покажи стъпките на ръка. Първо запиши очакването си, после провери.</p><p>Решение за −3 с 4 бита спира след обръщането 0011 → 1100. Коя стъпка липсва?</p>",
+          "instruction_format": "html",
+          "reference_answer": "<p>След обръщането липсва <strong>прибавяне на 1</strong>: 0011 → 1100 → <strong>1101</strong>. Това е −3 в четирибитов допълнителен код. Проверка чрез тежестите: −8 + 4 + 1 = −3.</p>"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true,
+          "ai_feedback": false,
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "step-5",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Създай самостоятелно решение",
+          "instruction": "<p>Покажи стъпките на ръка. Първо запиши очакването си, после провери.</p><p>Преобразувай даден двоичен байт в шестнадесетичен и десетичен запис. Покажи разрядите и запази двете шестнадесетични цифри.</p><div class=\"contract\"><p><strong>Вход за проверка:</strong></p><pre>01011010₂</pre><p><strong>Очакван изход:</strong></p><pre>5A₁₆; 90₁₀</pre></div><p><strong>Самопроверка:</strong> обясни защо избраните действия решават задачата, сравни точния изход и добави поне един различен допустим случай.</p>",
+          "instruction_format": "html",
+          "reference_answer": "<p>01011010₂=5A₁₆=90₁₀. Групите са 0101 и 1010. Разрядна проверка:64+16+8+2=90. Шестнадесетична проверка:5×16+10=90. Водещата нула запазва ширината от един байт. Друг допустим случай:00000011₂=03₁₆=3₁₀.</p>"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true,
+          "ai_feedback": false,
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "step-6",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Разчитане и разрядни стойности — задача 1",
+          "instruction": "<p>Превърни 11010₂ в десетично число като сума от степени на 2.</p>",
+          "instruction_format": "html",
+          "reference_answer": "<p>16+8+2=26.</p>"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true,
+          "ai_feedback": false,
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "step-7",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Разчитане и разрядни стойности — задача 2",
+          "instruction": "<p>Колко бита има в 5 байта?</p>",
+          "instruction_format": "html",
+          "reference_answer": "<p>40 бита.</p>"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true,
+          "ai_feedback": false,
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "step-8",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Разчитане и разрядни стойности — задача 3",
+          "instruction": "<p>Запиши десетичните стойности на B, D и F.</p>",
+          "instruction_format": "html",
+          "reference_answer": "<p>B=11, D=13, F=15.</p>"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true,
+          "ai_feedback": false,
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "step-9",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Разчитане и разрядни стойности — задача 4",
+          "instruction": "<p>Разчети 4C₁₆ чрез стойностите на разрядите.</p>",
+          "instruction_format": "html",
+          "reference_answer": "<p>4×16+12=76.</p>"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true,
+          "ai_feedback": false,
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "step-10",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Разчитане и разрядни стойности — задача 5",
+          "instruction": "<p>Намери грешката: „10₂ = 10₁₆, защото цифрите са едни и същи“.</p>",
+          "instruction_format": "html",
+          "reference_answer": "<p>10₂=2₁₀, а 10₁₆=16₁₀. Основата определя стойностите на разрядите.</p>"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true,
+          "ai_feedback": false,
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "step-11",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Двоични операции — задача 6",
+          "instruction": "<p>Събери 1011₂ + 0111₂ без ограничение на дължината.</p>",
+          "instruction_format": "html",
+          "reference_answer": "<p>10010₂=18₁₀.</p>"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true,
+          "ai_feedback": false,
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "step-12",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Двоични операции — задача 7",
+          "instruction": "<p>Изчисли 10101₂ − 00111₂.</p>",
+          "instruction_format": "html",
+          "reference_answer": "<p>01110₂=14₁₀.</p>"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true,
+          "ai_feedback": false,
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "step-13",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Двоични операции — задача 8",
+          "instruction": "<p>Предложеният 4-битов запис за −6 е 1010. Провери го чрез обратно разчитане, после възстанови стъпките за получаването му.</p>",
+          "instruction_format": "html",
+          "reference_answer": "<p>Разчитаме 1010 като четирибитов допълнителен код:−8+0×4+1×2+0×1=−6. Възстановяваме стъпките:+6=0110; обръщане 1001; прибавяне 1→1010. И двата пътя потвърждават−6.</p>"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true,
+          "ai_feedback": false,
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "step-14",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Двоични операции — задача 9",
+          "instruction": "<p>Без знак и с 4 бита се пресмята 1110₂ + 0011₂. Какъв е математическият резултат и какво остава в полето?</p>",
+          "instruction_format": "html",
+          "reference_answer": "<p>10001₂=17; в полето остават 0001 и има препълване.</p>"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true,
+          "ai_feedback": false,
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "step-15",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Двоични операции — задача 10",
+          "instruction": "<p>Защо 1001 означава 9 без знак, но −7 в 4-битов допълнителен код?</p>",
+          "instruction_format": "html",
+          "reference_answer": "<p>Без знак: 8+1=9. В допълнителен код: −8+1=−7.</p>"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true,
+          "ai_feedback": false,
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "step-16",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Шестнадесетични операции — задача 11",
+          "instruction": "<p>Довърши 3B₁₆ + 2D₁₆: B + D = 24₁₀, записваме … и пренасяме …; лявата цифра става … . Обясни защо.</p>",
+          "instruction_format": "html",
+          "reference_answer": "<p>B+D=11+13=24=1×16+8. Записваме 8 и пренасяме 1. Лявата цифра е 3+2+1=6, затова сборът е 68₁₆.</p>"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true,
+          "ai_feedback": false,
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "step-17",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Шестнадесетични операции — задача 12",
+          "instruction": "<p>За 72₁₆ − 2E₁₆ са предложени 44₁₆ и 54₁₆. Избери верния резултат и посочи пропуснатата стъпка в другото решение.</p>",
+          "instruction_format": "html",
+          "reference_answer": "<p>Верният резултат е 44₁₆. Вдясно:2+16−14=4. След заемането 7 трябва да стане 6, затова вляво 6−2=4. Резултатът 54 е получен, ако след заемането погрешно остане 7−2=5.</p>"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true,
+          "ai_feedback": false,
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "step-18",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Шестнадесетични операции — задача 13",
+          "instruction": "<p>Пресметни FF₁₆ + 1₁₆ без ограничение на дължината.</p>",
+          "instruction_format": "html",
+          "reference_answer": "<p>100₁₆.</p>"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true,
+          "ai_feedback": false,
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "step-19",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Шестнадесетични операции — задача 14",
+          "instruction": "<p>Запиши един байт със стойност 12 в двоична и шестнадесетична система с водещи нули.</p>",
+          "instruction_format": "html",
+          "reference_answer": "<p>00001100₂ и 0C₁₆.</p>"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true,
+          "ai_feedback": false,
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "step-20",
+        "step_content": {
+          "type": "information",
+          "title": "Какво да запомниш",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><style>*{box-sizing:border-box}html{color-scheme:light}body{font-family:Arial,sans-serif;line-height:1.6;color:#202b33;background:#fff;margin:0}main{max-width:980px;margin:auto;padding:20px}p,li{overflow-wrap:anywhere}h2,h3{color:#183b56}h3{font-size:1.05rem}pre{padding:14px;background:#eef3f7;border:1px solid #d5e0e9;white-space:pre;overflow:auto;line-height:1.5;tab-size:4}code{font-family:Consolas,monospace}p code,li code{background:#edf2f5;padding:2px 4px}table{border-collapse:collapse;width:100%;margin:16px 0}th,td{border:1px solid #aebfca;padding:8px;text-align:left}th{background:#edf3f7}.table-scroll{overflow:auto}figure{margin:20px 0}figure img{display:block;width:100%;height:auto;min-width:0}figcaption{font-size:.92rem;color:#536576;margin-top:8px}details{border:1px solid #bbcbd5;padding:12px 15px;margin:18px 0}summary{cursor:pointer;color:#174c79}.python-alternative{background:#fafcfd}.code-grid{display:block}.note,.example,.core,.online-input,.contract{padding:12px 16px;background:#f3f7fa;border-left:4px solid #52738a;margin:16px 0}.sample-input,.output{background:#f8fafb}a{color:#174c79;text-underline-offset:3px}li{margin:7px 0}@media(max-width:700px){main{padding:14px}pre{padding:10px}th,td{padding:6px}}</style></head><body><main><ol><li>Показвай разрядните действия преди крайния запис.</li><li>Проверявай преноса и заемането.</li><li>При допълнителен код уточнявай ширината.</li><li>Една стойност може да се запише в различни основи.</li><li>Независимата проверка трябва да даде същата стойност.</li></ol><figure><img style=\"width:100%;height:auto\" alt=\"Предвиди → Поправи → Реши сам → Провери\" src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/programming/assets/ce7c2a6b0f4e2ec1fef8.svg\"><figcaption>Свържи наученото в една обща картина.</figcaption></figure></main></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true
+        }
+      }
+    ]
+  },
+  "mission_rules": {
+    "allow_back_navigation": true,
+    "show_progress_panel": true
+  }
+}

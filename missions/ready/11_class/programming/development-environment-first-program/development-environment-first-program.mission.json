@@ -1,0 +1,273 @@
+{
+  "mission_version": 4,
+  "mission_id": "c420663d-430b-4b2e-a53c-9b35d1e73e26",
+  "next_mission_id": "310d30cd-a5bf-4270-9168-1a3468a88ed5",
+  "mission_content": {
+    "title": "Среда за разработка. Създаване, записване и изпълнение на програма",
+    "description": "Учебна мисия с обяснения, конкретни проверки и предварително зададена обратна връзка. C# е основен език, Python е алтернатива.",
+    "class_name": "11. клас",
+    "subject": "Програмиране",
+    "category": "Основи на програмирането",
+    "lesson": "21. Среда за разработка. Създаване, записване и изпълнение на програма",
+    "content_format": "html",
+    "steps": [
+      {
+        "id": "step-1",
+        "step_content": {
+          "type": "information",
+          "title": "За какво е този урок?",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><style>*{box-sizing:border-box}html{color-scheme:light}body{font-family:Arial,sans-serif;line-height:1.6;color:#202b33;background:#fff;margin:0}main{max-width:980px;margin:auto;padding:20px}p,li{overflow-wrap:anywhere}h2,h3{color:#183b56}h3{font-size:1.05rem}pre{padding:14px;background:#eef3f7;border:1px solid #d5e0e9;white-space:pre;overflow:auto;line-height:1.5;tab-size:4}code{font-family:Consolas,monospace}p code,li code{background:#edf2f5;padding:2px 4px}table{border-collapse:collapse;width:100%;margin:16px 0}th,td{border:1px solid #aebfca;padding:8px;text-align:left}th{background:#edf3f7}.table-scroll{overflow:auto}figure{margin:20px 0}figure img{display:block;width:100%;height:auto;min-width:0}figcaption{font-size:.92rem;color:#536576;margin-top:8px}details{border:1px solid #bbcbd5;padding:12px 15px;margin:18px 0}summary{cursor:pointer;color:#174c79}.python-alternative{background:#fafcfd}.code-grid{display:block}.note,.example,.core,.online-input,.contract{padding:12px 16px;background:#f3f7fa;border-left:4px solid #52738a;margin:16px 0}.sample-input,.output{background:#f8fafb}a{color:#174c79;text-underline-offset:3px}li{margin:7px 0}@media(max-width:700px){main{padding:14px}pre{padding:10px}th,td{padding:6px}}</style></head><body><main><p class=\"lead\">Основната работа е на C# в .NET Fiddle. Python в Programiz остава алтернатива. Ще използваш познат кратък код, за да овладееш действията в онлайн средата.</p><p><strong>Ще можеш:</strong> да редактираш, изпълниш, провериш и съхраниш кратка програма онлайн.</p><details><summary>Работа онлайн</summary><p>За C# използвай <a href=\"https://dotnetfiddle.net/\">.NET Fiddle</a>: C#, Console, съвременна .NET версия, Auto Run: No. Заменяй целия предварителен код. За Python използвай <a href=\"https://www.programiz.com/python-programming/online-compiler/\">Programiz</a>. При вход подавай всеки ред с Enter. Кодът се предава в полето за отговор.</p></details><figure><img style=\"width:100%;height:auto\" alt=\"Редактирай → Предвиди → Изпълни → Сравни и съхрани\" src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/programming/assets/e77d0973cd348d08e42e.svg\"><figcaption>Проследи основната връзка в темата.</figcaption></figure></main></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true
+        }
+      },
+      {
+        "id": "step-2",
+        "step_content": {
+          "type": "information",
+          "title": "Редактор, изпълнение и конзола",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><style>*{box-sizing:border-box}html{color-scheme:light}body{font-family:Arial,sans-serif;line-height:1.6;color:#202b33;background:#fff;margin:0}main{max-width:980px;margin:auto;padding:20px}p,li{overflow-wrap:anywhere}h2,h3{color:#183b56}h3{font-size:1.05rem}pre{padding:14px;background:#eef3f7;border:1px solid #d5e0e9;white-space:pre;overflow:auto;line-height:1.5;tab-size:4}code{font-family:Consolas,monospace}p code,li code{background:#edf2f5;padding:2px 4px}table{border-collapse:collapse;width:100%;margin:16px 0}th,td{border:1px solid #aebfca;padding:8px;text-align:left}th{background:#edf3f7}.table-scroll{overflow:auto}figure{margin:20px 0}figure img{display:block;width:100%;height:auto;min-width:0}figcaption{font-size:.92rem;color:#536576;margin-top:8px}details{border:1px solid #bbcbd5;padding:12px 15px;margin:18px 0}summary{cursor:pointer;color:#174c79}.python-alternative{background:#fafcfd}.code-grid{display:block}.note,.example,.core,.online-input,.contract{padding:12px 16px;background:#f3f7fa;border-left:4px solid #52738a;margin:16px 0}.sample-input,.output{background:#f8fafb}a{color:#174c79;text-underline-offset:3px}li{margin:7px 0}@media(max-width:700px){main{padding:14px}pre{padding:10px}th,td{padding:6px}}</style></head><body><main><p>В редактора пишем изходния код. Run стартира подготовката и изпълнението, а конзолата показва текстовия изход и приема входни данни. Онлайн средата събира тези области в една уебстраница.</p><p>IDE е интегрирана среда за разработка: редактор, управление на проект и инструменти за стартиране и откриване на грешки. За кратките ни задачи използваме браузъра; локалната IDE е отделна демонстрация.</p><figure><img style=\"width:100%;height:auto\" alt=\"Опорни понятия: Редактор, изпълнение и конзола; В редактора пишем изходния код. Run стартира подготовката и изпълнението, а конзолата показва текстовия изход и приема входни данни. Онлайн средата съ…\" src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/programming/assets/6f7a2e39d0f96202b490.svg\"><figcaption>Свържи опорните понятия с обяснението.</figcaption></figure></main></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true
+        }
+      },
+      {
+        "id": "step-3",
+        "step_content": {
+          "type": "multiple_choice",
+          "title": "Различи областите на средата",
+          "instruction": "<p>Кои съответствия между област или команда и действие са правилни?</p><p>Избери всички верни твърдения.</p>",
+          "instruction_format": "html",
+          "options": [
+            {
+              "id": "option-1",
+              "text": "В редактора пишем изходния код."
+            },
+            {
+              "id": "option-2",
+              "text": "Run стартира подготовката и изпълнението."
+            },
+            {
+              "id": "option-3",
+              "text": "Конзолата показва текстовия изход и приема входни данни."
+            },
+            {
+              "id": "option-4",
+              "text": "IDE може да обедини редактор и инструменти за стартиране и откриване на грешки."
+            },
+            {
+              "id": "option-5",
+              "text": "Конзолата заменя редактора за промяна на изходния код."
+            },
+            {
+              "id": "option-6",
+              "text": "Самото отваряне на редактора означава, че програмата вече е изпълнена."
+            }
+          ],
+          "correct_option_ids": [
+            "option-1",
+            "option-2",
+            "option-3",
+            "option-4"
+          ],
+          "feedback": "Редакторът служи за кода, Run задейства подготовката и изпълнението, а конзолата е за вход и изход. IDE обединява инструменти. Отварянето и редактирането са различни от изпълнението."
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true
+        }
+      },
+      {
+        "id": "step-4",
+        "step_content": {
+          "type": "information",
+          "title": "Подготви C# в .NET Fiddle",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><style>*{box-sizing:border-box}html{color-scheme:light}body{font-family:Arial,sans-serif;line-height:1.6;color:#202b33;background:#fff;margin:0}main{max-width:980px;margin:auto;padding:20px}p,li{overflow-wrap:anywhere}h2,h3{color:#183b56}h3{font-size:1.05rem}pre{padding:14px;background:#eef3f7;border:1px solid #d5e0e9;white-space:pre;overflow:auto;line-height:1.5;tab-size:4}code{font-family:Consolas,monospace}p code,li code{background:#edf2f5;padding:2px 4px}table{border-collapse:collapse;width:100%;margin:16px 0}th,td{border:1px solid #aebfca;padding:8px;text-align:left}th{background:#edf3f7}.table-scroll{overflow:auto}figure{margin:20px 0}figure img{display:block;width:100%;height:auto;min-width:0}figcaption{font-size:.92rem;color:#536576;margin-top:8px}details{border:1px solid #bbcbd5;padding:12px 15px;margin:18px 0}summary{cursor:pointer;color:#174c79}.python-alternative{background:#fafcfd}.code-grid{display:block}.note,.example,.core,.online-input,.contract{padding:12px 16px;background:#f3f7fa;border-left:4px solid #52738a;margin:16px 0}.sample-input,.output{background:#f8fafb}a{color:#174c79;text-underline-offset:3px}li{margin:7px 0}@media(max-width:700px){main{padding:14px}pre{padding:10px}th,td{padding:6px}}</style></head><body><main><ol><li>Отвори <a href=\"https://dotnetfiddle.net/\">.NET Fiddle</a>.</li><li>Избери Language: C# и Project Type: Console.</li><li>Избери съвременен .NET компилатор — например .NET 10 или Latest (.NET 11).</li><li>Остави Auto Run: No.</li><li>Замени целия предварителен код с примера и натисни Run.</li></ol><p>Нашите примери използват инструкции на най-горно ниво. Заменяй целия код, включително предварителните class Program и Main. Всеки следващ пример се изпълнява отделно.</p><details class=\"python-alternative\"><summary>Алтернатива: Python в Programiz</summary><ol><li>Отвори <a href=\"https://www.programiz.com/python-programming/online-compiler/\">Programiz</a>.</li><li>Замени целия код в main.py с Python варианта.</li><li>Натисни Run и прочети Output. За този урок не използваме Shell.</li></ol></details><figure><img style=\"width:100%;height:auto\" alt=\"Опорни понятия: Подготви C# в .NET Fiddle; Нашите примери използват инструкции на най-горно ниво. Заменяй целия код, включително предварителните class Program и Main. Всеки следващ пример се из…\" src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/programming/assets/8229b00c3adc49d48f8f.svg\"><figcaption>Свържи опорните понятия с обяснението.</figcaption></figure></main></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true
+        }
+      },
+      {
+        "id": "step-5",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Подготви редактора за краткия код",
+          "instruction": "<p>В .NET Fiddle е отворен предварителен код с <code>class Program</code> и <code>Main</code>. Получаваш кратък пример с един ред <code>System.Console.WriteLine(\"Проверка\");</code>. Опиши какво ще замениш и как ще стартираш, за да изпълниш точно този пример.</p><p>Ако избираш Python, опиши съответните действия с <code>print(\"Проверка\")</code> в Programiz.</p>",
+          "instruction_format": "html",
+          "reference_answer": "<p><strong>C#:</strong> избирам C#, Console и съвременна .NET версия, оставям Auto Run: No и заменям <em>целия</em> предварителен код с дадения ред. Натискам Run. Очаквам <code>Проверка</code>.</p><p><strong>Python:</strong> заменям целия код в main.py с дадения print, натискам Run и чета Output.</p><p>Не добавям краткия C# пример на случайно място в предварителния клас. Редактирането само по себе си не стартира програмата.</p>"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true,
+          "ai_feedback": false,
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "step-6",
+        "step_content": {
+          "type": "information",
+          "title": "Изпълни първата програма",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><style>*{box-sizing:border-box}html{color-scheme:light}body{font-family:Arial,sans-serif;line-height:1.6;color:#202b33;background:#fff;margin:0}main{max-width:980px;margin:auto;padding:20px}p,li{overflow-wrap:anywhere}h2,h3{color:#183b56}h3{font-size:1.05rem}pre{padding:14px;background:#eef3f7;border:1px solid #d5e0e9;white-space:pre;overflow:auto;line-height:1.5;tab-size:4}code{font-family:Consolas,monospace}p code,li code{background:#edf2f5;padding:2px 4px}table{border-collapse:collapse;width:100%;margin:16px 0}th,td{border:1px solid #aebfca;padding:8px;text-align:left}th{background:#edf3f7}.table-scroll{overflow:auto}figure{margin:20px 0}figure img{display:block;width:100%;height:auto;min-width:0}figcaption{font-size:.92rem;color:#536576;margin-top:8px}details{border:1px solid #bbcbd5;padding:12px 15px;margin:18px 0}summary{cursor:pointer;color:#174c79}.python-alternative{background:#fafcfd}.code-grid{display:block}.note,.example,.core,.online-input,.contract{padding:12px 16px;background:#f3f7fa;border-left:4px solid #52738a;margin:16px 0}.sample-input,.output{background:#f8fafb}a{color:#174c79;text-underline-offset:3px}li{margin:7px 0}@media(max-width:700px){main{padding:14px}pre{padding:10px}th,td{padding:6px}}</style></head><body><main><p>Постави C# примера в .NET Fiddle; ако избираш Python, използвай неговия вариант в Programiz. Използвай обикновени двойни кавички \", а не типографските „ “. Натисни Run и сравни показаното с очаквания изход.</p><div class=\"code-grid main-language\"><div><h3>C#</h3><pre><code data-language=\"csharp\">System.Console.WriteLine(\"Здравей, свят!\");</code></pre></div></div><details class=\"python-alternative\"><summary>Алтернатива: Python</summary><pre><code data-language=\"python\">print(\"Здравей, свят!\")</code></pre></details><p><strong>Изход на програмата (Python и C#):</strong></p><pre class=\"output\">Здравей, свят!</pre><figure><img style=\"width:100%;height:auto\" alt=\"Стойности в кода → Изпълни първата програма → Изход: Здравей, свят!\" src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/programming/assets/a4cb580385f23a4fd4a4.svg\"><figcaption>Входът преминава през действията в програмата до показания изход.</figcaption></figure></main></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true
+        }
+      },
+      {
+        "id": "step-7",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Изпълни и запази първия резултат",
+          "instruction": "<p>Изпълни показаната програма на избрания език. Предай в отговора кода, който реално стартира, и отделно получения изход. Това ще запази първото ти работещо решение в мисията.</p>",
+          "instruction_format": "html",
+          "reference_answer": "<p><strong>C#</strong></p><pre><code>System.Console.WriteLine(&quot;Здравей, свят!&quot;);</code></pre><details><summary>Алтернатива: Python</summary><pre><code>print(&quot;Здравей, свят!&quot;)</code></pre></details><p><strong>Изход:</strong></p><pre>Здравей, свят!</pre><p>Сравни изхода символ по символ. Съобщението е в кавички в кода; самите кавички не се отпечатват. Предай само единия език, който използваш.</p>"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true,
+          "ai_feedback": false,
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "step-8",
+        "step_content": {
+          "type": "information",
+          "title": "Промени само съобщението",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><style>*{box-sizing:border-box}html{color-scheme:light}body{font-family:Arial,sans-serif;line-height:1.6;color:#202b33;background:#fff;margin:0}main{max-width:980px;margin:auto;padding:20px}p,li{overflow-wrap:anywhere}h2,h3{color:#183b56}h3{font-size:1.05rem}pre{padding:14px;background:#eef3f7;border:1px solid #d5e0e9;white-space:pre;overflow:auto;line-height:1.5;tab-size:4}code{font-family:Consolas,monospace}p code,li code{background:#edf2f5;padding:2px 4px}table{border-collapse:collapse;width:100%;margin:16px 0}th,td{border:1px solid #aebfca;padding:8px;text-align:left}th{background:#edf3f7}.table-scroll{overflow:auto}figure{margin:20px 0}figure img{display:block;width:100%;height:auto;min-width:0}figcaption{font-size:.92rem;color:#536576;margin-top:8px}details{border:1px solid #bbcbd5;padding:12px 15px;margin:18px 0}summary{cursor:pointer;color:#174c79}.python-alternative{background:#fafcfd}.code-grid{display:block}.note,.example,.core,.online-input,.contract{padding:12px 16px;background:#f3f7fa;border-left:4px solid #52738a;margin:16px 0}.sample-input,.output{background:#f8fafb}a{color:#174c79;text-underline-offset:3px}li{margin:7px 0}@media(max-width:700px){main{padding:14px}pre{padding:10px}th,td{padding:6px}}</style></head><body><main><ol><li>Замени текста в кавичките с Първата ми програма.</li><li>Предвиди новия изход, после натисни Run.</li><li>Сравни показаното с предвиждането.</li><li>Копирай работещия код и резултата в определеното място за предаване, преди да смениш примера.</li></ol><p>Редактирането, изпълнението и съхраняването са различни действия. За упражненията не разчитаме на акаунт или Save в сайта.</p><figure><img style=\"width:100%;height:auto\" alt=\"Опорни понятия: Промени само съобщението; Редактирането, изпълнението и съхраняването са различни действия. За упражненията не разчитаме на акаунт или Save в сайта.\" src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/programming/assets/018a56ed624df1476d0d.svg\"><figcaption>Свържи опорните понятия с обяснението.</figcaption></figure></main></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true
+        }
+      },
+      {
+        "id": "step-9",
+        "step_content": {
+          "type": "information",
+          "title": "Проследи два последователни реда",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><style>*{box-sizing:border-box}html{color-scheme:light}body{font-family:Arial,sans-serif;line-height:1.6;color:#202b33;background:#fff;margin:0}main{max-width:980px;margin:auto;padding:20px}p,li{overflow-wrap:anywhere}h2,h3{color:#183b56}h3{font-size:1.05rem}pre{padding:14px;background:#eef3f7;border:1px solid #d5e0e9;white-space:pre;overflow:auto;line-height:1.5;tab-size:4}code{font-family:Consolas,monospace}p code,li code{background:#edf2f5;padding:2px 4px}table{border-collapse:collapse;width:100%;margin:16px 0}th,td{border:1px solid #aebfca;padding:8px;text-align:left}th{background:#edf3f7}.table-scroll{overflow:auto}figure{margin:20px 0}figure img{display:block;width:100%;height:auto;min-width:0}figcaption{font-size:.92rem;color:#536576;margin-top:8px}details{border:1px solid #bbcbd5;padding:12px 15px;margin:18px 0}summary{cursor:pointer;color:#174c79}.python-alternative{background:#fafcfd}.code-grid{display:block}.note,.example,.core,.online-input,.contract{padding:12px 16px;background:#f3f7fa;border-left:4px solid #52738a;margin:16px 0}.sample-input,.output{background:#f8fafb}a{color:#174c79;text-underline-offset:3px}li{margin:7px 0}@media(max-width:700px){main{padding:14px}pre{padding:10px}th,td{padding:6px}}</style></head><body><main><p>Програмата първо извежда съобщение, после произведението. Замени целия предишен код с тези два реда и натисни Run.</p><div class=\"code-grid main-language\"><div><h3>C#</h3><pre><code data-language=\"csharp\">System.Console.WriteLine(\"Проверка\");\nSystem.Console.WriteLine(3 * 2);</code></pre></div></div><details class=\"python-alternative\"><summary>Алтернатива: Python</summary><pre><code data-language=\"python\">print(\"Проверка\")\nprint(3 * 2)</code></pre></details><p><strong>Изход на програмата (Python и C#):</strong></p><pre class=\"output\">Проверка\n6</pre><figure><img style=\"width:100%;height:auto\" alt=\"Стойности в кода → Проследи два последователни реда → Изход: Проверка 6\" src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/programming/assets/0919630a07474ded99fa.svg\"><figcaption>Входът преминава през действията в програмата до показания изход.</figcaption></figure></main></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true
+        }
+      },
+      {
+        "id": "step-11",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Предвиди след малка промяна",
+          "instruction": "<p>В тази програма замени само <code>3 * 2</code> с <code>6 * 7</code>. Преди Run запиши двата очаквани изходни реда. След това изпълни и отбележи дали съвпадат.</p><p><strong>C#</strong></p><pre><code>System.Console.WriteLine(&quot;Проверка&quot;);\nSystem.Console.WriteLine(3 * 2);</code></pre><details><summary>Алтернатива: Python</summary><pre><code>print(&quot;Проверка&quot;)\nprint(3 * 2)</code></pre></details>",
+          "instruction_format": "html",
+          "reference_answer": "<p><strong>Очакван изход:</strong></p><pre>Проверка\n42</pre><p>Първият ред не се променя. Вторият извежда произведението 6×7=42; числовият израз е извън кавички. Двата реда се изпълняват в записания ред. Ако тестът даде 6, провери дали си запазил промяната и натиснал Run.</p>"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true,
+          "ai_feedback": false,
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "step-12",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Предизвикай и поправи грешката",
+          "instruction": "<p>Избери своя език от кода по-долу. В C# временно махни <code>;</code> от първия ред; в Python махни затварящата скоба на първия ред. Натисни Run и прочети първото съобщение. Върни липсващия знак и стартирай отново.</p><p><strong>C#</strong></p><pre><code>System.Console.WriteLine(&quot;Проверка&quot;);\nSystem.Console.WriteLine(6 * 7);</code></pre><details><summary>Алтернатива: Python</summary><pre><code>print(&quot;Проверка&quot;)\nprint(6 * 7)</code></pre></details><p>Предай поправения код и кратко опиши какво съобщение видя преди поправката. Добави изхода от успешния тест.</p>",
+          "instruction_format": "html",
+          "reference_answer": "<p><strong>C#:</strong></p><pre><code data-language=\"csharp\">System.Console.WriteLine(&quot;Проверка&quot;);\nSystem.Console.WriteLine(6 * 7);</code></pre><details><summary>Алтернатива: Python</summary><pre><code data-language=\"python\">print(&quot;Проверка&quot;)\nprint(6 * 7)</code></pre></details><p>В C# възстанови липсващото <code>;</code> на първия ред. В Python възстанови затварящата скоба. Съобщението за грешка зависи от средата; сравни посочения ред и липсващия знак. След поправката успешният изход е:</p><pre>Проверка\n42</pre><p>Кодът и резултатът в отговора трябва да са от повторното успешно изпълнение.</p>"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true,
+          "ai_feedback": false,
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "step-13",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Създай",
+          "instruction": "<p>На избрания език покажи „Уча програмиране“, после цената на 4 билета по 3 парични единици. Няма вход от клавиатурата. Съхрани кода и изхода.</p><pre class=\"output\">Уча програмиране\n12</pre><p>Предай целия код в полето за отговор — основно на C# или на Python, ако избираш алтернативата. Добави резултата от проверката.</p>",
+          "instruction_format": "html",
+          "reference_answer": "<p><strong>C#:</strong></p><pre><code data-language=\"csharp\">System.Console.WriteLine(&quot;Уча програмиране&quot;);\nSystem.Console.WriteLine(4 * 3);</code></pre><details><summary>Алтернатива: Python</summary><pre><code data-language=\"python\">print(&quot;Уча програмиране&quot;)\nprint(4 * 3)</code></pre></details><p>Очакваният изход е Уча програмиране и 12 на два отделни реда. Кавичките ограждат само съобщението, а 4*3 се пресмята. Съхрани работещия код и показания резултат.</p>"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true,
+          "ai_feedback": false,
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "step-14",
+        "step_content": {
+          "type": "information",
+          "title": "Ако изходът не съвпада",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><style>*{box-sizing:border-box}html{color-scheme:light}body{font-family:Arial,sans-serif;line-height:1.6;color:#202b33;background:#fff;margin:0}main{max-width:980px;margin:auto;padding:20px}p,li{overflow-wrap:anywhere}h2,h3{color:#183b56}h3{font-size:1.05rem}pre{padding:14px;background:#eef3f7;border:1px solid #d5e0e9;white-space:pre;overflow:auto;line-height:1.5;tab-size:4}code{font-family:Consolas,monospace}p code,li code{background:#edf2f5;padding:2px 4px}table{border-collapse:collapse;width:100%;margin:16px 0}th,td{border:1px solid #aebfca;padding:8px;text-align:left}th{background:#edf3f7}.table-scroll{overflow:auto}figure{margin:20px 0}figure img{display:block;width:100%;height:auto;min-width:0}figcaption{font-size:.92rem;color:#536576;margin-top:8px}details{border:1px solid #bbcbd5;padding:12px 15px;margin:18px 0}summary{cursor:pointer;color:#174c79}.python-alternative{background:#fafcfd}.code-grid{display:block}.note,.example,.core,.online-input,.contract{padding:12px 16px;background:#f3f7fa;border-left:4px solid #52738a;margin:16px 0}.sample-input,.output{background:#f8fafb}a{color:#174c79;text-underline-offset:3px}li{margin:7px 0}@media(max-width:700px){main{padding:14px}pre{padding:10px}th,td{padding:6px}}</style></head><body><main><ul><li>Стар текст: натиснат ли е Run след редактирането?</li><li>Грешка около C# записа: избран ли е съвременен .NET компилатор и заменен ли е целият предварителен код?</li><li>Показва се 3 * 2 вместо 6: изразът поставен ли е в кавички?</li><li>Страницата не отговаря: съхрани кода преди презареждане.</li></ul><details><summary>Демонстрация на локална IDE: VS Code и файлов проект</summary><p>Тази част показва друг начин за работа на предварително подготвен компютър. Основните упражнения в курса остават в онлайн редакторите.</p><h3>Какво наблюдаваме?</h3><p>В локална среда кодът се пази във файлове. Папката на проекта събира изходните файлове и настройките; редакторът работи с тях, а терминалът е отделно място за команди към инструментите.</p><h3>Python във VS Code</h3><ol><li>При налични Python 3 и разширението Python от Microsoft отвори работна папка чрез File → Open Folder.</li><li>Създай hello.py, постави Python примера и запази с Ctrl+S.</li><li>Чрез Ctrl+Shift+P избери Python: Select Interpreter.</li><li>Избери Run Python File in Terminal и сравни изхода с онлайн резултата.</li></ol><figure class=\"teaching-figure screen-guide\"><img src=\"https://code.visualstudio.com/assets/docs/python/tutorial/interpreter-venv.png\" alt=\"Списъкът за избор на Python интерпретатор във VS Code\" loading=\"lazy\"><figcaption>Избери наличния интерпретатор. Списъкът и пътищата на твоя компютър ще са различни. Microsoft, <a href=\"https://code.visualstudio.com/assets/docs/python/tutorial/interpreter-venv.png\">източник</a>, <a href=\"https://creativecommons.org/licenses/by/3.0/us/\">CC BY 3.0 US</a>.</figcaption></figure><figure class=\"teaching-figure screen-guide\"><img src=\"https://code.visualstudio.com/assets/docs/python/tutorial/run-python-file-in-terminal-button.png\" alt=\"Бутонът Run Python File в горния десен ъгъл на редактора\" loading=\"lazy\"><figcaption>Бутонът изпълнява активния Python файл. Microsoft, <a href=\"https://code.visualstudio.com/assets/docs/python/tutorial/run-python-file-in-terminal-button.png\">източник</a>, <a href=\"https://creativecommons.org/licenses/by/3.0/us/\">CC BY 3.0 US</a>.</figcaption></figure><h3>C# във VS Code</h3><p>На демонстрационния компютър е необходим .NET SDK — комплектът инструменти за създаване и компилиране. Терминалните команди по-долу се въвеждат в работната папка, а C# инструкциите — в Program.cs.</p><ol><li>Провери SDK с <code>dotnet --version</code>.</li><li>Създай проект веднъж с <code>dotnet new console --output CSharp</code>.</li><li>Замени CSharp/Program.cs с C# примера и запази файла с Ctrl+S.</li><li>Стартирай съществуващия проект с <code>dotnet run --project CSharp</code>.</li></ol><p>Файлът .csproj съдържа настройките на проекта. При следваща промяна редактирай Program.cs, запази и изпълни пак; не създавай проекта отначало. Подготовката и изпълнението имат същата цел като Run в онлайн средата.</p><p><a href=\"https://code.visualstudio.com/docs/csharp/get-started\">C# във VS Code</a> · <a href=\"https://code.visualstudio.com/docs/python/python-tutorial\">Python във VS Code</a></p></details></main></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true
+        }
+      },
+      {
+        "id": "step-15",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Различи текст от изчисление",
+          "instruction": "<p>След Run конзолата показва <code>3 * 2</code>, а ти очакваш <code>6</code>. Каква е вероятната причина? Запиши поправения ред на своя език и обясни защо той вече дава число.</p>",
+          "instruction_format": "html",
+          "reference_answer": "<p><strong>C#</strong></p><pre><code>System.Console.WriteLine(3 * 2);</code></pre><details><summary>Алтернатива: Python</summary><pre><code>print(3 * 2)</code></pre></details><p>Вероятно изразът е бил в кавички: <code>\"3 * 2\"</code>. Тогава се отпечатва текст. Без кавички умножението се пресмята и изходът е <code>6</code>. След поправката натисни Run. Прочитаме действителния резултат, преди да решим каква промяна е нужна.</p>"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true,
+          "ai_feedback": false,
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "step-16",
+        "step_content": {
+          "type": "information",
+          "title": "Какво да запомниш",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><style>*{box-sizing:border-box}html{color-scheme:light}body{font-family:Arial,sans-serif;line-height:1.6;color:#202b33;background:#fff;margin:0}main{max-width:980px;margin:auto;padding:20px}p,li{overflow-wrap:anywhere}h2,h3{color:#183b56}h3{font-size:1.05rem}pre{padding:14px;background:#eef3f7;border:1px solid #d5e0e9;white-space:pre;overflow:auto;line-height:1.5;tab-size:4}code{font-family:Consolas,monospace}p code,li code{background:#edf2f5;padding:2px 4px}table{border-collapse:collapse;width:100%;margin:16px 0}th,td{border:1px solid #aebfca;padding:8px;text-align:left}th{background:#edf3f7}.table-scroll{overflow:auto}figure{margin:20px 0}figure img{display:block;width:100%;height:auto;min-width:0}figcaption{font-size:.92rem;color:#536576;margin-top:8px}details{border:1px solid #bbcbd5;padding:12px 15px;margin:18px 0}summary{cursor:pointer;color:#174c79}.python-alternative{background:#fafcfd}.code-grid{display:block}.note,.example,.core,.online-input,.contract{padding:12px 16px;background:#f3f7fa;border-left:4px solid #52738a;margin:16px 0}.sample-input,.output{background:#f8fafb}a{color:#174c79;text-underline-offset:3px}li{margin:7px 0}@media(max-width:700px){main{padding:14px}pre{padding:10px}th,td{padding:6px}}</style></head><body><main><ol><li>Пиши и променяй кода в редактора.</li><li>Предвиждай изхода преди Run.</li><li>Изпълнението и съхраняването са различни действия.</li><li>При грешка прочети съобщението и провери точния запис.</li><li>Запази работещия код и резултата в определеното място.</li></ol><figure><img style=\"width:100%;height:auto\" alt=\"Редактирай → Предвиди → Изпълни → Сравни и съхрани\" src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/programming/assets/e77d0973cd348d08e42e.svg\"><figcaption>Свържи наученото в една обща картина.</figcaption></figure></main></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true
+        }
+      }
+    ]
+  },
+  "mission_rules": {
+    "allow_back_navigation": true,
+    "show_progress_panel": true
+  }
+}

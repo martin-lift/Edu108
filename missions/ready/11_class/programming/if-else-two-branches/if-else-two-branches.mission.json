@@ -1,0 +1,277 @@
+{
+  "mission_version": 4,
+  "mission_id": "c5f78e7d-387f-4288-875d-4fa3e4cb104c",
+  "next_mission_id": "17197f1d-bc4e-4ee0-91ac-ec28ddf5955a",
+  "mission_content": {
+    "title": "Условна конструкция с две разклонения",
+    "description": "Учебна мисия с обяснения, конкретни проверки и предварително зададена обратна връзка. C# е основен език, Python е алтернатива.",
+    "class_name": "11. клас",
+    "subject": "Програмиране",
+    "category": "Основи на програмирането",
+    "lesson": "34. Условна конструкция с две разклонения",
+    "content_format": "html",
+    "steps": [
+      {
+        "id": "step-1",
+        "step_content": {
+          "type": "information",
+          "title": "За какво е този урок?",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><style>*{box-sizing:border-box}html{color-scheme:light}body{font-family:Arial,sans-serif;line-height:1.6;color:#202b33;background:#fff;margin:0}main{max-width:980px;margin:auto;padding:20px}p,li{overflow-wrap:anywhere}h2,h3{color:#183b56}h3{font-size:1.05rem}pre{padding:14px;background:#eef3f7;border:1px solid #d5e0e9;white-space:pre;overflow:auto;line-height:1.5;tab-size:4}code{font-family:Consolas,monospace}p code,li code{background:#edf2f5;padding:2px 4px}table{border-collapse:collapse;width:100%;margin:16px 0}th,td{border:1px solid #aebfca;padding:8px;text-align:left}th{background:#edf3f7}.table-scroll{overflow:auto}figure{margin:20px 0}figure img{display:block;width:100%;height:auto;min-width:0}figcaption{font-size:.92rem;color:#536576;margin-top:8px}details{border:1px solid #bbcbd5;padding:12px 15px;margin:18px 0}summary{cursor:pointer;color:#174c79}.python-alternative{background:#fafcfd}.code-grid{display:block}.note,.example,.core,.online-input,.contract{padding:12px 16px;background:#f3f7fa;border-left:4px solid #52738a;margin:16px 0}.sample-input,.output{background:#f8fafb}a{color:#174c79;text-underline-offset:3px}li{margin:7px 0}@media(max-width:700px){main{padding:14px}pre{padding:10px}th,td{padding:6px}}</style></head><body><main><p class=\"lead\">Вече разпознаваме кога запасът е малък. Сега ще добавим и съобщение за достатъчен запас, като променим само поведението при невярно условие.</p><aside class=\"online-lab\" aria-label=\"Работа онлайн\"><p><strong>Основна работа:</strong> <a href=\"https://dotnetfiddle.net/\">C# — .NET Fiddle</a>. <strong>Алтернатива:</strong> <a href=\"https://www.programiz.com/python-programming/online-compiler/\">Python — Programiz</a>.</p><details><summary>Как да изпълниш пример</summary><p>Замени целия код в съответния редактор с примера за избрания език и натисни Run. В .NET Fiddle избери Language: C#, Project Type: Console, съвременна .NET версия и Auto Run: No. Примерите използват кратък C# запис; не ги вмъквай в предварителния Main. В Programiz използвай main.py и Output. При вход въвеждай всяка стойност в конзолата на отделен ред с Enter.</p></details></aside><p><strong>Ще можеш:</strong> да задаваш едно действие при вярно условие и друго при невярно.</p><figure><img style=\"width:100%;height:auto\" alt=\"Условие → Вярно: if → Невярно: else → Продължение\" src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/programming/assets/435aa70007b41d3e2d65.svg\"><figcaption>Проследи основната връзка в темата.</figcaption></figure></main></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true
+        }
+      },
+      {
+        "id": "step-2",
+        "step_content": {
+          "type": "information",
+          "title": "Добави действие за другия случай",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><style>*{box-sizing:border-box}html{color-scheme:light}body{font-family:Arial,sans-serif;line-height:1.6;color:#202b33;background:#fff;margin:0}main{max-width:980px;margin:auto;padding:20px}p,li{overflow-wrap:anywhere}h2,h3{color:#183b56}h3{font-size:1.05rem}pre{padding:14px;background:#eef3f7;border:1px solid #d5e0e9;white-space:pre;overflow:auto;line-height:1.5;tab-size:4}code{font-family:Consolas,monospace}p code,li code{background:#edf2f5;padding:2px 4px}table{border-collapse:collapse;width:100%;margin:16px 0}th,td{border:1px solid #aebfca;padding:8px;text-align:left}th{background:#edf3f7}.table-scroll{overflow:auto}figure{margin:20px 0}figure img{display:block;width:100%;height:auto;min-width:0}figcaption{font-size:.92rem;color:#536576;margin-top:8px}details{border:1px solid #bbcbd5;padding:12px 15px;margin:18px 0}summary{cursor:pointer;color:#174c79}.python-alternative{background:#fafcfd}.code-grid{display:block}.note,.example,.core,.online-input,.contract{padding:12px 16px;background:#f3f7fa;border-left:4px solid #52738a;margin:16px 0}.sample-input,.output{background:#f8fafb}a{color:#174c79;text-underline-offset:3px}li{margin:7px 0}@media(max-width:700px){main{padding:14px}pre{padding:10px}th,td{padding:6px}}</style></head><body><main><p>При if блокът се изпълнява само когато условието е вярно. <strong>else</strong> означава „иначе“: той задава действие при невярно условие. При една проверка се избира един от двата клона.</p><p>В C# else следва затварящата скоба на if. Не задаваме ново условие след else. В Python else е на същото ниво като if и завършва с двоеточие.</p><figure><img style=\"width:100%;height:auto\" alt=\"Опорни понятия: Добави действие за другия случай; При if блокът се изпълнява само когато условието е вярно. else означава „иначе“: той задава действие при невярно условие. При една проверка се избира …\" src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/programming/assets/1df77cfe336cbe128742.svg\"><figcaption>Свържи опорните понятия с обяснението.</figcaption></figure></main></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true
+        }
+      },
+      {
+        "id": "step-3",
+        "step_content": {
+          "type": "multiple_choice",
+          "title": "Какво добавя else?",
+          "instruction": "<p>Кои твърдения за описаната конструкция if/else са верни?</p><p>Избери всички верни твърдения.</p>",
+          "instruction_format": "html",
+          "options": [
+            {
+              "id": "option-1",
+              "text": "else задава действие при невярно условие."
+            },
+            {
+              "id": "option-2",
+              "text": "След else не се задава ново условие."
+            },
+            {
+              "id": "option-3",
+              "text": "При една проверка се избира един от двата клона."
+            },
+            {
+              "id": "option-4",
+              "text": "В Python else е на същото ниво като if и завършва с двоеточие."
+            },
+            {
+              "id": "option-5",
+              "text": "При вярно условие задължително се изпълняват и двата клона."
+            },
+            {
+              "id": "option-6",
+              "text": "В C# else се пише вътре в тялото на if преди затварящата му скоба."
+            }
+          ],
+          "correct_option_ids": [
+            "option-1",
+            "option-2",
+            "option-3",
+            "option-4"
+          ],
+          "feedback": "else описва другия случай — невярното условие. След него не повтаряме проверката. В C# той следва затварящата скоба на if, а в Python е подравнен с if. При една проверка се избира само един клон."
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true
+        }
+      },
+      {
+        "id": "step-4",
+        "step_content": {
+          "type": "information",
+          "title": "Познат запас, второ съобщение",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><style>*{box-sizing:border-box}html{color-scheme:light}body{font-family:Arial,sans-serif;line-height:1.6;color:#202b33;background:#fff;margin:0}main{max-width:980px;margin:auto;padding:20px}p,li{overflow-wrap:anywhere}h2,h3{color:#183b56}h3{font-size:1.05rem}pre{padding:14px;background:#eef3f7;border:1px solid #d5e0e9;white-space:pre;overflow:auto;line-height:1.5;tab-size:4}code{font-family:Consolas,monospace}p code,li code{background:#edf2f5;padding:2px 4px}table{border-collapse:collapse;width:100%;margin:16px 0}th,td{border:1px solid #aebfca;padding:8px;text-align:left}th{background:#edf3f7}.table-scroll{overflow:auto}figure{margin:20px 0}figure img{display:block;width:100%;height:auto;min-width:0}figcaption{font-size:.92rem;color:#536576;margin-top:8px}details{border:1px solid #bbcbd5;padding:12px 15px;margin:18px 0}summary{cursor:pointer;color:#174c79}.python-alternative{background:#fafcfd}.code-grid{display:block}.note,.example,.core,.online-input,.contract{padding:12px 16px;background:#f3f7fa;border-left:4px solid #52738a;margin:16px 0}.sample-input,.output{background:#f8fafb}a{color:#174c79;text-underline-offset:3px}li{margin:7px 0}@media(max-width:700px){main{padding:14px}pre{padding:10px}th,td{padding:6px}}</style></head><body><main><div class=\"online-input\"><p><strong>Вход — по един ред с Enter:</strong></p><pre class=\"sample-input\">3</pre></div><div class=\"code-grid main-language\"><div><h3>C#</h3><pre><code data-language=\"csharp\">using System;\nint stock = int.Parse(Console.ReadLine() ?? \"\");\nif (stock &lt; 5)\n{\n    Console.WriteLine(\"Малък запас\");\n}\nelse\n{\n    Console.WriteLine(\"Достатъчен запас\");\n}</code></pre></div></div><details class=\"python-alternative\"><summary>Алтернатива: Python</summary><pre><code data-language=\"python\">stock = int(input())\nif stock &lt; 5:\n    print(\"Малък запас\")\nelse:\n    print(\"Достатъчен запас\")</code></pre></details><p><strong>Очакван изход:</strong></p><pre class=\"output\">Малък запас</pre><div class=\"table-scroll\"><figure><img style=\"width:100%;height:auto\" alt=\"Таблица: stock | stock &lt; 5 | Избран клон; 3 | Вярно | if; 5 | Невярно | else; 8 | Невярно | else\" src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/programming/assets/e410b7e15aa5160dbf66.svg\"><figcaption>Сравни данните по редове и колони.</figcaption></figure></div></main></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true
+        }
+      },
+      {
+        "id": "step-5",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Проследи новия тест",
+          "instruction": "<h3>C#</h3><pre><code data-language=\"csharp\">using System;\nint stock = int.Parse(Console.ReadLine() ?? &quot;&quot;);\nif (stock &lt; 5)\n{\n    Console.WriteLine(&quot;Малък запас&quot;);\n}\nelse\n{\n    Console.WriteLine(&quot;Достатъчен запас&quot;);\n}</code></pre><details class=\"python-alternative\"><summary>Алтернатива: Python</summary><pre><code data-language=\"python\">stock = int(input())\nif stock &lt; 5:\n    print(&quot;Малък запас&quot;)\nelse:\n    print(&quot;Достатъчен запас&quot;)</code></pre></details><p>Проследи програмата при вход 4. Запиши изхода и стойността на условието.</p>",
+          "instruction_format": "html",
+          "reference_answer": "<pre>Малък запас</pre><p>4&lt;5 е вярно; изпълнява се първият клон. else се пропуска.</p>"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true,
+          "ai_feedback": false,
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "step-6",
+        "step_content": {
+          "type": "information",
+          "title": "Използвай същия избор за четност",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><style>*{box-sizing:border-box}html{color-scheme:light}body{font-family:Arial,sans-serif;line-height:1.6;color:#202b33;background:#fff;margin:0}main{max-width:980px;margin:auto;padding:20px}p,li{overflow-wrap:anywhere}h2,h3{color:#183b56}h3{font-size:1.05rem}pre{padding:14px;background:#eef3f7;border:1px solid #d5e0e9;white-space:pre;overflow:auto;line-height:1.5;tab-size:4}code{font-family:Consolas,monospace}p code,li code{background:#edf2f5;padding:2px 4px}table{border-collapse:collapse;width:100%;margin:16px 0}th,td{border:1px solid #aebfca;padding:8px;text-align:left}th{background:#edf3f7}.table-scroll{overflow:auto}figure{margin:20px 0}figure img{display:block;width:100%;height:auto;min-width:0}figcaption{font-size:.92rem;color:#536576;margin-top:8px}details{border:1px solid #bbcbd5;padding:12px 15px;margin:18px 0}summary{cursor:pointer;color:#174c79}.python-alternative{background:#fafcfd}.code-grid{display:block}.note,.example,.core,.online-input,.contract{padding:12px 16px;background:#f3f7fa;border-left:4px solid #52738a;margin:16px 0}.sample-input,.output{background:#f8fafb}a{color:#174c79;text-underline-offset:3px}li{margin:7px 0}@media(max-width:700px){main{padding:14px}pre{padding:10px}th,td{padding:6px}}</style></head><body><main><p>Остатък 0 означава четно число. Не е необходимо отделно да проверяваме втори път за нечетност.</p><div class=\"online-input\"><p><strong>Вход за този тест — по един ред:</strong></p><pre class=\"sample-input\">0</pre><p>След Run въведи редовете последователно в конзолата и натискай Enter. Ако програмата чака без съобщение, щракни след знака &gt; в .NET Fiddle; за Python използвай Output на Programiz. Показаните по-долу изходни редове не включват въведения от теб текст.</p></div><div class=\"code-grid main-language\"><div><h3>C#</h3><pre><code data-language=\"csharp\">using System;\n\nint n = int.Parse(Console.ReadLine() ?? \"\");\nif (n % 2 == 0)\n{\n    Console.WriteLine(\"Четно\");\n}\nelse\n{\n    Console.WriteLine(\"Нечетно\");\n}</code></pre></div></div><details class=\"python-alternative\"><summary>Алтернатива: Python</summary><pre><code data-language=\"python\">n = int(input())\nif n % 2 == 0:\n    print(\"Четно\")\nelse:\n    print(\"Нечетно\")</code></pre></details><p><strong>Изход на програмата (Python и C#):</strong></p><pre class=\"output\">Четно</pre><figure><img style=\"width:100%;height:auto\" alt=\"Вход: 0 → Използвай същия избор за четност → Изход: Четно\" src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/programming/assets/b8a4a298480237d18c1f.svg\"><figcaption>Входът преминава през действията в програмата до показания изход.</figcaption></figure></main></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true
+        }
+      },
+      {
+        "id": "step-7",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Проследи новия тест",
+          "instruction": "<h3>C#</h3><pre><code data-language=\"csharp\">using System;\n\nint n = int.Parse(Console.ReadLine() ?? &quot;&quot;);\nif (n % 2 == 0)\n{\n    Console.WriteLine(&quot;Четно&quot;);\n}\nelse\n{\n    Console.WriteLine(&quot;Нечетно&quot;);\n}</code></pre><details class=\"python-alternative\"><summary>Алтернатива: Python</summary><pre><code data-language=\"python\">n = int(input())\nif n % 2 == 0:\n    print(&quot;Четно&quot;)\nelse:\n    print(&quot;Нечетно&quot;)</code></pre></details><p>Проследи показаната програма при този вход, подаван по един ред:</p><pre>7</pre><p>Запиши очаквания изход и обясни кои изчисления или проверки водят до него.</p>",
+          "instruction_format": "html",
+          "reference_answer": "<p><strong>Очакван изход:</strong></p><pre>Нечетно</pre><p>7%2 е 1. Условието за четност е невярно и се избира else.</p>"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true,
+          "ai_feedback": false,
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "step-8",
+        "step_content": {
+          "type": "information",
+          "title": "Когато резултатът е нужен след избора",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><style>*{box-sizing:border-box}html{color-scheme:light}body{font-family:Arial,sans-serif;line-height:1.6;color:#202b33;background:#fff;margin:0}main{max-width:980px;margin:auto;padding:20px}p,li{overflow-wrap:anywhere}h2,h3{color:#183b56}h3{font-size:1.05rem}pre{padding:14px;background:#eef3f7;border:1px solid #d5e0e9;white-space:pre;overflow:auto;line-height:1.5;tab-size:4}code{font-family:Consolas,monospace}p code,li code{background:#edf2f5;padding:2px 4px}table{border-collapse:collapse;width:100%;margin:16px 0}th,td{border:1px solid #aebfca;padding:8px;text-align:left}th{background:#edf3f7}.table-scroll{overflow:auto}figure{margin:20px 0}figure img{display:block;width:100%;height:auto;min-width:0}figcaption{font-size:.92rem;color:#536576;margin-top:8px}details{border:1px solid #bbcbd5;padding:12px 15px;margin:18px 0}summary{cursor:pointer;color:#174c79}.python-alternative{background:#fafcfd}.code-grid{display:block}.note,.example,.core,.online-input,.contract{padding:12px 16px;background:#f3f7fa;border-left:4px solid #52738a;margin:16px 0}.sample-input,.output{background:#f8fafb}a{color:#174c79;text-underline-offset:3px}li{margin:7px 0}@media(max-width:700px){main{padding:14px}pre{padding:10px}th,td{padding:6px}}</style></head><body><main><p>Сега ще изберем стойност и ще я изведем след двата клона. В C# декларираме maximum преди if и задаваме стойност и по двата възможни пътя. Това е следващо усложнение на вече ясния избор.</p><figure><img style=\"width:100%;height:auto\" alt=\"Опорни понятия: Когато резултатът е нужен след избора; Сега ще изберем стойност и ще я изведем след двата клона. В C# декларираме maximum преди if и задаваме стойност и по двата възможни пътя. Това е следв…\" src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/programming/assets/126b75d24759535f1a7d.svg\"><figcaption>Свържи опорните понятия с обяснението.</figcaption></figure></main></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true
+        }
+      },
+      {
+        "id": "step-9",
+        "step_content": {
+          "type": "information",
+          "title": "Намери по-голямото от две числа",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><style>*{box-sizing:border-box}html{color-scheme:light}body{font-family:Arial,sans-serif;line-height:1.6;color:#202b33;background:#fff;margin:0}main{max-width:980px;margin:auto;padding:20px}p,li{overflow-wrap:anywhere}h2,h3{color:#183b56}h3{font-size:1.05rem}pre{padding:14px;background:#eef3f7;border:1px solid #d5e0e9;white-space:pre;overflow:auto;line-height:1.5;tab-size:4}code{font-family:Consolas,monospace}p code,li code{background:#edf2f5;padding:2px 4px}table{border-collapse:collapse;width:100%;margin:16px 0}th,td{border:1px solid #aebfca;padding:8px;text-align:left}th{background:#edf3f7}.table-scroll{overflow:auto}figure{margin:20px 0}figure img{display:block;width:100%;height:auto;min-width:0}figcaption{font-size:.92rem;color:#536576;margin-top:8px}details{border:1px solid #bbcbd5;padding:12px 15px;margin:18px 0}summary{cursor:pointer;color:#174c79}.python-alternative{background:#fafcfd}.code-grid{display:block}.note,.example,.core,.online-input,.contract{padding:12px 16px;background:#f3f7fa;border-left:4px solid #52738a;margin:16px 0}.sample-input,.output{background:#f8fafb}a{color:#174c79;text-underline-offset:3px}li{margin:7px 0}@media(max-width:700px){main{padding:14px}pre{padding:10px}th,td{padding:6px}}</style></head><body><main><p>Сравняваме двете числа и запазваме по-голямото. При равенство се избира b, чиято стойност е същата. В C# maximum е декларирана преди конструкцията и получава стойност и по двата пътя. Записът <code>int maximum;</code> е деклариране без начална стойност; дотук декларирахме и инициализирахме едновременно. Преди извеждането всяко възможно разклонение трябва да е присвоило стойност.</p><div class=\"online-input\"><p><strong>Вход за този тест — по един ред:</strong></p><pre class=\"sample-input\">8\n3</pre><p>След Run въведи редовете последователно в конзолата и натискай Enter. Ако програмата чака без съобщение, щракни след знака &gt; в .NET Fiddle; за Python използвай Output на Programiz. Показаните по-долу изходни редове не включват въведения от теб текст.</p></div><div class=\"code-grid main-language\"><div><h3>C#</h3><pre><code data-language=\"csharp\">using System;\n\nint a = int.Parse(Console.ReadLine() ?? \"\");\nint b = int.Parse(Console.ReadLine() ?? \"\");\nint maximum;\nif (a &gt; b)\n{\n    maximum = a;\n}\nelse\n{\n    maximum = b;\n}\nConsole.WriteLine(maximum);</code></pre></div></div><details class=\"python-alternative\"><summary>Алтернатива: Python</summary><pre><code data-language=\"python\">a = int(input())\nb = int(input())\nif a &gt; b:\n    maximum = a\nelse:\n    maximum = b\nprint(maximum)</code></pre></details><p><strong>Изход на програмата (Python и C#):</strong></p><pre class=\"output\">8</pre><details><summary>Защо maximum е преди if?</summary><p>В C# променлива, декларирана само вътре във фигурните скоби, е достъпна в съответния блок — нейната област на видимост. Използването след избора изисква декларация отвън и стойност по всеки път. Python if не създава отделна такава област, но името трябва да е получило стойност преди употреба.</p></details><figure><img style=\"width:100%;height:auto\" alt=\"Вход: 8, 3 → Намери по-голямото от две числа → Изход: 8\" src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/programming/assets/7d5b2fbae0535fc8722a.svg\"><figcaption>Входът преминава през действията в програмата до показания изход.</figcaption></figure></main></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true
+        }
+      },
+      {
+        "id": "step-10",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Проследи новия тест",
+          "instruction": "<h3>C#</h3><pre><code data-language=\"csharp\">using System;\n\nint a = int.Parse(Console.ReadLine() ?? &quot;&quot;);\nint b = int.Parse(Console.ReadLine() ?? &quot;&quot;);\nint maximum;\nif (a &gt; b)\n{\n    maximum = a;\n}\nelse\n{\n    maximum = b;\n}\nConsole.WriteLine(maximum);</code></pre><details class=\"python-alternative\"><summary>Алтернатива: Python</summary><pre><code data-language=\"python\">a = int(input())\nb = int(input())\nif a &gt; b:\n    maximum = a\nelse:\n    maximum = b\nprint(maximum)</code></pre></details><p>Проследи показаната програма при този вход, подаван по един ред:</p><pre>2\n5</pre><p>Запиши очаквания изход и обясни кои изчисления или проверки водят до него.</p>",
+          "instruction_format": "html",
+          "reference_answer": "<p><strong>Очакван изход:</strong></p><pre>5</pre><p>При a=2 и b=5 условието a&gt;b е невярно. В else maximum получава b=5 и се извежда 5.</p>"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true,
+          "ai_feedback": false,
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "step-11",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Предвиди",
+          "instruction": "<h3>C#</h3><pre><code data-language=\"csharp\">using System;\nint stock = int.Parse(Console.ReadLine() ?? &quot;&quot;);\nif (stock &lt; 5)\n{\n    Console.WriteLine(&quot;Малък запас&quot;);\n}\nelse\n{\n    Console.WriteLine(&quot;Достатъчен запас&quot;);\n}</code></pre><details class=\"python-alternative\"><summary>Алтернатива: Python</summary><pre><code data-language=\"python\">stock = int(input())\nif stock &lt; 5:\n    print(&quot;Малък запас&quot;)\nelse:\n    print(&quot;Достатъчен запас&quot;)</code></pre></details><p>Проследи показаната програма при запас 5. Кое условие се проверява, кой клон се изпълнява и колко съобщения се показват?</p>",
+          "instruction_format": "html",
+          "reference_answer": "<p>При запас 5 условието 5&lt;5 е невярно. Изпълнява се само <strong>else</strong> и се показва <strong>Достатъчен запас</strong>. Изпълнява се едно съобщение.</p>"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true,
+          "ai_feedback": false,
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "step-12",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Допълни",
+          "instruction": "<p>При условие total &lt;= budget напиши липсващото съобщение в else, когато средствата не достигат.</p>",
+          "instruction_format": "html",
+          "reference_answer": "<p>В else съобщението е <strong>Недостатъчно</strong>, защото total&gt;budget.</p><pre><code data-language=\"csharp\">else\n{\n    Console.WriteLine(&quot;Недостатъчно&quot;);\n}</code></pre><details><summary>Алтернатива: Python</summary><pre><code data-language=\"python\">else:\n    print(&quot;Недостатъчно&quot;)</code></pre></details>"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true,
+          "ai_feedback": false,
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "step-13",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Промени",
+          "instruction": "<p>Преработи максимума така, че да намира минимум. Провери 8 и 3; 2 и 5; 4 и 4.</p>",
+          "instruction_format": "html",
+          "reference_answer": "<p><strong>C#:</strong></p><pre><code data-language=\"csharp\">using System;\nint a = int.Parse(Console.ReadLine() ?? &quot;&quot;);\nint b = int.Parse(Console.ReadLine() ?? &quot;&quot;);\nint minimum;\nif (a &lt; b)\n{\n    minimum = a;\n}\nelse\n{\n    minimum = b;\n}\nConsole.WriteLine(minimum);</code></pre><details><summary>Алтернатива: Python</summary><pre><code data-language=\"python\">a = int(input())\nb = int(input())\nif a &lt; b:\n    minimum = a\nelse:\n    minimum = b\nprint(minimum)</code></pre></details><p>При 8 и 3 минимумът е 3; при 2 и 5 — 2; при 4 и 4 — 4. Условието a&lt;b избира първото число само когато е по-малко. При равенство второто има същата стойност.</p>"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true,
+          "ai_feedback": false,
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "step-14",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Реши сам",
+          "instruction": "<p>За бюджет 20 прочети целочислена цена. Покажи „Достатъчно“ при цена до 20 включително, иначе „Недостатъчно“. Провери 19, 20 и 21.</p><p>Предай целия код в полето за отговор — основно на C# или на Python, ако избираш алтернативата. Добави резултата от проверката.</p>",
+          "instruction_format": "html",
+          "reference_answer": "<p><strong>C#:</strong></p><pre><code data-language=\"csharp\">using System;\nint price = int.Parse(Console.ReadLine() ?? &quot;&quot;);\nint budget = 20;\nif (price &lt;= budget)\n{\n    Console.WriteLine(&quot;Достатъчно&quot;);\n}\nelse\n{\n    Console.WriteLine(&quot;Недостатъчно&quot;);\n}</code></pre><details><summary>Алтернатива: Python</summary><pre><code data-language=\"python\">price = int(input())\nbudget = 20\nif price &lt;= budget:\n    print(&quot;Достатъчно&quot;)\nelse:\n    print(&quot;Недостатъчно&quot;)</code></pre></details><p>При цена 19 или 20 очакваме Достатъчно. При 21 — Недостатъчно. Условието включва равенството чрез &lt;=; за цената се използват допустими неотрицателни цели стойности.</p>"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true,
+          "ai_feedback": false,
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "step-15",
+        "step_content": {
+          "type": "information",
+          "title": "Какво да запомниш",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><style>*{box-sizing:border-box}html{color-scheme:light}body{font-family:Arial,sans-serif;line-height:1.6;color:#202b33;background:#fff;margin:0}main{max-width:980px;margin:auto;padding:20px}p,li{overflow-wrap:anywhere}h2,h3{color:#183b56}h3{font-size:1.05rem}pre{padding:14px;background:#eef3f7;border:1px solid #d5e0e9;white-space:pre;overflow:auto;line-height:1.5;tab-size:4}code{font-family:Consolas,monospace}p code,li code{background:#edf2f5;padding:2px 4px}table{border-collapse:collapse;width:100%;margin:16px 0}th,td{border:1px solid #aebfca;padding:8px;text-align:left}th{background:#edf3f7}.table-scroll{overflow:auto}figure{margin:20px 0}figure img{display:block;width:100%;height:auto;min-width:0}figcaption{font-size:.92rem;color:#536576;margin-top:8px}details{border:1px solid #bbcbd5;padding:12px 15px;margin:18px 0}summary{cursor:pointer;color:#174c79}.python-alternative{background:#fafcfd}.code-grid{display:block}.note,.example,.core,.online-input,.contract{padding:12px 16px;background:#f3f7fa;border-left:4px solid #52738a;margin:16px 0}.sample-input,.output{background:#f8fafb}a{color:#174c79;text-underline-offset:3px}li{margin:7px 0}@media(max-width:700px){main{padding:14px}pre{padding:10px}th,td{padding:6px}}</style></head><body><main><ol><li>if/else избира един от два клона.</li><li>else описва действието при невярно условие.</li><li>След else не се задава второ условие.</li><li>Проверявай равенството на границата.</li><li>Резултат, използван след избора, трябва да има стойност по всеки път.</li></ol><figure><img style=\"width:100%;height:auto\" alt=\"Условие → Вярно: if → Невярно: else → Продължение\" src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/programming/assets/435aa70007b41d3e2d65.svg\"><figcaption>Свържи наученото в една обща картина.</figcaption></figure></main></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true
+        }
+      }
+    ]
+  },
+  "mission_rules": {
+    "allow_back_navigation": true,
+    "show_progress_panel": true
+  }
+}

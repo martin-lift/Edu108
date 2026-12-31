@@ -1,0 +1,293 @@
+{
+  "mission_version": 4,
+  "mission_id": "ad446bd4-ed06-44fd-9ccc-e30fb20e5d6a",
+  "next_mission_id": "66ba24d9-a781-4c4b-ba1b-7b596c65ff36",
+  "mission_content": {
+    "title": "Преговор. Запознаване и обзор на предстоящия курс.",
+    "description": "Учебна мисия с обяснения, конкретни проверки и предварително зададена обратна връзка. C# е основен език, Python е алтернатива.",
+    "class_name": "11. клас",
+    "subject": "Програмиране",
+    "category": "Въведение",
+    "lesson": "1. Преговор. Запознаване и обзор на предстоящия курс.",
+    "content_format": "html",
+    "steps": [
+      {
+        "id": "step-1",
+        "step_content": {
+          "type": "information",
+          "title": "За какво е този урок?",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><style>*{box-sizing:border-box}html{color-scheme:light}body{font-family:Arial,sans-serif;line-height:1.6;color:#202b33;background:#fff;margin:0}main{max-width:980px;margin:auto;padding:20px}p,li{overflow-wrap:anywhere}h2,h3{color:#183b56}h3{font-size:1.05rem}pre{padding:14px;background:#eef3f7;border:1px solid #d5e0e9;white-space:pre;overflow:auto;line-height:1.5;tab-size:4}code{font-family:Consolas,monospace}p code,li code{background:#edf2f5;padding:2px 4px}table{border-collapse:collapse;width:100%;margin:16px 0}th,td{border:1px solid #aebfca;padding:8px;text-align:left}th{background:#edf3f7}.table-scroll{overflow:auto}figure{margin:20px 0}figure img{display:block;width:100%;height:auto;min-width:0}figcaption{font-size:.92rem;color:#536576;margin-top:8px}details{border:1px solid #bbcbd5;padding:12px 15px;margin:18px 0}summary{cursor:pointer;color:#174c79}.python-alternative{background:#fafcfd}.code-grid{display:block}.note,.example,.core,.online-input,.contract{padding:12px 16px;background:#f3f7fa;border-left:4px solid #52738a;margin:16px 0}.sample-input,.output{background:#f8fafb}a{color:#174c79;text-underline-offset:3px}li{margin:7px 0}@media(max-width:700px){main{padding:14px}pre{padding:10px}th,td{padding:6px}}</style></head><body><main><p class=\"lead\">Програмите решават задачи с данни. Ще започнем с позната покупка и ще отделим входа, действията и резултата. После ще сравним самото число с начина, по който го записваме.</p><p><strong>Цел:</strong> Да отделиш вход, обработка и изход и да обясниш защо позицията на цифрата има значение.</p><figure><img style=\"width:100%;height:auto\" alt=\"Входни данни → Обработка → Резултат\" src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/programming/assets/3e6f1381a4a94abadd63.svg\"><figcaption>Проследи основната връзка в темата.</figcaption></figure></main></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true
+        }
+      },
+      {
+        "id": "step-2",
+        "step_content": {
+          "type": "information",
+          "title": "От задача до резултат",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><style>*{box-sizing:border-box}html{color-scheme:light}body{font-family:Arial,sans-serif;line-height:1.6;color:#202b33;background:#fff;margin:0}main{max-width:980px;margin:auto;padding:20px}p,li{overflow-wrap:anywhere}h2,h3{color:#183b56}h3{font-size:1.05rem}pre{padding:14px;background:#eef3f7;border:1px solid #d5e0e9;white-space:pre;overflow:auto;line-height:1.5;tab-size:4}code{font-family:Consolas,monospace}p code,li code{background:#edf2f5;padding:2px 4px}table{border-collapse:collapse;width:100%;margin:16px 0}th,td{border:1px solid #aebfca;padding:8px;text-align:left}th{background:#edf3f7}.table-scroll{overflow:auto}figure{margin:20px 0}figure img{display:block;width:100%;height:auto;min-width:0}figcaption{font-size:.92rem;color:#536576;margin-top:8px}details{border:1px solid #bbcbd5;padding:12px 15px;margin:18px 0}summary{cursor:pointer;color:#174c79}.python-alternative{background:#fafcfd}.code-grid{display:block}.note,.example,.core,.online-input,.contract{padding:12px 16px;background:#f3f7fa;border-left:4px solid #52738a;margin:16px 0}.sample-input,.output{background:#f8fafb}a{color:#174c79;text-underline-offset:3px}li{margin:7px 0}@media(max-width:700px){main{padding:14px}pre{padding:10px}th,td{padding:6px}}</style></head><body><main><p><strong>Данни</strong> са стойности, които можем да съхраняваме и обработваме: числа, текст, изображения и звук. <strong>Обработка</strong> е действие върху данните — например събиране на две числа. <strong>Резултатът</strong> е полученото след обработката.</p><div class=\"example\"><p>Искаме да намерим цената на три тетрадки по 2 лева. Входните данни са 3 и 2. Обработката е умножение: 3 × 2. Изходният резултат е 6 лева.</p><p><strong>Вход → обработка → изход</strong></p></div><div class=\"table-scroll\"><figure><img style=\"width:100%;height:auto\" alt=\"Таблица: Вход | Обработка | Изход; 3 тетрадки; 2 лева за тетрадка | 3 × 2 | 6 лева общо\" src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/programming/assets/5bac8464e3ef41644eb7.svg\"><figcaption>Сравни данните по редове и колони.</figcaption></figure></div><p>Свържи всяка част от изречението за покупката с една колона. После промени броя на 4. Кои данни и резултат се променят, а кое действие остава същото?</p></main></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true
+        }
+      },
+      {
+        "id": "step-3",
+        "step_content": {
+          "type": "multiple_choice",
+          "title": "Разчети покупката",
+          "instruction": "<p>Купуваме три тетрадки по два лева. Кои описания на решението са верни?</p><p>Избери всички верни твърдения.</p>",
+          "instruction_format": "html",
+          "options": [
+            {
+              "id": "option-1",
+              "text": "Входните данни са 3 и 2."
+            },
+            {
+              "id": "option-2",
+              "text": "Обработката е умножение 3 × 2."
+            },
+            {
+              "id": "option-3",
+              "text": "Изходният резултат е 6 лева."
+            },
+            {
+              "id": "option-4",
+              "text": "Събирането 3 + 2 намира общата цена."
+            },
+            {
+              "id": "option-5",
+              "text": "Числото 6 е единичната цена във входа."
+            },
+            {
+              "id": "option-6",
+              "text": "При четири тетрадки по същата цена резултатът остава 6."
+            }
+          ],
+          "correct_option_ids": [
+            "option-1",
+            "option-2",
+            "option-3"
+          ],
+          "feedback": "Броят и единичната цена са вход. Умножението намира общата цена: 3 × 2 = 6. При друг брой резултатът се променя; самото действие остава умножение."
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true
+        }
+      },
+      {
+        "id": "step-4",
+        "step_content": {
+          "type": "information",
+          "title": "Точни стъпки за решение",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><style>*{box-sizing:border-box}html{color-scheme:light}body{font-family:Arial,sans-serif;line-height:1.6;color:#202b33;background:#fff;margin:0}main{max-width:980px;margin:auto;padding:20px}p,li{overflow-wrap:anywhere}h2,h3{color:#183b56}h3{font-size:1.05rem}pre{padding:14px;background:#eef3f7;border:1px solid #d5e0e9;white-space:pre;overflow:auto;line-height:1.5;tab-size:4}code{font-family:Consolas,monospace}p code,li code{background:#edf2f5;padding:2px 4px}table{border-collapse:collapse;width:100%;margin:16px 0}th,td{border:1px solid #aebfca;padding:8px;text-align:left}th{background:#edf3f7}.table-scroll{overflow:auto}figure{margin:20px 0}figure img{display:block;width:100%;height:auto;min-width:0}figcaption{font-size:.92rem;color:#536576;margin-top:8px}details{border:1px solid #bbcbd5;padding:12px 15px;margin:18px 0}summary{cursor:pointer;color:#174c79}.python-alternative{background:#fafcfd}.code-grid{display:block}.note,.example,.core,.online-input,.contract{padding:12px 16px;background:#f3f7fa;border-left:4px solid #52738a;margin:16px 0}.sample-input,.output{background:#f8fafb}a{color:#174c79;text-underline-offset:3px}li{margin:7px 0}@media(max-width:700px){main{padding:14px}pre{padding:10px}th,td{padding:6px}}</style></head><body><main><p><strong>Алгоритъм</strong> е крайна последователност от точни стъпки за решаване на задача. За тетрадките стъпките са: вземи броя; вземи единичната цена; умножи ги; покажи общата цена. Засега описваме действията с обикновени думи и математически знаци.</p><p><strong>Програма</strong> е набор от инструкции, които компютърът може да изпълни. <strong>Програмиране</strong> е създаването, проверката и поправянето на програми. Преди да създадем програма, трябва да разберем задачата и да подредим действията за решаването ѝ.</p><figure><img style=\"width:100%;height:auto\" alt=\"Опорни понятия: Алгоритъм; Програма; Програмиране\" src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/programming/assets/27d9f4363d1fe2f21558.svg\"><figcaption>Свържи опорните понятия с обяснението.</figcaption></figure></main></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true
+        }
+      },
+      {
+        "id": "step-5",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Подреди решение за покупка",
+          "instruction": "<p>Искаме общата цена на 2 тетрадки по 5 лева. Подреди действията: покажи общата цена; вземи броя и единичната цена; умножи броя по цената. Защо този ред е нужен?</p>",
+          "instruction_format": "html",
+          "reference_answer": "<p>Първо вземаме 2 и 5, после пресмятаме 2×5=10, накрая показваме 10 лева. За умножението са нужни входните данни, а за извеждането — полученият резултат. Това е крайна последователност от точни стъпки.</p>"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true,
+          "ai_feedback": false,
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "step-6",
+        "step_content": {
+          "type": "information",
+          "title": "Число и запис на число",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><style>*{box-sizing:border-box}html{color-scheme:light}body{font-family:Arial,sans-serif;line-height:1.6;color:#202b33;background:#fff;margin:0}main{max-width:980px;margin:auto;padding:20px}p,li{overflow-wrap:anywhere}h2,h3{color:#183b56}h3{font-size:1.05rem}pre{padding:14px;background:#eef3f7;border:1px solid #d5e0e9;white-space:pre;overflow:auto;line-height:1.5;tab-size:4}code{font-family:Consolas,monospace}p code,li code{background:#edf2f5;padding:2px 4px}table{border-collapse:collapse;width:100%;margin:16px 0}th,td{border:1px solid #aebfca;padding:8px;text-align:left}th{background:#edf3f7}.table-scroll{overflow:auto}figure{margin:20px 0}figure img{display:block;width:100%;height:auto;min-width:0}figcaption{font-size:.92rem;color:#536576;margin-top:8px}details{border:1px solid #bbcbd5;padding:12px 15px;margin:18px 0}summary{cursor:pointer;color:#174c79}.python-alternative{background:#fafcfd}.code-grid{display:block}.note,.example,.core,.online-input,.contract{padding:12px 16px;background:#f3f7fa;border-left:4px solid #52738a;margin:16px 0}.sample-input,.output{background:#f8fafb}a{color:#174c79;text-underline-offset:3px}li{margin:7px 0}@media(max-width:700px){main{padding:14px}pre{padding:10px}th,td{padding:6px}}</style></head><body><main><p>Една и съща стойност може да се обозначи по различни начини. Думата „пет“, записът 5 и пет отделни точки могат да показват едно и също количество. Важно е да различаваме стойността от начина, по който е представена.</p><p><strong>Цифра</strong> е знак, използван при записване на числа. В записа 25 има две цифри — 2 и 5. Те не означават сбор 2 + 5: мястото на всяка цифра има значение. По-късно ще използваме този принцип при различни бройни системи.</p><figure><img style=\"width:100%;height:auto\" alt=\"Опорни понятия: Число и запис на число; Една и съща стойност може да се обозначи по различни начини. Думата „пет“, записът 5 и пет отделни точки могат да показват едно и също количество. Важ…\" src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/programming/assets/d755756447819e9497b7.svg\"><figcaption>Свържи опорните понятия с обяснението.</figcaption></figure></main></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true
+        }
+      },
+      {
+        "id": "step-7",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Еднакви цифри, различни стойности",
+          "instruction": "<p>В записите 47 и 74 се използват едни и същи цифри. Каква стойност носи цифрата 7 във всеки запис и защо?</p>",
+          "instruction_format": "html",
+          "reference_answer": "<p>В 47 цифрата 7 е на мястото на единиците и носи стойност 7. В 74 е на мястото на десетиците и носи стойност 70. Цифрата е същият знак, но позицията ѝ променя стойността.</p>"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true,
+          "ai_feedback": false,
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "step-8",
+        "step_content": {
+          "type": "information",
+          "title": "Какво предстои?",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><style>*{box-sizing:border-box}html{color-scheme:light}body{font-family:Arial,sans-serif;line-height:1.6;color:#202b33;background:#fff;margin:0}main{max-width:980px;margin:auto;padding:20px}p,li{overflow-wrap:anywhere}h2,h3{color:#183b56}h3{font-size:1.05rem}pre{padding:14px;background:#eef3f7;border:1px solid #d5e0e9;white-space:pre;overflow:auto;line-height:1.5;tab-size:4}code{font-family:Consolas,monospace}p code,li code{background:#edf2f5;padding:2px 4px}table{border-collapse:collapse;width:100%;margin:16px 0}th,td{border:1px solid #aebfca;padding:8px;text-align:left}th{background:#edf3f7}.table-scroll{overflow:auto}figure{margin:20px 0}figure img{display:block;width:100%;height:auto;min-width:0}figcaption{font-size:.92rem;color:#536576;margin-top:8px}details{border:1px solid #bbcbd5;padding:12px 15px;margin:18px 0}summary{cursor:pointer;color:#174c79}.python-alternative{background:#fafcfd}.code-grid{display:block}.note,.example,.core,.online-input,.contract{padding:12px 16px;background:#f3f7fa;border-left:4px solid #52738a;margin:16px 0}.sample-input,.output{background:#f8fafb}a{color:#174c79;text-underline-offset:3px}li{margin:7px 0}@media(max-width:700px){main{padding:14px}pre{padding:10px}th,td{padding:6px}}</style></head><body><main><ol><li>Ще разгледаме основните части на компютъра и функциите на операционната система.</li><li>Ще разберем защо данните могат да се представят с нули и единици.</li><li>Ще записваме числа в двоична, десетична и шестнадесетична система, ще преобразуваме записите и ще извършваме операции.</li><li>След това ще изучаваме подробно алгоритми и ще преминем към създаване на програми.</li></ol><p class=\"note\">Програмните упражнения ще изпълняваме основно на <strong>C# в <a href=\"https://dotnetfiddle.net/\">.NET Fiddle</a></strong>. <a href=\"https://www.programiz.com/python-programming/online-compiler/\">Python в Programiz</a> е алтернатива и възможност за сравнение. За писане и изпълнение на кратките примери не създаваме акаунти. Подготовката на компютър с локални инструменти се разглежда отделно като демонстрация на среда.</p><figure><img style=\"width:100%;height:auto\" alt=\"Опорни понятия: Какво предстои?; Програмните упражнения ще изпълняваме основно на C# в .NET Fiddle. Python в Programiz е алтернатива и възможност за сравнение. За писане и изпълнение …\" src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/programming/assets/eac00d9c91ee1b373eac.svg\"><figcaption>Свържи опорните понятия с обяснението.</figcaption></figure></main></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true
+        }
+      },
+      {
+        "id": "step-9",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Избери онлайн средата",
+          "instruction": "<p>Ще изпълняваш кратък пример на основния език C#. Коя онлайн среда ще отвориш? Коя е посочената алтернатива за Python?</p>",
+          "instruction_format": "html",
+          "reference_answer": "<p>За C# отваряме .NET Fiddle. За Python алтернативата е онлайн компилаторът на Programiz. Езикът и средата са различни понятия: средата позволява да пишем и изпълняваме кода.</p>"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true,
+          "ai_feedback": false,
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "step-10",
+        "step_content": {
+          "type": "information",
+          "title": "Как проверяваме решение?",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><style>*{box-sizing:border-box}html{color-scheme:light}body{font-family:Arial,sans-serif;line-height:1.6;color:#202b33;background:#fff;margin:0}main{max-width:980px;margin:auto;padding:20px}p,li{overflow-wrap:anywhere}h2,h3{color:#183b56}h3{font-size:1.05rem}pre{padding:14px;background:#eef3f7;border:1px solid #d5e0e9;white-space:pre;overflow:auto;line-height:1.5;tab-size:4}code{font-family:Consolas,monospace}p code,li code{background:#edf2f5;padding:2px 4px}table{border-collapse:collapse;width:100%;margin:16px 0}th,td{border:1px solid #aebfca;padding:8px;text-align:left}th{background:#edf3f7}.table-scroll{overflow:auto}figure{margin:20px 0}figure img{display:block;width:100%;height:auto;min-width:0}figcaption{font-size:.92rem;color:#536576;margin-top:8px}details{border:1px solid #bbcbd5;padding:12px 15px;margin:18px 0}summary{cursor:pointer;color:#174c79}.python-alternative{background:#fafcfd}.code-grid{display:block}.note,.example,.core,.online-input,.contract{padding:12px 16px;background:#f3f7fa;border-left:4px solid #52738a;margin:16px 0}.sample-input,.output{background:#f8fafb}a{color:#174c79;text-underline-offset:3px}li{margin:7px 0}@media(max-width:700px){main{padding:14px}pre{padding:10px}th,td{padding:6px}}</style></head><body><main><p>Първо уточняваме входните данни и търсения резултат. След това подреждаме действията и пресмятаме. Накрая проверяваме дали отговорът отговаря на условието. Например за три тетрадки по 2 лева резултатът 5 лева е неправилен, дори събирането 3 + 2 да е извършено вярно: задачата изисква умножение.</p><figure><img style=\"width:100%;height:auto\" alt=\"Опорни понятия: Как проверяваме решение?; Първо уточняваме входните данни и търсения резултат. След това подреждаме действията и пресмятаме. Накрая проверяваме дали отговорът отговаря на услов…\" src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/programming/assets/0a9dce25fb9439932577.svg\"><figcaption>Свържи опорните понятия с обяснението.</figcaption></figure></main></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true
+        }
+      },
+      {
+        "id": "step-11",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Преговор и задачи — задача 1",
+          "instruction": "<p>За покупката на 4 билета по 3 лева посочи вход, обработка и изход.</p>",
+          "instruction_format": "html",
+          "reference_answer": "<p>Вход: 4 и 3; обработка: 4 × 3; изход: 12 лева.</p>"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true,
+          "ai_feedback": false,
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "step-12",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Преговор и задачи — задача 2",
+          "instruction": "<p>Опиши с точни стъпки как намираш обиколката на квадрат по дадена страна.</p>",
+          "instruction_format": "html",
+          "reference_answer": "<p>Вземи дължината на страната, умножи по 4 и покажи резултата.</p>"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true,
+          "ai_feedback": false,
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "step-13",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Преговор и задачи — задача 3",
+          "instruction": "<p>Купуваме 4 билета по 3 лева. Защо пресмятането 4+3 не намира общата им цена?</p>",
+          "instruction_format": "html",
+          "reference_answer": "<p>4+3=7 събира броя с единичната цена, а задачата иска общата цена. Тя е 4×3=12 лева.</p>"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true,
+          "ai_feedback": false,
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "step-14",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Преговор и задачи — задача 4",
+          "instruction": "<p>Каква е разликата между цифра и число? Посочи цифрите в записа 304.</p>",
+          "instruction_format": "html",
+          "reference_answer": "<p>Цифрата е знак в записа на число. В 304 цифрите са 3, 0 и 4.</p>"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true,
+          "ai_feedback": false,
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "step-15",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Преговор и задачи — задача 5",
+          "instruction": "<p>Кое е по-голямо: 25 или 52? Защо еднаквите цифри не дават еднакви стойности?</p>",
+          "instruction_format": "html",
+          "reference_answer": "<p>52 е по-голямо: има 5 десетици вместо 2. Позициите на цифрите са различни.</p>"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true,
+          "ai_feedback": false,
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "step-16",
+        "step_content": {
+          "type": "information",
+          "title": "Какво да запомниш",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><style>*{box-sizing:border-box}html{color-scheme:light}body{font-family:Arial,sans-serif;line-height:1.6;color:#202b33;background:#fff;margin:0}main{max-width:980px;margin:auto;padding:20px}p,li{overflow-wrap:anywhere}h2,h3{color:#183b56}h3{font-size:1.05rem}pre{padding:14px;background:#eef3f7;border:1px solid #d5e0e9;white-space:pre;overflow:auto;line-height:1.5;tab-size:4}code{font-family:Consolas,monospace}p code,li code{background:#edf2f5;padding:2px 4px}table{border-collapse:collapse;width:100%;margin:16px 0}th,td{border:1px solid #aebfca;padding:8px;text-align:left}th{background:#edf3f7}.table-scroll{overflow:auto}figure{margin:20px 0}figure img{display:block;width:100%;height:auto;min-width:0}figcaption{font-size:.92rem;color:#536576;margin-top:8px}details{border:1px solid #bbcbd5;padding:12px 15px;margin:18px 0}summary{cursor:pointer;color:#174c79}.python-alternative{background:#fafcfd}.code-grid{display:block}.note,.example,.core,.online-input,.contract{padding:12px 16px;background:#f3f7fa;border-left:4px solid #52738a;margin:16px 0}.sample-input,.output{background:#f8fafb}a{color:#174c79;text-underline-offset:3px}li{margin:7px 0}@media(max-width:700px){main{padding:14px}pre{padding:10px}th,td{padding:6px}}</style></head><body><main><ol><li>Данните са входът на задачата.</li><li>Обработката извършва избраното действие.</li><li>Изходът трябва да отговаря на условието.</li><li>Алгоритъмът описва точни стъпки.</li><li>Стойността на цифрата зависи и от мястото ѝ.</li></ol><figure><img style=\"width:100%;height:auto\" alt=\"Входни данни → Обработка → Резултат\" src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/programming/assets/3e6f1381a4a94abadd63.svg\"><figcaption>Свържи наученото в една обща картина.</figcaption></figure></main></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true
+        }
+      }
+    ]
+  },
+  "mission_rules": {
+    "allow_back_navigation": true,
+    "show_progress_panel": true
+  }
+}

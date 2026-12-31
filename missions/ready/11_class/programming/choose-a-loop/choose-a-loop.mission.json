@@ -1,0 +1,280 @@
+{
+  "mission_version": 4,
+  "mission_id": "1615505c-99e0-4721-975b-abb4d699b3eb",
+  "next_mission_id": "b2d2f1c9-fd88-4f1a-a209-d0b04c82de03",
+  "mission_content": {
+    "title": "Избор на циклична конструкция според задачата. Упражнение",
+    "description": "Учебна мисия с обяснения, конкретни проверки и предварително зададена обратна връзка. C# е основен език, Python е алтернатива.",
+    "class_name": "11. клас",
+    "subject": "Програмиране",
+    "category": "Основи на програмирането",
+    "lesson": "48. Избор на циклична конструкция според задачата. Упражнение",
+    "content_format": "html",
+    "steps": [
+      {
+        "id": "step-1",
+        "step_content": {
+          "type": "information",
+          "title": "За какво е този урок?",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><style>*{box-sizing:border-box}html{color-scheme:light}body{font-family:Arial,sans-serif;line-height:1.6;color:#202b33;background:#fff;margin:0}main{max-width:980px;margin:auto;padding:20px}p,li{overflow-wrap:anywhere}h2,h3{color:#183b56}h3{font-size:1.05rem}pre{padding:14px;background:#eef3f7;border:1px solid #d5e0e9;white-space:pre;overflow:auto;line-height:1.5;tab-size:4}code{font-family:Consolas,monospace}p code,li code{background:#edf2f5;padding:2px 4px}table{border-collapse:collapse;width:100%;margin:16px 0}th,td{border:1px solid #aebfca;padding:8px;text-align:left}th{background:#edf3f7}.table-scroll{overflow:auto}figure{margin:20px 0}figure img{display:block;width:100%;height:auto;min-width:0}figcaption{font-size:.92rem;color:#536576;margin-top:8px}details{border:1px solid #bbcbd5;padding:12px 15px;margin:18px 0}summary{cursor:pointer;color:#174c79}.python-alternative{background:#fafcfd}.code-grid{display:block}.note,.example,.core,.online-input,.contract{padding:12px 16px;background:#f3f7fa;border-left:4px solid #52738a;margin:16px 0}.sample-input,.output{background:#f8fafb}a{color:#174c79;text-underline-offset:3px}li{margin:7px 0}@media(max-width:700px){main{padding:14px}pre{padding:10px}th,td{padding:6px}}</style></head><body><main><p class=\"lead\">Вече познаваш while и for. Изборът зависи от това дали знаем броя повторения или приключваме при получаване на определена стойност.</p><aside class=\"online-lab\" aria-label=\"Работа онлайн\"><p><strong>Основна работа:</strong> <a href=\"https://dotnetfiddle.net/\">C# — .NET Fiddle</a>. <strong>Алтернатива:</strong> <a href=\"https://www.programiz.com/python-programming/online-compiler/\">Python — Programiz</a>.</p><details><summary>Как да изпълниш пример</summary><p>Замени целия код в съответния редактор с примера за избрания език и натисни Run. В .NET Fiddle избери Language: C#, Project Type: Console, съвременна .NET версия и Auto Run: No. Примерите използват кратък C# запис; не ги вмъквай в предварителния Main. В Programiz използвай main.py и Output. При вход въвеждай всяка стойност в конзолата на отделен ред с Enter.</p></details></aside><p><strong>Цел:</strong> Да избереш цикъл според начина, по който приключва входът.</p><figure><img style=\"width:100%;height:auto\" alt=\"Договор за вход → Избор на цикъл → Ново четене → Край\" src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/programming/assets/c3be72e8861a5d68994a.svg\"><figcaption>Проследи основната връзка в темата.</figcaption></figure></main></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true
+        }
+      },
+      {
+        "id": "step-2",
+        "step_content": {
+          "type": "information",
+          "title": "Известен брой или условие за край?",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><style>*{box-sizing:border-box}html{color-scheme:light}body{font-family:Arial,sans-serif;line-height:1.6;color:#202b33;background:#fff;margin:0}main{max-width:980px;margin:auto;padding:20px}p,li{overflow-wrap:anywhere}h2,h3{color:#183b56}h3{font-size:1.05rem}pre{padding:14px;background:#eef3f7;border:1px solid #d5e0e9;white-space:pre;overflow:auto;line-height:1.5;tab-size:4}code{font-family:Consolas,monospace}p code,li code{background:#edf2f5;padding:2px 4px}table{border-collapse:collapse;width:100%;margin:16px 0}th,td{border:1px solid #aebfca;padding:8px;text-align:left}th{background:#edf3f7}.table-scroll{overflow:auto}figure{margin:20px 0}figure img{display:block;width:100%;height:auto;min-width:0}figcaption{font-size:.92rem;color:#536576;margin-top:8px}details{border:1px solid #bbcbd5;padding:12px 15px;margin:18px 0}summary{cursor:pointer;color:#174c79}.python-alternative{background:#fafcfd}.code-grid{display:block}.note,.example,.core,.online-input,.contract{padding:12px 16px;background:#f3f7fa;border-left:4px solid #52738a;margin:16px 0}.sample-input,.output{background:#f8fafb}a{color:#174c79;text-underline-offset:3px}li{margin:7px 0}@media(max-width:700px){main{padding:14px}pre{padding:10px}th,td{padding:6px}}</style></head><body><main><div class=\"table-scroll\"><figure><img style=\"width:100%;height:auto\" alt=\"Таблица: Ситуация | Удобен избор; Покажи първите n числа | for; Прочети точно n стойности | for; Чети до специална стойност | while; Повтаряй, докато проверка стане вярна | while\" src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/programming/assets/55fe89d82c9c1eed1705.svg\"><figcaption>Сравни данните по редове и колони.</figcaption></figure></div><p>Това е избор за четимост: много задачи могат да се решат и с двата цикъла. Важни са началото, условието и промяната, а не само името на конструкцията.</p><h3>Чети до стойност за край</h3><p>Стойността 0 е <strong>сигнал за край</strong>: не е обикновена обработвана стойност и не се извежда. Преди цикъла прочитаме първата стойност, а в края на всяка итерация — следващата.</p><div class=\"online-input\"><p><strong>Вход за този тест — по един ред:</strong></p><pre class=\"sample-input\">5\n-2\n0</pre><p>След Run въведи редовете последователно в конзолата и натискай Enter. Ако програмата чака без съобщение, щракни след знака &gt; в .NET Fiddle; за Python използвай Output на Programiz. Показаните по-долу изходни редове не включват въведения от теб текст.</p></div><div class=\"code-grid main-language\"><div><h3>C#</h3><pre><code data-language=\"csharp\">using System;\n\nint number = int.Parse(Console.ReadLine() ?? \"\");\nwhile (number != 0)\n{\n    Console.WriteLine(number);\n    number = int.Parse(Console.ReadLine() ?? \"\");\n}</code></pre></div></div><details class=\"python-alternative\"><summary>Алтернатива: Python</summary><pre><code data-language=\"python\">number = int(input())\nwhile number != 0:\n    print(number)\n    number = int(input())</code></pre></details><p><strong>Изход на програмата (Python и C#):</strong></p><pre class=\"output\">5\n-2</pre></main></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true
+        }
+      },
+      {
+        "id": "step-3",
+        "step_content": {
+          "type": "multiple_choice",
+          "title": "Избери удобен цикъл",
+          "instruction": "<p>Кои избори съответстват на начина за приключване на задачата?</p><p>Избери всички верни твърдения.</p>",
+          "instruction_format": "html",
+          "options": [
+            {
+              "id": "option-1",
+              "text": "За точно седем температури е удобен for."
+            },
+            {
+              "id": "option-2",
+              "text": "За четене до сигнал е удобен while."
+            },
+            {
+              "id": "option-3",
+              "text": "За фиксиран брой входове трябва да чакаме непредвидим сигнал."
+            },
+            {
+              "id": "option-4",
+              "text": "Изборът зависи само от името на променливата."
+            },
+            {
+              "id": "option-5",
+              "text": "Една задача може да има коректни решения и с двата вида цикъл."
+            },
+            {
+              "id": "option-6",
+              "text": "Сигналът за край трябва да се обработва като обикновена стойност."
+            }
+          ],
+          "correct_option_ids": [
+            "option-1",
+            "option-2",
+            "option-5"
+          ],
+          "feedback": "Известният брой насочва към for; условието за край — към while. Това е избор за четимост, а правилността зависи от началото, условието и промяната."
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true
+        }
+      },
+      {
+        "id": "step-4",
+        "step_content": {
+          "type": "information",
+          "title": "Защо са нужни двете места за вход?",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><style>*{box-sizing:border-box}html{color-scheme:light}body{font-family:Arial,sans-serif;line-height:1.6;color:#202b33;background:#fff;margin:0}main{max-width:980px;margin:auto;padding:20px}p,li{overflow-wrap:anywhere}h2,h3{color:#183b56}h3{font-size:1.05rem}pre{padding:14px;background:#eef3f7;border:1px solid #d5e0e9;white-space:pre;overflow:auto;line-height:1.5;tab-size:4}code{font-family:Consolas,monospace}p code,li code{background:#edf2f5;padding:2px 4px}table{border-collapse:collapse;width:100%;margin:16px 0}th,td{border:1px solid #aebfca;padding:8px;text-align:left}th{background:#edf3f7}.table-scroll{overflow:auto}figure{margin:20px 0}figure img{display:block;width:100%;height:auto;min-width:0}figcaption{font-size:.92rem;color:#536576;margin-top:8px}details{border:1px solid #bbcbd5;padding:12px 15px;margin:18px 0}summary{cursor:pointer;color:#174c79}.python-alternative{background:#fafcfd}.code-grid{display:block}.note,.example,.core,.online-input,.contract{padding:12px 16px;background:#f3f7fa;border-left:4px solid #52738a;margin:16px 0}.sample-input,.output{background:#f8fafb}a{color:#174c79;text-underline-offset:3px}li{margin:7px 0}@media(max-width:700px){main{padding:14px}pre{padding:10px}th,td{padding:6px}}</style></head><body><main><p>Първото прочитане осигурява стойност за първата проверка. Следващото променя проверяваните данни. Ако забравим входа в тялото, една ненулева стойност ще се извежда безкрайно. Ако обработим данните преди проверката, може погрешно да включим сигнала 0 в резултатите.</p><figure><img style=\"width:100%;height:auto\" alt=\"Опорни понятия: Защо са нужни двете места за вход?; Първото прочитане осигурява стойност за първата проверка. Следващото променя проверяваните данни. Ако забравим входа в тялото, една ненулева стойност …\" src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/programming/assets/9c05df0354d9732012af.svg\"><figcaption>Свържи опорните понятия с обяснението.</figcaption></figure></main></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true
+        }
+      },
+      {
+        "id": "step-5",
+        "step_content": {
+          "type": "information",
+          "title": "Същата идея за точно три входа",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><style>*{box-sizing:border-box}html{color-scheme:light}body{font-family:Arial,sans-serif;line-height:1.6;color:#202b33;background:#fff;margin:0}main{max-width:980px;margin:auto;padding:20px}p,li{overflow-wrap:anywhere}h2,h3{color:#183b56}h3{font-size:1.05rem}pre{padding:14px;background:#eef3f7;border:1px solid #d5e0e9;white-space:pre;overflow:auto;line-height:1.5;tab-size:4}code{font-family:Consolas,monospace}p code,li code{background:#edf2f5;padding:2px 4px}table{border-collapse:collapse;width:100%;margin:16px 0}th,td{border:1px solid #aebfca;padding:8px;text-align:left}th{background:#edf3f7}.table-scroll{overflow:auto}figure{margin:20px 0}figure img{display:block;width:100%;height:auto;min-width:0}figcaption{font-size:.92rem;color:#536576;margin-top:8px}details{border:1px solid #bbcbd5;padding:12px 15px;margin:18px 0}summary{cursor:pointer;color:#174c79}.python-alternative{background:#fafcfd}.code-grid{display:block}.note,.example,.core,.online-input,.contract{padding:12px 16px;background:#f3f7fa;border-left:4px solid #52738a;margin:16px 0}.sample-input,.output{background:#f8fafb}a{color:#174c79;text-underline-offset:3px}li{margin:7px 0}@media(max-width:700px){main{padding:14px}pre{padding:10px}th,td{padding:6px}}</style></head><body><main><p>Тук броят е предварително известен: прочитаме точно три реда. Нулата вече е обикновена стойност и не прекратява цикъла.</p><div class=\"online-input\"><p><strong>Вход за този тест — по един ред:</strong></p><pre class=\"sample-input\">5\n0\n-2</pre><p>След Run въведи редовете последователно в конзолата и натискай Enter. Ако програмата чака без съобщение, щракни след знака &gt; в .NET Fiddle; за Python използвай Output на Programiz. Показаните по-долу изходни редове не включват въведения от теб текст.</p></div><div class=\"code-grid main-language\"><div><h3>C#</h3><pre><code data-language=\"csharp\">using System;\n\nfor (int i = 0; i &lt; 3; i = i + 1)\n{\n    int number = int.Parse(Console.ReadLine() ?? \"\");\n    Console.WriteLine(number);\n}</code></pre></div></div><details class=\"python-alternative\"><summary>Алтернатива: Python</summary><pre><code data-language=\"python\">for i in range(3):\n    number = int(input())\n    print(number)</code></pre></details><p><strong>Изход на програмата (Python и C#):</strong></p><pre class=\"output\">5\n0\n-2</pre><figure><img style=\"width:100%;height:auto\" alt=\"Вход: 5, 0, -2 → Същата идея за точно три входа → Изход: 5 0 -2\" src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/programming/assets/940aea266a926c39c074.svg\"><figcaption>Входът преминава през действията в програмата до показания изход.</figcaption></figure></main></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true
+        }
+      },
+      {
+        "id": "step-6",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Проследи конкретния вариант",
+          "instruction": "<p>Проследи този вариант, преди да го изпълниш. Запиши точните изходни редове и обясни кои промени или проверки ги получават.</p><p><strong>C#:</strong></p><pre><code data-language=\"csharp\">using System;\n\nfor (int i = 0; i &lt; 3; i = i + 1)\n{\n    int number = int.Parse(Console.ReadLine() ?? &quot;&quot;);\n    Console.WriteLine(number);\n}</code></pre><details><summary>Алтернатива: Python</summary><pre><code data-language=\"python\">for i in range(3):\n    number = int(input())\n    print(number)</code></pre></details><p><strong>Вход — всеки ред отделно:</strong></p><pre>0\n7\n-1</pre>",
+          "instruction_format": "html",
+          "reference_answer": "<p><strong>Очакван изход:</strong></p><pre>0\n7\n-1</pre><p>Това е модел с точно три входа. Прочитат се и се показват 0, 7 и −1. Нито 0, нито −1 е сигнал в този модел.</p>"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true,
+          "ai_feedback": false,
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "step-7",
+        "step_content": {
+          "type": "information",
+          "title": "Провери договора за вход",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><style>*{box-sizing:border-box}html{color-scheme:light}body{font-family:Arial,sans-serif;line-height:1.6;color:#202b33;background:#fff;margin:0}main{max-width:980px;margin:auto;padding:20px}p,li{overflow-wrap:anywhere}h2,h3{color:#183b56}h3{font-size:1.05rem}pre{padding:14px;background:#eef3f7;border:1px solid #d5e0e9;white-space:pre;overflow:auto;line-height:1.5;tab-size:4}code{font-family:Consolas,monospace}p code,li code{background:#edf2f5;padding:2px 4px}table{border-collapse:collapse;width:100%;margin:16px 0}th,td{border:1px solid #aebfca;padding:8px;text-align:left}th{background:#edf3f7}.table-scroll{overflow:auto}figure{margin:20px 0}figure img{display:block;width:100%;height:auto;min-width:0}figcaption{font-size:.92rem;color:#536576;margin-top:8px}details{border:1px solid #bbcbd5;padding:12px 15px;margin:18px 0}summary{cursor:pointer;color:#174c79}.python-alternative{background:#fafcfd}.code-grid{display:block}.note,.example,.core,.online-input,.contract{padding:12px 16px;background:#f3f7fa;border-left:4px solid #52738a;margin:16px 0}.sample-input,.output{background:#f8fafb}a{color:#174c79;text-underline-offset:3px}li{margin:7px 0}@media(max-width:700px){main{padding:14px}pre{padding:10px}th,td{padding:6px}}</style></head><body><main><p>Потребителят трябва да знае дали първо се въвежда брой, или се очаква сигнал за край. Не смесвай двата начина в една задача без ясни указания. <strong>Входен поток</strong> тук е последователността от редове, които програмата прочита един след друг. При поток със сигнал трябва да има подадена крайна стойност; при фиксиран брой трябва да има достатъчно редове.</p><figure><img style=\"width:100%;height:auto\" alt=\"Опорни понятия: Провери договора за вход; Потребителят трябва да знае дали първо се въвежда брой, или се очаква сигнал за край. Не смесвай двата начина в една задача без ясни указания. Входен …\" src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/programming/assets/88fc803abf0406c181cf.svg\"><figcaption>Свържи опорните понятия с обяснението.</figcaption></figure><details><summary>Справка за конструкциите</summary><p><a href=\"https://docs.python.org/3/tutorial/controlflow.html\">Python: официална документация</a> · <a href=\"https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/statements/iteration-statements\">C#: официална документация</a></p></details></main></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true
+        }
+      },
+      {
+        "id": "step-8",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Едни редове, два договора за вход",
+          "instruction": "<p>Постъпват редовете 0, 5, 0. Модел А прочита точно три числа. Модел Б чете до сигнал 0, без да обработва сигнала. Кои редове ще бъдат обработени във всеки модел? Обясни защо трябва да кажем предварително кой договор използваме.</p>",
+          "instruction_format": "html",
+          "reference_answer": "<p>Модел А обработва и трите стойности: 0, 5, 0. Модел Б приключва още при първия ред 0 и не изпълнява тялото; останалите редове не са му нужни. Една и съща 0 е данни в А и сигнал в Б. Потребителят трябва да знае договора за входа.</p>"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true,
+          "ai_feedback": false,
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "step-9",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Предвиди резултата",
+          "instruction": "<p>Работи на C#; ако избираш Python, използвай неговия вариант. Първо запиши очакването си, после провери.</p><p>При вход 0 в модела със сигнал 0 предвиди броя итерации и изхода.</p>",
+          "instruction_format": "html",
+          "reference_answer": "<p>При първи вход 0 условието е невярно: няма итерации и няма изходни редове от тялото.</p>"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true,
+          "ai_feedback": false,
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "step-10",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Поправи решението",
+          "instruction": "<p>Работи на C#; ако избираш Python, използвай неговия вариант. Първо запиши очакването си, после провери.</p><p>Проследи на хартия при първо число 5 и следващ вход 0. Защо следният цикъл не достига новия вход? Добави липсващото действие, преди да го стартираш.</p><p><strong>Фрагмент с грешка — за поправяне:</strong></p><pre><code data-language=\"csharp\" data-example-intent=\"broken\">int number = 5;\nwhile (number != 0)\n{\n    Console.WriteLine(number);\n}</code></pre><details class=\"python-alternative\"><summary>Алтернатива: Python</summary><pre><code data-language=\"python\" data-example-intent=\"broken\">number = 5\nwhile number != 0:\n    print(number)</code></pre></details>",
+          "instruction_format": "html",
+          "reference_answer": "<p>Новото четене е в края на тялото. Показваме 5 веднъж, прочитаме следващия вход 0 и приключваме. Без това четене number остава 5.</p><p><strong>C# — поправеният фрагмент:</strong></p><pre><code data-language=\"csharp\">int number = 5;\nwhile (number != 0)\n{\n    Console.WriteLine(number);\n    number = int.Parse(Console.ReadLine() ?? &quot;&quot;);\n}</code></pre><details><summary>Алтернатива: Python</summary><pre><code data-language=\"python\">number = 5\nwhile number != 0:\n    print(number)\n    number = int(input())</code></pre></details>"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true,
+          "ai_feedback": false,
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "step-11",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Създай самостоятелно решение",
+          "instruction": "<p>Работи на C#; ако избираш Python, използвай неговия вариант. Първо запиши очакването си, после провери.</p><p>Чети цели числа от −1000 до 1000 до сигнал −1. Извеждай всяко предходно число, включително 0. Сигналът не се извежда.</p><div class=\"contract\"><p><strong>Вход за проверка:</strong></p><pre>2\n0\n-1</pre><p><strong>Очакван изход:</strong></p><pre>2\n0</pre></div><p><strong>Самопроверка:</strong> обясни защо избраните действия решават задачата, сравни точния изход и добави поне един различен допустим случай. В задачите с конзолен вход извеждай само поисканите резултати.</p><p>Предай целия код в полето за отговор — основно на C# или на Python, ако избираш алтернативата. Добави резултата от проверката.</p>",
+          "instruction_format": "html",
+          "reference_answer": "<p>Първото четене подготвя проверката. Всяка итерация извежда една стойност и прочита следващата. −1 не влиза в тялото.</p><p><strong>C#:</strong></p><pre><code data-language=\"csharp\">using System;\nint number = int.Parse(Console.ReadLine() ?? &quot;&quot;);\nwhile (number != -1)\n{\n    Console.WriteLine(number);\n    number = int.Parse(Console.ReadLine() ?? &quot;&quot;);\n}</code></pre><details><summary>Алтернатива: Python</summary><pre><code data-language=\"python\">number = int(input())\nwhile number != -1:\n    print(number)\n    number = int(input())</code></pre></details><p><strong>Самопроверка:</strong> За 2, 0, −1 изходът е 2 и 0 на отделни редове. Първи вход −1 не дава изход.</p>"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true,
+          "ai_feedback": false,
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "step-12",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Разшири и провери — задача 1",
+          "instruction": "<p>Трябва да въведем по една температура за всеки от точно седемте дни в седмицата. Кой цикъл е удобен и колко нови четения трябва да има? Не въвеждаме отделно брой дни.</p>",
+          "instruction_format": "html",
+          "reference_answer": "<p>Удобен е for със седем итерации и едно четене в тялото. Общо се прочитат седем температури. Не чакаме сигнал за край и не четем предварително брой дни.</p>"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true,
+          "ai_feedback": false,
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "step-13",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Разшири и провери — задача 2",
+          "instruction": "<p>В модела while (number != 0) къде трябва да е първото четене на number и защо?</p>",
+          "instruction_format": "html",
+          "reference_answer": "<p>Първото четене е преди while. Условието трябва да проверява действителния първи вход, преди да реши дали да изпълни тялото. След всяка обработена стойност има ново четене в тялото.</p>"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true,
+          "ai_feedback": false,
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "step-15",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Разшири и провери — задача 4",
+          "instruction": "<p>В модел А 0 е сигнал за край; модел Б прочита точно три стойности. При редове 5, 0, −2 защо само модел Б обработва и нулата?</p>",
+          "instruction_format": "html",
+          "reference_answer": "<p>В А проверката number != 0 спира преди обработката на 0. В Б краят се определя от броя три и 0 е обикновена стойност. Договорът за край определя ролята на нулата.</p>"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true,
+          "ai_feedback": false,
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "step-16",
+        "step_content": {
+          "type": "information",
+          "title": "Какво да запомниш",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><style>*{box-sizing:border-box}html{color-scheme:light}body{font-family:Arial,sans-serif;line-height:1.6;color:#202b33;background:#fff;margin:0}main{max-width:980px;margin:auto;padding:20px}p,li{overflow-wrap:anywhere}h2,h3{color:#183b56}h3{font-size:1.05rem}pre{padding:14px;background:#eef3f7;border:1px solid #d5e0e9;white-space:pre;overflow:auto;line-height:1.5;tab-size:4}code{font-family:Consolas,monospace}p code,li code{background:#edf2f5;padding:2px 4px}table{border-collapse:collapse;width:100%;margin:16px 0}th,td{border:1px solid #aebfca;padding:8px;text-align:left}th{background:#edf3f7}.table-scroll{overflow:auto}figure{margin:20px 0}figure img{display:block;width:100%;height:auto;min-width:0}figcaption{font-size:.92rem;color:#536576;margin-top:8px}details{border:1px solid #bbcbd5;padding:12px 15px;margin:18px 0}summary{cursor:pointer;color:#174c79}.python-alternative{background:#fafcfd}.code-grid{display:block}.note,.example,.core,.online-input,.contract{padding:12px 16px;background:#f3f7fa;border-left:4px solid #52738a;margin:16px 0}.sample-input,.output{background:#f8fafb}a{color:#174c79;text-underline-offset:3px}li{margin:7px 0}@media(max-width:700px){main{padding:14px}pre{padding:10px}th,td{padding:6px}}</style></head><body><main><ol><li>Уточни как приключва входът.</li><li>Различавай брой от сигнал.</li><li>Сигналът не е обработвана стойност.</li><li>Новото четене трябва да бъде достигнато.</li></ol><figure><img style=\"width:100%;height:auto\" alt=\"Договор за вход → Избор на цикъл → Ново четене → Край\" src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/programming/assets/c3be72e8861a5d68994a.svg\"><figcaption>Свържи наученото в една обща картина.</figcaption></figure></main></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true
+        }
+      }
+    ]
+  },
+  "mission_rules": {
+    "allow_back_navigation": true,
+    "show_progress_panel": true
+  }
+}

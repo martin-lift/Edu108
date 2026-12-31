@@ -1,0 +1,280 @@
+{
+  "mission_version": 4,
+  "mission_id": "17197f1d-bc4e-4ee0-91ac-ec28ddf5955a",
+  "next_mission_id": "37e68865-9cf1-4034-8ee9-e44e999df3e8",
+  "mission_content": {
+    "title": "Проверка на входни данни чрез условни конструкции. Упражнение",
+    "description": "Учебна мисия с обяснения, конкретни проверки и предварително зададена обратна връзка. C# е основен език, Python е алтернатива.",
+    "class_name": "11. клас",
+    "subject": "Програмиране",
+    "category": "Основи на програмирането",
+    "lesson": "35. Проверка на входни данни чрез условни конструкции. Упражнение",
+    "content_format": "html",
+    "steps": [
+      {
+        "id": "step-1",
+        "step_content": {
+          "type": "information",
+          "title": "За какво е този урок?",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><style>*{box-sizing:border-box}html{color-scheme:light}body{font-family:Arial,sans-serif;line-height:1.6;color:#202b33;background:#fff;margin:0}main{max-width:980px;margin:auto;padding:20px}p,li{overflow-wrap:anywhere}h2,h3{color:#183b56}h3{font-size:1.05rem}pre{padding:14px;background:#eef3f7;border:1px solid #d5e0e9;white-space:pre;overflow:auto;line-height:1.5;tab-size:4}code{font-family:Consolas,monospace}p code,li code{background:#edf2f5;padding:2px 4px}table{border-collapse:collapse;width:100%;margin:16px 0}th,td{border:1px solid #aebfca;padding:8px;text-align:left}th{background:#edf3f7}.table-scroll{overflow:auto}figure{margin:20px 0}figure img{display:block;width:100%;height:auto;min-width:0}figcaption{font-size:.92rem;color:#536576;margin-top:8px}details{border:1px solid #bbcbd5;padding:12px 15px;margin:18px 0}summary{cursor:pointer;color:#174c79}.python-alternative{background:#fafcfd}.code-grid{display:block}.note,.example,.core,.online-input,.contract{padding:12px 16px;background:#f3f7fa;border-left:4px solid #52738a;margin:16px 0}.sample-input,.output{background:#f8fafb}a{color:#174c79;text-underline-offset:3px}li{margin:7px 0}@media(max-width:700px){main{padding:14px}pre{padding:10px}th,td{padding:6px}}</style></head><body><main><p class=\"lead\">Ще проверяваме дали вече прочетено число е допустимо, преди да го използваме за изчисление.</p><aside class=\"online-lab\" aria-label=\"Работа онлайн\"><p><strong>Основна работа:</strong> <a href=\"https://dotnetfiddle.net/\">C# — .NET Fiddle</a>. <strong>Алтернатива:</strong> <a href=\"https://www.programiz.com/python-programming/online-compiler/\">Python — Programiz</a>.</p><details><summary>Как да изпълниш пример</summary><p>Замени целия код в съответния редактор с примера за избрания език и натисни Run. В .NET Fiddle избери Language: C#, Project Type: Console, съвременна .NET версия и Auto Run: No. Примерите използват кратък C# запис; не ги вмъквай в предварителния Main. В Programiz използвай main.py и Output. При вход въвеждай всяка стойност в конзолата на отделен ред с Enter.</p></details></aside><p><strong>Опитай първо:</strong> Може ли 0 да бъде делител? Кое трябва да е първо: проверката на делителя или самото деление?</p><figure><img style=\"width:100%;height:auto\" alt=\"Делител 0 → 0 &gt; 0 е False → Съобщение, без деление\" src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/programming/assets/35fb805022179f2256e1.svg\"><figcaption>Проследи основната връзка в темата.</figcaption></figure></main></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true
+        }
+      },
+      {
+        "id": "step-2",
+        "step_content": {
+          "type": "information",
+          "title": "Правилен запис и допустима стойност",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><style>*{box-sizing:border-box}html{color-scheme:light}body{font-family:Arial,sans-serif;line-height:1.6;color:#202b33;background:#fff;margin:0}main{max-width:980px;margin:auto;padding:20px}p,li{overflow-wrap:anywhere}h2,h3{color:#183b56}h3{font-size:1.05rem}pre{padding:14px;background:#eef3f7;border:1px solid #d5e0e9;white-space:pre;overflow:auto;line-height:1.5;tab-size:4}code{font-family:Consolas,monospace}p code,li code{background:#edf2f5;padding:2px 4px}table{border-collapse:collapse;width:100%;margin:16px 0}th,td{border:1px solid #aebfca;padding:8px;text-align:left}th{background:#edf3f7}.table-scroll{overflow:auto}figure{margin:20px 0}figure img{display:block;width:100%;height:auto;min-width:0}figcaption{font-size:.92rem;color:#536576;margin-top:8px}details{border:1px solid #bbcbd5;padding:12px 15px;margin:18px 0}summary{cursor:pointer;color:#174c79}.python-alternative{background:#fafcfd}.code-grid{display:block}.note,.example,.core,.online-input,.contract{padding:12px 16px;background:#f3f7fa;border-left:4px solid #52738a;margin:16px 0}.sample-input,.output{background:#f8fafb}a{color:#174c79;text-underline-offset:3px}li{margin:7px 0}@media(max-width:700px){main{padding:14px}pre{padding:10px}th,td{padding:6px}}</style></head><body><main><p>Валидният числов запис не гарантира, че стойността е подходяща. −3 се преобразува в int, но не е допустим брой предмети. Тук приемаме вход, който е коректен запис на цяло число, и проверяваме неговия диапазон. Нечисловият текст все още би предизвикал грешка при Parse или int.</p><p>Първо прочитаме, после проверяваме, и едва в допустимия клон пресмятаме. Съобщението за невалиден вход трябва да обяснява какво се изисква.</p><figure><img style=\"width:100%;height:auto\" alt=\"Опорни понятия: Правилен запис и допустима стойност; Валидният числов запис не гарантира, че стойността е подходяща. −3 се преобразува в int, но не е допустим брой предмети. Тук приемаме вход, който е ко…\" src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/programming/assets/d0ab8340a0959c3245a7.svg\"><figcaption>Свържи опорните понятия с обяснението.</figcaption></figure></main></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true
+        }
+      },
+      {
+        "id": "step-3",
+        "step_content": {
+          "type": "multiple_choice",
+          "title": "Запис и смисъл на входа",
+          "instruction": "<p>Прочетеният текст „−3“ може да се преобразува в цяло число. Задачата иска положителен брой предмети. Кои изводи са верни?</p><p>Избери всички верни твърдения.</p>",
+          "instruction_format": "html",
+          "options": [
+            {
+              "id": "option-1",
+              "text": "Успешното преобразуване не прави броя допустим."
+            },
+            {
+              "id": "option-2",
+              "text": "Трябва да проверим положителността преди пресмятането."
+            },
+            {
+              "id": "option-3",
+              "text": "Щом стойността е int, тя е подходяща за всеки брой предмети."
+            },
+            {
+              "id": "option-4",
+              "text": "Проверка след вече извършено недопустимо действие предотвратява това действие."
+            },
+            {
+              "id": "option-5",
+              "text": "При недопустим вход можем да покажем съобщение за изискването."
+            },
+            {
+              "id": "option-6",
+              "text": "Нечислов текст е същият проблем като отрицателен, но правилно записан брой."
+            }
+          ],
+          "correct_option_ids": [
+            "option-1",
+            "option-2",
+            "option-5"
+          ],
+          "feedback": "Преобразуването проверява числовия запис. Отделна проверка установява дали стойността има допустим смисъл за задачата. Правим я преди изчислението."
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true
+        }
+      },
+      {
+        "id": "step-4",
+        "step_content": {
+          "type": "information",
+          "title": "Провери диапазона 0–100",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><style>*{box-sizing:border-box}html{color-scheme:light}body{font-family:Arial,sans-serif;line-height:1.6;color:#202b33;background:#fff;margin:0}main{max-width:980px;margin:auto;padding:20px}p,li{overflow-wrap:anywhere}h2,h3{color:#183b56}h3{font-size:1.05rem}pre{padding:14px;background:#eef3f7;border:1px solid #d5e0e9;white-space:pre;overflow:auto;line-height:1.5;tab-size:4}code{font-family:Consolas,monospace}p code,li code{background:#edf2f5;padding:2px 4px}table{border-collapse:collapse;width:100%;margin:16px 0}th,td{border:1px solid #aebfca;padding:8px;text-align:left}th{background:#edf3f7}.table-scroll{overflow:auto}figure{margin:20px 0}figure img{display:block;width:100%;height:auto;min-width:0}figcaption{font-size:.92rem;color:#536576;margin-top:8px}details{border:1px solid #bbcbd5;padding:12px 15px;margin:18px 0}summary{cursor:pointer;color:#174c79}.python-alternative{background:#fafcfd}.code-grid{display:block}.note,.example,.core,.online-input,.contract{padding:12px 16px;background:#f3f7fa;border-left:4px solid #52738a;margin:16px 0}.sample-input,.output{background:#f8fafb}a{color:#174c79;text-underline-offset:3px}li{margin:7px 0}@media(max-width:700px){main{padding:14px}pre{padding:10px}th,td{padding:6px}}</style></head><body><main><p>Границите се включват. Двете проверки са свързани с И, а изборът на съобщение е if/else.</p><div class=\"online-input\"><p><strong>Вход за този тест — по един ред:</strong></p><pre class=\"sample-input\">0</pre><p>След Run въведи редовете последователно в конзолата и натискай Enter. Ако програмата чака без съобщение, щракни след знака &gt; в .NET Fiddle; за Python използвай Output на Programiz. Показаните по-долу изходни редове не включват въведения от теб текст.</p></div><div class=\"code-grid main-language\"><div><h3>C#</h3><pre><code data-language=\"csharp\">using System;\n\nint score = int.Parse(Console.ReadLine() ?? \"\");\nif ((score &gt;= 0) &amp;&amp; (score &lt;= 100))\n{\n    Console.WriteLine(\"Допустимо\");\n}\nelse\n{\n    Console.WriteLine(\"Въведи число от 0 до 100\");\n}</code></pre></div></div><details class=\"python-alternative\"><summary>Алтернатива: Python</summary><pre><code data-language=\"python\">score = int(input())\nif (score &gt;= 0) and (score &lt;= 100):\n    print(\"Допустимо\")\nelse:\n    print(\"Въведи число от 0 до 100\")</code></pre></details><p><strong>Изход на програмата (Python и C#):</strong></p><pre class=\"output\">Допустимо</pre><figure><img style=\"width:100%;height:auto\" alt=\"Вход: 0 → Провери диапазона 0–100 → Изход: Допустимо\" src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/programming/assets/0b105cd3fa31ffff11ef.svg\"><figcaption>Входът преминава през действията в програмата до показания изход.</figcaption></figure></main></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true
+        }
+      },
+      {
+        "id": "step-5",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Проследи новия тест",
+          "instruction": "<h3>C#</h3><pre><code data-language=\"csharp\">using System;\n\nint score = int.Parse(Console.ReadLine() ?? &quot;&quot;);\nif ((score &gt;= 0) &amp;&amp; (score &lt;= 100))\n{\n    Console.WriteLine(&quot;Допустимо&quot;);\n}\nelse\n{\n    Console.WriteLine(&quot;Въведи число от 0 до 100&quot;);\n}</code></pre><details class=\"python-alternative\"><summary>Алтернатива: Python</summary><pre><code data-language=\"python\">score = int(input())\nif (score &gt;= 0) and (score &lt;= 100):\n    print(&quot;Допустимо&quot;)\nelse:\n    print(&quot;Въведи число от 0 до 100&quot;)</code></pre></details><p>Проследи показаната програма при този вход, подаван по един ред:</p><pre>100</pre><p>Запиши очаквания изход и обясни кои изчисления или проверки водят до него.</p>",
+          "instruction_format": "html",
+          "reference_answer": "<p><strong>Очакван изход:</strong></p><pre>Допустимо</pre><p>100&gt;=0 и 100&lt;=100 са верни. Границата се включва и се избира Допустимо.</p>"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true,
+          "ai_feedback": false,
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "step-6",
+        "step_content": {
+          "type": "information",
+          "title": "Провери делителя преди деление",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><style>*{box-sizing:border-box}html{color-scheme:light}body{font-family:Arial,sans-serif;line-height:1.6;color:#202b33;background:#fff;margin:0}main{max-width:980px;margin:auto;padding:20px}p,li{overflow-wrap:anywhere}h2,h3{color:#183b56}h3{font-size:1.05rem}pre{padding:14px;background:#eef3f7;border:1px solid #d5e0e9;white-space:pre;overflow:auto;line-height:1.5;tab-size:4}code{font-family:Consolas,monospace}p code,li code{background:#edf2f5;padding:2px 4px}table{border-collapse:collapse;width:100%;margin:16px 0}th,td{border:1px solid #aebfca;padding:8px;text-align:left}th{background:#edf3f7}.table-scroll{overflow:auto}figure{margin:20px 0}figure img{display:block;width:100%;height:auto;min-width:0}figcaption{font-size:.92rem;color:#536576;margin-top:8px}details{border:1px solid #bbcbd5;padding:12px 15px;margin:18px 0}summary{cursor:pointer;color:#174c79}.python-alternative{background:#fafcfd}.code-grid{display:block}.note,.example,.core,.online-input,.contract{padding:12px 16px;background:#f3f7fa;border-left:4px solid #52738a;margin:16px 0}.sample-input,.output{background:#f8fafb}a{color:#174c79;text-underline-offset:3px}li{margin:7px 0}@media(max-width:700px){main{padding:14px}pre{padding:10px}th,td{padding:6px}}</style></head><body><main><p>Задачата е за остатъка от 12 при положителен делител. Нулата и отрицателните стойности водят до съобщение. Операцията е вътре в допустимия клон; не я пресмятаме преди проверката.</p><div class=\"online-input\"><p><strong>Вход за този тест — по един ред:</strong></p><pre class=\"sample-input\">0</pre><p>След Run въведи редовете последователно в конзолата и натискай Enter. Ако програмата чака без съобщение, щракни след знака &gt; в .NET Fiddle; за Python използвай Output на Programiz. Показаните по-долу изходни редове не включват въведения от теб текст.</p></div><div class=\"code-grid main-language\"><div><h3>C#</h3><pre><code data-language=\"csharp\">using System;\n\nint divisor = int.Parse(Console.ReadLine() ?? \"\");\nif (divisor &lt;= 0)\n{\n    Console.WriteLine(\"Делителят трябва да е положителен\");\n}\nelse\n{\n    Console.WriteLine(12 % divisor);\n}</code></pre></div></div><details class=\"python-alternative\"><summary>Алтернатива: Python</summary><pre><code data-language=\"python\">divisor = int(input())\nif divisor &lt;= 0:\n    print(\"Делителят трябва да е положителен\")\nelse:\n    print(12 % divisor)</code></pre></details><p><strong>Изход на програмата (Python и C#):</strong></p><pre class=\"output\">Делителят трябва да е положителен</pre><figure><img style=\"width:100%;height:auto\" alt=\"Вход: 0 → Провери делителя преди деление → Изход: Делителят трябва да е положителен\" src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/programming/assets/2493006c0875ca954a88.svg\"><figcaption>Входът преминава през действията в програмата до показания изход.</figcaption></figure></main></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true
+        }
+      },
+      {
+        "id": "step-7",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Проследи новия тест",
+          "instruction": "<h3>C#</h3><pre><code data-language=\"csharp\">using System;\n\nint divisor = int.Parse(Console.ReadLine() ?? &quot;&quot;);\nif (divisor &lt;= 0)\n{\n    Console.WriteLine(&quot;Делителят трябва да е положителен&quot;);\n}\nelse\n{\n    Console.WriteLine(12 % divisor);\n}</code></pre><details class=\"python-alternative\"><summary>Алтернатива: Python</summary><pre><code data-language=\"python\">divisor = int(input())\nif divisor &lt;= 0:\n    print(&quot;Делителят трябва да е положителен&quot;)\nelse:\n    print(12 % divisor)</code></pre></details><p>Проследи програмата при вход 1. Запиши изхода и посочи защо операцията е допустима.</p>",
+          "instruction_format": "html",
+          "reference_answer": "<pre>0</pre><p>Проверката 1&lt;=0 е невярна и се изпълнява else. Делителят е положителен; 12%1=0.</p>"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true,
+          "ai_feedback": false,
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "step-8",
+        "step_content": {
+          "type": "information",
+          "title": "Планирай тестовете",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><style>*{box-sizing:border-box}html{color-scheme:light}body{font-family:Arial,sans-serif;line-height:1.6;color:#202b33;background:#fff;margin:0}main{max-width:980px;margin:auto;padding:20px}p,li{overflow-wrap:anywhere}h2,h3{color:#183b56}h3{font-size:1.05rem}pre{padding:14px;background:#eef3f7;border:1px solid #d5e0e9;white-space:pre;overflow:auto;line-height:1.5;tab-size:4}code{font-family:Consolas,monospace}p code,li code{background:#edf2f5;padding:2px 4px}table{border-collapse:collapse;width:100%;margin:16px 0}th,td{border:1px solid #aebfca;padding:8px;text-align:left}th{background:#edf3f7}.table-scroll{overflow:auto}figure{margin:20px 0}figure img{display:block;width:100%;height:auto;min-width:0}figcaption{font-size:.92rem;color:#536576;margin-top:8px}details{border:1px solid #bbcbd5;padding:12px 15px;margin:18px 0}summary{cursor:pointer;color:#174c79}.python-alternative{background:#fafcfd}.code-grid{display:block}.note,.example,.core,.online-input,.contract{padding:12px 16px;background:#f3f7fa;border-left:4px solid #52738a;margin:16px 0}.sample-input,.output{background:#f8fafb}a{color:#174c79;text-underline-offset:3px}li{margin:7px 0}@media(max-width:700px){main{padding:14px}pre{padding:10px}th,td{padding:6px}}</style></head><body><main><div class=\"table-scroll\"><figure><img style=\"width:100%;height:auto\" alt=\"Таблица: Изискване | Подходящи тестове; Поне 1 предмет | 0, 1, 2; От 0 до 100 | −1, 0, 100, 101; Ненулев делител | 0 и допустима ненулева стойност\" src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/programming/assets/9063c433985fb12ea68b.svg\"><figcaption>Сравни данните по редове и колони.</figcaption></figure></div><p>Тестът точно на границата открива объркване между &gt; и &gt;=. Недопустимата стойност трябва да доведе до съобщение, а не до използване на неполучен резултат. Тази програма проверява веднъж; повторното въвеждане ще изисква цикъл по-късно.</p><details><summary>Справка за конструкциите</summary><p><a href=\"https://docs.python.org/3/tutorial/controlflow.html\">Python: официална документация</a> · <a href=\"https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/statements/selection-statements\">C#: официална документация</a></p></details></main></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true
+        }
+      },
+      {
+        "id": "step-9",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Тестове от двете страни на границите",
+          "instruction": "<p>Допустимата стойност е от 0 до 100 включително. Дай по един тест точно на всяка граница и непосредствено извън нея. За всеки посочи дали е допустим. Защо тест само с 50 не е достатъчен?</p>",
+          "instruction_format": "html",
+          "reference_answer": "<p>−1 е недопустим; 0 е допустим; 100 е допустим; 101 е недопустим. Те проверяват включването на всяка граница и отхвърлянето извън нея. При 50 и грешните строги сравнения &gt;0 и &lt;100 пак биха изглеждали правилни.</p>"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true,
+          "ai_feedback": false,
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "step-10",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Предвиди резултата",
+          "instruction": "<h3>C#</h3><pre><code data-language=\"csharp\">using System;\n\nint divisor = int.Parse(Console.ReadLine() ?? &quot;&quot;);\nif (divisor &lt;= 0)\n{\n    Console.WriteLine(&quot;Делителят трябва да е положителен&quot;);\n}\nelse\n{\n    Console.WriteLine(12 % divisor);\n}</code></pre><details class=\"python-alternative\"><summary>Алтернатива: Python</summary><pre><code data-language=\"python\">divisor = int(input())\nif divisor &lt;= 0:\n    print(&quot;Делителят трябва да е положителен&quot;)\nelse:\n    print(12 % divisor)</code></pre></details><p>Проследи програмата при divisor=5. Посочи стойността на условието, изпълнения клон и остатъка от 12.</p>",
+          "instruction_format": "html",
+          "reference_answer": "<p>Проверката <code>5 &lt;= 0</code> е невярна, затова се изпълнява else. Пресмята се <code>12 % 5</code> и се показва 2.</p>"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true,
+          "ai_feedback": false,
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "step-11",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Поправи решението",
+          "instruction": "<p>Работи на C#; ако избираш Python, използвай неговия вариант. Първо запиши очакването си, после провери.</p><p>Разгледай умишлено грешния фрагмент:</p><pre><code>int remainder = 12 % divisor;\nif (divisor &gt; 0)\n{\n    Console.WriteLine(remainder);\n}\nelse\n{\n    Console.WriteLine(\"Делителят трябва да е положителен\");\n}</code></pre><p>При divisor = 0 трябва да се покаже съобщение, без да се пресмята остатък. Проследи кой ред се изпълнява първо и премести операцията на подходящото място.</p>",
+          "instruction_format": "html",
+          "reference_answer": "<p>При divisor = 0 първият ред опитва остатък преди проверката. Изчислението трябва да е в допустимия клон.</p><h3>Пример на C#</h3><pre><code data-language=\"csharp\">using System;\nint divisor = int.Parse(Console.ReadLine() ?? &quot;&quot;);\nif (divisor &gt; 0)\n{\n    Console.WriteLine(12 % divisor);\n}\nelse\n{\n    Console.WriteLine(&quot;Делителят трябва да е положителен&quot;);\n}</code></pre><h3>Python алтернатива</h3><pre><code data-language=\"python\">divisor = int(input())\nif divisor &gt; 0:\n    print(12 % divisor)\nelse:\n    print(&quot;Делителят трябва да е положителен&quot;)</code></pre><p><strong>Самопроверка:</strong> За 0 има само съобщение; за 5 се показва 2. При недопустим вход няма пресмятане.</p>"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true,
+          "ai_feedback": false,
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "step-12",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Създай самостоятелно решение",
+          "instruction": "<p>Работи на C#; ако избираш Python, използвай неговия вариант. Първо запиши очакването си, после провери.</p><p>Прочети цяло количество от −100 до 100. Ако е положително, изведи стойността на покупката при цена 7; иначе изведи Невалиден брой.</p><div class=\"contract\"><p><strong>Вход за проверка:</strong></p><pre>0</pre><p><strong>Очакван изход:</strong></p><pre>Невалиден брой</pre></div><p><strong>Самопроверка:</strong> обясни защо избраните действия решават задачата, сравни точния изход и добави поне един различен допустим случай. В задачите с конзолен вход извеждай само поисканите резултати.</p><p>Предай целия код в полето за отговор — основно на C# или на Python, ако избираш алтернативата. Добави резултата от проверката.</p>",
+          "instruction_format": "html",
+          "reference_answer": "<p>При положителен брой показваме цената; иначе — точно зададеното съобщение.</p><h3>Пример на C#</h3><pre><code data-language=\"csharp\">using System;\nint quantity = int.Parse(Console.ReadLine() ?? &quot;&quot;);\nif (quantity &gt; 0)\n{\n    Console.WriteLine(quantity * 7);\n}\nelse\n{\n    Console.WriteLine(&quot;Невалиден брой&quot;);\n}</code></pre><h3>Python алтернатива</h3><pre><code data-language=\"python\">quantity = int(input())\nif quantity &gt; 0:\n    print(quantity * 7)\nelse:\n    print(&quot;Невалиден брой&quot;)</code></pre><p><strong>Самопроверка:</strong> Тестове: 0 → Невалиден брой; 1 → 7; −1 → Невалиден брой.</p>"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true,
+          "ai_feedback": false,
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "step-13",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Приложи в още ситуации — задача 1",
+          "instruction": "<h3>C#</h3><pre><code data-language=\"csharp\">using System;\n\nint divisor = int.Parse(Console.ReadLine() ?? &quot;&quot;);\nif (divisor &lt;= 0)\n{\n    Console.WriteLine(&quot;Делителят трябва да е положителен&quot;);\n}\nelse\n{\n    Console.WriteLine(12 % divisor);\n}</code></pre><details class=\"python-alternative\"><summary>Алтернатива: Python</summary><pre><code data-language=\"python\">divisor = int(input())\nif divisor &lt;= 0:\n    print(&quot;Делителят трябва да е положителен&quot;)\nelse:\n    print(12 % divisor)</code></pre></details><p>Проследи същата програма поотделно при −5, 1 и 5. Запиши изхода за всеки вход.</p>",
+          "instruction_format": "html",
+          "reference_answer": "<p>Съобщение за положителен делител; остатък 0; остатък 2.</p>"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true,
+          "ai_feedback": false,
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "step-14",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Приложи в още ситуации — задача 2",
+          "instruction": "<p>Избери тестове за процент отстъпка от 0 до 100.</p>",
+          "instruction_format": "html",
+          "reference_answer": "<p>−1, 0, 100, 101 и обичайна стойност като 20.</p>"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true,
+          "ai_feedback": false,
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "step-15",
+        "step_content": {
+          "type": "information",
+          "title": "Какво да запомниш",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><style>*{box-sizing:border-box}html{color-scheme:light}body{font-family:Arial,sans-serif;line-height:1.6;color:#202b33;background:#fff;margin:0}main{max-width:980px;margin:auto;padding:20px}p,li{overflow-wrap:anywhere}h2,h3{color:#183b56}h3{font-size:1.05rem}pre{padding:14px;background:#eef3f7;border:1px solid #d5e0e9;white-space:pre;overflow:auto;line-height:1.5;tab-size:4}code{font-family:Consolas,monospace}p code,li code{background:#edf2f5;padding:2px 4px}table{border-collapse:collapse;width:100%;margin:16px 0}th,td{border:1px solid #aebfca;padding:8px;text-align:left}th{background:#edf3f7}.table-scroll{overflow:auto}figure{margin:20px 0}figure img{display:block;width:100%;height:auto;min-width:0}figcaption{font-size:.92rem;color:#536576;margin-top:8px}details{border:1px solid #bbcbd5;padding:12px 15px;margin:18px 0}summary{cursor:pointer;color:#174c79}.python-alternative{background:#fafcfd}.code-grid{display:block}.note,.example,.core,.online-input,.contract{padding:12px 16px;background:#f3f7fa;border-left:4px solid #52738a;margin:16px 0}.sample-input,.output{background:#f8fafb}a{color:#174c79;text-underline-offset:3px}li{margin:7px 0}@media(max-width:700px){main{padding:14px}pre{padding:10px}th,td{padding:6px}}</style></head><body><main><ol><li>Числовият запис и допустимата стойност са различни проверки.</li><li>Проверявай преди изчислението.</li><li>Недопустимият вход води до разбираемо съобщение.</li><li>Тествай границите и всеки клон.</li></ol><figure><img style=\"width:100%;height:auto\" alt=\"Делител 0 → 0 &gt; 0 е False → Съобщение, без деление\" src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/programming/assets/35fb805022179f2256e1.svg\"><figcaption>Свържи наученото в една обща картина.</figcaption></figure></main></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true
+        }
+      }
+    ]
+  },
+  "mission_rules": {
+    "allow_back_navigation": true,
+    "show_progress_panel": true
+  }
+}

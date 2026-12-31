@@ -1,0 +1,267 @@
+{
+  "mission_version": 4,
+  "mission_id": "d3d0d624-56e5-4aa8-a350-f5de7e8a1126",
+  "next_mission_id": "38d3299f-5ad8-4382-a3bb-1922397b53b1",
+  "mission_content": {
+    "title": "Циклични конструкции. Обобщение и упражнение",
+    "description": "Учебна мисия с обяснения, конкретни проверки и предварително зададена обратна връзка. C# е основен език, Python е алтернатива.",
+    "class_name": "11. клас",
+    "subject": "Програмиране",
+    "category": "Основи на програмирането",
+    "lesson": "56. Циклични конструкции. Обобщение и упражнение",
+    "content_format": "html",
+    "steps": [
+      {
+        "id": "step-1",
+        "step_content": {
+          "type": "information",
+          "title": "За какво е този урок?",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><style>*{box-sizing:border-box}html{color-scheme:light}body{font-family:Arial,sans-serif;line-height:1.6;color:#202b33;background:#fff;margin:0}main{max-width:980px;margin:auto;padding:20px}p,li{overflow-wrap:anywhere}h2,h3{color:#183b56}h3{font-size:1.05rem}pre{padding:14px;background:#eef3f7;border:1px solid #d5e0e9;white-space:pre;overflow:auto;line-height:1.5;tab-size:4}code{font-family:Consolas,monospace}p code,li code{background:#edf2f5;padding:2px 4px}table{border-collapse:collapse;width:100%;margin:16px 0}th,td{border:1px solid #aebfca;padding:8px;text-align:left}th{background:#edf3f7}.table-scroll{overflow:auto}figure{margin:20px 0}figure img{display:block;width:100%;height:auto;min-width:0}figcaption{font-size:.92rem;color:#536576;margin-top:8px}details{border:1px solid #bbcbd5;padding:12px 15px;margin:18px 0}summary{cursor:pointer;color:#174c79}.python-alternative{background:#fafcfd}.code-grid{display:block}.note,.example,.core,.online-input,.contract{padding:12px 16px;background:#f3f7fa;border-left:4px solid #52738a;margin:16px 0}.sample-input,.output{background:#f8fafb}a{color:#174c79;text-underline-offset:3px}li{margin:7px 0}@media(max-width:700px){main{padding:14px}pre{padding:10px}th,td{padding:6px}}</style></head><body><main><p class=\"lead\">Ще свържем основните модели: брояч на итерации, натрупване, условно броене, средна стойност и крайни стойности.</p><aside class=\"online-lab\" aria-label=\"Работа онлайн\"><p><strong>Основна работа:</strong> <a href=\"https://dotnetfiddle.net/\">C# — .NET Fiddle</a>. <strong>Алтернатива:</strong> <a href=\"https://www.programiz.com/python-programming/online-compiler/\">Python — Programiz</a>.</p><details><summary>Как да изпълниш пример</summary><p>Замени целия код в съответния редактор с примера за избрания език и натисни Run. В .NET Fiddle избери Language: C#, Project Type: Console, съвременна .NET версия и Auto Run: No. Примерите използват кратък C# запис; не ги вмъквай в предварителния Main. В Programiz използвай main.py и Output. При вход въвеждай всяка стойност в конзолата на отделен ред с Enter.</p></details></aside><p><strong>Цел:</strong> Да избереш съгласувани сума, брояч и делител за обобщението.</p><figure><img style=\"width:100%;height:auto\" alt=\"План → Начални стойности → Повторение → Проверка\" src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/programming/assets/db2d982bb090fbda6560.svg\"><figcaption>Проследи основната връзка в темата.</figcaption></figure></main></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true
+        }
+      },
+      {
+        "id": "step-2",
+        "step_content": {
+          "type": "information",
+          "title": "Избери какво да пазиш",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><style>*{box-sizing:border-box}html{color-scheme:light}body{font-family:Arial,sans-serif;line-height:1.6;color:#202b33;background:#fff;margin:0}main{max-width:980px;margin:auto;padding:20px}p,li{overflow-wrap:anywhere}h2,h3{color:#183b56}h3{font-size:1.05rem}pre{padding:14px;background:#eef3f7;border:1px solid #d5e0e9;white-space:pre;overflow:auto;line-height:1.5;tab-size:4}code{font-family:Consolas,monospace}p code,li code{background:#edf2f5;padding:2px 4px}table{border-collapse:collapse;width:100%;margin:16px 0}th,td{border:1px solid #aebfca;padding:8px;text-align:left}th{background:#edf3f7}.table-scroll{overflow:auto}figure{margin:20px 0}figure img{display:block;width:100%;height:auto;min-width:0}figcaption{font-size:.92rem;color:#536576;margin-top:8px}details{border:1px solid #bbcbd5;padding:12px 15px;margin:18px 0}summary{cursor:pointer;color:#174c79}.python-alternative{background:#fafcfd}.code-grid{display:block}.note,.example,.core,.online-input,.contract{padding:12px 16px;background:#f3f7fa;border-left:4px solid #52738a;margin:16px 0}.sample-input,.output{background:#f8fafb}a{color:#174c79;text-underline-offset:3px}li{margin:7px 0}@media(max-width:700px){main{padding:14px}pre{padding:10px}th,td{padding:6px}}</style></head><body><main><div class=\"table-scroll\"><figure><img style=\"width:100%;height:auto\" alt=\"Таблица: Търсен резултат | Начално задаване | Обновяване; Сума | 0 | Добавяме всяка нужна стойност; Брой по условие | 0 | Добавяме 1 при вярно условие; Средно | Сума и брой | Делим след проверка за ненулев брой; Минимум/максимум | Първата действителна стойност | Сравняваме всяка следваща\" src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/programming/assets/d6111265bddfb11818ee.svg\"><figcaption>Сравни данните по редове и колони.</figcaption></figure></div><p>Не използвай една променлива за няколко различни роли. Броят на прочетените числа и броят на положителните може да са различни.</p></main></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true
+        }
+      },
+      {
+        "id": "step-3",
+        "step_content": {
+          "type": "information",
+          "title": "Сума и средно на избрани стойности",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><style>*{box-sizing:border-box}html{color-scheme:light}body{font-family:Arial,sans-serif;line-height:1.6;color:#202b33;background:#fff;margin:0}main{max-width:980px;margin:auto;padding:20px}p,li{overflow-wrap:anywhere}h2,h3{color:#183b56}h3{font-size:1.05rem}pre{padding:14px;background:#eef3f7;border:1px solid #d5e0e9;white-space:pre;overflow:auto;line-height:1.5;tab-size:4}code{font-family:Consolas,monospace}p code,li code{background:#edf2f5;padding:2px 4px}table{border-collapse:collapse;width:100%;margin:16px 0}th,td{border:1px solid #aebfca;padding:8px;text-align:left}th{background:#edf3f7}.table-scroll{overflow:auto}figure{margin:20px 0}figure img{display:block;width:100%;height:auto;min-width:0}figcaption{font-size:.92rem;color:#536576;margin-top:8px}details{border:1px solid #bbcbd5;padding:12px 15px;margin:18px 0}summary{cursor:pointer;color:#174c79}.python-alternative{background:#fafcfd}.code-grid{display:block}.note,.example,.core,.online-input,.contract{padding:12px 16px;background:#f3f7fa;border-left:4px solid #52738a;margin:16px 0}.sample-input,.output{background:#f8fafb}a{color:#174c79;text-underline-offset:3px}li{margin:7px 0}@media(max-width:700px){main{padding:14px}pre{padding:10px}th,td{padding:6px}}</style></head><body><main><p>Подай n от 0 до 100 и стойности от −1000 до 1000. Делителят е броят избрани стойности, а не общото n.</p><div class=\"online-input\"><p><strong>Вход за този тест — по един ред:</strong></p><pre class=\"sample-input\">3\n-5\n2\n4</pre><p>След Run въведи редовете последователно в конзолата и натискай Enter. Ако програмата чака без съобщение, щракни след знака &gt; в .NET Fiddle; за Python използвай Output на Programiz. Показаните по-долу изходни редове не включват въведения от теб текст.</p></div><div class=\"code-grid main-language\"><div><h3>C#</h3><pre><code data-language=\"csharp\">using System;\nusing System.Globalization;\n\nint n = int.Parse(Console.ReadLine() ?? \"\");\nint selectedSum = 0;\nint selectedCount = 0;\nfor (int i = 0; i &lt; n; i = i + 1)\n{\n    int value = int.Parse(Console.ReadLine() ?? \"\");\n    if (value &gt; 0)\n    {\n        selectedSum = selectedSum + value;\n        selectedCount = selectedCount + 1;\n    }\n}\nif (selectedCount == 0)\n{\n    Console.WriteLine(\"Няма положителни\");\n}\nelse\n{\n    double average = selectedSum * 1.0 / selectedCount;\n    Console.WriteLine(average.ToString(\n        \"F2\", CultureInfo.InvariantCulture));\n}</code></pre></div></div><details class=\"python-alternative\"><summary>Алтернатива: Python</summary><pre><code data-language=\"python\">n = int(input())\nselected_sum = 0\nselected_count = 0\nfor i in range(n):\n    value = int(input())\n    if value &gt; 0:\n        selected_sum = selected_sum + value\n        selected_count = selected_count + 1\nif selected_count == 0:\n    print(\"Няма положителни\")\nelse:\n    average = selected_sum / selected_count\n    print(format(average, \".2f\"))</code></pre></details><p><strong>Изход на програмата (Python и C#):</strong></p><pre class=\"output\">3.00</pre><figure><img style=\"width:100%;height:auto\" alt=\"Вход: 3, -5, 2, 4 → Сума и средно на избрани стойности → Изход: 3.00\" src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/programming/assets/2442e5738fd3780b2d05.svg\"><figcaption>Входът преминава през действията в програмата до показания изход.</figcaption></figure></main></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true
+        }
+      },
+      {
+        "id": "step-4",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Проследи конкретния вариант",
+          "instruction": "<p>Проследи този вариант, преди да го изпълниш. Запиши точните изходни редове и обясни кои промени или проверки ги получават.</p><p><strong>C#:</strong></p><pre><code data-language=\"csharp\">using System;\nusing System.Globalization;\n\nint n = int.Parse(Console.ReadLine() ?? &quot;&quot;);\nint selectedSum = 0;\nint selectedCount = 0;\nfor (int i = 0; i &lt; n; i = i + 1)\n{\n    int value = int.Parse(Console.ReadLine() ?? &quot;&quot;);\n    if (value &gt; 0)\n    {\n        selectedSum = selectedSum + value;\n        selectedCount = selectedCount + 1;\n    }\n}\nif (selectedCount == 0)\n{\n    Console.WriteLine(&quot;Няма положителни&quot;);\n}\nelse\n{\n    double average = selectedSum * 1.0 / selectedCount;\n    Console.WriteLine(average.ToString(\n        &quot;F2&quot;, CultureInfo.InvariantCulture));\n}</code></pre><details><summary>Алтернатива: Python</summary><pre><code data-language=\"python\">n = int(input())\nselected_sum = 0\nselected_count = 0\nfor i in range(n):\n    value = int(input())\n    if value &gt; 0:\n        selected_sum = selected_sum + value\n        selected_count = selected_count + 1\nif selected_count == 0:\n    print(&quot;Няма положителни&quot;)\nelse:\n    average = selected_sum / selected_count\n    print(format(average, &quot;.2f&quot;))</code></pre></details><p><strong>Вход — всеки ред отделно:</strong></p><pre>0</pre>",
+          "instruction_format": "html",
+          "reference_answer": "<p><strong>Очакван изход:</strong></p><pre>Няма положителни</pre><p>При n = 0 избраният брой остава 0. Вместо деление се показва съобщението за липса на положителни.</p>"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true,
+          "ai_feedback": false,
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "step-5",
+        "step_content": {
+          "type": "information",
+          "title": "Четири въпроса към всеки цикъл",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><style>*{box-sizing:border-box}html{color-scheme:light}body{font-family:Arial,sans-serif;line-height:1.6;color:#202b33;background:#fff;margin:0}main{max-width:980px;margin:auto;padding:20px}p,li{overflow-wrap:anywhere}h2,h3{color:#183b56}h3{font-size:1.05rem}pre{padding:14px;background:#eef3f7;border:1px solid #d5e0e9;white-space:pre;overflow:auto;line-height:1.5;tab-size:4}code{font-family:Consolas,monospace}p code,li code{background:#edf2f5;padding:2px 4px}table{border-collapse:collapse;width:100%;margin:16px 0}th,td{border:1px solid #aebfca;padding:8px;text-align:left}th{background:#edf3f7}.table-scroll{overflow:auto}figure{margin:20px 0}figure img{display:block;width:100%;height:auto;min-width:0}figcaption{font-size:.92rem;color:#536576;margin-top:8px}details{border:1px solid #bbcbd5;padding:12px 15px;margin:18px 0}summary{cursor:pointer;color:#174c79}.python-alternative{background:#fafcfd}.code-grid{display:block}.note,.example,.core,.online-input,.contract{padding:12px 16px;background:#f3f7fa;border-left:4px solid #52738a;margin:16px 0}.sample-input,.output{background:#f8fafb}a{color:#174c79;text-underline-offset:3px}li{margin:7px 0}@media(max-width:700px){main{padding:14px}pre{padding:10px}th,td{padding:6px}}</style></head><body><main><p>Какво е известно преди първата проверка? Какво е вярно след всяка итерация? Коя промяна води към край? Какво означава празният случай? Тези въпроси показват липсваща инициализация, неправилен делител или безкрайно повторение.</p><p>За максимум на избраните стойности първата избрана стойност, а не непременно първата прочетена, трябва да зададе началото. Ако нито една не е избрана, няма такъв максимум. Обмисли този случай, преди да пишеш условията.</p><figure><img style=\"width:100%;height:auto\" alt=\"Опорни понятия: Четири въпроса към всеки цикъл; Какво е известно преди първата проверка? Какво е вярно след всяка итерация? Коя промяна води към край? Какво означава празният случай? Тези въпроси по…\" src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/programming/assets/c8a846de7bc0e93511d4.svg\"><figcaption>Свържи опорните понятия с обяснението.</figcaption></figure><details><summary>Справка за конструкциите</summary><p><a href=\"https://docs.python.org/3/tutorial/controlflow.html\">Python: официална документация</a> · <a href=\"https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/statements/iteration-statements\">C#: официална документация</a></p></details></main></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true
+        }
+      },
+      {
+        "id": "step-6",
+        "step_content": {
+          "type": "multiple_choice",
+          "title": "Провери плана",
+          "instruction": "<p>Кои въпроси и решения помагат за коректен цикъл?</p><p>Избери всички верни твърдения.</p>",
+          "instruction_format": "html",
+          "options": [
+            {
+              "id": "option-1",
+              "text": "Уточняваме какво е известно преди първата проверка."
+            },
+            {
+              "id": "option-2",
+              "text": "Проверяваме коя промяна води към край."
+            },
+            {
+              "id": "option-3",
+              "text": "За максимум на избраните началото идва от първата избрана стойност."
+            },
+            {
+              "id": "option-4",
+              "text": "Ако няма избрани стойности, техният максимум е първото неприложимо число."
+            },
+            {
+              "id": "option-5",
+              "text": "Празният случай не влияе на избора на делител."
+            },
+            {
+              "id": "option-6",
+              "text": "Всяка проверка на крайното условие доказва правилна инициализация."
+            }
+          ],
+          "correct_option_ids": [
+            "option-1",
+            "option-2",
+            "option-3"
+          ],
+          "feedback": "Началото, запазваното обобщение, прекратяването и празният случай се планират отделно. За избран максимум началото трябва да е избрана стойност; при липса няма такъв максимум."
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true
+        }
+      },
+      {
+        "id": "step-7",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Предвиди резултата",
+          "instruction": "<p>Работи на C#; ако избираш Python, използвай неговия вариант. Първо запиши очакването си, после провери.</p><p>За −5,2,4 предвиди сбора, броя и средното само на положителните.</p>",
+          "instruction_format": "html",
+          "reference_answer": "<p>От −5, 2, 4 се избират 2 и 4. Сумата е 6, броят е 2 и средното е 3.00.</p>"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true,
+          "ai_feedback": false,
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "step-8",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Поправи решението",
+          "instruction": "<p>Работи на C#; ако избираш Python, използвай неговия вариант. Първо запиши очакването си, после провери.</p><p>От четири входа само 2 и 8 са положителни. Сумата им е 10, броят им е 2. Поправи делителя и посочи какво трябва да се провери преди делението.</p><p><strong>Фрагмент с грешка — за поправяне:</strong></p><pre><code data-language=\"csharp\" data-example-intent=\"broken\">double average = selectedSum * 1.0 / n;</code></pre><details class=\"python-alternative\"><summary>Алтернатива: Python</summary><pre><code data-language=\"python\" data-example-intent=\"broken\">average = selected_sum / n</code></pre></details>",
+          "instruction_format": "html",
+          "reference_answer": "<p>Делителят е броят на избраните положителни, а не общият n. За сума 10 и избран брой 2 получаваме 5.00. Преди делението проверяваме дали избраният брой е нула.</p><p><strong>C# — поправеният фрагмент:</strong></p><pre><code data-language=\"csharp\">if (selectedCount == 0)\n{\n    Console.WriteLine(&quot;Няма положителни&quot;);\n}\nelse\n{\n    double average = selectedSum * 1.0 / selectedCount;\n    Console.WriteLine(average.ToString(&quot;F2&quot;, CultureInfo.InvariantCulture));\n}</code></pre><details><summary>Алтернатива: Python</summary><pre><code data-language=\"python\">if selected_count == 0:\n    print(&quot;Няма положителни&quot;)\nelse:\n    average = selected_sum / selected_count\n    print(format(average, &quot;.2f&quot;))</code></pre></details>"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true,
+          "ai_feedback": false,
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "step-9",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Създай самостоятелно решение",
+          "instruction": "<p>Работи на C#; ако избираш Python, използвай неговия вариант. Първо запиши очакването си, после провери.</p><p>Прочети n от 0 до 100 и n цели числа от −1000 до 1000. Изведи средното само на положителните с два знака, а при липса — Няма положителни.</p><div class=\"contract\"><p><strong>Вход за проверка:</strong></p><pre>4\n-3\n0\n2\n8</pre><p><strong>Очакван изход:</strong></p><pre>5.00</pre></div><p><strong>Самопроверка:</strong> обясни защо избраните действия решават задачата, сравни точния изход и добави поне един различен допустим случай. В задачите с конзолен вход извеждай само поисканите резултати.</p><p>Предай целия код в полето за отговор — основно на C# или на Python, ако избираш алтернативата. Добави резултата от проверката.</p>",
+          "instruction_format": "html",
+          "reference_answer": "<p>Сумата и броят се обновяват при едно и също условие. Делим на избрания брой след проверката за липса.</p><p><strong>C#:</strong></p><pre><code data-language=\"csharp\">using System;\nusing System.Globalization;\nint n = int.Parse(Console.ReadLine() ?? &quot;&quot;);\nint selectedSum = 0;\nint selectedCount = 0;\nfor (int i = 0; i &lt; n; i = i + 1)\n{\n    int value = int.Parse(Console.ReadLine() ?? &quot;&quot;);\n    if (value &gt; 0)\n    {\n        selectedSum = selectedSum + value;\n        selectedCount = selectedCount + 1;\n    }\n}\nif (selectedCount == 0)\n{\n    Console.WriteLine(&quot;Няма положителни&quot;);\n}\nelse\n{\n    double average = selectedSum * 1.0 / selectedCount;\n    Console.WriteLine(average.ToString(&quot;F2&quot;, CultureInfo.InvariantCulture));\n}</code></pre><details><summary>Алтернатива: Python</summary><pre><code data-language=\"python\">n = int(input())\nselected_sum = 0\nselected_count = 0\nfor i in range(n):\n    value = int(input())\n    if value &gt; 0:\n        selected_sum = selected_sum + value\n        selected_count = selected_count + 1\nif selected_count == 0:\n    print(&quot;Няма положителни&quot;)\nelse:\n    average = selected_sum / selected_count\n    print(format(average, &quot;.2f&quot;))</code></pre></details><p><strong>Самопроверка:</strong> За −3, 0, 2, 8 средното е 5.00; при n = 0 или само неположителни има съобщение.</p>"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true,
+          "ai_feedback": false,
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "step-10",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Разшири и провери — задача 1",
+          "instruction": "<p>Прочитаме n числа и броим стойностите от 10 до 20 включително. Запиши условието и резултата за 9, 10, 20, 21.</p>",
+          "instruction_format": "html",
+          "reference_answer": "<p>В C#: (value &gt;= 10) &amp;&amp; (value &lt;= 20). В Python: (value &gt;= 10) and (value &lt;= 20). Началният брояч е 0 и нараства с 1 за 10 и 20: резултат 2.</p>"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true,
+          "ai_feedback": false,
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "step-11",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Разшири и провери — задача 2",
+          "instruction": "<p>За непразните −4, −2, −9 намери минимум и максимум. От коя стойност започваш и колко числа остават за цикъла?</p>",
+          "instruction_format": "html",
+          "reference_answer": "<p>Началните minimum и maximum са −4, първата действителна стойност. Остават две числа. След обработката минимумът е −9, максимумът −2. Начален максимум 0 би бил грешен.</p>"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true,
+          "ai_feedback": false,
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "step-12",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Разшири и провери — задача 3",
+          "instruction": "<p>Събирай цели числа до сигнал 0. За редове 5, −2, 0 запиши сумата и обясни дали последният ред участва като обикновена стойност.</p>",
+          "instruction_format": "html",
+          "reference_answer": "<p>Сумата е 3. Последният ред 0 е сигнал и се проверява преди обработката. Макар добавянето на 0 да не би променило сумата, по договора той не е обикновена обработвана стойност.</p>"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true,
+          "ai_feedback": false,
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "step-13",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Разшири и провери — задача 4",
+          "instruction": "<p>За средно само на положителните предложи четири теста: n = 0; без положителни; една положителна; смесени. Запиши входовете и очакваното средно или съобщение.</p>",
+          "instruction_format": "html",
+          "reference_answer": "<p>Примерни тестове: n = 0 → „Няма положителни“; n = 2, стойности −2, 0 → „Няма положителни“; n = 1, стойност 3 → 3.00; n = 4, стойности −2, 2, 0, 6 → 4.00. Други данни са допустими, ако проверяват същите различни случаи.</p>"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true,
+          "ai_feedback": false,
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "step-14",
+        "step_content": {
+          "type": "information",
+          "title": "Какво да запомниш",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><style>*{box-sizing:border-box}html{color-scheme:light}body{font-family:Arial,sans-serif;line-height:1.6;color:#202b33;background:#fff;margin:0}main{max-width:980px;margin:auto;padding:20px}p,li{overflow-wrap:anywhere}h2,h3{color:#183b56}h3{font-size:1.05rem}pre{padding:14px;background:#eef3f7;border:1px solid #d5e0e9;white-space:pre;overflow:auto;line-height:1.5;tab-size:4}code{font-family:Consolas,monospace}p code,li code{background:#edf2f5;padding:2px 4px}table{border-collapse:collapse;width:100%;margin:16px 0}th,td{border:1px solid #aebfca;padding:8px;text-align:left}th{background:#edf3f7}.table-scroll{overflow:auto}figure{margin:20px 0}figure img{display:block;width:100%;height:auto;min-width:0}figcaption{font-size:.92rem;color:#536576;margin-top:8px}details{border:1px solid #bbcbd5;padding:12px 15px;margin:18px 0}summary{cursor:pointer;color:#174c79}.python-alternative{background:#fafcfd}.code-grid{display:block}.note,.example,.core,.online-input,.contract{padding:12px 16px;background:#f3f7fa;border-left:4px solid #52738a;margin:16px 0}.sample-input,.output{background:#f8fafb}a{color:#174c79;text-underline-offset:3px}li{margin:7px 0}@media(max-width:700px){main{padding:14px}pre{padding:10px}th,td{padding:6px}}</style></head><body><main><ol><li>Избери какво да пазиш.</li><li>Сумата и делителят следват един критерий.</li><li>Провери празния случай.</li><li>Обоснови края на цикъла.</li></ol><figure><img style=\"width:100%;height:auto\" alt=\"План → Начални стойности → Повторение → Проверка\" src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/programming/assets/db2d982bb090fbda6560.svg\"><figcaption>Свържи наученото в една обща картина.</figcaption></figure></main></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true
+        }
+      }
+    ]
+  },
+  "mission_rules": {
+    "allow_back_navigation": true,
+    "show_progress_panel": true
+  }
+}

@@ -1,0 +1,266 @@
+{
+  "mission_version": 4,
+  "mission_id": "30e4283b-4f1d-4341-9093-9c87ffd88e43",
+  "next_mission_id": "901f68ca-9d99-4026-8aba-52a5181c2e20",
+  "mission_content": {
+    "title": "Промяна на елементи на масив или списък. Упражнение",
+    "description": "Учебна мисия с обяснения, конкретни проверки и предварително зададена обратна връзка. C# е основен език, Python е алтернатива.",
+    "class_name": "11. клас",
+    "subject": "Програмиране",
+    "category": "Основи на програмирането",
+    "lesson": "62. Промяна на елементи на масив или списък. Упражнение",
+    "content_format": "html",
+    "steps": [
+      {
+        "id": "step-1",
+        "step_content": {
+          "type": "information",
+          "title": "За какво е този урок?",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><style>*{box-sizing:border-box}html{color-scheme:light}body{font-family:Arial,sans-serif;line-height:1.6;color:#202b33;background:#fff;margin:0}main{max-width:980px;margin:auto;padding:20px}p,li{overflow-wrap:anywhere}h2,h3{color:#183b56}h3{font-size:1.05rem}pre{padding:14px;background:#eef3f7;border:1px solid #d5e0e9;white-space:pre;overflow:auto;line-height:1.5;tab-size:4}code{font-family:Consolas,monospace}p code,li code{background:#edf2f5;padding:2px 4px}table{border-collapse:collapse;width:100%;margin:16px 0}th,td{border:1px solid #aebfca;padding:8px;text-align:left}th{background:#edf3f7}.table-scroll{overflow:auto}figure{margin:20px 0}figure img{display:block;width:100%;height:auto;min-width:0}figcaption{font-size:.92rem;color:#536576;margin-top:8px}details{border:1px solid #bbcbd5;padding:12px 15px;margin:18px 0}summary{cursor:pointer;color:#174c79}.python-alternative{background:#fafcfd}.code-grid{display:block}.note,.example,.core,.online-input,.contract{padding:12px 16px;background:#f3f7fa;border-left:4px solid #52738a;margin:16px 0}.sample-input,.output{background:#f8fafb}a{color:#174c79;text-underline-offset:3px}li{margin:7px 0}@media(max-width:700px){main{padding:14px}pre{padding:10px}th,td{padding:6px}}</style></head><body><main><p class=\"lead\">Досега прочитахме стойността на избрана позиция. Сега ще запишем нова стойност на същото място.</p><aside class=\"online-lab\" aria-label=\"Работа онлайн\"><p><strong>Основна работа:</strong> <a href=\"https://dotnetfiddle.net/\">C# — .NET Fiddle</a>. <strong>Алтернатива:</strong> <a href=\"https://www.programiz.com/python-programming/online-compiler/\">Python — Programiz</a>.</p><details><summary>Как да изпълниш пример</summary><p>Замени целия код в съответния редактор с примера за избрания език и натисни Run. В .NET Fiddle избери Language: C#, Project Type: Console, съвременна .NET версия и Auto Run: No. Примерите използват кратък C# запис; не ги вмъквай в предварителния Main. В Programiz използвай main.py и Output. При вход въвеждай всяка стойност в конзолата на отделен ред с Enter.</p></details></aside><p><strong>Цел:</strong> Да промениш точно един елемент след проверка на индекса.</p><figure><img style=\"width:100%;height:auto\" alt=\"Проверка на индекс → Стара стойност → Нова стойност\" src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/programming/assets/d9463b3fc99546eec072.svg\"><figcaption>Проследи основната връзка в темата.</figcaption></figure></main></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true
+        }
+      },
+      {
+        "id": "step-2",
+        "step_content": {
+          "type": "information",
+          "title": "Нова стойност на съществуваща позиция",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><style>*{box-sizing:border-box}html{color-scheme:light}body{font-family:Arial,sans-serif;line-height:1.6;color:#202b33;background:#fff;margin:0}main{max-width:980px;margin:auto;padding:20px}p,li{overflow-wrap:anywhere}h2,h3{color:#183b56}h3{font-size:1.05rem}pre{padding:14px;background:#eef3f7;border:1px solid #d5e0e9;white-space:pre;overflow:auto;line-height:1.5;tab-size:4}code{font-family:Consolas,monospace}p code,li code{background:#edf2f5;padding:2px 4px}table{border-collapse:collapse;width:100%;margin:16px 0}th,td{border:1px solid #aebfca;padding:8px;text-align:left}th{background:#edf3f7}.table-scroll{overflow:auto}figure{margin:20px 0}figure img{display:block;width:100%;height:auto;min-width:0}figcaption{font-size:.92rem;color:#536576;margin-top:8px}details{border:1px solid #bbcbd5;padding:12px 15px;margin:18px 0}summary{cursor:pointer;color:#174c79}.python-alternative{background:#fafcfd}.code-grid{display:block}.note,.example,.core,.online-input,.contract{padding:12px 16px;background:#f3f7fa;border-left:4px solid #52738a;margin:16px 0}.sample-input,.output{background:#f8fafb}a{color:#174c79;text-underline-offset:3px}li{margin:7px 0}@media(max-width:700px){main{padding:14px}pre{padding:10px}th,td{padding:6px}}</style></head><body><main><p><code>values[index] = new_value</code> заменя елемента на дадената позиция. Дължината остава същата и останалите позиции не се разместват. Проверяваме индекса преди присвояването, както преди прочитането.</p><figure><img style=\"width:100%;height:auto\" alt=\"Опорни понятия: Нова стойност на съществуваща позиция; values[index] = new_value заменя елемента на дадената позиция. Дължината остава същата и останалите позиции не се разместват. Проверяваме индекса пред…\" src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/programming/assets/851ee4d3e6d9a7a85c94.svg\"><figcaption>Свържи опорните понятия с обяснението.</figcaption></figure></main></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true
+        }
+      },
+      {
+        "id": "step-3",
+        "step_content": {
+          "type": "information",
+          "title": "Промени една позиция",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><style>*{box-sizing:border-box}html{color-scheme:light}body{font-family:Arial,sans-serif;line-height:1.6;color:#202b33;background:#fff;margin:0}main{max-width:980px;margin:auto;padding:20px}p,li{overflow-wrap:anywhere}h2,h3{color:#183b56}h3{font-size:1.05rem}pre{padding:14px;background:#eef3f7;border:1px solid #d5e0e9;white-space:pre;overflow:auto;line-height:1.5;tab-size:4}code{font-family:Consolas,monospace}p code,li code{background:#edf2f5;padding:2px 4px}table{border-collapse:collapse;width:100%;margin:16px 0}th,td{border:1px solid #aebfca;padding:8px;text-align:left}th{background:#edf3f7}.table-scroll{overflow:auto}figure{margin:20px 0}figure img{display:block;width:100%;height:auto;min-width:0}figcaption{font-size:.92rem;color:#536576;margin-top:8px}details{border:1px solid #bbcbd5;padding:12px 15px;margin:18px 0}summary{cursor:pointer;color:#174c79}.python-alternative{background:#fafcfd}.code-grid{display:block}.note,.example,.core,.online-input,.contract{padding:12px 16px;background:#f3f7fa;border-left:4px solid #52738a;margin:16px 0}.sample-input,.output{background:#f8fafb}a{color:#174c79;text-underline-offset:3px}li{margin:7px 0}@media(max-width:700px){main{padding:14px}pre{padding:10px}th,td{padding:6px}}</style></head><body><main><p>Винаги се прочитат два реда: индекс и нова стойност. След това показваме цялата структура, включително след невалиден индекс.</p><div class=\"online-input\"><p><strong>Вход за този тест — по един ред:</strong></p><pre class=\"sample-input\">1\n99</pre><p>След Run въведи редовете последователно в конзолата и натискай Enter. Ако програмата чака без съобщение, щракни след знака &gt; в .NET Fiddle; за Python използвай Output на Programiz. Показаните по-долу изходни редове не включват въведения от теб текст.</p></div><div class=\"code-grid main-language\"><div><h3>C#</h3><pre><code data-language=\"csharp\">using System;\n\nint[] values = new int[] { 10, 20, 30 };\nint index = int.Parse(Console.ReadLine() ?? \"\");\nint newValue = int.Parse(Console.ReadLine() ?? \"\");\nif ((index &gt;= 0) &amp;&amp; (index &lt; values.Length))\n{\n    values[index] = newValue;\n    Console.WriteLine(\"Променено\");\n}\nelse\n{\n    Console.WriteLine(\"Невалиден индекс\");\n}\nfor (int i = 0; i &lt; values.Length; i = i + 1)\n{\n    Console.WriteLine(values[i]);\n}</code></pre></div></div><details class=\"python-alternative\"><summary>Алтернатива: Python</summary><pre><code data-language=\"python\">values = [10, 20, 30]\nindex = int(input())\nnew_value = int(input())\nif (index &gt;= 0) and (index &lt; len(values)):\n    values[index] = new_value\n    print(\"Променено\")\nelse:\n    print(\"Невалиден индекс\")\nfor i in range(len(values)):\n    print(values[i])</code></pre></details><p><strong>Изход на програмата (Python и C#):</strong></p><pre class=\"output\">Променено\n10\n99\n30</pre><figure><img style=\"width:100%;height:auto\" alt=\"Вход: 1, 99 → Промени една позиция → Изход: Променено 10 99 30\" src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/programming/assets/abab6a13b5a600ed0206.svg\"><figcaption>Входът преминава през действията в програмата до показания изход.</figcaption></figure></main></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true
+        }
+      },
+      {
+        "id": "step-4",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Проследи конкретния вариант",
+          "instruction": "<p>Проследи този вариант, преди да го изпълниш. Запиши точните изходни редове и обясни кои промени или проверки ги получават.</p><p><strong>C#:</strong></p><pre><code data-language=\"csharp\">using System;\n\nint[] values = new int[] { 10, 20, 30 };\nint index = int.Parse(Console.ReadLine() ?? &quot;&quot;);\nint newValue = int.Parse(Console.ReadLine() ?? &quot;&quot;);\nif ((index &gt;= 0) &amp;&amp; (index &lt; values.Length))\n{\n    values[index] = newValue;\n    Console.WriteLine(&quot;Променено&quot;);\n}\nelse\n{\n    Console.WriteLine(&quot;Невалиден индекс&quot;);\n}\nfor (int i = 0; i &lt; values.Length; i = i + 1)\n{\n    Console.WriteLine(values[i]);\n}</code></pre><details><summary>Алтернатива: Python</summary><pre><code data-language=\"python\">values = [10, 20, 30]\nindex = int(input())\nnew_value = int(input())\nif (index &gt;= 0) and (index &lt; len(values)):\n    values[index] = new_value\n    print(&quot;Променено&quot;)\nelse:\n    print(&quot;Невалиден индекс&quot;)\nfor i in range(len(values)):\n    print(values[i])</code></pre></details><p><strong>Вход — всеки ред отделно:</strong></p><pre>0\n-5</pre>",
+          "instruction_format": "html",
+          "reference_answer": "<p><strong>Очакван изход:</strong></p><pre>Променено\n-5\n20\n30</pre><p>Индекс 0 е допустим. Само първата стойност става −5; дължината остава 3 и се показват всички елементи.</p>"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true,
+          "ai_feedback": false,
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "step-5",
+        "step_content": {
+          "type": "information",
+          "title": "Преди и след промяната",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><style>*{box-sizing:border-box}html{color-scheme:light}body{font-family:Arial,sans-serif;line-height:1.6;color:#202b33;background:#fff;margin:0}main{max-width:980px;margin:auto;padding:20px}p,li{overflow-wrap:anywhere}h2,h3{color:#183b56}h3{font-size:1.05rem}pre{padding:14px;background:#eef3f7;border:1px solid #d5e0e9;white-space:pre;overflow:auto;line-height:1.5;tab-size:4}code{font-family:Consolas,monospace}p code,li code{background:#edf2f5;padding:2px 4px}table{border-collapse:collapse;width:100%;margin:16px 0}th,td{border:1px solid #aebfca;padding:8px;text-align:left}th{background:#edf3f7}.table-scroll{overflow:auto}figure{margin:20px 0}figure img{display:block;width:100%;height:auto;min-width:0}figcaption{font-size:.92rem;color:#536576;margin-top:8px}details{border:1px solid #bbcbd5;padding:12px 15px;margin:18px 0}summary{cursor:pointer;color:#174c79}.python-alternative{background:#fafcfd}.code-grid{display:block}.note,.example,.core,.online-input,.contract{padding:12px 16px;background:#f3f7fa;border-left:4px solid #52738a;margin:16px 0}.sample-input,.output{background:#f8fafb}a{color:#174c79;text-underline-offset:3px}li{margin:7px 0}@media(max-width:700px){main{padding:14px}pre{padding:10px}th,td{padding:6px}}</style></head><body><main><div class=\"table-scroll\"><figure><img style=\"width:100%;height:auto\" alt=\"Таблица: Индекс | Преди | След index = 1, нова стойност 99; 0 | 10 | 10; 1 | 20 | 99; 2 | 30 | 30\" src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/programming/assets/c316725c7e9c906f32be.svg\"><figcaption>Сравни данните по редове и колони.</figcaption></figure></div><p>Промяната е по позиция, а не „замени всяка стойност 20“. Ако има няколко равни елемента, това присвояване засяга само посочения индекс.</p><h3>Израз със старата стойност</h3><p>Можем да използваме старата стойност вдясно: values[index] = values[index] + 1. Първо се прочита старият елемент, после се записва увеличеният. Това следва същото правило като промяна на обикновена променлива.</p><p>Не използвай невалидния индекс дори само за извеждане на „стара стойност“ преди проверката. Всяка операция с тази позиция трябва да е в допустимия клон.</p><details><summary>Справка за конструкциите</summary><p><a href=\"https://docs.python.org/3/tutorial/datastructures.html\">Python: официална документация</a> · <a href=\"https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/builtin-types/arrays\">C#: официална документация</a></p></details></main></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true
+        }
+      },
+      {
+        "id": "step-6",
+        "step_content": {
+          "type": "multiple_choice",
+          "title": "Провери една замяна",
+          "instruction": "<p>В [10, 20, 30] заменяме индекс 1 с 99. Кои твърдения са верни?</p><p>Избери всички верни твърдения.</p>",
+          "instruction_format": "html",
+          "options": [
+            {
+              "id": "option-1",
+              "text": "Стойността на индекс 1 става 99."
+            },
+            {
+              "id": "option-2",
+              "text": "Дължината остава 3."
+            },
+            {
+              "id": "option-3",
+              "text": "Първата стойност също става 99."
+            },
+            {
+              "id": "option-4",
+              "text": "Последният елемент се премества на нов индекс."
+            },
+            {
+              "id": "option-5",
+              "text": "Присвояването добавя четвърта позиция."
+            },
+            {
+              "id": "option-6",
+              "text": "Всички стойности 20 в произволна структура се заменят от този един достъп."
+            }
+          ],
+          "correct_option_ids": [
+            "option-1",
+            "option-2"
+          ],
+          "feedback": "Присвояването по индекс променя само избраната позиция. Другите позиции и дължината остават същите."
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true
+        }
+      },
+      {
+        "id": "step-7",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Предвиди резултата",
+          "instruction": "<p>Работи на C#; ако избираш Python, използвай неговия вариант. Първо запиши очакването си, после провери.</p><p>След замяна на индекс 1 с 99 в [10,20,30] предвиди дължината и последния елемент.</p>",
+          "instruction_format": "html",
+          "reference_answer": "<p>След замяната получаваме [10, 99, 30]. Дължината е 3, последният елемент е 30. Присвояването заменя една стойност, без да добавя или премества позиции.</p>"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true,
+          "ai_feedback": false,
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "step-8",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Поправи решението",
+          "instruction": "<p>Работи на C#; ако избираш Python, използвай неговия вариант. Първо запиши очакването си, после провери.</p><p>При index = 3 достъпът е извън [10,20,30]. Постави присвояването на безопасното място; провери и index = −1, който условието трябва да отхвърля.</p><p><strong>Фрагмент с грешка — за поправяне:</strong></p><pre><code data-language=\"csharp\" data-example-intent=\"broken\">values[index] = values[index] + 5;\nif ((index &gt;= 0) &amp;&amp; (index &lt; values.Length))\n{\n    Console.WriteLine(\"Допустим индекс\");\n}</code></pre><details class=\"python-alternative\"><summary>Алтернатива: Python</summary><pre><code data-language=\"python\" data-example-intent=\"broken\">values[index] = values[index] + 5\nif (index &gt;= 0) and (index &lt; len(values)):\n    print(\"Допустим индекс\")</code></pre></details>",
+          "instruction_format": "html",
+          "reference_answer": "<p>Присвояването трябва да е вътре в допустимия клон. При index = 3 и index = −1 не достъпваме структурата и не я променяме. В Python отрицателният индекс има езиково значение, но е недопустим по условието.</p><p><strong>C# — поправеният фрагмент:</strong></p><pre><code data-language=\"csharp\">if ((index &gt;= 0) &amp;&amp; (index &lt; values.Length))\n{\n    values[index] = values[index] + 5;\n    Console.WriteLine(&quot;Допустим индекс&quot;);\n}</code></pre><details><summary>Алтернатива: Python</summary><pre><code data-language=\"python\">if (index &gt;= 0) and (index &lt; len(values)):\n    values[index] = values[index] + 5\n    print(&quot;Допустим индекс&quot;)</code></pre></details>"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true,
+          "ai_feedback": false,
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "step-9",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Създай самостоятелно решение",
+          "instruction": "<p>Работи на C#; ако избираш Python, използвай неговия вариант. Първо запиши очакването си, после провери.</p><p>За [6,12,18] прочети индекс и увеличение на два реда. При валиден индекс увеличи само този елемент; при невалиден го остави непроменен. Покажи всички стойности на отделни редове. Увеличението е от −100 до 100.</p><div class=\"contract\"><p><strong>Вход за проверка:</strong></p><pre>2\n5</pre><p><strong>Очакван изход:</strong></p><pre>6\n12\n23</pre></div><p><strong>Самопроверка:</strong> обясни защо избраните действия решават задачата, сравни точния изход и добави поне един различен допустим случай. В задачите с конзолен вход извеждай само поисканите резултати.</p><p>Предай целия код в полето за отговор — основно на C# или на Python, ако избираш алтернативата. Добави резултата от проверката.</p>",
+          "instruction_format": "html",
+          "reference_answer": "<p>Прочитаме и двете стойности. Проверяваме индекса преди достъп; при невалиден индекс показваме непроменената поредица.</p><p><strong>C#:</strong></p><pre><code data-language=\"csharp\">using System;\nint[] values = new int[] { 6, 12, 18 };\nint index = int.Parse(Console.ReadLine() ?? &quot;&quot;);\nint increase = int.Parse(Console.ReadLine() ?? &quot;&quot;);\nif ((index &gt;= 0) &amp;&amp; (index &lt; values.Length))\n{\n    values[index] = values[index] + increase;\n}\nforeach (int value in values)\n{\n    Console.WriteLine(value);\n}</code></pre><details><summary>Алтернатива: Python</summary><pre><code data-language=\"python\">values = [6, 12, 18]\nindex = int(input())\nincrease = int(input())\nif (index &gt;= 0) and (index &lt; len(values)):\n    values[index] = values[index] + increase\nfor value in values:\n    print(value)</code></pre></details><p><strong>Самопроверка:</strong> 2 и 5 → 6, 12, 23. При −1 или 3 трите стойности остават 6, 12, 18. Няма допълнителен надпис.</p>"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true,
+          "ai_feedback": false,
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "step-10",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Разшири и провери — задача 1",
+          "instruction": "<p>В [10, 20, 30] замени последния елемент с 0. Запиши присвояването и крайната структура.</p>",
+          "instruction_format": "html",
+          "reference_answer": "<p>За тези три позиции последният индекс е 2: values[2] = 0. Получаваме [10, 20, 0]. Общият C# запис е values[values.Length - 1] = 0 при непразна структура; в Python — values[len(values) - 1] = 0.</p>"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true,
+          "ai_feedback": false,
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "step-11",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Разшири и провери — задача 2",
+          "instruction": "<p>В [10, 20, 30] прочитаме само index. Вместо нова стойност увеличаваме допустимия елемент с 5. Запиши проверката и присвояването; сравни index = 1 и index = 3.</p>",
+          "instruction_format": "html",
+          "reference_answer": "<p>Първо проверяваме index &gt;= 0 и index &lt; дължината. Само във верния клон: values[index] = values[index] + 5. При 1 получаваме [10, 25, 30]; при 3 оставяме [10, 20, 30] и не извършваме достъп на индекс 3.</p>"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true,
+          "ai_feedback": false,
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "step-12",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Разшири и провери — задача 3",
+          "instruction": "<p>В [10, 20, 30] присвояваме values[1] = 99. Какви са дължината и допустимите индекси след промяната?</p>",
+          "instruction_format": "html",
+          "reference_answer": "<p>Дължината остава 3, а индексите остават 0, 1, 2. Присвояването заменя съдържанието на една съществуваща клетка; не добавя позиция.</p>"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true,
+          "ai_feedback": false,
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "step-13",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Разшири и провери — задача 4",
+          "instruction": "<p>За [10, 20, 30] е въведен index = 3 и нова стойност 99. Защо проверката 0 &lt;= index &lt; дължината не допуска промяна и каква структура се показва?</p>",
+          "instruction_format": "html",
+          "reference_answer": "<p>Дължината е 3, а допустимите индекси са 0, 1, 2. Условието index &lt; 3 е невярно за 3. Крайният масив/списък е [10, 20, 30].</p>"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true,
+          "ai_feedback": false,
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "step-14",
+        "step_content": {
+          "type": "information",
+          "title": "Какво да запомниш",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><style>*{box-sizing:border-box}html{color-scheme:light}body{font-family:Arial,sans-serif;line-height:1.6;color:#202b33;background:#fff;margin:0}main{max-width:980px;margin:auto;padding:20px}p,li{overflow-wrap:anywhere}h2,h3{color:#183b56}h3{font-size:1.05rem}pre{padding:14px;background:#eef3f7;border:1px solid #d5e0e9;white-space:pre;overflow:auto;line-height:1.5;tab-size:4}code{font-family:Consolas,monospace}p code,li code{background:#edf2f5;padding:2px 4px}table{border-collapse:collapse;width:100%;margin:16px 0}th,td{border:1px solid #aebfca;padding:8px;text-align:left}th{background:#edf3f7}.table-scroll{overflow:auto}figure{margin:20px 0}figure img{display:block;width:100%;height:auto;min-width:0}figcaption{font-size:.92rem;color:#536576;margin-top:8px}details{border:1px solid #bbcbd5;padding:12px 15px;margin:18px 0}summary{cursor:pointer;color:#174c79}.python-alternative{background:#fafcfd}.code-grid{display:block}.note,.example,.core,.online-input,.contract{padding:12px 16px;background:#f3f7fa;border-left:4px solid #52738a;margin:16px 0}.sample-input,.output{background:#f8fafb}a{color:#174c79;text-underline-offset:3px}li{margin:7px 0}@media(max-width:700px){main{padding:14px}pre{padding:10px}th,td{padding:6px}}</style></head><body><main><ol><li>Провери индекса първо.</li><li>Присвои на една позиция.</li><li>Дължината не се променя.</li><li>Сравни преди и след.</li></ol><figure><img style=\"width:100%;height:auto\" alt=\"Проверка на индекс → Стара стойност → Нова стойност\" src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/programming/assets/d9463b3fc99546eec072.svg\"><figcaption>Свържи наученото в една обща картина.</figcaption></figure></main></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true
+        }
+      }
+    ]
+  },
+  "mission_rules": {
+    "allow_back_navigation": true,
+    "show_progress_panel": true
+  }
+}

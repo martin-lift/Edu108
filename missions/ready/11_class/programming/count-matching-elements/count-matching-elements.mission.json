@@ -1,0 +1,285 @@
+{
+  "mission_version": 4,
+  "mission_id": "2207d1ec-f923-4a6f-a83e-0157f5c5e34d",
+  "next_mission_id": "7f0efba1-a6fa-4fcd-9920-0da94ea421f1",
+  "mission_content": {
+    "title": "Преброяване на елементи, отговарящи на условие. Упражнение",
+    "description": "Учебна мисия с обяснения, конкретни проверки и предварително зададена обратна връзка. C# е основен език, Python е алтернатива.",
+    "class_name": "11. клас",
+    "subject": "Програмиране",
+    "category": "Основи на програмирането",
+    "lesson": "66. Преброяване на елементи, отговарящи на условие. Упражнение",
+    "content_format": "html",
+    "steps": [
+      {
+        "id": "step-1",
+        "step_content": {
+          "type": "information",
+          "title": "За какво е този урок?",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><style>*{box-sizing:border-box}html{color-scheme:light}body{font-family:Arial,sans-serif;line-height:1.6;color:#202b33;background:#fff;margin:0}main{max-width:980px;margin:auto;padding:20px}p,li{overflow-wrap:anywhere}h2,h3{color:#183b56}h3{font-size:1.05rem}pre{padding:14px;background:#eef3f7;border:1px solid #d5e0e9;white-space:pre;overflow:auto;line-height:1.5;tab-size:4}code{font-family:Consolas,monospace}p code,li code{background:#edf2f5;padding:2px 4px}table{border-collapse:collapse;width:100%;margin:16px 0}th,td{border:1px solid #aebfca;padding:8px;text-align:left}th{background:#edf3f7}.table-scroll{overflow:auto}figure{margin:20px 0}figure img{display:block;width:100%;height:auto;min-width:0}figcaption{font-size:.92rem;color:#536576;margin-top:8px}details{border:1px solid #bbcbd5;padding:12px 15px;margin:18px 0}summary{cursor:pointer;color:#174c79}.python-alternative{background:#fafcfd}.code-grid{display:block}.note,.example,.core,.online-input,.contract{padding:12px 16px;background:#f3f7fa;border-left:4px solid #52738a;margin:16px 0}.sample-input,.output{background:#f8fafb}a{color:#174c79;text-underline-offset:3px}li{margin:7px 0}@media(max-width:700px){main{padding:14px}pre{padding:10px}th,td{padding:6px}}</style></head><body><main><p class=\"lead\">При броене не спираме след първото съвпадение: трябва да видим цялата структура. Ще разграничим наличие, брой и сума.</p><aside class=\"online-lab\" aria-label=\"Работа онлайн\"><p><strong>Основна работа:</strong> <a href=\"https://dotnetfiddle.net/\">C# — .NET Fiddle</a>. <strong>Алтернатива:</strong> <a href=\"https://www.programiz.com/python-programming/online-compiler/\">Python — Programiz</a>.</p><details><summary>Как да изпълниш пример</summary><p>Замени целия код в съответния редактор с примера за избрания език и натисни Run. В .NET Fiddle избери Language: C#, Project Type: Console, съвременна .NET версия и Auto Run: No. Примерите използват кратък C# запис; не ги вмъквай в предварителния Main. В Programiz използвай main.py и Output. При вход въвеждай всяка стойност в конзолата на отделен ред с Enter.</p></details></aside><p><strong>Цел:</strong> Да преброиш всички съвпадения, вместо да спреш при първото.</p><figure><img style=\"width:100%;height:auto\" alt=\"Елемент → Критерий → Брояч +1 → Краен брой\" src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/programming/assets/b8b1ac4ce5308afef4a9.svg\"><figcaption>Проследи основната връзка в темата.</figcaption></figure></main></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true
+        }
+      },
+      {
+        "id": "step-2",
+        "step_content": {
+          "type": "information",
+          "title": "Какво увеличаваме?",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><style>*{box-sizing:border-box}html{color-scheme:light}body{font-family:Arial,sans-serif;line-height:1.6;color:#202b33;background:#fff;margin:0}main{max-width:980px;margin:auto;padding:20px}p,li{overflow-wrap:anywhere}h2,h3{color:#183b56}h3{font-size:1.05rem}pre{padding:14px;background:#eef3f7;border:1px solid #d5e0e9;white-space:pre;overflow:auto;line-height:1.5;tab-size:4}code{font-family:Consolas,monospace}p code,li code{background:#edf2f5;padding:2px 4px}table{border-collapse:collapse;width:100%;margin:16px 0}th,td{border:1px solid #aebfca;padding:8px;text-align:left}th{background:#edf3f7}.table-scroll{overflow:auto}figure{margin:20px 0}figure img{display:block;width:100%;height:auto;min-width:0}figcaption{font-size:.92rem;color:#536576;margin-top:8px}details{border:1px solid #bbcbd5;padding:12px 15px;margin:18px 0}summary{cursor:pointer;color:#174c79}.python-alternative{background:#fafcfd}.code-grid{display:block}.note,.example,.core,.online-input,.contract{padding:12px 16px;background:#f3f7fa;border-left:4px solid #52738a;margin:16px 0}.sample-input,.output{background:#f8fafb}a{color:#174c79;text-underline-offset:3px}li{margin:7px 0}@media(max-width:700px){main{padding:14px}pre{padding:10px}th,td{padding:6px}}</style></head><body><main><p>Броячът започва от 0 и се увеличава с 1 при всяко изпълнено условие. Сумата би се увеличила със стойността на елемента. Флагът би пазил само дали има поне едно съвпадение. Тези резултати не са взаимозаменяеми.</p><h3>Брой стойности над въведен праг</h3><p>Строго над 5 е само 8. Повторените стойности се броят всяка поотделно, когато удовлетворяват условието.</p><div class=\"online-input\"><p><strong>Вход за този тест — по един ред:</strong></p><pre class=\"sample-input\">5</pre><p>След Run въведи редовете последователно в конзолата и натискай Enter. Ако програмата чака без съобщение, щракни след знака &gt; в .NET Fiddle; за Python използвай Output на Programiz. Показаните по-долу изходни редове не включват въведения от теб текст.</p></div><div class=\"code-grid main-language\"><div><h3>C#</h3><pre><code data-language=\"csharp\">using System;\n\nint[] values = new int[] { 0, 5, 8, 5, -1 };\nint threshold = int.Parse(Console.ReadLine() ?? \"\");\nint count = 0;\nforeach (int value in values)\n{\n    if (value &gt; threshold)\n    {\n        count = count + 1;\n    }\n}\nConsole.WriteLine(count);</code></pre></div></div><details class=\"python-alternative\"><summary>Алтернатива: Python</summary><pre><code data-language=\"python\">values = [0, 5, 8, 5, -1]\nthreshold = int(input())\ncount = 0\nfor value in values:\n    if value &gt; threshold:\n        count = count + 1\nprint(count)</code></pre></details><p><strong>Изход на програмата (Python и C#):</strong></p><pre class=\"output\">1</pre><div class=\"table-scroll\"><figure><img style=\"width:100%;height:auto\" alt=\"Таблица: Стойност | Строго над 5? | count след проверката; 0 | не | 0; 5 | не | 0; 8 | да | 1; 5 | не | 1; −1 | не | 1\" src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/programming/assets/212f0bbca4209995e024.svg\"><figcaption>Сравни данните по редове и колони.</figcaption></figure></div></main></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true
+        }
+      },
+      {
+        "id": "step-3",
+        "step_content": {
+          "type": "multiple_choice",
+          "title": "Различи трите обобщения",
+          "instruction": "<p>Кои съответствия са правилни?</p><p>Избери всички верни твърдения.</p>",
+          "instruction_format": "html",
+          "options": [
+            {
+              "id": "option-1",
+              "text": "Броячът започва от 0."
+            },
+            {
+              "id": "option-2",
+              "text": "При съвпадение броячът нараства с 1."
+            },
+            {
+              "id": "option-3",
+              "text": "Сумата би нараснала със стойността на елемента."
+            },
+            {
+              "id": "option-4",
+              "text": "Флагът пази дали има поне едно съвпадение."
+            },
+            {
+              "id": "option-5",
+              "text": "Броячът трябва да нараства със стойността на елемента."
+            },
+            {
+              "id": "option-6",
+              "text": "Флагът е равен на броя съвпадения."
+            }
+          ],
+          "correct_option_ids": [
+            "option-1",
+            "option-2",
+            "option-3",
+            "option-4"
+          ],
+          "feedback": "Наличие, брой и сума са различни резултати. Флагът е логически, броячът брои позиции, а сумата събира стойности."
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true
+        }
+      },
+      {
+        "id": "step-4",
+        "step_content": {
+          "type": "information",
+          "title": "Проверка на брояча",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><style>*{box-sizing:border-box}html{color-scheme:light}body{font-family:Arial,sans-serif;line-height:1.6;color:#202b33;background:#fff;margin:0}main{max-width:980px;margin:auto;padding:20px}p,li{overflow-wrap:anywhere}h2,h3{color:#183b56}h3{font-size:1.05rem}pre{padding:14px;background:#eef3f7;border:1px solid #d5e0e9;white-space:pre;overflow:auto;line-height:1.5;tab-size:4}code{font-family:Consolas,monospace}p code,li code{background:#edf2f5;padding:2px 4px}table{border-collapse:collapse;width:100%;margin:16px 0}th,td{border:1px solid #aebfca;padding:8px;text-align:left}th{background:#edf3f7}.table-scroll{overflow:auto}figure{margin:20px 0}figure img{display:block;width:100%;height:auto;min-width:0}figcaption{font-size:.92rem;color:#536576;margin-top:8px}details{border:1px solid #bbcbd5;padding:12px 15px;margin:18px 0}summary{cursor:pointer;color:#174c79}.python-alternative{background:#fafcfd}.code-grid{display:block}.note,.example,.core,.online-input,.contract{padding:12px 16px;background:#f3f7fa;border-left:4px solid #52738a;margin:16px 0}.sample-input,.output{background:#f8fafb}a{color:#174c79;text-underline-offset:3px}li{margin:7px 0}@media(max-width:700px){main{padding:14px}pre{padding:10px}th,td{padding:6px}}</style></head><body><main><p>След обработване на k елемента броячът е броят съвпадения сред тези k позиции. Той не може да е отрицателен или да надхвърля k. След края резултатът е между 0 и дължината включително.</p><p>За празна структура резултатът е 0. За структура, в която всички отговарят на условието, резултатът е нейната дължина. Това са полезни контролни случаи.</p><figure><img style=\"width:100%;height:auto\" alt=\"Опорни понятия: Проверка на брояча; След обработване на k елемента броячът е броят съвпадения сред тези k позиции. Той не може да е отрицателен или да надхвърля k. След края резултатът е…\" src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/programming/assets/d1453d45e1c157e00e00.svg\"><figcaption>Свържи опорните понятия с обяснението.</figcaption></figure></main></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true
+        }
+      },
+      {
+        "id": "step-5",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Може ли броячът да надскочи посетеното",
+          "instruction": "<p>В [0, 5, 8, 5, −1] броим стойностите строго над 5. След първите три позиции ученик е записал count = 4. Възможно ли е това? Какъв трябва да е броячът тогава и какъв е в края?</p>",
+          "instruction_format": "html",
+          "reference_answer": "<p>След три посетени позиции брояч 4 е невъзможен, защото всяка позиция може да добави най-много 1. От 0, 5, 8 само 8 е строго над 5, затова count = 1. След останалите 5 и −1 той остава 1. Крайният брой е между 0 и дължината включително.</p>"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true,
+          "ai_feedback": false,
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "step-6",
+        "step_content": {
+          "type": "information",
+          "title": "Нови критерии без нов алгоритъм",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><style>*{box-sizing:border-box}html{color-scheme:light}body{font-family:Arial,sans-serif;line-height:1.6;color:#202b33;background:#fff;margin:0}main{max-width:980px;margin:auto;padding:20px}p,li{overflow-wrap:anywhere}h2,h3{color:#183b56}h3{font-size:1.05rem}pre{padding:14px;background:#eef3f7;border:1px solid #d5e0e9;white-space:pre;overflow:auto;line-height:1.5;tab-size:4}code{font-family:Consolas,monospace}p code,li code{background:#edf2f5;padding:2px 4px}table{border-collapse:collapse;width:100%;margin:16px 0}th,td{border:1px solid #aebfca;padding:8px;text-align:left}th{background:#edf3f7}.table-scroll{overflow:auto}figure{margin:20px 0}figure img{display:block;width:100%;height:auto;min-width:0}figcaption{font-size:.92rem;color:#536576;margin-top:8px}details{border:1px solid #bbcbd5;padding:12px 15px;margin:18px 0}summary{cursor:pointer;color:#174c79}.python-alternative{background:#fafcfd}.code-grid{display:block}.note,.example,.core,.online-input,.contract{padding:12px 16px;background:#f3f7fa;border-left:4px solid #52738a;margin:16px 0}.sample-input,.output{background:#f8fafb}a{color:#174c79;text-underline-offset:3px}li{margin:7px 0}@media(max-width:700px){main{padding:14px}pre{padding:10px}th,td{padding:6px}}</style></head><body><main><p>За преброяване на нули смени условието с value == 0. За затворен интервал свържи двете сравнения с И. Началният брояч и начинът на увеличение остават същите.</p><p>Не използвай break след първия подходящ елемент. Това би отговорило само за наличие и броят няма да е пълен. Не нулирай count вътре в цикъла и не извеждай окончателен резултат преди края.</p><figure><img style=\"width:100%;height:auto\" alt=\"Опорни понятия: Нови критерии без нов алгоритъм; За преброяване на нули смени условието с value == 0. За затворен интервал свържи двете сравнения с И. Началният брояч и начинът на увеличение остават …\" src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/programming/assets/902c15536388903c5ba9.svg\"><figcaption>Свържи опорните понятия с обяснението.</figcaption></figure><details><summary>Справка за конструкциите</summary><p><a href=\"https://docs.python.org/3/tutorial/datastructures.html\">Python: официална документация</a> · <a href=\"https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/builtin-types/arrays\">C#: официална документация</a></p></details></main></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true
+        }
+      },
+      {
+        "id": "step-7",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Смени критерия, запази броенето",
+          "instruction": "<p>За [0, 5, 8, 5, −1] първо броим нулите, после стойностите поне 5. Запиши условието и очаквания брой във всеки случай. Кои две действия с count остават същите?</p>",
+          "instruction_format": "html",
+          "reference_answer": "<p>За нулите: value == 0, резултат 1. За поне 5: value &gt;= 5, резултат 3. И в двата случая count започва от 0 преди цикъла и нараства с 1 само при съвпадение. Продължаваме до края; break след първия успех няма да преброи всички позиции.</p>"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true,
+          "ai_feedback": false,
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "step-8",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Предвиди резултата",
+          "instruction": "<p>Работи на C#; ако избираш Python, използвай неговия вариант. Първо запиши очакването си, после провери.</p><p>За праг 5 в [0,5,8,5,−1] предвиди броя при &gt; и при &gt;=.</p>",
+          "instruction_format": "html",
+          "reference_answer": "<p>При праг 4 строго по-големи са 5, 8 и второто 5: броят е 3. Повторената стойност заема отделна позиция и се брои отново.</p>"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true,
+          "ai_feedback": false,
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "step-9",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Поправи решението",
+          "instruction": "<p>Работи на C#; ако избираш Python, използвай неговия вариант. Първо запиши очакването си, после провери.</p><p>За [0,5,8,5,−1] и праг 5 броят трябва да е 1. Този фрагмент получава 8. Поправи увеличението, като запазиш условието.</p><p><strong>Фрагмент с грешка — за поправяне:</strong></p><pre><code data-language=\"csharp\" data-example-intent=\"broken\">if (value &gt; threshold)\n{\n    count = count + value;\n}</code></pre><details class=\"python-alternative\"><summary>Алтернатива: Python</summary><pre><code data-language=\"python\" data-example-intent=\"broken\">if value &gt; threshold:\n    count = count + value</code></pre></details>",
+          "instruction_format": "html",
+          "reference_answer": "<p>Броим съвпадения, затова добавяме 1, не value. При праг 5 само стойността 8 съвпада: резултатът е 1, а не 8.</p><p><strong>C# — поправеният фрагмент:</strong></p><pre><code data-language=\"csharp\">if (value &gt; threshold)\n{\n    count = count + 1;\n}</code></pre><details><summary>Алтернатива: Python</summary><pre><code data-language=\"python\">if value &gt; threshold:\n    count = count + 1</code></pre></details>"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true,
+          "ai_feedback": false,
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "step-10",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Създай самостоятелно решение",
+          "instruction": "<p>Работи на C#; ако избираш Python, използвай неговия вариант. Първо запиши очакването си, после провери.</p><p>За [2,0,2,5,2] прочети търсена цяла стойност и изведи броя срещания. Не използвай готов метод за броене.</p><div class=\"contract\"><p><strong>Вход за проверка:</strong></p><pre>2</pre><p><strong>Очакван изход:</strong></p><pre>3</pre></div><p><strong>Самопроверка:</strong> обясни защо избраните действия решават задачата, сравни точния изход и добави поне един различен допустим случай. В задачите с конзолен вход извеждай само поисканите резултати.</p><p>Предай целия код в полето за отговор — основно на C# или на Python, ако избираш алтернативата. Добави резултата от проверката.</p>",
+          "instruction_format": "html",
+          "reference_answer": "<p>Посещаваме всички позиции и увеличаваме брояча за всяко равенство с търсената стойност. Не прекратяваме при първото срещане.</p><p><strong>C#:</strong></p><pre><code data-language=\"csharp\">using System;\nint[] values = new int[] { 2, 0, 2, 5, 2 };\nint target = int.Parse(Console.ReadLine() ?? &quot;&quot;);\nint count = 0;\nforeach (int value in values)\n{\n    if (value == target)\n    {\n        count = count + 1;\n    }\n}\nConsole.WriteLine(count);</code></pre><details><summary>Алтернатива: Python</summary><pre><code data-language=\"python\">values = [2, 0, 2, 5, 2]\ntarget = int(input())\ncount = 0\nfor value in values:\n    if value == target:\n        count = count + 1\nprint(count)</code></pre></details><p><strong>Самопроверка:</strong> Цел 2 → 3; 0 → 1; 9 → 0.</p>"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true,
+          "ai_feedback": false,
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "step-11",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Разшири и провери — задача 1",
+          "instruction": "<p>В [0, 5, 8, 5, −1] преброй стойностите поне 5. Запиши условието и кои позиции увеличават брояча.</p>",
+          "instruction_format": "html",
+          "reference_answer": "<p>Условието е value &gt;= 5. Подходящи са позиции 1, 2 и 3 със стойности 5, 8 и 5. Броячът е 3; двете срещания на 5 са две отделни позиции.</p>"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true,
+          "ai_feedback": false,
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "step-12",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Разшири и провери — задача 2",
+          "instruction": "<p>В [0, 5, 8, 5, −1] преброй нулите. Запиши условието и крайния брояч.</p>",
+          "instruction_format": "html",
+          "reference_answer": "<p>Условието е value == 0. Само индекс 0 удовлетворява критерия, затова резултатът е 1.</p>"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true,
+          "ai_feedback": false,
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "step-13",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Разшири и провери — задача 3",
+          "instruction": "<p>В [0, 5, 8, 5, −1] броим стойностите строго над threshold = 100. Какъв е резултатът и защо?</p>",
+          "instruction_format": "html",
+          "reference_answer": "<p>Няма стойност над 100. Броячът, започнал от 0, не се увеличава и резултатът е 0.</p>"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true,
+          "ai_feedback": false,
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "step-14",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Разшири и провери — задача 4",
+          "instruction": "<p>Защо две срещания на числото 5 могат да добавят две към брояча?</p>",
+          "instruction_format": "html",
+          "reference_answer": "<p>Броим позиции, които отговарят на условието, а не различни числови стойности.</p>"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true,
+          "ai_feedback": false,
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "step-15",
+        "step_content": {
+          "type": "information",
+          "title": "Какво да запомниш",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><style>*{box-sizing:border-box}html{color-scheme:light}body{font-family:Arial,sans-serif;line-height:1.6;color:#202b33;background:#fff;margin:0}main{max-width:980px;margin:auto;padding:20px}p,li{overflow-wrap:anywhere}h2,h3{color:#183b56}h3{font-size:1.05rem}pre{padding:14px;background:#eef3f7;border:1px solid #d5e0e9;white-space:pre;overflow:auto;line-height:1.5;tab-size:4}code{font-family:Consolas,monospace}p code,li code{background:#edf2f5;padding:2px 4px}table{border-collapse:collapse;width:100%;margin:16px 0}th,td{border:1px solid #aebfca;padding:8px;text-align:left}th{background:#edf3f7}.table-scroll{overflow:auto}figure{margin:20px 0}figure img{display:block;width:100%;height:auto;min-width:0}figcaption{font-size:.92rem;color:#536576;margin-top:8px}details{border:1px solid #bbcbd5;padding:12px 15px;margin:18px 0}summary{cursor:pointer;color:#174c79}.python-alternative{background:#fafcfd}.code-grid{display:block}.note,.example,.core,.online-input,.contract{padding:12px 16px;background:#f3f7fa;border-left:4px solid #52738a;margin:16px 0}.sample-input,.output{background:#f8fafb}a{color:#174c79;text-underline-offset:3px}li{margin:7px 0}@media(max-width:700px){main{padding:14px}pre{padding:10px}th,td{padding:6px}}</style></head><body><main><ol><li>Започни брояча от 0.</li><li>Увеличавай само при условие.</li><li>Повторенията се броят поотделно.</li><li>Наличие, брой и сума са различни.</li></ol><figure><img style=\"width:100%;height:auto\" alt=\"Елемент → Критерий → Брояч +1 → Краен брой\" src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/programming/assets/b8b1ac4ce5308afef4a9.svg\"><figcaption>Свържи наученото в една обща картина.</figcaption></figure></main></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true
+        }
+      }
+    ]
+  },
+  "mission_rules": {
+    "allow_back_navigation": true,
+    "show_progress_panel": true
+  }
+}

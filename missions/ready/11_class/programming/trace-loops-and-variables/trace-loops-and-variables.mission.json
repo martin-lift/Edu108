@@ -1,0 +1,263 @@
+{
+  "mission_version": 4,
+  "mission_id": "b99039fa-e435-4b06-bc7e-b031ce4369c1",
+  "next_mission_id": "29e32463-db19-4220-933d-8fd2635c69c7",
+  "mission_content": {
+    "title": "Проследяване на цикли и промяна на стойностите на променливите. Упражнение",
+    "description": "Учебна мисия с обяснения, конкретни проверки и предварително зададена обратна връзка. C# е основен език, Python е алтернатива.",
+    "class_name": "11. клас",
+    "subject": "Програмиране",
+    "category": "Основи на програмирането",
+    "lesson": "52. Проследяване на цикли и промяна на стойностите на променливите. Упражнение",
+    "content_format": "html",
+    "steps": [
+      {
+        "id": "step-1",
+        "step_content": {
+          "type": "information",
+          "title": "За какво е този урок?",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><style>*{box-sizing:border-box}html{color-scheme:light}body{font-family:Arial,sans-serif;line-height:1.6;color:#202b33;background:#fff;margin:0}main{max-width:980px;margin:auto;padding:20px}p,li{overflow-wrap:anywhere}h2,h3{color:#183b56}h3{font-size:1.05rem}pre{padding:14px;background:#eef3f7;border:1px solid #d5e0e9;white-space:pre;overflow:auto;line-height:1.5;tab-size:4}code{font-family:Consolas,monospace}p code,li code{background:#edf2f5;padding:2px 4px}table{border-collapse:collapse;width:100%;margin:16px 0}th,td{border:1px solid #aebfca;padding:8px;text-align:left}th{background:#edf3f7}.table-scroll{overflow:auto}figure{margin:20px 0}figure img{display:block;width:100%;height:auto;min-width:0}figcaption{font-size:.92rem;color:#536576;margin-top:8px}details{border:1px solid #bbcbd5;padding:12px 15px;margin:18px 0}summary{cursor:pointer;color:#174c79}.python-alternative{background:#fafcfd}.code-grid{display:block}.note,.example,.core,.online-input,.contract{padding:12px 16px;background:#f3f7fa;border-left:4px solid #52738a;margin:16px 0}.sample-input,.output{background:#f8fafb}a{color:#174c79;text-underline-offset:3px}li{margin:7px 0}@media(max-width:700px){main{padding:14px}pre{padding:10px}th,td{padding:6px}}</style></head><body><main><p class=\"lead\">Ще проследяваме стойностите по итерации, за да различим грешна граница, неправилна промяна и изтриване на натрупан резултат.</p><aside class=\"online-lab\" aria-label=\"Работа онлайн\"><p><strong>Основна работа:</strong> <a href=\"https://dotnetfiddle.net/\">C# — .NET Fiddle</a>. <strong>Алтернатива:</strong> <a href=\"https://www.programiz.com/python-programming/online-compiler/\">Python — Programiz</a>.</p><details><summary>Как да изпълниш пример</summary><p>Замени целия код в съответния редактор с примера за избрания език и натисни Run. В .NET Fiddle избери Language: C#, Project Type: Console, съвременна .NET версия и Auto Run: No. Примерите използват кратък C# запис; не ги вмъквай в предварителния Main. В Programiz използвай main.py и Output. При вход въвеждай всяка стойност в конзолата на отделен ред с Enter.</p></details></aside><p><strong>Цел:</strong> Да откриеш грешка чрез таблица на променливите.</p><figure><img style=\"width:100%;height:auto\" alt=\"Състояние → Проверка → Тяло → Нова стойност\" src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/programming/assets/e58c4da948135f8b94fa.svg\"><figcaption>Проследи основната връзка в темата.</figcaption></figure></main></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true
+        }
+      },
+      {
+        "id": "step-2",
+        "step_content": {
+          "type": "information",
+          "title": "Какво да записва таблицата?",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><style>*{box-sizing:border-box}html{color-scheme:light}body{font-family:Arial,sans-serif;line-height:1.6;color:#202b33;background:#fff;margin:0}main{max-width:980px;margin:auto;padding:20px}p,li{overflow-wrap:anywhere}h2,h3{color:#183b56}h3{font-size:1.05rem}pre{padding:14px;background:#eef3f7;border:1px solid #d5e0e9;white-space:pre;overflow:auto;line-height:1.5;tab-size:4}code{font-family:Consolas,monospace}p code,li code{background:#edf2f5;padding:2px 4px}table{border-collapse:collapse;width:100%;margin:16px 0}th,td{border:1px solid #aebfca;padding:8px;text-align:left}th{background:#edf3f7}.table-scroll{overflow:auto}figure{margin:20px 0}figure img{display:block;width:100%;height:auto;min-width:0}figcaption{font-size:.92rem;color:#536576;margin-top:8px}details{border:1px solid #bbcbd5;padding:12px 15px;margin:18px 0}summary{cursor:pointer;color:#174c79}.python-alternative{background:#fafcfd}.code-grid{display:block}.note,.example,.core,.online-input,.contract{padding:12px 16px;background:#f3f7fa;border-left:4px solid #52738a;margin:16px 0}.sample-input,.output{background:#f8fafb}a{color:#174c79;text-underline-offset:3px}li{margin:7px 0}@media(max-width:700px){main{padding:14px}pre{padding:10px}th,td{padding:6px}}</style></head><body><main><p>Запиши състоянието преди проверката, резултата от условието и стойностите след тялото. Не наричай последната невярна проверка итерация: тялото не се изпълнява при нея.</p><figure><img style=\"width:100%;height:auto\" alt=\"Опорни понятия: Какво да записва таблицата?; Запиши състоянието преди проверката, резултата от условието и стойностите след тялото. Не наричай последната невярна проверка итерация: тялото не се и…\" src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/programming/assets/b15678770303737a3abf.svg\"><figcaption>Свържи опорните понятия с обяснението.</figcaption></figure></main></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true
+        }
+      },
+      {
+        "id": "step-3",
+        "step_content": {
+          "type": "information",
+          "title": "Сума и краен брояч",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><style>*{box-sizing:border-box}html{color-scheme:light}body{font-family:Arial,sans-serif;line-height:1.6;color:#202b33;background:#fff;margin:0}main{max-width:980px;margin:auto;padding:20px}p,li{overflow-wrap:anywhere}h2,h3{color:#183b56}h3{font-size:1.05rem}pre{padding:14px;background:#eef3f7;border:1px solid #d5e0e9;white-space:pre;overflow:auto;line-height:1.5;tab-size:4}code{font-family:Consolas,monospace}p code,li code{background:#edf2f5;padding:2px 4px}table{border-collapse:collapse;width:100%;margin:16px 0}th,td{border:1px solid #aebfca;padding:8px;text-align:left}th{background:#edf3f7}.table-scroll{overflow:auto}figure{margin:20px 0}figure img{display:block;width:100%;height:auto;min-width:0}figcaption{font-size:.92rem;color:#536576;margin-top:8px}details{border:1px solid #bbcbd5;padding:12px 15px;margin:18px 0}summary{cursor:pointer;color:#174c79}.python-alternative{background:#fafcfd}.code-grid{display:block}.note,.example,.core,.online-input,.contract{padding:12px 16px;background:#f3f7fa;border-left:4px solid #52738a;margin:16px 0}.sample-input,.output{background:#f8fafb}a{color:#174c79;text-underline-offset:3px}li{margin:7px 0}@media(max-width:700px){main{padding:14px}pre{padding:10px}th,td{padding:6px}}</style></head><body><main><p>Първите три реда са междинни суми. Последният ред е стойността на i след приключване, а не последното число, добавено към сумата.</p><div class=\"code-grid main-language\"><div><h3>C#</h3><pre><code data-language=\"csharp\">using System;\n\nint i = 1;\nint total = 0;\nwhile (i &lt;= 3)\n{\n    total = total + i;\n    Console.WriteLine(total);\n    i = i + 1;\n}\nConsole.WriteLine(i);</code></pre></div></div><details class=\"python-alternative\"><summary>Алтернатива: Python</summary><pre><code data-language=\"python\">i = 1\ntotal = 0\nwhile i &lt;= 3:\n    total = total + i\n    print(total)\n    i = i + 1\nprint(i)</code></pre></details><p><strong>Изход на програмата (Python и C#):</strong></p><pre class=\"output\">1\n3\n6\n4</pre><figure><img style=\"width:100%;height:auto\" alt=\"Стойности в кода → Сума и краен брояч → Изход: 1 3 6 4\" src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/programming/assets/9c085c41aa79015e522b.svg\"><figcaption>Входът преминава през действията в програмата до показания изход.</figcaption></figure></main></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true
+        }
+      },
+      {
+        "id": "step-4",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Проследи конкретния вариант",
+          "instruction": "<p>Проследи този вариант, преди да го изпълниш. Запиши точните изходни редове и обясни кои промени или проверки ги получават.</p><p><strong>C#:</strong></p><pre><code data-language=\"csharp\">using System;\n\nint i = 0;\nint total = 0;\nwhile (i &lt;= 3)\n{\n    total = total + i;\n    Console.WriteLine(total);\n    i = i + 1;\n}\nConsole.WriteLine(i);</code></pre><details><summary>Алтернатива: Python</summary><pre><code data-language=\"python\">i = 0\ntotal = 0\nwhile i &lt;= 3:\n    total = total + i\n    print(total)\n    i = i + 1\nprint(i)</code></pre></details><p>Няма вход от клавиатурата.</p>",
+          "instruction_format": "html",
+          "reference_answer": "<p><strong>Очакван изход:</strong></p><pre>0\n1\n3\n6\n4</pre><p>При добавяне на 0 сумата остава 0, след това става 1, 3 и 6. След последната промяна i е 4; това е отделният последен изходен ред.</p>"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true,
+          "ai_feedback": false,
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "step-5",
+        "step_content": {
+          "type": "information",
+          "title": "Пълно проследяване",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><style>*{box-sizing:border-box}html{color-scheme:light}body{font-family:Arial,sans-serif;line-height:1.6;color:#202b33;background:#fff;margin:0}main{max-width:980px;margin:auto;padding:20px}p,li{overflow-wrap:anywhere}h2,h3{color:#183b56}h3{font-size:1.05rem}pre{padding:14px;background:#eef3f7;border:1px solid #d5e0e9;white-space:pre;overflow:auto;line-height:1.5;tab-size:4}code{font-family:Consolas,monospace}p code,li code{background:#edf2f5;padding:2px 4px}table{border-collapse:collapse;width:100%;margin:16px 0}th,td{border:1px solid #aebfca;padding:8px;text-align:left}th{background:#edf3f7}.table-scroll{overflow:auto}figure{margin:20px 0}figure img{display:block;width:100%;height:auto;min-width:0}figcaption{font-size:.92rem;color:#536576;margin-top:8px}details{border:1px solid #bbcbd5;padding:12px 15px;margin:18px 0}summary{cursor:pointer;color:#174c79}.python-alternative{background:#fafcfd}.code-grid{display:block}.note,.example,.core,.online-input,.contract{padding:12px 16px;background:#f3f7fa;border-left:4px solid #52738a;margin:16px 0}.sample-input,.output{background:#f8fafb}a{color:#174c79;text-underline-offset:3px}li{margin:7px 0}@media(max-width:700px){main{padding:14px}pre{padding:10px}th,td{padding:6px}}</style></head><body><main><div class=\"table-scroll\"><figure><img style=\"width:100%;height:auto\" alt=\"Таблица: i преди проверката | total преди | i &lt;= 3 | total след тялото | i след тялото; 1 | 0 | True | 1 | 2; 2 | 1 | True | 3 | 3; 3 | 3 | True | 6 | 4; 4 | 6 | False | Без промяна | Без промяна\" src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/programming/assets/715e064c71b603c53502.svg\"><figcaption>Сравни данните по редове и колони.</figcaption></figure></div><p>Има три итерации и четири проверки. След цикъла i е първата стойност, за която условието е невярно.</p><h3>Промяна на едно място</h3><p>Ако &lt;= 3 стане &lt; 3, ще добавим само 1 и 2. Ако увеличаването се премести преди добавянето, ще се добавят 2, 3 и 4. Ако нулирането на total се премести вътре, всяко повторение ще изтрие предишната сума.</p><p>За всяка такава промяна първо предвиди изхода с таблица, после провери изпълнението. Така различаваш грешно очакване от грешна програма.</p></main></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true
+        }
+      },
+      {
+        "id": "step-6",
+        "step_content": {
+          "type": "multiple_choice",
+          "title": "Раздели проверка и итерация",
+          "instruction": "<p>За таблицата с условие i &lt;= 3 кои твърдения са верни?</p><p>Избери всички верни твърдения.</p>",
+          "instruction_format": "html",
+          "options": [
+            {
+              "id": "option-1",
+              "text": "Тялото се изпълнява три пъти."
+            },
+            {
+              "id": "option-2",
+              "text": "Условието се проверява четири пъти."
+            },
+            {
+              "id": "option-3",
+              "text": "Последната невярна проверка не изпълнява тялото."
+            },
+            {
+              "id": "option-4",
+              "text": "Крайното i е 3."
+            },
+            {
+              "id": "option-5",
+              "text": "Крайната сума е 3."
+            },
+            {
+              "id": "option-6",
+              "text": "Невярната проверка увеличава total още веднъж."
+            }
+          ],
+          "correct_option_ids": [
+            "option-1",
+            "option-2",
+            "option-3"
+          ],
+          "feedback": "Тялото работи за i = 1, 2, 3. След това i = 4 и проверката е невярна. Сумата остава 6, а броячът — 4."
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true
+        }
+      },
+      {
+        "id": "step-7",
+        "step_content": {
+          "type": "information",
+          "title": "Сравнение с for",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><style>*{box-sizing:border-box}html{color-scheme:light}body{font-family:Arial,sans-serif;line-height:1.6;color:#202b33;background:#fff;margin:0}main{max-width:980px;margin:auto;padding:20px}p,li{overflow-wrap:anywhere}h2,h3{color:#183b56}h3{font-size:1.05rem}pre{padding:14px;background:#eef3f7;border:1px solid #d5e0e9;white-space:pre;overflow:auto;line-height:1.5;tab-size:4}code{font-family:Consolas,monospace}p code,li code{background:#edf2f5;padding:2px 4px}table{border-collapse:collapse;width:100%;margin:16px 0}th,td{border:1px solid #aebfca;padding:8px;text-align:left}th{background:#edf3f7}.table-scroll{overflow:auto}figure{margin:20px 0}figure img{display:block;width:100%;height:auto;min-width:0}figcaption{font-size:.92rem;color:#536576;margin-top:8px}details{border:1px solid #bbcbd5;padding:12px 15px;margin:18px 0}summary{cursor:pointer;color:#174c79}.python-alternative{background:#fafcfd}.code-grid{display:block}.note,.example,.core,.online-input,.contract{padding:12px 16px;background:#f3f7fa;border-left:4px solid #52738a;margin:16px 0}.sample-input,.output{background:#f8fafb}a{color:#174c79;text-underline-offset:3px}li{margin:7px 0}@media(max-width:700px){main{padding:14px}pre{padding:10px}th,td{padding:6px}}</style></head><body><main><p>Можем да натрупаме същата сума с range(1, 4) в Python и с брояч от 1 до 3 в C#. Но не пренасяме последния print(i) механично: в C# променлива, декларирана в for, не е достъпна след него. При сравняване гледай желания резултат, а не само сходния вид на редовете.</p><figure><img style=\"width:100%;height:auto\" alt=\"Опорни понятия: Сравнение с for; Можем да натрупаме същата сума с range(1, 4) в Python и с брояч от 1 до 3 в C#. Но не пренасяме последния print(i) механично: в C# променлива, деклари…\" src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/programming/assets/a127e0adad561d0fe92a.svg\"><figcaption>Свържи опорните понятия с обяснението.</figcaption></figure><details><summary>Справка за конструкциите</summary><p><a href=\"https://docs.python.org/3/tutorial/controlflow.html\">Python: официална документация</a> · <a href=\"https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/statements/iteration-statements\">C#: официална документация</a></p></details></main></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true
+        }
+      },
+      {
+        "id": "step-8",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Предвиди резултата",
+          "instruction": "<p>Проследи програмата на избрания език, без да я стартираш. Запиши всеки изходен ред и посочи кои са междинните суми и коя е крайната стойност на <code>i</code>.</p><p><strong>C#</strong></p><pre><code>int total = 0;\nint i = 1;\nwhile (i &lt; 3)\n{\n    total = total + i;\n    System.Console.WriteLine(total);\n    i = i + 1;\n}\nSystem.Console.WriteLine(i);</code></pre><details><summary>Алтернатива: Python</summary><pre><code>total = 0\ni = 1\nwhile i &lt; 3:\n    total = total + i\n    print(total)\n    i = i + 1\nprint(i)</code></pre></details>",
+          "instruction_format": "html",
+          "reference_answer": "<p>При i &lt; 3 тялото работи за i = 1 и i = 2. Междинните суми са 1 и 3. След цикъла i е 3, затова целият изход е 1, 3, 3 на отделни редове. Има две итерации и три проверки.</p>"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true,
+          "ai_feedback": false,
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "step-9",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Поправи решението",
+          "instruction": "<p>Работи на C#; ако избираш Python, използвай неговия вариант. Първо запиши очакването си, после провери.</p><p>Търсим натрупаните суми 1, 3, 6. Следният фрагмент показва 1, 2, 3. Премести едно начално задаване и проследи отново.</p><p><strong>Фрагмент с грешка — за поправяне:</strong></p><pre><code data-language=\"csharp\" data-example-intent=\"broken\">for (int i = 1; i &lt;= 3; i = i + 1)\n{\n    int total = 0;\n    total = total + i;\n    Console.WriteLine(total);\n}</code></pre><details class=\"python-alternative\"><summary>Алтернатива: Python</summary><pre><code data-language=\"python\" data-example-intent=\"broken\">for i in range(1, 4):\n    total = 0\n    total = total + i\n    print(total)</code></pre></details>",
+          "instruction_format": "html",
+          "reference_answer": "<p>Преместваме началното total = 0 преди цикъла. Получаваме последователно 1, 3, 6, защото всяка стъпка запазва предишната сума.</p><p><strong>C# — поправеният фрагмент:</strong></p><pre><code data-language=\"csharp\">int total = 0;\nfor (int i = 1; i &lt;= 3; i = i + 1)\n{\n    total = total + i;\n    Console.WriteLine(total);\n}</code></pre><details><summary>Алтернатива: Python</summary><pre><code data-language=\"python\">total = 0\nfor i in range(1, 4):\n    total = total + i\n    print(total)</code></pre></details>"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true,
+          "ai_feedback": false,
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "step-10",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Създай самостоятелно решение",
+          "instruction": "<p>Работи на C#; ако избираш Python, използвай неговия вариант. Първо запиши очакването си, после провери.</p><p>Прочети цяло n от 0 до 100. Намери сумата на целите числа от 1 до n с цикъл и изведи само крайната сума.</p><div class=\"contract\"><p><strong>Вход за проверка:</strong></p><pre>4</pre><p><strong>Очакван изход:</strong></p><pre>10</pre></div><p><strong>Самопроверка:</strong> обясни защо избраните действия решават задачата, сравни точния изход и добави поне един различен допустим случай. В задачите с конзолен вход извеждай само поисканите резултати.</p><p>Предай целия код в полето за отговор — основно на C# или на Python, ако избираш алтернативата. Добави резултата от проверката.</p>",
+          "instruction_format": "html",
+          "reference_answer": "<p>Сумата започва от 0 преди цикъла. Добавяме всяко число от 1 до n включително и извеждаме само крайния резултат.</p><p><strong>C#:</strong></p><pre><code data-language=\"csharp\">using System;\nint n = int.Parse(Console.ReadLine() ?? &quot;&quot;);\nint total = 0;\nfor (int i = 1; i &lt;= n; i = i + 1)\n{\n    total = total + i;\n}\nConsole.WriteLine(total);</code></pre><details><summary>Алтернатива: Python</summary><pre><code data-language=\"python\">n = int(input())\ntotal = 0\nfor i in range(1, n + 1):\n    total = total + i\nprint(total)</code></pre></details><p><strong>Самопроверка:</strong> 4 → 10; 0 → 0; 1 → 1. В тялото няма извеждане.</p>"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true,
+          "ai_feedback": false,
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "step-11",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Разшири и провери — задача 1",
+          "instruction": "<p>Колко проверки има при пет изпълнения на такъв while, който завършва с невярна проверка?</p>",
+          "instruction_format": "html",
+          "reference_answer": "<p>Шест проверки.</p>"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true,
+          "ai_feedback": false,
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "step-12",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Разшири и провери — задача 2",
+          "instruction": "<p>В while с начални total = 0 и i = 1, условие i &lt;= 3, преместваме i = i + 1 преди total = total + i. Запиши добавените числа и крайната сума.</p>",
+          "instruction_format": "html",
+          "reference_answer": "<p>Проверките започват с i = 1, 2 и 3, но увеличението в началото на тялото дава добавяни 2, 3 и 4. Сумата е 9. Това е различен ред на действията от първоначалното добавяне преди увеличението.</p>"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true,
+          "ai_feedback": false,
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "step-13",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Разшири и провери — задача 3",
+          "instruction": "<p>Къде трябва да е началното total = 0?</p>",
+          "instruction_format": "html",
+          "reference_answer": "<p>Преди цикъла, за да не изтрива натрупаното.</p>"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true,
+          "ai_feedback": false,
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "step-14",
+        "step_content": {
+          "type": "information",
+          "title": "Какво да запомниш",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><style>*{box-sizing:border-box}html{color-scheme:light}body{font-family:Arial,sans-serif;line-height:1.6;color:#202b33;background:#fff;margin:0}main{max-width:980px;margin:auto;padding:20px}p,li{overflow-wrap:anywhere}h2,h3{color:#183b56}h3{font-size:1.05rem}pre{padding:14px;background:#eef3f7;border:1px solid #d5e0e9;white-space:pre;overflow:auto;line-height:1.5;tab-size:4}code{font-family:Consolas,monospace}p code,li code{background:#edf2f5;padding:2px 4px}table{border-collapse:collapse;width:100%;margin:16px 0}th,td{border:1px solid #aebfca;padding:8px;text-align:left}th{background:#edf3f7}.table-scroll{overflow:auto}figure{margin:20px 0}figure img{display:block;width:100%;height:auto;min-width:0}figcaption{font-size:.92rem;color:#536576;margin-top:8px}details{border:1px solid #bbcbd5;padding:12px 15px;margin:18px 0}summary{cursor:pointer;color:#174c79}.python-alternative{background:#fafcfd}.code-grid{display:block}.note,.example,.core,.online-input,.contract{padding:12px 16px;background:#f3f7fa;border-left:4px solid #52738a;margin:16px 0}.sample-input,.output{background:#f8fafb}a{color:#174c79;text-underline-offset:3px}li{margin:7px 0}@media(max-width:700px){main{padding:14px}pre{padding:10px}th,td{padding:6px}}</style></head><body><main><ol><li>Записвай точния момент на стойността.</li><li>Проверките и итерациите имат различен брой.</li><li>Натрупването не се нулира в тялото.</li><li>Променяй по едно място при проверка.</li></ol><figure><img style=\"width:100%;height:auto\" alt=\"Състояние → Проверка → Тяло → Нова стойност\" src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/programming/assets/e58c4da948135f8b94fa.svg\"><figcaption>Свържи наученото в една обща картина.</figcaption></figure></main></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true
+        }
+      }
+    ]
+  },
+  "mission_rules": {
+    "allow_back_navigation": true,
+    "show_progress_panel": true
+  }
+}

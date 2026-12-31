@@ -1,0 +1,280 @@
+{
+  "mission_version": 4,
+  "mission_id": "7f0efba1-a6fa-4fcd-9920-0da94ea421f1",
+  "next_mission_id": "40541c94-cc13-4363-b5d7-d8acd9e713a3",
+  "mission_content": {
+    "title": "Обработка на списък с цени и наличности. Практическа задача",
+    "description": "Учебна мисия с обяснения, конкретни проверки и предварително зададена обратна връзка. C# е основен език, Python е алтернатива.",
+    "class_name": "11. клас",
+    "subject": "Програмиране",
+    "category": "Основи на програмирането",
+    "lesson": "67. Обработка на списък с цени и наличности. Практическа задача",
+    "content_format": "html",
+    "steps": [
+      {
+        "id": "step-1",
+        "step_content": {
+          "type": "information",
+          "title": "За какво е този урок?",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><style>*{box-sizing:border-box}html{color-scheme:light}body{font-family:Arial,sans-serif;line-height:1.6;color:#202b33;background:#fff;margin:0}main{max-width:980px;margin:auto;padding:20px}p,li{overflow-wrap:anywhere}h2,h3{color:#183b56}h3{font-size:1.05rem}pre{padding:14px;background:#eef3f7;border:1px solid #d5e0e9;white-space:pre;overflow:auto;line-height:1.5;tab-size:4}code{font-family:Consolas,monospace}p code,li code{background:#edf2f5;padding:2px 4px}table{border-collapse:collapse;width:100%;margin:16px 0}th,td{border:1px solid #aebfca;padding:8px;text-align:left}th{background:#edf3f7}.table-scroll{overflow:auto}figure{margin:20px 0}figure img{display:block;width:100%;height:auto;min-width:0}figcaption{font-size:.92rem;color:#536576;margin-top:8px}details{border:1px solid #bbcbd5;padding:12px 15px;margin:18px 0}summary{cursor:pointer;color:#174c79}.python-alternative{background:#fafcfd}.code-grid{display:block}.note,.example,.core,.online-input,.contract{padding:12px 16px;background:#f3f7fa;border-left:4px solid #52738a;margin:16px 0}.sample-input,.output{background:#f8fafb}a{color:#174c79;text-underline-offset:3px}li{margin:7px 0}@media(max-width:700px){main{padding:14px}pre{padding:10px}th,td{padding:6px}}</style></head><body><main><p class=\"lead\">Ще използваме няколко едномерни структури за различни данни на едни и същи стоки. Съответствието се определя от позицията.</p><aside class=\"online-lab\" aria-label=\"Работа онлайн\"><p><strong>Основна работа:</strong> <a href=\"https://dotnetfiddle.net/\">C# — .NET Fiddle</a>. <strong>Алтернатива:</strong> <a href=\"https://www.programiz.com/python-programming/online-compiler/\">Python — Programiz</a>.</p><details><summary>Как да изпълниш пример</summary><p>Замени целия код в съответния редактор с примера за избрания език и натисни Run. В .NET Fiddle избери Language: C#, Project Type: Console, съвременна .NET версия и Auto Run: No. Примерите използват кратък C# запис; не ги вмъквай в предварителния Main. В Programiz използвай main.py и Output. При вход въвеждай всяка стойност в конзолата на отделен ред с Enter.</p></details></aside><p><strong>Цел:</strong> Да свържеш име, цена и наличност чрез общ индекс.</p><figure><img style=\"width:100%;height:auto\" alt=\"Индекс → Име → Цена и наличност\" src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/programming/assets/b0257e3f784eb5635d00.svg\"><figcaption>Проследи основната връзка в темата.</figcaption></figure></main></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true
+        }
+      },
+      {
+        "id": "step-2",
+        "step_content": {
+          "type": "information",
+          "title": "Съответстващи индекси",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><style>*{box-sizing:border-box}html{color-scheme:light}body{font-family:Arial,sans-serif;line-height:1.6;color:#202b33;background:#fff;margin:0}main{max-width:980px;margin:auto;padding:20px}p,li{overflow-wrap:anywhere}h2,h3{color:#183b56}h3{font-size:1.05rem}pre{padding:14px;background:#eef3f7;border:1px solid #d5e0e9;white-space:pre;overflow:auto;line-height:1.5;tab-size:4}code{font-family:Consolas,monospace}p code,li code{background:#edf2f5;padding:2px 4px}table{border-collapse:collapse;width:100%;margin:16px 0}th,td{border:1px solid #aebfca;padding:8px;text-align:left}th{background:#edf3f7}.table-scroll{overflow:auto}figure{margin:20px 0}figure img{display:block;width:100%;height:auto;min-width:0}figcaption{font-size:.92rem;color:#536576;margin-top:8px}details{border:1px solid #bbcbd5;padding:12px 15px;margin:18px 0}summary{cursor:pointer;color:#174c79}.python-alternative{background:#fafcfd}.code-grid{display:block}.note,.example,.core,.online-input,.contract{padding:12px 16px;background:#f3f7fa;border-left:4px solid #52738a;margin:16px 0}.sample-input,.output{background:#f8fafb}a{color:#174c79;text-underline-offset:3px}li{margin:7px 0}@media(max-width:700px){main{padding:14px}pre{padding:10px}th,td{padding:6px}}</style></head><body><main><p><strong>Паралелни структури</strong> са поредици, при които един и същ индекс описва един обект. names[i] е името, prices[i] — единичната цена, stocks[i] — наличното количество на една и съща стока. Дължините трябва да съвпадат и редът трябва да е общ.</p><p>В C# string[] е масив от текстове, както int[] е масив от цели числа. В примера цените са цели парични единици, а наличностите — неотрицателни цели бройки.</p><div class=\"table-scroll\"><figure><img style=\"width:100%;height:auto\" alt=\"Таблица: Индекс | Име | Цена | Наличност; 0 | Тетрадка | 5 | 0; 1 | Папка | 8 | 2; 2 | Молив | 3 | 0\" src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/programming/assets/90815f1c54bfe769b091.svg\"><figcaption>Сравни данните по редове и колони.</figcaption></figure></div></main></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true
+        }
+      },
+      {
+        "id": "step-3",
+        "step_content": {
+          "type": "multiple_choice",
+          "title": "Запази една стока на един индекс",
+          "instruction": "<p>Кои твърдения описват паралелните структури?</p><p>Избери всички верни твърдения.</p>",
+          "instruction_format": "html",
+          "options": [
+            {
+              "id": "option-1",
+              "text": "Един индекс свързва име, цена и наличност на една стока."
+            },
+            {
+              "id": "option-2",
+              "text": "Дължините трябва да съвпадат."
+            },
+            {
+              "id": "option-3",
+              "text": "Редът трябва да описва едни и същи обекти."
+            },
+            {
+              "id": "option-4",
+              "text": "Подреждането само на имената пази съответствието с останалите масиви."
+            },
+            {
+              "id": "option-5",
+              "text": "names[i] и prices[i] трябва да описват различни стоки."
+            },
+            {
+              "id": "option-6",
+              "text": "Еднаквата дължина е достатъчна дори след разместване на само една структура."
+            }
+          ],
+          "correct_option_ids": [
+            "option-1",
+            "option-2",
+            "option-3"
+          ],
+          "feedback": "Съответствието се пази и по дължина, и по смисъл на позициите. Независимото разместване на една характеристика свързва грешни данни."
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true
+        }
+      },
+      {
+        "id": "step-4",
+        "step_content": {
+          "type": "information",
+          "title": "Намери изчерпаните стоки и стойността",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><style>*{box-sizing:border-box}html{color-scheme:light}body{font-family:Arial,sans-serif;line-height:1.6;color:#202b33;background:#fff;margin:0}main{max-width:980px;margin:auto;padding:20px}p,li{overflow-wrap:anywhere}h2,h3{color:#183b56}h3{font-size:1.05rem}pre{padding:14px;background:#eef3f7;border:1px solid #d5e0e9;white-space:pre;overflow:auto;line-height:1.5;tab-size:4}code{font-family:Consolas,monospace}p code,li code{background:#edf2f5;padding:2px 4px}table{border-collapse:collapse;width:100%;margin:16px 0}th,td{border:1px solid #aebfca;padding:8px;text-align:left}th{background:#edf3f7}.table-scroll{overflow:auto}figure{margin:20px 0}figure img{display:block;width:100%;height:auto;min-width:0}figcaption{font-size:.92rem;color:#536576;margin-top:8px}details{border:1px solid #bbcbd5;padding:12px 15px;margin:18px 0}summary{cursor:pointer;color:#174c79}.python-alternative{background:#fafcfd}.code-grid{display:block}.note,.example,.core,.online-input,.contract{padding:12px 16px;background:#f3f7fa;border-left:4px solid #52738a;margin:16px 0}.sample-input,.output{background:#f8fafb}a{color:#174c79;text-underline-offset:3px}li{margin:7px 0}@media(max-width:700px){main{padding:14px}pre{padding:10px}th,td{padding:6px}}</style></head><body><main><p>Първо проверяваме дължините. Изчерпаните стоки имат наличност 0. Общата стойност е сбор от цена по наличност; за малките учебни стойности резултатът се побира в int.</p><div class=\"code-grid main-language\"><div><h3>C#</h3><pre><code data-language=\"csharp\">using System;\n\nstring[] names = new string[]\n{\n    \"Тетрадка\", \"Папка\", \"Молив\"\n};\nint[] prices = new int[] { 5, 8, 3 };\nint[] stocks = new int[] { 0, 2, 0 };\nif ((names.Length != prices.Length)\n    || (names.Length != stocks.Length))\n{\n    Console.WriteLine(\"Различни дължини\");\n}\nelse\n{\n    int total = 0;\n    for (int i = 0; i &lt; names.Length; i = i + 1)\n    {\n        if (stocks[i] == 0)\n        {\n            Console.Write(names[i]);\n            Console.Write(\" \");\n            Console.WriteLine(prices[i]);\n        }\n        total = total + prices[i] * stocks[i];\n    }\n    Console.Write(\"Стойност: \");\n    Console.WriteLine(total);\n}</code></pre></div></div><details class=\"python-alternative\"><summary>Алтернатива: Python</summary><pre><code data-language=\"python\">names = [\"Тетрадка\", \"Папка\", \"Молив\"]\nprices = [5, 8, 3]\nstocks = [0, 2, 0]\nif (len(names) != len(prices)) or (len(names) != len(stocks)):\n    print(\"Различни дължини\")\nelse:\n    total = 0\n    for i in range(len(names)):\n        if stocks[i] == 0:\n            print(names[i], prices[i])\n        total = total + prices[i] * stocks[i]\n    print(\"Стойност:\", total)</code></pre></details><p><strong>Изход на програмата (Python и C#):</strong></p><pre class=\"output\">Тетрадка 5\nМолив 3\nСтойност: 16</pre><figure><img style=\"width:100%;height:auto\" alt=\"Стойности в кода → Намери изчерпаните стоки и стойността → Изход: Тетрадка 5 Молив 3 Стойност: 16\" src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/programming/assets/3b5aac76992289af033c.svg\"><figcaption>Входът преминава през действията в програмата до показания изход.</figcaption></figure></main></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true
+        }
+      },
+      {
+        "id": "step-5",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Проследи конкретния вариант",
+          "instruction": "<p>Проследи този вариант, преди да го изпълниш. Запиши точните изходни редове и обясни кои промени или проверки ги получават.</p><p><strong>C#:</strong></p><pre><code data-language=\"csharp\">using System;\n\nstring[] names = new string[]\n{\n    &quot;Тетрадка&quot;, &quot;Папка&quot;, &quot;Молив&quot;\n};\nint[] prices = new int[] { 5, 8, 3 };\nint[] stocks = new int[] { 0, 1, 1 };\nif ((names.Length != prices.Length)\n    || (names.Length != stocks.Length))\n{\n    Console.WriteLine(&quot;Различни дължини&quot;);\n}\nelse\n{\n    int total = 0;\n    for (int i = 0; i &lt; names.Length; i = i + 1)\n    {\n        if (stocks[i] == 0)\n        {\n            Console.Write(names[i]);\n            Console.Write(&quot; &quot;);\n            Console.WriteLine(prices[i]);\n        }\n        total = total + prices[i] * stocks[i];\n    }\n    Console.Write(&quot;Стойност: &quot;);\n    Console.WriteLine(total);\n}</code></pre><details><summary>Алтернатива: Python</summary><pre><code data-language=\"python\">names = [&quot;Тетрадка&quot;, &quot;Папка&quot;, &quot;Молив&quot;]\nprices = [5, 8, 3]\nstocks = [0, 1, 1]\nif (len(names) != len(prices)) or (len(names) != len(stocks)):\n    print(&quot;Различни дължини&quot;)\nelse:\n    total = 0\n    for i in range(len(names)):\n        if stocks[i] == 0:\n            print(names[i], prices[i])\n        total = total + prices[i] * stocks[i]\n    print(&quot;Стойност:&quot;, total)</code></pre></details><p>Няма вход от клавиатурата.</p>",
+          "instruction_format": "html",
+          "reference_answer": "<p><strong>Очакван изход:</strong></p><pre>Тетрадка 5\nСтойност: 11</pre><p>Само Тетрадка е с нулев запас, затова се показват името и цената ѝ. Общата стойност е 5 × 0 + 8 × 1 + 3 × 1 = 11.</p>"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true,
+          "ai_feedback": false,
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "step-6",
+        "step_content": {
+          "type": "information",
+          "title": "Защо еднаквите дължини не са достатъчни?",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><style>*{box-sizing:border-box}html{color-scheme:light}body{font-family:Arial,sans-serif;line-height:1.6;color:#202b33;background:#fff;margin:0}main{max-width:980px;margin:auto;padding:20px}p,li{overflow-wrap:anywhere}h2,h3{color:#183b56}h3{font-size:1.05rem}pre{padding:14px;background:#eef3f7;border:1px solid #d5e0e9;white-space:pre;overflow:auto;line-height:1.5;tab-size:4}code{font-family:Consolas,monospace}p code,li code{background:#edf2f5;padding:2px 4px}table{border-collapse:collapse;width:100%;margin:16px 0}th,td{border:1px solid #aebfca;padding:8px;text-align:left}th{background:#edf3f7}.table-scroll{overflow:auto}figure{margin:20px 0}figure img{display:block;width:100%;height:auto;min-width:0}figcaption{font-size:.92rem;color:#536576;margin-top:8px}details{border:1px solid #bbcbd5;padding:12px 15px;margin:18px 0}summary{cursor:pointer;color:#174c79}.python-alternative{background:#fafcfd}.code-grid{display:block}.note,.example,.core,.online-input,.contract{padding:12px 16px;background:#f3f7fa;border-left:4px solid #52738a;margin:16px 0}.sample-input,.output{background:#f8fafb}a{color:#174c79;text-underline-offset:3px}li{margin:7px 0}@media(max-width:700px){main{padding:14px}pre{padding:10px}th,td{padding:6px}}</style></head><body><main><p>Проверката предотвратява достъп извън края, но не доказва, че стоките са в еднакъв ред. Ако разменим само две имена, цените и наличностите вече ще бъдат приписани на други стоки. Трябва да пазим съответствието при всяка промяна.</p><figure><img style=\"width:100%;height:auto\" alt=\"Опорни понятия: Защо еднаквите дължини не са достатъчни?; Проверката предотвратява достъп извън края, но не доказва, че стоките са в еднакъв ред. Ако разменим само две имена, цените и наличностите вече ще бъд…\" src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/programming/assets/dd7cf84bdc1a7e3ac591.svg\"><figcaption>Свържи опорните понятия с обяснението.</figcaption></figure></main></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true
+        }
+      },
+      {
+        "id": "step-7",
+        "step_content": {
+          "type": "information",
+          "title": "Промяна и проверка",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><style>*{box-sizing:border-box}html{color-scheme:light}body{font-family:Arial,sans-serif;line-height:1.6;color:#202b33;background:#fff;margin:0}main{max-width:980px;margin:auto;padding:20px}p,li{overflow-wrap:anywhere}h2,h3{color:#183b56}h3{font-size:1.05rem}pre{padding:14px;background:#eef3f7;border:1px solid #d5e0e9;white-space:pre;overflow:auto;line-height:1.5;tab-size:4}code{font-family:Consolas,monospace}p code,li code{background:#edf2f5;padding:2px 4px}table{border-collapse:collapse;width:100%;margin:16px 0}th,td{border:1px solid #aebfca;padding:8px;text-align:left}th{background:#edf3f7}.table-scroll{overflow:auto}figure{margin:20px 0}figure img{display:block;width:100%;height:auto;min-width:0}figcaption{font-size:.92rem;color:#536576;margin-top:8px}details{border:1px solid #bbcbd5;padding:12px 15px;margin:18px 0}summary{cursor:pointer;color:#174c79}.python-alternative{background:#fafcfd}.code-grid{display:block}.note,.example,.core,.online-input,.contract{padding:12px 16px;background:#f3f7fa;border-left:4px solid #52738a;margin:16px 0}.sample-input,.output{background:#f8fafb}a{color:#174c79;text-underline-offset:3px}li{margin:7px 0}@media(max-width:700px){main{padding:14px}pre{padding:10px}th,td{padding:6px}}</style></head><body><main><p>Ако наличността на „Тетрадка“ стане 3, променяме stocks[0], а не цената. След това преизчисляваме общата стойност чрез ново обхождане. Няма автоматична връзка, която сама да обнови вече пресметнатия total.</p><p>Можем да приложим и съставен критерий, например цена до 5 и положителна наличност. Двете проверки трябва да използват един и същ индекс.</p><figure><img style=\"width:100%;height:auto\" alt=\"Опорни понятия: Промяна и проверка; Ако наличността на „Тетрадка“ стане 3, променяме stocks[0], а не цената. След това преизчисляваме общата стойност чрез ново обхождане. Няма автоматичн…\" src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/programming/assets/73feceb63f8ad0c4347f.svg\"><figcaption>Свържи опорните понятия с обяснението.</figcaption></figure><details><summary>Справка за конструкциите</summary><p><a href=\"https://docs.python.org/3/tutorial/datastructures.html\">Python: официална документация</a> · <a href=\"https://learn.microsoft.com/en-us/dotnet/csharp/language-reference/builtin-types/arrays\">C#: официална документация</a></p></details></main></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true
+        }
+      },
+      {
+        "id": "step-8",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Промени наличност, не цена",
+          "instruction": "<p>Имената са [Тетрадка, Папка, Молив], цените [5, 8, 3], наличностите [0, 2, 0]. Запасът от папки става 3. Кой елемент променяме и каква става общата стойност? Защо не променяме prices[1]?</p>",
+          "instruction_format": "html",
+          "reference_answer": "<p>Папка е на индекс 1, затова задаваме stocks[1] = 3. Цената остава 8. Общата стойност е 5 × 0 + 8 × 3 + 3 × 0 = 24. Промяна на prices[1] би означавала друга единична цена, а не нова наличност.</p>"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true,
+          "ai_feedback": false,
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "step-9",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Предвиди резултата",
+          "instruction": "<p>Дадени са три съответстващи си масива. Общата стойност на наличните стоки е сборът <code>prices[i] * stocks[i]</code> за всички позиции.</p><p><strong>C#</strong></p><pre><code>string[] names = { &quot;Тетрадка&quot;, &quot;Папка&quot;, &quot;Молив&quot; };\nint[] prices = { 5, 8, 3 };\nint[] stocks = { 0, 2, 0 };</code></pre><details><summary>Алтернатива: Python</summary><pre><code>names = [&quot;Тетрадка&quot;, &quot;Папка&quot;, &quot;Молив&quot;]\nprices = [5, 8, 3]\nstocks = [0, 2, 0]</code></pre></details><p>Ако само <code>stocks[0]</code> стане 3, предвиди новата обща стойност. Покажи трите произведения и техния сбор.</p>",
+          "instruction_format": "html",
+          "reference_answer": "<p>Началната стойност е 16. След stocks[0] = 3 добавяме 5 × 3 = 15 за тетрадките. Новата обща стойност е 31. Тетрадката вече не е изчерпана.</p>"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true,
+          "ai_feedback": false,
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "step-10",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Поправи решението",
+          "instruction": "<p>Работи на C#; ако избираш Python, използвай неговия вариант. Първо запиши очакването си, после провери.</p><p>При началните данни Тетрадка има цена 5 и запас 0, а Папка — цена 8 и запас 2. Разменени са само имената. Възстанови съответствието; обясни защо равните дължини не откриват тази грешка.</p><p><strong>Фрагмент с грешка — за поправяне:</strong></p><pre><code data-language=\"csharp\" data-example-intent=\"broken\">names[0] = \"Папка\";\nnames[1] = \"Тетрадка\";</code></pre><details class=\"python-alternative\"><summary>Алтернатива: Python</summary><pre><code data-language=\"python\" data-example-intent=\"broken\">names[0] = \"Папка\"\nnames[1] = \"Тетрадка\"</code></pre></details>",
+          "instruction_format": "html",
+          "reference_answer": "<p>Възстановяваме първоначалните имена на индексите им. Индекс 0 отново свързва Тетрадка, цена 5 и запас 0; индекс 1 — Папка, цена 8 и запас 2. Равната дължина не доказва правилно съответствие.</p><p><strong>C# — поправеният фрагмент:</strong></p><pre><code data-language=\"csharp\">names[0] = &quot;Тетрадка&quot;;\nnames[1] = &quot;Папка&quot;;</code></pre><details><summary>Алтернатива: Python</summary><pre><code data-language=\"python\">names[0] = &quot;Тетрадка&quot;\nnames[1] = &quot;Папка&quot;</code></pre></details>"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true,
+          "ai_feedback": false,
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "step-11",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Създай самостоятелно решение",
+          "instruction": "<p>Работи на C#; ако избираш Python, използвай неговия вариант. Първо запиши очакването си, после провери.</p><p>За имена [Лист,Плик,Химикал], цени [2,3,4] и наличности [5,0,2] изведи имената с нулев запас, след това общата стойност. Данните са зададени в програмата.</p><div class=\"contract\"><p><strong>Вход за проверка:</strong></p><pre>Няма вход</pre><p><strong>Очакван изход:</strong></p><pre>Плик\n18</pre></div><p><strong>Самопроверка:</strong> обясни защо избраните действия решават задачата, сравни точния изход и добави поне един различен допустим случай. В задачите с конзолен вход извеждай само поисканите резултати.</p><p>Предай целия код в полето за отговор — основно на C# или на Python, ако избираш алтернативата. Добави резултата от проверката.</p>",
+          "instruction_format": "html",
+          "reference_answer": "<p>Един индекс свързва трите характеристики. Изчерпан е Плик; общата стойност е 2 × 5 + 3 × 0 + 4 × 2 = 18.</p><p><strong>C#:</strong></p><pre><code data-language=\"csharp\">using System;\nstring[] names = new string[] { &quot;Лист&quot;, &quot;Плик&quot;, &quot;Химикал&quot; };\nint[] prices = new int[] { 2, 3, 4 };\nint[] stocks = new int[] { 5, 0, 2 };\nint total = 0;\nfor (int i = 0; i &lt; names.Length; i = i + 1)\n{\n    if (stocks[i] == 0) { Console.WriteLine(names[i]); }\n    total = total + prices[i] * stocks[i];\n}\nConsole.WriteLine(total);</code></pre><details><summary>Алтернатива: Python</summary><pre><code data-language=\"python\">names = [&quot;Лист&quot;, &quot;Плик&quot;, &quot;Химикал&quot;]\nprices = [2, 3, 4]\nstocks = [5, 0, 2]\ntotal = 0\nfor i in range(len(names)):\n    if stocks[i] == 0:\n        print(names[i])\n    total = total + prices[i] * stocks[i]\nprint(total)</code></pre></details><p><strong>Самопроверка:</strong> Изходът е Плик, после 18 на нов ред. Данните са зададени; няма конзолен вход.</p>"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true,
+          "ai_feedback": false,
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "step-13",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Разшири и провери — задача 2",
+          "instruction": "<p>names има 3 елемента, prices има 2, а stocks има 3. Какъв трябва да е резултатът от началната проверка, преди обхождане?</p>",
+          "instruction_format": "html",
+          "reference_answer": "<p>Дължините не съвпадат. Показва се „Различни дължини“ и клонът с общо обхождане не започва. Така не се достига до несъществуващ prices[2].</p>"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true,
+          "ai_feedback": false,
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "step-14",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Разшири и провери — задача 3",
+          "instruction": "<p>За имена [Тетрадка, Папка, Молив], цени [5, 8, 3] и наличности [0, 2, 0] изведи само стоките с положителна наличност и цена до 5 включително. Запиши общото условие и дали ще има изходни имена.</p>",
+          "instruction_format": "html",
+          "reference_answer": "<p>Общият критерий е stocks[i] &gt; 0 И prices[i] &lt;= 5. Тетрадка и Молив нямат наличност, а Папка струва 8. Няма подходящи стоки и няма изходни имена. В C# използваме &amp;&amp;, а в Python and.</p>"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true,
+          "ai_feedback": false,
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "step-15",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Разшири и провери — задача 4",
+          "instruction": "<p>Защо не бива да подреждаш само масива names?</p>",
+          "instruction_format": "html",
+          "reference_answer": "<p>Ще се наруши съответствието с цените и наличностите.</p>"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true,
+          "automatic_feedback": true,
+          "ai_feedback": false,
+          "allow_ai_hint": false
+        }
+      },
+      {
+        "id": "step-16",
+        "step_content": {
+          "type": "information",
+          "title": "Какво да запомниш",
+          "instruction": "<!doctype html><html lang=\"bg\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><style>*{box-sizing:border-box}html{color-scheme:light}body{font-family:Arial,sans-serif;line-height:1.6;color:#202b33;background:#fff;margin:0}main{max-width:980px;margin:auto;padding:20px}p,li{overflow-wrap:anywhere}h2,h3{color:#183b56}h3{font-size:1.05rem}pre{padding:14px;background:#eef3f7;border:1px solid #d5e0e9;white-space:pre;overflow:auto;line-height:1.5;tab-size:4}code{font-family:Consolas,monospace}p code,li code{background:#edf2f5;padding:2px 4px}table{border-collapse:collapse;width:100%;margin:16px 0}th,td{border:1px solid #aebfca;padding:8px;text-align:left}th{background:#edf3f7}.table-scroll{overflow:auto}figure{margin:20px 0}figure img{display:block;width:100%;height:auto;min-width:0}figcaption{font-size:.92rem;color:#536576;margin-top:8px}details{border:1px solid #bbcbd5;padding:12px 15px;margin:18px 0}summary{cursor:pointer;color:#174c79}.python-alternative{background:#fafcfd}.code-grid{display:block}.note,.example,.core,.online-input,.contract{padding:12px 16px;background:#f3f7fa;border-left:4px solid #52738a;margin:16px 0}.sample-input,.output{background:#f8fafb}a{color:#174c79;text-underline-offset:3px}li{margin:7px 0}@media(max-width:700px){main{padding:14px}pre{padding:10px}th,td{padding:6px}}</style></head><body><main><ol><li>Един индекс описва един обект.</li><li>Пази еднакви дължини.</li><li>Пази общ ред.</li><li>Променяй правилната характеристика.</li></ol><figure><img style=\"width:100%;height:auto\" alt=\"Индекс → Име → Цена и наличност\" src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/programming/assets/b0257e3f784eb5635d00.svg\"><figcaption>Свържи наученото в една обща картина.</figcaption></figure></main></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "time_limit_seconds": 0,
+          "send_progress": true
+        }
+      }
+    ]
+  },
+  "mission_rules": {
+    "allow_back_navigation": true,
+    "show_progress_panel": true
+  }
+}

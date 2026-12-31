@@ -149,9 +149,9 @@
         "step_content": {
           "type": "open_answer",
           "title": "Поправи решението",
-          "instruction": "<p>Работи на C#; ако избираш Python, използвай неговия вариант. Първо запиши очакването си, после провери.</p><p>Разгледай умишлено грешния фрагмент:</p><pre><code>switch (x)\n{\n    case 10: Console.WriteLine(\"Средно\"); break;\n    case 20: Console.WriteLine(\"Средно\"); break;\n    default: Console.WriteLine(\"Друго\"); break;\n}</code></pre><p>Всички числа от 10 до 20 включително трябва да са „Средно“. Провери x = 15. Замени избора с подходяща проверка за диапазон.</p>",
+          "instruction": "<p>Работи на C#; ако избираш Python, използвай неговия вариант. Първо запиши очакването си, после провери.</p><p>Разгледай умишлено грешния фрагмент:</p><p><strong>C#:</strong></p><pre><code>switch (x)\n{\n    case 10: Console.WriteLine(\"Средно\"); break;\n    case 20: Console.WriteLine(\"Средно\"); break;\n    default: Console.WriteLine(\"Друго\"); break;\n}</code></pre><p>Всички числа от 10 до 20 включително трябва да са „Средно“. Провери x = 15. Замени избора с подходяща проверка за диапазон.</p>",
           "instruction_format": "html",
-          "reference_answer": "<p>Конкретните case 10 и case 20 не покриват вътрешните стойности като 15. За диапазона използваме две сравнения с И.</p><pre><code data-language=\"csharp\">if ((x &gt;= 10) &amp;&amp; (x &lt;= 20))\n{\n    Console.WriteLine(&quot;Средно&quot;);\n}\nelse\n{\n    Console.WriteLine(&quot;Друго&quot;);\n}</code></pre><p>За 15 вече получаваме Средно. Границите 10 и 20 също се включват.</p>"
+          "reference_answer": "<p>Конкретните case 10 и case 20 не покриват вътрешните стойности като 15. За диапазона използваме две сравнения с И.</p><p><strong>C#:</strong></p><pre><code data-language=\"csharp\">if ((x &gt;= 10) &amp;&amp; (x &lt;= 20))\n{\n    Console.WriteLine(&quot;Средно&quot;);\n}\nelse\n{\n    Console.WriteLine(&quot;Друго&quot;);\n}</code></pre><p>За 15 вече получаваме Средно. Границите 10 и 20 също се включват.</p>"
         },
         "step_rules": {
           "time_limit_seconds": 0,

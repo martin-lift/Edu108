@@ -162,9 +162,9 @@
         "step_content": {
           "type": "open_answer",
           "title": "Поправи решението",
-          "instruction": "<p>Работи на C#; ако избираш Python, използвай неговия вариант. Първо запиши очакването си, после провери.</p><p>Разгледай умишлено грешния фрагмент:</p><pre><code>if (subtotal &gt;= 100)\n{\n    percent = 5;\n}\nelse if (subtotal &gt;= 500)\n{\n    percent = 10;\n}</code></pre><p>За сума 600 очакваме 10% и крайна сума 540.00. Какво избира фрагментът? Поправи последователността, после провери и 100.</p>",
+          "instruction": "<p>Работи на C#; ако избираш Python, използвай неговия вариант. Първо запиши очакването си, после провери.</p><p>Разгледай умишлено грешния фрагмент:</p><p><strong>C#:</strong></p><pre><code>if (subtotal &gt;= 100)\n{\n    percent = 5;\n}\nelse if (subtotal &gt;= 500)\n{\n    percent = 10;\n}</code></pre><p>За сума 600 очакваме 10% и крайна сума 540.00. Какво избира фрагментът? Поправи последователността, после провери и 100.</p>",
           "instruction_format": "html",
-          "reference_answer": "<p>При 600 първата проверка за поне 100 е вярна и погрешно се избира 5%. По-високият праг трябва да е първи.</p><pre><code data-language=\"csharp\">if (subtotal &gt;= 500) { percent = 10; }\nelse if (subtotal &gt;= 100) { percent = 5; }\nelse { percent = 0; }</code></pre><p>След поправката 600 получава 10% и крайна сума 540.00. При 100 процентът е 5.</p>"
+          "reference_answer": "<p>При 600 първата проверка за поне 100 е вярна и погрешно се избира 5%. По-високият праг трябва да е първи.</p><p><strong>C#:</strong></p><pre><code data-language=\"csharp\">if (subtotal &gt;= 500) { percent = 10; }\nelse if (subtotal &gt;= 100) { percent = 5; }\nelse { percent = 0; }</code></pre><p>След поправката 600 получава 10% и крайна сума 540.00. При 100 процентът е 5.</p>"
         },
         "step_rules": {
           "time_limit_seconds": 0,

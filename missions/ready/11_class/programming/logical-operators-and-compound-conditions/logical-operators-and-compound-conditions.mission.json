@@ -242,7 +242,7 @@
           "title": "Упражнения — задача 1",
           "instruction": "<p>Запиши в избрания език условие за x в затворения интервал [0, 100]. Провери −1, 0, 100 и 101.</p>",
           "instruction_format": "html",
-          "reference_answer": "<p>За затворения интервал [0,100] и двете граници се включват.</p><pre><code data-language=\"csharp\">bool inside = (x &gt;= 0) &amp;&amp; (x &lt;= 100);</code></pre><pre><code data-language=\"python\">inside = (x &gt;= 0) and (x &lt;= 100)</code></pre><p>За −1, 0, 100, 101 резултатите са False, True, True, False. За отворен интервал заменяме &gt;= и &lt;= със строги сравнения.</p>"
+          "reference_answer": "<p>За затворения интервал [0,100] и двете граници се включват.</p><p><strong>C#:</strong></p><pre><code data-language=\"csharp\">bool inside = (x &gt;= 0) &amp;&amp; (x &lt;= 100);</code></pre><p><strong>Python:</strong></p><pre><code data-language=\"python\">inside = (x &gt;= 0) and (x &lt;= 100)</code></pre><p>За −1, 0, 100, 101 резултатите са False, True, True, False. За отворен интервал заменяме &gt;= и &lt;= със строги сравнения.</p>"
         },
         "step_rules": {
           "time_limit_seconds": 0,

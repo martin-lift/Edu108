@@ -146,7 +146,7 @@
           "title": "Две действия в условния блок",
           "instruction": "<p>Трябва и двата надписа да се показват само при stock&lt;5. В този C# фрагмент вторият е извън блока. Поправи принадлежността му. Какво трябва да се изведе при stock=4 и при stock=6?</p><pre><code data-language=\"csharp\">if (stock &lt; 5)\n{\n    Console.WriteLine(&quot;Нисък запас&quot;);\n}\nConsole.WriteLine(&quot;Поръчай още&quot;);</code></pre>",
           "instruction_format": "html",
-          "reference_answer": "<p>Преместваме второто WriteLine преди затварящата фигурна скоба:</p><pre><code data-language=\"csharp\">if (stock &lt; 5)\n{\n    Console.WriteLine(&quot;Нисък запас&quot;);\n    Console.WriteLine(&quot;Поръчай още&quot;);\n}</code></pre><p>При 4 се показват двата надписа на отделни редове; при 6 няма изход от този фрагмент. В Python същата принадлежност се задава с еднакъв отстъп.</p>"
+          "reference_answer": "<p>Преместваме второто WriteLine преди затварящата фигурна скоба:</p><p><strong>C#:</strong></p><pre><code data-language=\"csharp\">if (stock &lt; 5)\n{\n    Console.WriteLine(&quot;Нисък запас&quot;);\n    Console.WriteLine(&quot;Поръчай още&quot;);\n}</code></pre><p>При 4 се показват двата надписа на отделни редове; при 6 няма изход от този фрагмент. В Python същата принадлежност се задава с еднакъв отстъп.</p>"
         },
         "step_rules": {
           "time_limit_seconds": 0,

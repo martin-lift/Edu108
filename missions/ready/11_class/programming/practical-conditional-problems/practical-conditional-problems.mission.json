@@ -161,9 +161,9 @@
         "step_content": {
           "type": "open_answer",
           "title": "Поправи решението",
-          "instruction": "<p>Работи на C#; ако избираш Python, използвай неговия вариант. Първо запиши очакването си, после провери.</p><p>Разгледай умишлено грешния фрагмент:</p><pre><code>int count = 4;\nConsole.WriteLine(count * 7);</code></pre><p>Правилото е „първите 3 по 10, останалите по 7“. При 4 бройки очакваме 37. Посочи кои бройки са таксувани неправилно и запиши правилната формула.</p>",
+          "instruction": "<p>Работи на C#; ако избираш Python, използвай неговия вариант. Първо запиши очакването си, после провери.</p><p>Разгледай умишлено грешния фрагмент:</p><p><strong>C#:</strong></p><pre><code>int count = 4;\nConsole.WriteLine(count * 7);</code></pre><p>Правилото е „първите 3 по 10, останалите по 7“. При 4 бройки очакваме 37. Посочи кои бройки са таксувани неправилно и запиши правилната формула.</p>",
           "instruction_format": "html",
-          "reference_answer": "<p>Фрагментът таксува и първите три бройки по 7. За count = 4 правилната сума е 3 × 10 + (4 − 3) × 7 = 37.</p><pre><code data-language=\"csharp\">int count = 4;\nint total = 3 * 10 + (count - 3) * 7;\nConsole.WriteLine(total);</code></pre><p>Тази формула се използва за клона count &gt; 3. Запазваме отделното правило за по-малък брой.</p>"
+          "reference_answer": "<p>Фрагментът таксува и първите три бройки по 7. За count = 4 правилната сума е 3 × 10 + (4 − 3) × 7 = 37.</p><p><strong>C#:</strong></p><pre><code data-language=\"csharp\">int count = 4;\nint total = 3 * 10 + (count - 3) * 7;\nConsole.WriteLine(total);</code></pre><p>Тази формула се използва за клона count &gt; 3. Запазваме отделното правило за по-малък брой.</p>"
         },
         "step_rules": {
           "time_limit_seconds": 0,

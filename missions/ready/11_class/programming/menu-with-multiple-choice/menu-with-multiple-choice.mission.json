@@ -178,9 +178,9 @@
         "step_content": {
           "type": "open_answer",
           "title": "Поправи решението",
-          "instruction": "<p>Работи на C#; ако избираш Python, използвай неговия вариант. Първо запиши очакването си, после провери.</p><p>Разгледай умишлено грешния фрагмент:</p><pre><code>Console.WriteLine(\"1 - Лице\");\nConsole.WriteLine(\"2 - Обиколка\");\nConsole.WriteLine(\"0 - Край\");\nswitch (choice)\n{\n    case 1: Console.WriteLine(a * b); break;\n    case 2: Console.WriteLine(2 * (a + b)); break;\n    case 3: Console.WriteLine(a + b); break;\n}</code></pre><p>За a = 3 и b = 5 избор 3 вече показва 8, но потребителят не вижда тази възможност. Допълни менюто и посочи тест, който проверява съответствието.</p>",
+          "instruction": "<p>Работи на C#; ако избираш Python, използвай неговия вариант. Първо запиши очакването си, после провери.</p><p>Разгледай умишлено грешния фрагмент:</p><p><strong>C#:</strong></p><pre><code>Console.WriteLine(\"1 - Лице\");\nConsole.WriteLine(\"2 - Обиколка\");\nConsole.WriteLine(\"0 - Край\");\nswitch (choice)\n{\n    case 1: Console.WriteLine(a * b); break;\n    case 2: Console.WriteLine(2 * (a + b)); break;\n    case 3: Console.WriteLine(a + b); break;\n}</code></pre><p>За a = 3 и b = 5 избор 3 вече показва 8, но потребителят не вижда тази възможност. Допълни менюто и посочи тест, който проверява съответствието.</p>",
           "instruction_format": "html",
-          "reference_answer": "<p>Добави видим надпис за съществуващия case 3, например:</p><pre><code data-language=\"csharp\">Console.WriteLine(&quot;3 - Сбор на страните&quot;);</code></pre><p>За a = 3, b = 5 и избор 3 очакваме 8. Така новият номер е и показан, и обработен. Проверяваме съответствието, а не само изчислението.</p>"
+          "reference_answer": "<p>Добави видим надпис за съществуващия case 3, например:</p><p><strong>C#:</strong></p><pre><code data-language=\"csharp\">Console.WriteLine(&quot;3 - Сбор на страните&quot;);</code></pre><p>За a = 3, b = 5 и избор 3 очакваме 8. Така новият номер е и показан, и обработен. Проверяваме съответствието, а не само изчислението.</p>"
         },
         "step_rules": {
           "time_limit_seconds": 0,

@@ -179,9 +179,9 @@
         "step_content": {
           "type": "open_answer",
           "title": "Поправи решението",
-          "instruction": "<p>Работи на C#; ако избираш Python, използвай неговия вариант. Първо запиши очакването си, после провери.</p><p>Разгледай умишлено грешния фрагмент:</p><pre><code>if (n &gt;= 10)\n{\n    Console.WriteLine(\"Средно\");\n}\nelse if (n &gt;= 20)\n{\n    Console.WriteLine(\"Голямо\");\n}</code></pre><p>За n = 20 очакваме „Голямо“. Проследи фрагмента, обясни защо този резултат не се достига и поправи веригата.</p>",
+          "instruction": "<p>Работи на C#; ако избираш Python, използвай неговия вариант. Първо запиши очакването си, после провери.</p><p>Разгледай умишлено грешния фрагмент:</p><p><strong>C#:</strong></p><pre><code>if (n &gt;= 10)\n{\n    Console.WriteLine(\"Средно\");\n}\nelse if (n &gt;= 20)\n{\n    Console.WriteLine(\"Голямо\");\n}</code></pre><p>За n = 20 очакваме „Голямо“. Проследи фрагмента, обясни защо този резултат не се достига и поправи веригата.</p>",
           "instruction_format": "html",
-          "reference_answer": "<p>Проверката n >= 10 приема и 20, затова вторият клон не се достига. Поставяме по-високия праг първи.</p><pre><code data-language=\"csharp\">if (n &gt;= 20)\n{\n    Console.WriteLine(&quot;Голямо&quot;);\n}\nelse if (n &gt;= 10)\n{\n    Console.WriteLine(&quot;Средно&quot;);\n}</code></pre><p>Провери 20 → Голямо и 10 → Средно. Това е поправка на показания фрагмент, без да добавяме други категории.</p>"
+          "reference_answer": "<p>Проверката n >= 10 приема и 20, затова вторият клон не се достига. Поставяме по-високия праг първи.</p><p><strong>C#:</strong></p><pre><code data-language=\"csharp\">if (n &gt;= 20)\n{\n    Console.WriteLine(&quot;Голямо&quot;);\n}\nelse if (n &gt;= 10)\n{\n    Console.WriteLine(&quot;Средно&quot;);\n}</code></pre><p>Провери 20 → Голямо и 10 → Средно. Това е поправка на показания фрагмент, без да добавяме други категории.</p>"
         },
         "step_rules": {
           "time_limit_seconds": 0,
@@ -230,7 +230,7 @@
         "step_content": {
           "type": "open_answer",
           "title": "Приложи в още ситуации — задача 2",
-          "instruction": "<p>Проследи фрагмента при a=−4 и b=−4. Кой клон се изпълнява и каква е стойността на maximum?</p><pre><code data-language=\"csharp\">int maximum;\nif (a &gt; b)\n{\n    maximum = a;\n}\nelse\n{\n    maximum = b;\n}</code></pre>",
+          "instruction": "<p>Проследи фрагмента при a=−4 и b=−4. Кой клон се изпълнява и каква е стойността на maximum?</p><p><strong>C#:</strong></p><pre><code data-language=\"csharp\">int maximum;\nif (a &gt; b)\n{\n    maximum = a;\n}\nelse\n{\n    maximum = b;\n}</code></pre>",
           "instruction_format": "html",
           "reference_answer": "<p>−4&gt;−4 е невярно. Избира се else и maximum получава b=−4. Равните входове дават същия максимум, независимо коя от двете равни стойности е запазена.</p>"
         },

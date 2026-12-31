@@ -1,8 +1,8 @@
 # Готови мисии по Програмиране — 11. клас
 
-72 мисии по реда на тематичното разпределение. C# е основният език, Python — алтернатива. Кодът се предава чрез отворени въпроси с предварително зададена обратна връзка. Самопроверките от уроците са преобразувани в задачи.
+72 мисии по реда на тематичното разпределение. C# е основният език, Python — алтернатива. Краткият код се предава чрез отворени въпроси с предварително зададена обратна връзка. Мисия 20 е концептуална и не изисква среда или предаване на код. Самопроверките от уроците са преобразувани в задачи.
 
-[Верига на мисиите](../../../../docs/mission-chains/programming.json) · [Проверка на курса](../../../../docs/mission-chains/programming-review.md) · [Педагогически принципи](../../../../docs/lesson-pedagogical-principles.md)
+[Верига на мисиите](../../../../docs/mission-chains/programming.json) · [Проверка на курса](../../../../docs/mission-chains/programming-review.md) · [Принципи за създаване на уроци](../../../../docs/lesson-creation-principles.md) · [Педагогически принципи](../../../../docs/lesson-pedagogical-principles.md)
 
 | № | Урок и папка | Директен JSON за Student108 | Стъпки |
 |---:|---|---|---:|
@@ -25,9 +25,9 @@
 | 17 | [Видове алгоритми (линейни, разклонени, циклични).](algorithm-types/README.md) | [JSON](https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/programming/algorithm-types/algorithm-types.mission.json) | 21 |
 | 18 | [Описване на алгоритмите чрез блок-схеми или псевдокод.](flowcharts-and-pseudocode/README.md) | [JSON](https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/programming/flowcharts-and-pseudocode/flowcharts-and-pseudocode.mission.json) | 21 |
 | 19 | [Създаване и изпълнение на блок-схеми със софтуер](flowcharts-with-software/README.md) | [JSON](https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/programming/flowcharts-with-software/flowcharts-with-software.mission.json) | 24 |
-| 20 | [Езици за програмиране. Компилатори и интерпретатори](programming-languages-compilers-interpreters/README.md) | [JSON](https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/programming/programming-languages-compilers-interpreters/programming-languages-compilers-interpreters.mission.json) | 31 |
-| 21 | [Среда за разработка. Създаване, записване и изпълнение на програма](development-environment-first-program/README.md) | [JSON](https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/programming/development-environment-first-program/development-environment-first-program.mission.json) | 15 |
-| 22 | [Структура на проста програма. Извеждане на данни](simple-program-structure-and-output/README.md) | [JSON](https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/programming/simple-program-structure-and-output/simple-program-structure-and-output.mission.json) | 18 |
+| 20 | [Езици за програмиране. Компилатори и интерпретатори](programming-languages-compilers-interpreters/README.md) | [JSON](https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/programming/programming-languages-compilers-interpreters/programming-languages-compilers-interpreters.mission.json) | 33 |
+| 21 | [Среда за разработка. Създаване, записване и изпълнение на програма](development-environment-first-program/README.md) | [JSON](https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/programming/development-environment-first-program/development-environment-first-program.mission.json) | 17 |
+| 22 | [Структура на проста програма. Извеждане на данни](simple-program-structure-and-output/README.md) | [JSON](https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/programming/simple-program-structure-and-output/simple-program-structure-and-output.mission.json) | 21 |
 | 23 | [Променливи. Правила за именуване и присвояване на стойности](variables-names-and-assignment/README.md) | [JSON](https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/programming/variables-names-and-assignment/variables-names-and-assignment.mission.json) | 17 |
 | 24 | [Типове данни. Числа, текст и логически стойности](data-types-numbers-text-booleans/README.md) | [JSON](https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/programming/data-types-numbers-text-booleans/data-types-numbers-text-booleans.mission.json) | 13 |
 | 25 | [Въвеждане на данни и преобразуване на типове](input-and-type-conversion/README.md) | [JSON](https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/programming/input-and-type-conversion/input-and-type-conversion.mission.json) | 15 |

@@ -149,7 +149,7 @@
         "step_content": {
           "type": "open_answer",
           "title": "Поправи решението",
-          "instruction": "<p>Работи на C#; ако избираш Python, използвай неговия вариант. Първо запиши очакването си, после провери.</p><p>Разгледай умишлено грешния фрагмент:</p><pre><code>int a = 4;\nint b = 4;\nint c = 5;\ndouble average = (a + b + c) / 3;</code></pre><p>Очакваме средно 4.33 при показване с два дробни знака. Кое действие губи дробната част? Поправи израза и провери отново.</p>",
+          "instruction": "<p>Работи на C#; ако избираш Python, използвай неговия вариант. Първо запиши очакването си, после провери.</p><p>Разгледай умишлено грешния фрагмент:</p><p><strong>C#:</strong></p><pre><code>int a = 4;\nint b = 4;\nint c = 5;\ndouble average = (a + b + c) / 3;</code></pre><p>Очакваме средно 4.33 при показване с два дробни знака. Кое действие губи дробната част? Поправи израза и провери отново.</p>",
           "instruction_format": "html",
           "reference_answer": "<p>Сборът 4 + 4 + 5 е 13. В C# делението на два int първо дава 4; присвояването към double не връща дробната част.</p><h3>Пример на C#</h3><pre><code data-language=\"csharp\">using System;\nusing System.Globalization;\nint a = 4;\nint b = 4;\nint c = 5;\ndouble average = (a + b + c) / 3.0;\nConsole.WriteLine(average.ToString(&quot;F2&quot;, CultureInfo.InvariantCulture));</code></pre><h3>Python алтернатива</h3><pre><code data-language=\"python\">a = 4\nb = 4\nc = 5\naverage = (a + b + c) / 3\nprint(format(average, &quot;.2f&quot;))</code></pre><p><strong>Самопроверка:</strong> Очакваният изход е 4.33. В C# поне един операнд на делението трябва да е дробен.</p>"
         },

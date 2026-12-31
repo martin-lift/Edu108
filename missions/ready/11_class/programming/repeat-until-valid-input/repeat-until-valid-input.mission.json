@@ -209,9 +209,9 @@
         "step_content": {
           "type": "open_answer",
           "title": "Поправи преди изпълнение",
-          "instruction": "<p>В тялото по-долу няма ново прочитане. Добави го, за да се променя условието:</p><pre><code data-language=\"csharp\">while (n &lt;= 0)\n{\n    Console.WriteLine(\"Опитай отново\");\n}</code></pre>",
+          "instruction": "<p>В тялото по-долу няма ново прочитане. Добави го, за да се променя условието:</p><p><strong>C#:</strong></p><pre><code data-language=\"csharp\">while (n &lt;= 0)\n{\n    Console.WriteLine(\"Опитай отново\");\n}</code></pre>",
           "instruction_format": "html",
-          "reference_answer": "<p>Добави ново прочитане и преобразуване в n вътре в тялото. Този първи вариант приема само коректни целочислени записи:</p><pre><code data-language=\"csharp\">while (n &lt;= 0)\n{\n    Console.WriteLine(&quot;Опитай отново&quot;);\n    n = int.Parse(Console.ReadLine() ?? &quot;&quot;);\n}</code></pre><details><summary>Алтернатива: Python</summary><pre><code data-language=\"python\">while n &lt;= 0:\n    print(&quot;Опитай отново&quot;)\n    n = int(input())</code></pre></details><p>За 0, −2, 3 новото прочитане позволява условието да стане невярно. Без него се проверява една и съща неподходяща стойност.</p>"
+          "reference_answer": "<p>Добави ново прочитане и преобразуване в n вътре в тялото. Този първи вариант приема само коректни целочислени записи:</p><p><strong>C#:</strong></p><pre><code data-language=\"csharp\">while (n &lt;= 0)\n{\n    Console.WriteLine(&quot;Опитай отново&quot;);\n    n = int.Parse(Console.ReadLine() ?? &quot;&quot;);\n}</code></pre><details><summary>Алтернатива: Python</summary><pre><code data-language=\"python\">while n &lt;= 0:\n    print(&quot;Опитай отново&quot;)\n    n = int(input())</code></pre></details><p>За 0, −2, 3 новото прочитане позволява условието да стане невярно. Без него се проверява една и съща неподходяща стойност.</p>"
         },
         "step_rules": {
           "time_limit_seconds": 0,

@@ -1,0 +1,273 @@
+{
+  "mission_version": 4,
+  "mission_id": "8ae3d210-0d06-4c6f-b4d9-4269f9b62b16",
+  "next_mission_id": "e1f13b10-d32a-4345-b9f8-5dc8ba5f300f",
+  "mission_content": {
+    "title": "Бързодействие — измерване и намаляване на времето за зареждане",
+    "description": "Понятия, проверими примери и практическа работа по темата.",
+    "class_name": "11 а",
+    "subject": "Уеб дизайн - разширена подготовка",
+    "category": "Стандартен урок",
+    "lesson": "Бързодействие — измерване и намаляване на времето за зареждане",
+    "content_format": "html",
+    "steps": [
+      {
+        "id": "step-001",
+        "step_content": {
+          "type": "information",
+          "title": "За какво е този урок?",
+          "instruction": "<!DOCTYPE html><html lang=\"bg\"><head><meta charset=\"utf-8\"><style>body{font-family:Arial,\"DejaVu Sans\",sans-serif;line-height:1.55;color:#172b4d;margin:0;padding:16px;background:#fff}p,li{max-width:85ch}a{color:#174ea6;text-decoration:underline}h2,h3,h4{color:#174ea6}pre{padding:14px;background:#eef3fa;border-left:4px solid #174ea6;white-space:pre-wrap;overflow-wrap:anywhere}code{font-family:Consolas,\"DejaVu Sans Mono\",monospace}img,svg,video{max-width:100%;height:auto}figure{margin:18px 0;padding:10px;background:#f3f6fb;border-radius:10px}figcaption{font-size:.92em;color:#3b4b66}table{border-collapse:collapse;max-width:100%;width:100%;table-layout:fixed}td,th{border:1px solid #ccd7e8;padding:8px;overflow-wrap:anywhere;vertical-align:top}th{background:#e8effa}details{padding:10px;background:#f3f6fb}blockquote,.note{border-left:4px solid #14a38b;padding:8px 14px;background:#f0faf7}.answer-note{border-left:4px solid #d59a13;padding:10px;background:#fff8e4}</style></head><body><p>Темата обхваща проверка с инструментите на браузъра, размер и брой ресурси, оптимизирани изображения и отложено зареждане.</p><figure><img src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/web-design-assets/web-design-extended/26-website-performance.svg\" alt=\"Наблюдение → Поправка → Повторна проверка\" width=\"800\"><figcaption>Наблюдение → Поправка → Повторна проверка</figcaption></figure><p>Сравнение преди и след промяна.</p></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "allow_ai_hint": false,
+          "ai_feedback": false,
+          "allow_browser": true
+        }
+      },
+      {
+        "id": "step-002",
+        "step_content": {
+          "type": "information",
+          "title": "Кратка опора за работата",
+          "instruction": "<!DOCTYPE html><html lang=\"bg\"><head><meta charset=\"utf-8\"><style>body{font-family:Arial,\"DejaVu Sans\",sans-serif;line-height:1.55;color:#172b4d;margin:0;padding:16px;background:#fff}p,li{max-width:85ch}a{color:#174ea6;text-decoration:underline}h2,h3,h4{color:#174ea6}pre{padding:14px;background:#eef3fa;border-left:4px solid #174ea6;white-space:pre-wrap;overflow-wrap:anywhere}code{font-family:Consolas,\"DejaVu Sans Mono\",monospace}img,svg,video{max-width:100%;height:auto}figure{margin:18px 0;padding:10px;background:#f3f6fb;border-radius:10px}figcaption{font-size:.92em;color:#3b4b66}table{border-collapse:collapse;max-width:100%;width:100%;table-layout:fixed}td,th{border:1px solid #ccd7e8;padding:8px;overflow-wrap:anywhere;vertical-align:top}th{background:#e8effa}details{padding:10px;background:#f3f6fb}blockquote,.note{border-left:4px solid #14a38b;padding:8px 14px;background:#f0faf7}.answer-note{border-left:4px solid #d59a13;padding:10px;background:#fff8e4}</style></head><body><p>Проверимото изискване описва наблюдаем резултат. Валидаторът проверява правила на кода; потребителският тест проверява изпълнение на задача. Публикуването прави подготвените файлове достъпни през адрес. Редакцията в инструментите на браузъра е временна, докато не я запишем в изходния файл.</p><p><strong>Пример:</strong> Например валидаторът открива незатворен HTML елемент. След поправка кодът се проверява пак. Отделно посетител трябва да намери графика чрез менюто. Успешна проверка на синтаксиса не доказва лесна навигация. Ако поправката е направена само в инструментите на браузъра, тя се пренася и в изходния файл.</p><figure><img src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/web-design-assets/quality.svg\" alt=\"Наблюдение → Поправка → Повторна проверка\" width=\"800\"><figcaption>Наблюдение → Поправка → Повторна проверка</figcaption></figure></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "allow_ai_hint": false,
+          "ai_feedback": false,
+          "allow_browser": true
+        }
+      },
+      {
+        "id": "step-003",
+        "step_content": {
+          "type": "multiple_choice",
+          "title": "Проверка на понятията",
+          "instruction": "<!DOCTYPE html><html lang=\"bg\"><head><meta charset=\"utf-8\"><style>body{font-family:Arial,\"DejaVu Sans\",sans-serif;line-height:1.55;color:#172b4d;margin:0;padding:16px;background:#fff}p,li{max-width:85ch}a{color:#174ea6;text-decoration:underline}h2,h3,h4{color:#174ea6}pre{padding:14px;background:#eef3fa;border-left:4px solid #174ea6;white-space:pre-wrap;overflow-wrap:anywhere}code{font-family:Consolas,\"DejaVu Sans Mono\",monospace}img,svg,video{max-width:100%;height:auto}figure{margin:18px 0;padding:10px;background:#f3f6fb;border-radius:10px}figcaption{font-size:.92em;color:#3b4b66}table{border-collapse:collapse;max-width:100%;width:100%;table-layout:fixed}td,th{border:1px solid #ccd7e8;padding:8px;overflow-wrap:anywhere;vertical-align:top}th{background:#e8effa}details{padding:10px;background:#f3f6fb}blockquote,.note{border-left:4px solid #14a38b;padding:8px 14px;background:#f0faf7}.answer-note{border-left:4px solid #d59a13;padding:10px;background:#fff8e4}</style></head><body><p>Кои действия дават надеждна проверка на резултата?</p><p>Отбележете всички верни твърдения.</p></body></html>",
+          "instruction_format": "html",
+          "options": [
+            {
+              "id": "answer-1",
+              "text": "Изискването описва наблюдаем резултат."
+            },
+            {
+              "id": "answer-2",
+              "text": "Валидаторът проверява правила на кода."
+            },
+            {
+              "id": "answer-3",
+              "text": "Потребителският тест проверява изпълнение на задача."
+            },
+            {
+              "id": "answer-4",
+              "text": "Редакция само в инструментите на браузъра винаги се записва в оригиналния файл."
+            },
+            {
+              "id": "answer-5",
+              "text": "След поправка повторна проверка никога не е необходима."
+            },
+            {
+              "id": "answer-6",
+              "text": "Липсата на синтактични грешки доказва удобство за всеки посетител."
+            }
+          ],
+          "correct_option_ids": [
+            "answer-1",
+            "answer-2",
+            "answer-3"
+          ],
+          "feedback": "Различните проверки имат различен обхват. Валидаторът не замества потребителския тест. Поправката трябва да бъде записана в източника и проверена повторно."
+        },
+        "step_rules": {
+          "allow_ai_hint": false,
+          "ai_feedback": false,
+          "allow_browser": true,
+          "automatic_feedback": true
+        }
+      },
+      {
+        "id": "step-004",
+        "step_content": {
+          "type": "information",
+          "title": "Учебен пример за работа",
+          "instruction": "<!DOCTYPE html><html lang=\"bg\"><head><meta charset=\"utf-8\"><style>body{font-family:Arial,\"DejaVu Sans\",sans-serif;line-height:1.55;color:#172b4d;margin:0;padding:16px;background:#fff}p,li{max-width:85ch}a{color:#174ea6;text-decoration:underline}h2,h3,h4{color:#174ea6}pre{padding:14px;background:#eef3fa;border-left:4px solid #174ea6;white-space:pre-wrap;overflow-wrap:anywhere}code{font-family:Consolas,\"DejaVu Sans Mono\",monospace}img,svg,video{max-width:100%;height:auto}figure{margin:18px 0;padding:10px;background:#f3f6fb;border-radius:10px}figcaption{font-size:.92em;color:#3b4b66}table{border-collapse:collapse;max-width:100%;width:100%;table-layout:fixed}td,th{border:1px solid #ccd7e8;padding:8px;overflow-wrap:anywhere;vertical-align:top}th{background:#e8effa}details{padding:10px;background:#f3f6fb}blockquote,.note{border-left:4px solid #14a38b;padding:8px 14px;background:#f0faf7}.answer-note{border-left:4px solid #d59a13;padding:10px;background:#fff8e4}</style></head><body><p>Използвайте собствените файлове или <a href=\"https://martin-lift.github.io/108/web-design-resources/candidate-drivers/index.html\">отворете примерния сайт</a>. <a href=\"https://martin-lift.github.io/108/web-design-resources/candidate-drivers.zip\" download>Изтеглете четирите страници, CSS (Cascading Style Sheets) и JavaScript</a>, разархивирайте папката и отворете index.html. Запазвайте промените в свое работно копие.</p><figure><img src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/web-design-assets/quality.svg\" alt=\"Наблюдение → Поправка → Повторна проверка\" width=\"800\"><figcaption>Наблюдение → Поправка → Повторна проверка</figcaption></figure></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "allow_ai_hint": false,
+          "ai_feedback": false,
+          "allow_browser": true
+        }
+      },
+      {
+        "id": "step-005",
+        "step_content": {
+          "type": "information",
+          "title": "Какво измерваме?",
+          "instruction": "<!DOCTYPE html><html lang=\"bg\"><head><meta charset=\"utf-8\"><style>body{font-family:Arial,\"DejaVu Sans\",sans-serif;line-height:1.55;color:#172b4d;margin:0;padding:16px;background:#fff}p,li{max-width:85ch}a{color:#174ea6;text-decoration:underline}h2,h3,h4{color:#174ea6}pre{padding:14px;background:#eef3fa;border-left:4px solid #174ea6;white-space:pre-wrap;overflow-wrap:anywhere}code{font-family:Consolas,\"DejaVu Sans Mono\",monospace}img,svg,video{max-width:100%;height:auto}figure{margin:18px 0;padding:10px;background:#f3f6fb;border-radius:10px}figcaption{font-size:.92em;color:#3b4b66}table{border-collapse:collapse;max-width:100%;width:100%;table-layout:fixed}td,th{border:1px solid #ccd7e8;padding:8px;overflow-wrap:anywhere;vertical-align:top}th{background:#e8effa}details{padding:10px;background:#f3f6fb}blockquote,.note{border-left:4px solid #14a38b;padding:8px 14px;background:#f0faf7}.answer-note{border-left:4px solid #d59a13;padding:10px;background:#fff8e4}</style></head><body><p>Страницата може да получи първия си текст бързо, но важната снимка да се появи късно или бутонът да реагира бавно. Затова един общ надпис „готово“ не описва цялото преживяване. Изберете конкретна проверка: обем на изображение, време на заявка или момент, в който основното съдържание се вижда.</p><p>Сравнявайте еднакъв адрес, браузър, размер на прозореца и мрежови условия. Кешът може да ускори повторното отваряне. Отбележете дали работите с първо или повторно зареждане и направете няколко наблюдения, вместо да обявявате един опит за сигурен резултат.</p><figure><img src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/web-design-assets/quality.svg\" alt=\"Наблюдение → Поправка → Повторна проверка\" width=\"800\"><figcaption>Наблюдение → Поправка → Повторна проверка</figcaption></figure></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "allow_ai_hint": false,
+          "ai_feedback": false,
+          "allow_browser": true
+        }
+      },
+      {
+        "id": "step-006",
+        "step_content": {
+          "type": "information",
+          "title": "Търсете причината в ресурсите",
+          "instruction": "<!DOCTYPE html><html lang=\"bg\"><head><meta charset=\"utf-8\"><style>body{font-family:Arial,\"DejaVu Sans\",sans-serif;line-height:1.55;color:#172b4d;margin:0;padding:16px;background:#fff}p,li{max-width:85ch}a{color:#174ea6;text-decoration:underline}h2,h3,h4{color:#174ea6}pre{padding:14px;background:#eef3fa;border-left:4px solid #174ea6;white-space:pre-wrap;overflow-wrap:anywhere}code{font-family:Consolas,\"DejaVu Sans Mono\",monospace}img,svg,video{max-width:100%;height:auto}figure{margin:18px 0;padding:10px;background:#f3f6fb;border-radius:10px}figcaption{font-size:.92em;color:#3b4b66}table{border-collapse:collapse;max-width:100%;width:100%;table-layout:fixed}td,th{border:1px solid #ccd7e8;padding:8px;overflow-wrap:anywhere;vertical-align:top}th{background:#e8effa}details{padding:10px;background:#f3f6fb}blockquote,.note{border-left:4px solid #14a38b;padding:8px 14px;background:#f0faf7}.answer-note{border-left:4px solid #d59a13;padding:10px;background:#fff8e4}</style></head><body><p>В Network разгледайте заявките, размерите и времето за получаване. Голяма фотография може да е неподходяща за малък блок. Няколко излишни библиотеки или автоматично зареждащо се видео също могат да добавят разход.</p><p>Подгответе изображенията за необходимите размери и сравнете качеството след компресия. Премахвайте ресурс само когато е установено, че не е нужен на проекта; не изключвайте произволно скриптове, от които зависи менюто или формата.</p><figure><img src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/web-design-assets/quality.svg\" alt=\"Наблюдение → Поправка → Повторна проверка\" width=\"800\"><figcaption>Наблюдение → Поправка → Повторна проверка</figcaption></figure></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "allow_ai_hint": false,
+          "ai_feedback": false,
+          "allow_browser": true
+        }
+      },
+      {
+        "id": "step-007",
+        "step_content": {
+          "type": "information",
+          "title": "Зареждане според необходимостта",
+          "instruction": "<!DOCTYPE html><html lang=\"bg\"><head><meta charset=\"utf-8\"><style>body{font-family:Arial,\"DejaVu Sans\",sans-serif;line-height:1.55;color:#172b4d;margin:0;padding:16px;background:#fff}p,li{max-width:85ch}a{color:#174ea6;text-decoration:underline}h2,h3,h4{color:#174ea6}pre{padding:14px;background:#eef3fa;border-left:4px solid #174ea6;white-space:pre-wrap;overflow-wrap:anywhere}code{font-family:Consolas,\"DejaVu Sans Mono\",monospace}img,svg,video{max-width:100%;height:auto}figure{margin:18px 0;padding:10px;background:#f3f6fb;border-radius:10px}figcaption{font-size:.92em;color:#3b4b66}table{border-collapse:collapse;max-width:100%;width:100%;table-layout:fixed}td,th{border:1px solid #ccd7e8;padding:8px;overflow-wrap:anywhere;vertical-align:top}th{background:#e8effa}details{padding:10px;background:#f3f6fb}blockquote,.note{border-left:4px solid #14a38b;padding:8px 14px;background:#f0faf7}.answer-note{border-left:4px solid #d59a13;padding:10px;background:#fff8e4}</style></head><body><p>Изображение далеч под началния изглед може да се зареди отложено чрез <code>loading=\"lazy\"</code>. Това не е подходящо универсално решение за основната важна снимка, която трябва да се покаже веднага.</p><p>Зададените размери на изображенията помагат да се предвиди мястото им. При всяка оптимизация проверете дали не са изчезнали съдържание, alt описание или функционалност. По-малко KB не е успех, ако посетителят вече не може да прочете надписа.</p><figure><img src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/web-design-assets/quality.svg\" alt=\"Наблюдение → Поправка → Повторна проверка\" width=\"800\"><figcaption>Наблюдение → Поправка → Повторна проверка</figcaption></figure></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "allow_ai_hint": false,
+          "ai_feedback": false,
+          "allow_browser": true
+        }
+      },
+      {
+        "id": "step-008",
+        "step_content": {
+          "type": "information",
+          "title": "Пример",
+          "instruction": "<!DOCTYPE html><html lang=\"bg\"><head><meta charset=\"utf-8\"><style>body{font-family:Arial,\"DejaVu Sans\",sans-serif;line-height:1.55;color:#172b4d;margin:0;padding:16px;background:#fff}p,li{max-width:85ch}a{color:#174ea6;text-decoration:underline}h2,h3,h4{color:#174ea6}pre{padding:14px;background:#eef3fa;border-left:4px solid #174ea6;white-space:pre-wrap;overflow-wrap:anywhere}code{font-family:Consolas,\"DejaVu Sans Mono\",monospace}img,svg,video{max-width:100%;height:auto}figure{margin:18px 0;padding:10px;background:#f3f6fb;border-radius:10px}figcaption{font-size:.92em;color:#3b4b66}table{border-collapse:collapse;max-width:100%;width:100%;table-layout:fixed}td,th{border:1px solid #ccd7e8;padding:8px;overflow-wrap:anywhere;vertical-align:top}th{background:#e8effa}details{padding:10px;background:#f3f6fb}blockquote,.note{border-left:4px solid #14a38b;padding:8px 14px;background:#f0faf7}.answer-note{border-left:4px solid #d59a13;padding:10px;background:#fff8e4}</style></head><body><pre><code>&lt;!-- Изображение по-надолу в страницата --&gt;\n&lt;img src=\"images/meeting.webp\"\n     width=\"800\" height=\"450\"\n     loading=\"lazy\"\n     alt=\"Подредени фотографии от училищната изложба\"&gt;</code></pre><figure><img src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/web-design-assets/quality.svg\" alt=\"Наблюдение → Поправка → Повторна проверка\" width=\"800\"><figcaption>Наблюдение → Поправка → Повторна проверка</figcaption></figure></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "allow_ai_hint": false,
+          "ai_feedback": false,
+          "allow_browser": true
+        }
+      },
+      {
+        "id": "step-009",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Практическа задача",
+          "instruction": "<!DOCTYPE html><html lang=\"bg\"><head><meta charset=\"utf-8\"><style>body{font-family:Arial,\"DejaVu Sans\",sans-serif;line-height:1.55;color:#172b4d;margin:0;padding:16px;background:#fff}p,li{max-width:85ch}a{color:#174ea6;text-decoration:underline}h2,h3,h4{color:#174ea6}pre{padding:14px;background:#eef3fa;border-left:4px solid #174ea6;white-space:pre-wrap;overflow-wrap:anywhere}code{font-family:Consolas,\"DejaVu Sans Mono\",monospace}img,svg,video{max-width:100%;height:auto}figure{margin:18px 0;padding:10px;background:#f3f6fb;border-radius:10px}figcaption{font-size:.92em;color:#3b4b66}table{border-collapse:collapse;max-width:100%;width:100%;table-layout:fixed}td,th{border:1px solid #ccd7e8;padding:8px;overflow-wrap:anywhere;vertical-align:top}th{background:#e8effa}details{padding:10px;background:#f3f6fb}blockquote,.note{border-left:4px solid #14a38b;padding:8px 14px;background:#f0faf7}.answer-note{border-left:4px solid #d59a13;padding:10px;background:#fff8e4}</style></head><body><ol><li>Изберете една страница и запишете условията на началната проверка.</li><li>Намерете най-голямото изображение и сравнете реалните му размери с показваното място.</li><li>Подгответе един по-подходящ вариант и променете само този ресурс.</li><li>Повторете проверката при същите условия и запишете обема и времето преди/след.</li><li>Проверете качеството, съдържанието и основните действия. Ако резултатът варира, опишете вариацията.</li></ol><p><strong>Предавате:</strong> таблица с условията, измерванията и една обоснована оптимизация.</p><p class=\"answer-note\">Изпълнете тази свързана задача. В полето запишете резултата по нейните части и конкретните проверки; за програмен проект добавете съществения откъс код. Кратките планове, таблици и анализи се въвеждат тук, без отделен документ за предаване. Работните HTML, CSS, изображения и клипове се пазят в проекта.</p></body></html>",
+          "instruction_format": "html",
+          "reference_answer": "Примерен протокол: една страница е проверена при записани устройство, ширина и условия. Голямо изображение е заменено с вариант за реалното място на показване. Записани са старите и новите пиксели и байтове и резултатите от повторните измервания при сравними условия. Визуалното качество е проверено отделно. Всяко числово подобрение се основава на действителните измервания; една проба и обща оценка от инструмент не доказват причина за всички посетители."
+        },
+        "step_rules": {
+          "allow_ai_hint": false,
+          "ai_feedback": false,
+          "allow_browser": true,
+          "automatic_feedback": true
+        }
+      },
+      {
+        "id": "step-010",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Защо сравняваме и кеша?",
+          "instruction": "<!DOCTYPE html><html lang=\"bg\"><head><meta charset=\"utf-8\"><style>body{font-family:Arial,\"DejaVu Sans\",sans-serif;line-height:1.55;color:#172b4d;margin:0;padding:16px;background:#fff}p,li{max-width:85ch}a{color:#174ea6;text-decoration:underline}h2,h3,h4{color:#174ea6}pre{padding:14px;background:#eef3fa;border-left:4px solid #174ea6;white-space:pre-wrap;overflow-wrap:anywhere}code{font-family:Consolas,\"DejaVu Sans Mono\",monospace}img,svg,video{max-width:100%;height:auto}figure{margin:18px 0;padding:10px;background:#f3f6fb;border-radius:10px}figcaption{font-size:.92em;color:#3b4b66}table{border-collapse:collapse;max-width:100%;width:100%;table-layout:fixed}td,th{border:1px solid #ccd7e8;padding:8px;overflow-wrap:anywhere;vertical-align:top}th{background:#e8effa}details{padding:10px;background:#f3f6fb}blockquote,.note{border-left:4px solid #14a38b;padding:8px 14px;background:#f0faf7}.answer-note{border-left:4px solid #d59a13;padding:10px;background:#fff8e4}</style></head><body><p>Защо сравняваме и кеша?</p><p>Отговорете със свои думи в 1–3 изречения и добавете кратък пример от обясненото.</p></body></html>",
+          "instruction_format": "html",
+          "reference_answer": "Защото повторното зареждане може да използва вече получени ресурси и да не е сравнимо с първото.\n\nСамопроверка: сравнението трябва да обяснява причината, а примерът да показва същото правило. Възможни са различни верни формулировки."
+        },
+        "step_rules": {
+          "allow_ai_hint": false,
+          "ai_feedback": false,
+          "allow_browser": true,
+          "automatic_feedback": true
+        }
+      },
+      {
+        "id": "step-011",
+        "step_content": {
+          "type": "open_answer",
+          "title": "На всяка снимка ли задаваме lazy?",
+          "instruction": "<!DOCTYPE html><html lang=\"bg\"><head><meta charset=\"utf-8\"><style>body{font-family:Arial,\"DejaVu Sans\",sans-serif;line-height:1.55;color:#172b4d;margin:0;padding:16px;background:#fff}p,li{max-width:85ch}a{color:#174ea6;text-decoration:underline}h2,h3,h4{color:#174ea6}pre{padding:14px;background:#eef3fa;border-left:4px solid #174ea6;white-space:pre-wrap;overflow-wrap:anywhere}code{font-family:Consolas,\"DejaVu Sans Mono\",monospace}img,svg,video{max-width:100%;height:auto}figure{margin:18px 0;padding:10px;background:#f3f6fb;border-radius:10px}figcaption{font-size:.92em;color:#3b4b66}table{border-collapse:collapse;max-width:100%;width:100%;table-layout:fixed}td,th{border:1px solid #ccd7e8;padding:8px;overflow-wrap:anywhere;vertical-align:top}th{background:#e8effa}details{padding:10px;background:#f3f6fb}blockquote,.note{border-left:4px solid #14a38b;padding:8px 14px;background:#f0faf7}.answer-note{border-left:4px solid #d59a13;padding:10px;background:#fff8e4}</style></head><body><p>На всяка снимка ли задаваме lazy?</p><p>Отговорете със свои думи в 1–3 изречения и добавете кратък пример от обясненото.</p></body></html>",
+          "instruction_format": "html",
+          "reference_answer": "Не. Преценяваме мястото и важността ѝ за началния изглед.\n\nСамопроверка: сравнението трябва да обяснява причината, а примерът да показва същото правило. Възможни са различни верни формулировки."
+        },
+        "step_rules": {
+          "allow_ai_hint": false,
+          "ai_feedback": false,
+          "allow_browser": true,
+          "automatic_feedback": true
+        }
+      },
+      {
+        "id": "step-012",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Достатъчен ли е по-малкият файл?",
+          "instruction": "<!DOCTYPE html><html lang=\"bg\"><head><meta charset=\"utf-8\"><style>body{font-family:Arial,\"DejaVu Sans\",sans-serif;line-height:1.55;color:#172b4d;margin:0;padding:16px;background:#fff}p,li{max-width:85ch}a{color:#174ea6;text-decoration:underline}h2,h3,h4{color:#174ea6}pre{padding:14px;background:#eef3fa;border-left:4px solid #174ea6;white-space:pre-wrap;overflow-wrap:anywhere}code{font-family:Consolas,\"DejaVu Sans Mono\",monospace}img,svg,video{max-width:100%;height:auto}figure{margin:18px 0;padding:10px;background:#f3f6fb;border-radius:10px}figcaption{font-size:.92em;color:#3b4b66}table{border-collapse:collapse;max-width:100%;width:100%;table-layout:fixed}td,th{border:1px solid #ccd7e8;padding:8px;overflow-wrap:anywhere;vertical-align:top}th{background:#e8effa}details{padding:10px;background:#f3f6fb}blockquote,.note{border-left:4px solid #14a38b;padding:8px 14px;background:#f0faf7}.answer-note{border-left:4px solid #d59a13;padding:10px;background:#fff8e4}</style></head><body><p>Достатъчен ли е по-малкият файл?</p><p>Отговорете със свои думи в 1–3 изречения и добавете кратък пример от обясненото.</p></body></html>",
+          "instruction_format": "html",
+          "reference_answer": "Проверяваме и дали качеството и функцията са запазени.\n\nСамопроверка: сравнението трябва да обяснява причината, а примерът да показва същото правило. Възможни са различни верни формулировки."
+        },
+        "step_rules": {
+          "allow_ai_hint": false,
+          "ai_feedback": false,
+          "allow_browser": true,
+          "automatic_feedback": true
+        }
+      },
+      {
+        "id": "step-013",
+        "step_content": {
+          "type": "information",
+          "title": "Материали за справка",
+          "instruction": "<!DOCTYPE html><html lang=\"bg\"><head><meta charset=\"utf-8\"><style>body{font-family:Arial,\"DejaVu Sans\",sans-serif;line-height:1.55;color:#172b4d;margin:0;padding:16px;background:#fff}p,li{max-width:85ch}a{color:#174ea6;text-decoration:underline}h2,h3,h4{color:#174ea6}pre{padding:14px;background:#eef3fa;border-left:4px solid #174ea6;white-space:pre-wrap;overflow-wrap:anywhere}code{font-family:Consolas,\"DejaVu Sans Mono\",monospace}img,svg,video{max-width:100%;height:auto}figure{margin:18px 0;padding:10px;background:#f3f6fb;border-radius:10px}figcaption{font-size:.92em;color:#3b4b66}table{border-collapse:collapse;max-width:100%;width:100%;table-layout:fixed}td,th{border:1px solid #ccd7e8;padding:8px;overflow-wrap:anywhere;vertical-align:top}th{background:#e8effa}details{padding:10px;background:#f3f6fb}blockquote,.note{border-left:4px solid #14a38b;padding:8px 14px;background:#f0faf7}.answer-note{border-left:4px solid #d59a13;padding:10px;background:#fff8e4}</style></head><body><ul><li><a href=\"https://web.dev/learn/performance\">web.dev — бързодействие</a></li><li><a href=\"https://developer.chrome.com/docs/devtools/network\">Chrome DevTools — Network</a></li></ul><figure><img src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/web-design-assets/quality.svg\" alt=\"Наблюдение → Поправка → Повторна проверка\" width=\"800\"><figcaption>Наблюдение → Поправка → Повторна проверка</figcaption></figure></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "allow_ai_hint": false,
+          "ai_feedback": false,
+          "allow_browser": true
+        }
+      },
+      {
+        "id": "step-014",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Резултат от практическата работа",
+          "instruction": "<!DOCTYPE html><html lang=\"bg\"><head><meta charset=\"utf-8\"><style>body{font-family:Arial,\"DejaVu Sans\",sans-serif;line-height:1.55;color:#172b4d;margin:0;padding:16px;background:#fff}p,li{max-width:85ch}a{color:#174ea6;text-decoration:underline}h2,h3,h4{color:#174ea6}pre{padding:14px;background:#eef3fa;border-left:4px solid #174ea6;white-space:pre-wrap;overflow-wrap:anywhere}code{font-family:Consolas,\"DejaVu Sans Mono\",monospace}img,svg,video{max-width:100%;height:auto}figure{margin:18px 0;padding:10px;background:#f3f6fb;border-radius:10px}figcaption{font-size:.92em;color:#3b4b66}table{border-collapse:collapse;max-width:100%;width:100%;table-layout:fixed}td,th{border:1px solid #ccd7e8;padding:8px;overflow-wrap:anywhere;vertical-align:top}th{background:#e8effa}details{padding:10px;background:#f3f6fb}blockquote,.note{border-left:4px solid #14a38b;padding:8px 14px;background:#f0faf7}.answer-note{border-left:4px solid #d59a13;padding:10px;background:#fff8e4}</style></head><body><p><strong>Измери ефекта от оптимизирането на една снимка.</strong></p><p><strong>Критерий:</strong> Повтори при сравними условия и отчети вариацията.</p><p>Въведете решението направо в полето за отговор. Подредете свързаните части с кратки надписи и завършете с конкретен резултат от проверката. За създадена страница може да посочите и учебния адрес; не включвайте пароли или лични данни.</p><p>Ориентир за обема: 5–10 кратки реда плюс необходимия код или таблица. Различни решения са допустими, ако покриват критерия.</p></body></html>",
+          "instruction_format": "html",
+          "reference_answer": "Пример: сравнява се една и съща страница при записани браузър, ширина, мрежови условия и кеш. Променя се само едно тежко изображение, после се измерва отново. Отчетът съдържа действителни стойности и проверка на качеството. Ако времето варира, отбележи вариацията, вместо да приписваш всяка разлика на поправката."
+        },
+        "step_rules": {
+          "allow_ai_hint": false,
+          "ai_feedback": false,
+          "allow_browser": true,
+          "automatic_feedback": true
+        }
+      },
+      {
+        "id": "step-015",
+        "step_content": {
+          "type": "information",
+          "title": "Запомнете",
+          "instruction": "<!DOCTYPE html><html lang=\"bg\"><head><meta charset=\"utf-8\"><style>body{font-family:Arial,\"DejaVu Sans\",sans-serif;line-height:1.55;color:#172b4d;margin:0;padding:16px;background:#fff}p,li{max-width:85ch}a{color:#174ea6;text-decoration:underline}h2,h3,h4{color:#174ea6}pre{padding:14px;background:#eef3fa;border-left:4px solid #174ea6;white-space:pre-wrap;overflow-wrap:anywhere}code{font-family:Consolas,\"DejaVu Sans Mono\",monospace}img,svg,video{max-width:100%;height:auto}figure{margin:18px 0;padding:10px;background:#f3f6fb;border-radius:10px}figcaption{font-size:.92em;color:#3b4b66}table{border-collapse:collapse;max-width:100%;width:100%;table-layout:fixed}td,th{border:1px solid #ccd7e8;padding:8px;overflow-wrap:anywhere;vertical-align:top}th{background:#e8effa}details{padding:10px;background:#f3f6fb}blockquote,.note{border-left:4px solid #14a38b;padding:8px 14px;background:#f0faf7}.answer-note{border-left:4px solid #d59a13;padding:10px;background:#fff8e4}</style></head><body><ul><li>Проверимото изискване описва наблюдаем резултат.</li><li>Валидаторът проверява правила на кода; потребителският тест проверява изпълнение на задача.</li><li>Публикуването прави подготвените файлове достъпни през адрес.</li></ul><figure><img src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/web-design-assets/quality.svg\" alt=\"Наблюдение → Поправка → Повторна проверка\" width=\"800\"><figcaption>Наблюдение → Поправка → Повторна проверка</figcaption></figure></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "allow_ai_hint": false,
+          "ai_feedback": false,
+          "allow_browser": true
+        }
+      }
+    ]
+  },
+  "mission_rules": {
+    "allow_back_navigation": true,
+    "show_progress_panel": true
+  }
+}

@@ -1,0 +1,287 @@
+{
+  "mission_version": 4,
+  "mission_id": "dbc6e728-7a6f-43c4-a949-819f31785935",
+  "next_mission_id": "04051d5b-a297-44b0-8d04-cecc116f4204",
+  "mission_content": {
+    "title": "JavaScript — DOM, събития и състояние на интерфейса",
+    "description": "Понятия, проверими примери и практическа работа по темата.",
+    "class_name": "11 а",
+    "subject": "Уеб дизайн - разширена подготовка",
+    "category": "Стандартен урок",
+    "lesson": "JavaScript — DOM, събития и състояние на интерфейса",
+    "content_format": "html",
+    "steps": [
+      {
+        "id": "step-001",
+        "step_content": {
+          "type": "information",
+          "title": "За какво е този урок?",
+          "instruction": "<!DOCTYPE html><html lang=\"bg\"><head><meta charset=\"utf-8\"><style>body{font-family:Arial,\"DejaVu Sans\",sans-serif;line-height:1.55;color:#172b4d;margin:0;padding:16px;background:#fff}p,li{max-width:85ch}a{color:#174ea6;text-decoration:underline}h2,h3,h4{color:#174ea6}pre{padding:14px;background:#eef3fa;border-left:4px solid #174ea6;white-space:pre-wrap;overflow-wrap:anywhere}code{font-family:Consolas,\"DejaVu Sans Mono\",monospace}img,svg,video{max-width:100%;height:auto}figure{margin:18px 0;padding:10px;background:#f3f6fb;border-radius:10px}figcaption{font-size:.92em;color:#3b4b66}table{border-collapse:collapse;max-width:100%;width:100%;table-layout:fixed}td,th{border:1px solid #ccd7e8;padding:8px;overflow-wrap:anywhere;vertical-align:top}th{background:#e8effa}details{padding:10px;background:#f3f6fb}blockquote,.note{border-left:4px solid #14a38b;padding:8px 14px;background:#f0faf7}.answer-note{border-left:4px solid #d59a13;padding:10px;background:#fff8e4}</style></head><body><p>Темата обхваща как скриптът намира и променя елементите на страницата.</p><figure><img src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/web-design-assets/web-design-extended/17-dom-events-and-interface-state.svg\" alt=\"Действие → Обработчик → Ново състояние\" width=\"800\"><figcaption>Действие → Обработчик → Ново състояние</figcaption></figure><p>Събития click, input и submit, CSS (Cascading Style Sheets) класове и видима обратна връзка.</p></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "allow_ai_hint": false,
+          "ai_feedback": false,
+          "allow_browser": true
+        }
+      },
+      {
+        "id": "step-002",
+        "step_content": {
+          "type": "information",
+          "title": "Кратка опора за работата",
+          "instruction": "<!DOCTYPE html><html lang=\"bg\"><head><meta charset=\"utf-8\"><style>body{font-family:Arial,\"DejaVu Sans\",sans-serif;line-height:1.55;color:#172b4d;margin:0;padding:16px;background:#fff}p,li{max-width:85ch}a{color:#174ea6;text-decoration:underline}h2,h3,h4{color:#174ea6}pre{padding:14px;background:#eef3fa;border-left:4px solid #174ea6;white-space:pre-wrap;overflow-wrap:anywhere}code{font-family:Consolas,\"DejaVu Sans Mono\",monospace}img,svg,video{max-width:100%;height:auto}figure{margin:18px 0;padding:10px;background:#f3f6fb;border-radius:10px}figcaption{font-size:.92em;color:#3b4b66}table{border-collapse:collapse;max-width:100%;width:100%;table-layout:fixed}td,th{border:1px solid #ccd7e8;padding:8px;overflow-wrap:anywhere;vertical-align:top}th{background:#e8effa}details{padding:10px;background:#f3f6fb}blockquote,.note{border-left:4px solid #14a38b;padding:8px 14px;background:#f0faf7}.answer-note{border-left:4px solid #d59a13;padding:10px;background:#fff8e4}</style></head><body><p>JavaScript е език за описване на действия в страницата. DOM (Document Object Model) представя HTML (HyperText Markup Language) като свързани обекти. Събитието е настъпило действие, а обработчикът е функцията, която реагира. ID (Identifier) е уникален идентификатор на елемент; класът може да се използва от няколко елемента.</p><p><strong>Пример:</strong> Например бутон с уникално id=&quot;details-button&quot; получава обработчик за събитието click. При натискане функцията сменя hidden на пояснителен блок. След първо натискане блокът се вижда; след второ отново е скрит. Това са различни състояния на същия HTML елемент, достъпен чрез DOM.</p><figure><img src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/web-design-assets/js.svg\" alt=\"Действие → Обработчик → Ново състояние\" width=\"800\"><figcaption>Действие → Обработчик → Ново състояние</figcaption></figure></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "allow_ai_hint": false,
+          "ai_feedback": false,
+          "allow_browser": true
+        }
+      },
+      {
+        "id": "step-003",
+        "step_content": {
+          "type": "multiple_choice",
+          "title": "Проверка на понятията",
+          "instruction": "<!DOCTYPE html><html lang=\"bg\"><head><meta charset=\"utf-8\"><style>body{font-family:Arial,\"DejaVu Sans\",sans-serif;line-height:1.55;color:#172b4d;margin:0;padding:16px;background:#fff}p,li{max-width:85ch}a{color:#174ea6;text-decoration:underline}h2,h3,h4{color:#174ea6}pre{padding:14px;background:#eef3fa;border-left:4px solid #174ea6;white-space:pre-wrap;overflow-wrap:anywhere}code{font-family:Consolas,\"DejaVu Sans Mono\",monospace}img,svg,video{max-width:100%;height:auto}figure{margin:18px 0;padding:10px;background:#f3f6fb;border-radius:10px}figcaption{font-size:.92em;color:#3b4b66}table{border-collapse:collapse;max-width:100%;width:100%;table-layout:fixed}td,th{border:1px solid #ccd7e8;padding:8px;overflow-wrap:anywhere;vertical-align:top}th{background:#e8effa}details{padding:10px;background:#f3f6fb}blockquote,.note{border-left:4px solid #14a38b;padding:8px 14px;background:#f0faf7}.answer-note{border-left:4px solid #d59a13;padding:10px;background:#fff8e4}</style></head><body><p>Кои твърдения описват правилно действието в страницата?</p><p>Отбележете всички верни твърдения.</p></body></html>",
+          "instruction_format": "html",
+          "options": [
+            {
+              "id": "answer-1",
+              "text": "DOM представя HTML като свързани обекти."
+            },
+            {
+              "id": "answer-2",
+              "text": "Обработчикът реагира на събитие."
+            },
+            {
+              "id": "answer-3",
+              "text": "Едно id трябва да идентифицира уникален елемент."
+            },
+            {
+              "id": "answer-4",
+              "text": "Клас може да се използва само от един елемент в документа."
+            },
+            {
+              "id": "answer-5",
+              "text": "Натискането на бутон задължително изтрива HTML документа."
+            },
+            {
+              "id": "answer-6",
+              "text": "CSS селекторът сам изпраща данни към сървър."
+            }
+          ],
+          "correct_option_ids": [
+            "answer-1",
+            "answer-2",
+            "answer-3"
+          ],
+          "feedback": "DOM позволява работа с елементите. Обработчикът описва реакцията на събитие. ID е уникално в документа; класът може да се споделя. Показване и скриване не означава изтриване или изпращане."
+        },
+        "step_rules": {
+          "allow_ai_hint": false,
+          "ai_feedback": false,
+          "allow_browser": true,
+          "automatic_feedback": true
+        }
+      },
+      {
+        "id": "step-004",
+        "step_content": {
+          "type": "information",
+          "title": "Учебен пример за работа",
+          "instruction": "<!DOCTYPE html><html lang=\"bg\"><head><meta charset=\"utf-8\"><style>body{font-family:Arial,\"DejaVu Sans\",sans-serif;line-height:1.55;color:#172b4d;margin:0;padding:16px;background:#fff}p,li{max-width:85ch}a{color:#174ea6;text-decoration:underline}h2,h3,h4{color:#174ea6}pre{padding:14px;background:#eef3fa;border-left:4px solid #174ea6;white-space:pre-wrap;overflow-wrap:anywhere}code{font-family:Consolas,\"DejaVu Sans Mono\",monospace}img,svg,video{max-width:100%;height:auto}figure{margin:18px 0;padding:10px;background:#f3f6fb;border-radius:10px}figcaption{font-size:.92em;color:#3b4b66}table{border-collapse:collapse;max-width:100%;width:100%;table-layout:fixed}td,th{border:1px solid #ccd7e8;padding:8px;overflow-wrap:anywhere;vertical-align:top}th{background:#e8effa}details{padding:10px;background:#f3f6fb}blockquote,.note{border-left:4px solid #14a38b;padding:8px 14px;background:#f0faf7}.answer-note{border-left:4px solid #d59a13;padding:10px;background:#fff8e4}</style></head><body><p>Използвайте собствените файлове или <a href=\"https://martin-lift.github.io/108/web-design-resources/candidate-drivers/index.html\">отворете примерния сайт</a>. <a href=\"https://martin-lift.github.io/108/web-design-resources/candidate-drivers.zip\" download>Изтеглете четирите страници, CSS и JavaScript</a>, разархивирайте папката и отворете index.html. Запазвайте промените в свое работно копие.</p><figure><img src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/web-design-assets/js.svg\" alt=\"Действие → Обработчик → Ново състояние\" width=\"800\"><figcaption>Действие → Обработчик → Ново състояние</figcaption></figure></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "allow_ai_hint": false,
+          "ai_feedback": false,
+          "allow_browser": true
+        }
+      },
+      {
+        "id": "step-005",
+        "step_content": {
+          "type": "information",
+          "title": "HTML и дървото DOM",
+          "instruction": "<!DOCTYPE html><html lang=\"bg\"><head><meta charset=\"utf-8\"><style>body{font-family:Arial,\"DejaVu Sans\",sans-serif;line-height:1.55;color:#172b4d;margin:0;padding:16px;background:#fff}p,li{max-width:85ch}a{color:#174ea6;text-decoration:underline}h2,h3,h4{color:#174ea6}pre{padding:14px;background:#eef3fa;border-left:4px solid #174ea6;white-space:pre-wrap;overflow-wrap:anywhere}code{font-family:Consolas,\"DejaVu Sans Mono\",monospace}img,svg,video{max-width:100%;height:auto}figure{margin:18px 0;padding:10px;background:#f3f6fb;border-radius:10px}figcaption{font-size:.92em;color:#3b4b66}table{border-collapse:collapse;max-width:100%;width:100%;table-layout:fixed}td,th{border:1px solid #ccd7e8;padding:8px;overflow-wrap:anywhere;vertical-align:top}th{background:#e8effa}details{padding:10px;background:#f3f6fb}blockquote,.note{border-left:4px solid #14a38b;padding:8px 14px;background:#f0faf7}.answer-note{border-left:4px solid #d59a13;padding:10px;background:#fff8e4}</style></head><body><p>След обработването на HTML браузърът представя документа като дърво от обекти — DOM. JavaScript може да намери елемент и да промени текста, атрибутите или класовете му. Това е промяна в текущата страница; тя не записва автоматично изходния HTML файл.</p><p>Използвайте уникални идентификатори. Ако търсеният елемент липсва, <code>getElementById</code> връща <code>null</code>. Проверете изписването и дали кодът се изпълнява след създаването на елемента, например със script в края на body.</p><figure><img src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/web-design-assets/js.svg\" alt=\"Действие → Обработчик → Ново състояние\" width=\"800\"><figcaption>Действие → Обработчик → Ново състояние</figcaption></figure></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "allow_ai_hint": false,
+          "ai_feedback": false,
+          "allow_browser": true
+        }
+      },
+      {
+        "id": "step-006",
+        "step_content": {
+          "type": "information",
+          "title": "Събитие и обработчик",
+          "instruction": "<!DOCTYPE html><html lang=\"bg\"><head><meta charset=\"utf-8\"><style>body{font-family:Arial,\"DejaVu Sans\",sans-serif;line-height:1.55;color:#172b4d;margin:0;padding:16px;background:#fff}p,li{max-width:85ch}a{color:#174ea6;text-decoration:underline}h2,h3,h4{color:#174ea6}pre{padding:14px;background:#eef3fa;border-left:4px solid #174ea6;white-space:pre-wrap;overflow-wrap:anywhere}code{font-family:Consolas,\"DejaVu Sans Mono\",monospace}img,svg,video{max-width:100%;height:auto}figure{margin:18px 0;padding:10px;background:#f3f6fb;border-radius:10px}figcaption{font-size:.92em;color:#3b4b66}table{border-collapse:collapse;max-width:100%;width:100%;table-layout:fixed}td,th{border:1px solid #ccd7e8;padding:8px;overflow-wrap:anywhere;vertical-align:top}th{background:#e8effa}details{padding:10px;background:#f3f6fb}blockquote,.note{border-left:4px solid #14a38b;padding:8px 14px;background:#f0faf7}.answer-note{border-left:4px solid #d59a13;padding:10px;background:#fff8e4}</style></head><body><p><code>click</code> съобщава за активиране на бутон, <code>input</code> — за промяна при въвеждане, а <code>submit</code> — за опит за изпращане на форма. С <code>addEventListener</code> свързваме събитието с функция.</p><p>При калкулатора събитието води до прочитане, проверка и изчисление. При смяна на тема обработчикът сменя CSS клас. При учебна форма <code>preventDefault()</code> може да спре изпращането, но сам по себе си не валидира данните.</p><figure><img src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/web-design-assets/js.svg\" alt=\"Действие → Обработчик → Ново състояние\" width=\"800\"><figcaption>Действие → Обработчик → Ново състояние</figcaption></figure></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "allow_ai_hint": false,
+          "ai_feedback": false,
+          "allow_browser": true
+        }
+      },
+      {
+        "id": "step-007",
+        "step_content": {
+          "type": "information",
+          "title": "Състоянието трябва да се вижда",
+          "instruction": "<!DOCTYPE html><html lang=\"bg\"><head><meta charset=\"utf-8\"><style>body{font-family:Arial,\"DejaVu Sans\",sans-serif;line-height:1.55;color:#172b4d;margin:0;padding:16px;background:#fff}p,li{max-width:85ch}a{color:#174ea6;text-decoration:underline}h2,h3,h4{color:#174ea6}pre{padding:14px;background:#eef3fa;border-left:4px solid #174ea6;white-space:pre-wrap;overflow-wrap:anywhere}code{font-family:Consolas,\"DejaVu Sans Mono\",monospace}img,svg,video{max-width:100%;height:auto}figure{margin:18px 0;padding:10px;background:#f3f6fb;border-radius:10px}figcaption{font-size:.92em;color:#3b4b66}table{border-collapse:collapse;max-width:100%;width:100%;table-layout:fixed}td,th{border:1px solid #ccd7e8;padding:8px;overflow-wrap:anywhere;vertical-align:top}th{background:#e8effa}details{padding:10px;background:#f3f6fb}blockquote,.note{border-left:4px solid #14a38b;padding:8px 14px;background:#f0faf7}.answer-note{border-left:4px solid #d59a13;padding:10px;background:#fff8e4}</style></head><body><p>Състоянието е информация като „панелът е отворен“ или „темата е тъмна“. След действие съгласувайте всички свързани елементи: видимостта, надписа на бутона и <code>aria-expanded</code>. Иначе бутонът може да твърди „Покажи“, въпреки че съдържанието вече се вижда.</p><p>За обикновен текст използвайте <code>textContent</code>. Не вмъквайте въведено от посетител съдържание като HTML. Изпробвайте поредица от действия, а не само първото натискане.</p><figure><img src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/web-design-assets/js.svg\" alt=\"Действие → Обработчик → Ново състояние\" width=\"800\"><figcaption>Действие → Обработчик → Ново състояние</figcaption></figure></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "allow_ai_hint": false,
+          "ai_feedback": false,
+          "allow_browser": true
+        }
+      },
+      {
+        "id": "step-008",
+        "step_content": {
+          "type": "information",
+          "title": "Пример",
+          "instruction": "<!DOCTYPE html><html lang=\"bg\"><head><meta charset=\"utf-8\"><style>body{font-family:Arial,\"DejaVu Sans\",sans-serif;line-height:1.55;color:#172b4d;margin:0;padding:16px;background:#fff}p,li{max-width:85ch}a{color:#174ea6;text-decoration:underline}h2,h3,h4{color:#174ea6}pre{padding:14px;background:#eef3fa;border-left:4px solid #174ea6;white-space:pre-wrap;overflow-wrap:anywhere}code{font-family:Consolas,\"DejaVu Sans Mono\",monospace}img,svg,video{max-width:100%;height:auto}figure{margin:18px 0;padding:10px;background:#f3f6fb;border-radius:10px}figcaption{font-size:.92em;color:#3b4b66}table{border-collapse:collapse;max-width:100%;width:100%;table-layout:fixed}td,th{border:1px solid #ccd7e8;padding:8px;overflow-wrap:anywhere;vertical-align:top}th{background:#e8effa}details{padding:10px;background:#f3f6fb}blockquote,.note{border-left:4px solid #14a38b;padding:8px 14px;background:#f0faf7}.answer-note{border-left:4px solid #d59a13;padding:10px;background:#fff8e4}</style></head><body><pre><code>const button = document.getElementById(\"toggle-info\");\nconst panel = document.getElementById(\"info-panel\");\nbutton.addEventListener(\"click\", () =&gt; {\n  panel.hidden = !panel.hidden;\n  button.setAttribute(\"aria-expanded\", String(!panel.hidden));\n  button.textContent = panel.hidden ? \"Покажи пояснението\" : \"Скрий пояснението\";\n});</code></pre><figure><img src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/web-design-assets/js.svg\" alt=\"Действие → Обработчик → Ново състояние\" width=\"800\"><figcaption>Действие → Обработчик → Ново състояние</figcaption></figure></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "allow_ai_hint": false,
+          "ai_feedback": false,
+          "allow_browser": true
+        }
+      },
+      {
+        "id": "step-009",
+        "step_content": {
+          "type": "information",
+          "title": "Изпробвайте",
+          "instruction": "<!DOCTYPE html><html lang=\"bg\"><head><meta charset=\"utf-8\"><style>body{font-family:Arial,\"DejaVu Sans\",sans-serif;line-height:1.55;color:#172b4d;margin:0;padding:16px;background:#fff}p,li{max-width:85ch}a{color:#174ea6;text-decoration:underline}h2,h3,h4{color:#174ea6}pre{padding:14px;background:#eef3fa;border-left:4px solid #174ea6;white-space:pre-wrap;overflow-wrap:anywhere}code{font-family:Consolas,\"DejaVu Sans Mono\",monospace}img,svg,video{max-width:100%;height:auto}figure{margin:18px 0;padding:10px;background:#f3f6fb;border-radius:10px}figcaption{font-size:.92em;color:#3b4b66}table{border-collapse:collapse;max-width:100%;width:100%;table-layout:fixed}td,th{border:1px solid #ccd7e8;padding:8px;overflow-wrap:anywhere;vertical-align:top}th{background:#e8effa}details{padding:10px;background:#f3f6fb}blockquote,.note{border-left:4px solid #14a38b;padding:8px 14px;background:#f0faf7}.answer-note{border-left:4px solid #d59a13;padding:10px;background:#fff8e4}</style></head><body><span class=\"demo-control\">[Покажи пояснението]</span><p id=\"info-panel\" hidden>Променихте състоянието на панела чрез събитие click. При следващо активиране панелът отново ще се скрие.</p><figure><img src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/web-design-assets/js.svg\" alt=\"Действие → Обработчик → Ново състояние\" width=\"800\"><figcaption>Действие → Обработчик → Ново състояние</figcaption></figure></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "allow_ai_hint": false,
+          "ai_feedback": false,
+          "allow_browser": true
+        }
+      },
+      {
+        "id": "step-010",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Практическа задача",
+          "instruction": "<!DOCTYPE html><html lang=\"bg\"><head><meta charset=\"utf-8\"><style>body{font-family:Arial,\"DejaVu Sans\",sans-serif;line-height:1.55;color:#172b4d;margin:0;padding:16px;background:#fff}p,li{max-width:85ch}a{color:#174ea6;text-decoration:underline}h2,h3,h4{color:#174ea6}pre{padding:14px;background:#eef3fa;border-left:4px solid #174ea6;white-space:pre-wrap;overflow-wrap:anywhere}code{font-family:Consolas,\"DejaVu Sans Mono\",monospace}img,svg,video{max-width:100%;height:auto}figure{margin:18px 0;padding:10px;background:#f3f6fb;border-radius:10px}figcaption{font-size:.92em;color:#3b4b66}table{border-collapse:collapse;max-width:100%;width:100%;table-layout:fixed}td,th{border:1px solid #ccd7e8;padding:8px;overflow-wrap:anywhere;vertical-align:top}th{background:#e8effa}details{padding:10px;background:#f3f6fb}blockquote,.note{border-left:4px solid #14a38b;padding:8px 14px;background:#f0faf7}.answer-note{border-left:4px solid #d59a13;padding:10px;background:#fff8e4}</style></head><body><ol><li>Натиснете бутона три пъти и запишете след всяко действие видимостта и надписа.</li><li>Сравнете aria-expanded с действителното състояние чрез разрешените инструменти на браузъра.</li><li>Добавете същия панел в проекта си с различни уникални идентификатори.</li><li>Изпробвайте го с клавиатура. Добавете отделен бутон за смяна на тема чрез CSS клас.</li><li>Опишете какви събития използват калкулаторът и проверката на форма от собствения учебен проект.</li></ol><p><strong>Предавате:</strong> работещ HTML файл и таблица с три последователни проверки на състоянието.</p><p class=\"answer-note\">Изпълнете тази свързана задача. В полето запишете резултата по нейните части и конкретните проверки; за програмен проект добавете съществения откъс код. Кратките планове, таблици и анализи се въвеждат тук, без отделен документ за предаване. Работните HTML, CSS, изображения и клипове се пазят в проекта.</p></body></html>",
+          "instruction_format": "html",
+          "reference_answer": "Примерна таблица: начало — скрит панел, aria-expanded=false, „Покажи“; натискане 1 — видим, true, „Скрий“; 2 — скрит, false, „Покажи“; 3 — видим, true, „Скрий“. Собственият панел има различни id и работи независимо. Скриването се управлява чрез hidden, а надписът и достъпното състояние се обновяват заедно. Несъответствие между aria-expanded и видимостта е дефект, дори визуално бутонът да изглежда правилен."
+        },
+        "step_rules": {
+          "allow_ai_hint": false,
+          "ai_feedback": false,
+          "allow_browser": true,
+          "automatic_feedback": true
+        }
+      },
+      {
+        "id": "step-011",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Промяната в DOM записва ли HTML файла?",
+          "instruction": "<!DOCTYPE html><html lang=\"bg\"><head><meta charset=\"utf-8\"><style>body{font-family:Arial,\"DejaVu Sans\",sans-serif;line-height:1.55;color:#172b4d;margin:0;padding:16px;background:#fff}p,li{max-width:85ch}a{color:#174ea6;text-decoration:underline}h2,h3,h4{color:#174ea6}pre{padding:14px;background:#eef3fa;border-left:4px solid #174ea6;white-space:pre-wrap;overflow-wrap:anywhere}code{font-family:Consolas,\"DejaVu Sans Mono\",monospace}img,svg,video{max-width:100%;height:auto}figure{margin:18px 0;padding:10px;background:#f3f6fb;border-radius:10px}figcaption{font-size:.92em;color:#3b4b66}table{border-collapse:collapse;max-width:100%;width:100%;table-layout:fixed}td,th{border:1px solid #ccd7e8;padding:8px;overflow-wrap:anywhere;vertical-align:top}th{background:#e8effa}details{padding:10px;background:#f3f6fb}blockquote,.note{border-left:4px solid #14a38b;padding:8px 14px;background:#f0faf7}.answer-note{border-left:4px solid #d59a13;padding:10px;background:#fff8e4}</style></head><body><p>Промяната в DOM записва ли HTML файла?</p><p>Отговорете със свои думи в 1–3 изречения и добавете кратък пример от обясненото.</p></body></html>",
+          "instruction_format": "html",
+          "reference_answer": "Не. За трайна промяна редактираме и записваме изходния файл.\n\nСамопроверка: сравнението трябва да обяснява причината, а примерът да показва същото правило. Възможни са различни верни формулировки."
+        },
+        "step_rules": {
+          "allow_ai_hint": false,
+          "ai_feedback": false,
+          "allow_browser": true,
+          "automatic_feedback": true
+        }
+      },
+      {
+        "id": "step-012",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Какво означава aria-expanded=true?",
+          "instruction": "<!DOCTYPE html><html lang=\"bg\"><head><meta charset=\"utf-8\"><style>body{font-family:Arial,\"DejaVu Sans\",sans-serif;line-height:1.55;color:#172b4d;margin:0;padding:16px;background:#fff}p,li{max-width:85ch}a{color:#174ea6;text-decoration:underline}h2,h3,h4{color:#174ea6}pre{padding:14px;background:#eef3fa;border-left:4px solid #174ea6;white-space:pre-wrap;overflow-wrap:anywhere}code{font-family:Consolas,\"DejaVu Sans Mono\",monospace}img,svg,video{max-width:100%;height:auto}figure{margin:18px 0;padding:10px;background:#f3f6fb;border-radius:10px}figcaption{font-size:.92em;color:#3b4b66}table{border-collapse:collapse;max-width:100%;width:100%;table-layout:fixed}td,th{border:1px solid #ccd7e8;padding:8px;overflow-wrap:anywhere;vertical-align:top}th{background:#e8effa}details{padding:10px;background:#f3f6fb}blockquote,.note{border-left:4px solid #14a38b;padding:8px 14px;background:#f0faf7}.answer-note{border-left:4px solid #d59a13;padding:10px;background:#fff8e4}</style></head><body><p>Какво означава aria-expanded=true?</p><p>Отговорете със свои думи в 1–3 изречения и добавете кратък пример от обясненото.</p></body></html>",
+          "instruction_format": "html",
+          "reference_answer": "Свързаното разгръщащо се съдържание е показано. Атрибутът трябва да отразява действителната видимост.\n\nСамопроверка: сравнението трябва да обяснява причината, а примерът да показва същото правило. Възможни са различни верни формулировки."
+        },
+        "step_rules": {
+          "allow_ai_hint": false,
+          "ai_feedback": false,
+          "allow_browser": true,
+          "automatic_feedback": true
+        }
+      },
+      {
+        "id": "step-013",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Кой избор е подходящ за обикновено съобщение?",
+          "instruction": "<!DOCTYPE html><html lang=\"bg\"><head><meta charset=\"utf-8\"><style>body{font-family:Arial,\"DejaVu Sans\",sans-serif;line-height:1.55;color:#172b4d;margin:0;padding:16px;background:#fff}p,li{max-width:85ch}a{color:#174ea6;text-decoration:underline}h2,h3,h4{color:#174ea6}pre{padding:14px;background:#eef3fa;border-left:4px solid #174ea6;white-space:pre-wrap;overflow-wrap:anywhere}code{font-family:Consolas,\"DejaVu Sans Mono\",monospace}img,svg,video{max-width:100%;height:auto}figure{margin:18px 0;padding:10px;background:#f3f6fb;border-radius:10px}figcaption{font-size:.92em;color:#3b4b66}table{border-collapse:collapse;max-width:100%;width:100%;table-layout:fixed}td,th{border:1px solid #ccd7e8;padding:8px;overflow-wrap:anywhere;vertical-align:top}th{background:#e8effa}details{padding:10px;background:#f3f6fb}blockquote,.note{border-left:4px solid #14a38b;padding:8px 14px;background:#f0faf7}.answer-note{border-left:4px solid #d59a13;padding:10px;background:#fff8e4}</style></head><body><p>Кой избор е подходящ за обикновено съобщение?</p><p>Отговорете със свои думи в 1–3 изречения и добавете кратък пример от обясненото.</p></body></html>",
+          "instruction_format": "html",
+          "reference_answer": "textContent, когато искаме текст, а не нов HTML код.\n\nСамопроверка: сравнението трябва да обяснява причината, а примерът да показва същото правило. Възможни са различни верни формулировки."
+        },
+        "step_rules": {
+          "allow_ai_hint": false,
+          "ai_feedback": false,
+          "allow_browser": true,
+          "automatic_feedback": true
+        }
+      },
+      {
+        "id": "step-014",
+        "step_content": {
+          "type": "information",
+          "title": "Материали за справка",
+          "instruction": "<!DOCTYPE html><html lang=\"bg\"><head><meta charset=\"utf-8\"><style>body{font-family:Arial,\"DejaVu Sans\",sans-serif;line-height:1.55;color:#172b4d;margin:0;padding:16px;background:#fff}p,li{max-width:85ch}a{color:#174ea6;text-decoration:underline}h2,h3,h4{color:#174ea6}pre{padding:14px;background:#eef3fa;border-left:4px solid #174ea6;white-space:pre-wrap;overflow-wrap:anywhere}code{font-family:Consolas,\"DejaVu Sans Mono\",monospace}img,svg,video{max-width:100%;height:auto}figure{margin:18px 0;padding:10px;background:#f3f6fb;border-radius:10px}figcaption{font-size:.92em;color:#3b4b66}table{border-collapse:collapse;max-width:100%;width:100%;table-layout:fixed}td,th{border:1px solid #ccd7e8;padding:8px;overflow-wrap:anywhere;vertical-align:top}th{background:#e8effa}details{padding:10px;background:#f3f6fb}blockquote,.note{border-left:4px solid #14a38b;padding:8px 14px;background:#f0faf7}.answer-note{border-left:4px solid #d59a13;padding:10px;background:#fff8e4}</style></head><body><ul><li><a href=\"https://developer.mozilla.org/en-US/docs/Web/API/Document_Object_Model\">MDN — DOM</a></li><li><a href=\"https://developer.mozilla.org/en-US/docs/Web/API/EventTarget/addEventListener\">MDN — addEventListener</a></li></ul><figure><img src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/web-design-assets/js.svg\" alt=\"Действие → Обработчик → Ново състояние\" width=\"800\"><figcaption>Действие → Обработчик → Ново състояние</figcaption></figure></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "allow_ai_hint": false,
+          "ai_feedback": false,
+          "allow_browser": true
+        }
+      },
+      {
+        "id": "step-015",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Резултат от практическата работа",
+          "instruction": "<!DOCTYPE html><html lang=\"bg\"><head><meta charset=\"utf-8\"><style>body{font-family:Arial,\"DejaVu Sans\",sans-serif;line-height:1.55;color:#172b4d;margin:0;padding:16px;background:#fff}p,li{max-width:85ch}a{color:#174ea6;text-decoration:underline}h2,h3,h4{color:#174ea6}pre{padding:14px;background:#eef3fa;border-left:4px solid #174ea6;white-space:pre-wrap;overflow-wrap:anywhere}code{font-family:Consolas,\"DejaVu Sans Mono\",monospace}img,svg,video{max-width:100%;height:auto}figure{margin:18px 0;padding:10px;background:#f3f6fb;border-radius:10px}figcaption{font-size:.92em;color:#3b4b66}table{border-collapse:collapse;max-width:100%;width:100%;table-layout:fixed}td,th{border:1px solid #ccd7e8;padding:8px;overflow-wrap:anywhere;vertical-align:top}th{background:#e8effa}details{padding:10px;background:#f3f6fb}blockquote,.note{border-left:4px solid #14a38b;padding:8px 14px;background:#f0faf7}.answer-note{border-left:4px solid #d59a13;padding:10px;background:#fff8e4}</style></head><body><p><strong>Проследи състоянието на бутон и панел.</strong></p><p><strong>Критерий:</strong> Три последователни действия съгласуват текст, видимост и атрибут.</p><p>Изпълнете промяната в учебния си проект. В полето поставете съществения код или точния откъс и кратък отчет „вход/действие → очакван резултат → наблюдаван резултат“. Запазете работещите файлове за следваща редакция.</p><p>За онлайн работа отворете <a href=\"https://codepen.io/pen/\">CodePen</a> и използвайте показаните HTML, CSS и JavaScript полета.</p><p>Ориентир за обема: 5–10 кратки реда плюс необходимия код или таблица. Различни решения са допустими, ако покриват критерия.</p></body></html>",
+          "instruction_format": "html",
+          "reference_answer": "Таблица след три действия: показан панел/„Скрий“/aria-expanded=true; скрит панел/„Покажи“/false; показан панел/„Скрий“/true. Идентификаторите съвпадат с избраните елементи. TextContent задава обикновен текст. Промяната в DOM не записва автоматично HTML файла; трайното решение се запазва в изходния код."
+        },
+        "step_rules": {
+          "allow_ai_hint": false,
+          "ai_feedback": false,
+          "allow_browser": true,
+          "automatic_feedback": true
+        }
+      },
+      {
+        "id": "step-016",
+        "step_content": {
+          "type": "information",
+          "title": "Запомнете",
+          "instruction": "<!DOCTYPE html><html lang=\"bg\"><head><meta charset=\"utf-8\"><style>body{font-family:Arial,\"DejaVu Sans\",sans-serif;line-height:1.55;color:#172b4d;margin:0;padding:16px;background:#fff}p,li{max-width:85ch}a{color:#174ea6;text-decoration:underline}h2,h3,h4{color:#174ea6}pre{padding:14px;background:#eef3fa;border-left:4px solid #174ea6;white-space:pre-wrap;overflow-wrap:anywhere}code{font-family:Consolas,\"DejaVu Sans Mono\",monospace}img,svg,video{max-width:100%;height:auto}figure{margin:18px 0;padding:10px;background:#f3f6fb;border-radius:10px}figcaption{font-size:.92em;color:#3b4b66}table{border-collapse:collapse;max-width:100%;width:100%;table-layout:fixed}td,th{border:1px solid #ccd7e8;padding:8px;overflow-wrap:anywhere;vertical-align:top}th{background:#e8effa}details{padding:10px;background:#f3f6fb}blockquote,.note{border-left:4px solid #14a38b;padding:8px 14px;background:#f0faf7}.answer-note{border-left:4px solid #d59a13;padding:10px;background:#fff8e4}</style></head><body><ul><li>JavaScript е език за описване на действия в страницата.</li><li>DOM (Document Object Model) представя HTML като свързани обекти.</li><li>Събитието е настъпило действие, а обработчикът е функцията, която реагира.</li></ul><figure><img src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/web-design-assets/js.svg\" alt=\"Действие → Обработчик → Ново състояние\" width=\"800\"><figcaption>Действие → Обработчик → Ново състояние</figcaption></figure></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "allow_ai_hint": false,
+          "ai_feedback": false,
+          "allow_browser": true
+        }
+      }
+    ]
+  },
+  "mission_rules": {
+    "allow_back_navigation": true,
+    "show_progress_panel": true
+  }
+}

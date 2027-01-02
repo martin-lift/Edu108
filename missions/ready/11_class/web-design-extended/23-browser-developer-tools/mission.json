@@ -1,0 +1,273 @@
+{
+  "mission_version": 4,
+  "mission_id": "1d563e64-1866-479b-a86f-967d8528a5cb",
+  "next_mission_id": "b0d3881a-795b-4a83-9991-5b7d56df9658",
+  "mission_content": {
+    "title": "Инструменти на браузъра — преглед на елементи и конзола",
+    "description": "Понятия, проверими примери и практическа работа по темата.",
+    "class_name": "11 а",
+    "subject": "Уеб дизайн - разширена подготовка",
+    "category": "Стандартен урок",
+    "lesson": "Инструменти на браузъра — преглед на елементи и конзола",
+    "content_format": "html",
+    "steps": [
+      {
+        "id": "step-001",
+        "step_content": {
+          "type": "information",
+          "title": "За какво е този урок?",
+          "instruction": "<!DOCTYPE html><html lang=\"bg\"><head><meta charset=\"utf-8\"><style>body{font-family:Arial,\"DejaVu Sans\",sans-serif;line-height:1.55;color:#172b4d;margin:0;padding:16px;background:#fff}p,li{max-width:85ch}a{color:#174ea6;text-decoration:underline}h2,h3,h4{color:#174ea6}pre{padding:14px;background:#eef3fa;border-left:4px solid #174ea6;white-space:pre-wrap;overflow-wrap:anywhere}code{font-family:Consolas,\"DejaVu Sans Mono\",monospace}img,svg,video{max-width:100%;height:auto}figure{margin:18px 0;padding:10px;background:#f3f6fb;border-radius:10px}figcaption{font-size:.92em;color:#3b4b66}table{border-collapse:collapse;max-width:100%;width:100%;table-layout:fixed}td,th{border:1px solid #ccd7e8;padding:8px;overflow-wrap:anywhere;vertical-align:top}th{background:#e8effa}details{padding:10px;background:#f3f6fb}blockquote,.note{border-left:4px solid #14a38b;padding:8px 14px;background:#f0faf7}.answer-note{border-left:4px solid #d59a13;padding:10px;background:#fff8e4}</style></head><body><p>Темата обхваща отваряне на инструментите за разработчици, преглед на HTML (HyperText Markup Language) и CSS (Cascading Style Sheets) и разчитане на основни грешки в конзолата.</p><figure><img src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/web-design-assets/web-design-extended/23-browser-developer-tools.svg\" alt=\"Наблюдение → Поправка → Повторна проверка\" width=\"800\"><figcaption>Наблюдение → Поправка → Повторна проверка</figcaption></figure><p>Временните промени в браузъра не променят изходния файл.</p></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "allow_ai_hint": false,
+          "ai_feedback": false,
+          "allow_browser": true
+        }
+      },
+      {
+        "id": "step-002",
+        "step_content": {
+          "type": "information",
+          "title": "Кратка опора за работата",
+          "instruction": "<!DOCTYPE html><html lang=\"bg\"><head><meta charset=\"utf-8\"><style>body{font-family:Arial,\"DejaVu Sans\",sans-serif;line-height:1.55;color:#172b4d;margin:0;padding:16px;background:#fff}p,li{max-width:85ch}a{color:#174ea6;text-decoration:underline}h2,h3,h4{color:#174ea6}pre{padding:14px;background:#eef3fa;border-left:4px solid #174ea6;white-space:pre-wrap;overflow-wrap:anywhere}code{font-family:Consolas,\"DejaVu Sans Mono\",monospace}img,svg,video{max-width:100%;height:auto}figure{margin:18px 0;padding:10px;background:#f3f6fb;border-radius:10px}figcaption{font-size:.92em;color:#3b4b66}table{border-collapse:collapse;max-width:100%;width:100%;table-layout:fixed}td,th{border:1px solid #ccd7e8;padding:8px;overflow-wrap:anywhere;vertical-align:top}th{background:#e8effa}details{padding:10px;background:#f3f6fb}blockquote,.note{border-left:4px solid #14a38b;padding:8px 14px;background:#f0faf7}.answer-note{border-left:4px solid #d59a13;padding:10px;background:#fff8e4}</style></head><body><p>Проверимото изискване описва наблюдаем резултат. Валидаторът проверява правила на кода; потребителският тест проверява изпълнение на задача. Публикуването прави подготвените файлове достъпни през адрес. Редакцията в инструментите на браузъра е временна, докато не я запишем в изходния файл.</p><p><strong>Пример:</strong> Например валидаторът открива незатворен HTML елемент. След поправка кодът се проверява пак. Отделно посетител трябва да намери графика чрез менюто. Успешна проверка на синтаксиса не доказва лесна навигация. Ако поправката е направена само в инструментите на браузъра, тя се пренася и в изходния файл.</p><figure><img src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/web-design-assets/quality.svg\" alt=\"Наблюдение → Поправка → Повторна проверка\" width=\"800\"><figcaption>Наблюдение → Поправка → Повторна проверка</figcaption></figure></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "allow_ai_hint": false,
+          "ai_feedback": false,
+          "allow_browser": true
+        }
+      },
+      {
+        "id": "step-003",
+        "step_content": {
+          "type": "multiple_choice",
+          "title": "Проверка на понятията",
+          "instruction": "<!DOCTYPE html><html lang=\"bg\"><head><meta charset=\"utf-8\"><style>body{font-family:Arial,\"DejaVu Sans\",sans-serif;line-height:1.55;color:#172b4d;margin:0;padding:16px;background:#fff}p,li{max-width:85ch}a{color:#174ea6;text-decoration:underline}h2,h3,h4{color:#174ea6}pre{padding:14px;background:#eef3fa;border-left:4px solid #174ea6;white-space:pre-wrap;overflow-wrap:anywhere}code{font-family:Consolas,\"DejaVu Sans Mono\",monospace}img,svg,video{max-width:100%;height:auto}figure{margin:18px 0;padding:10px;background:#f3f6fb;border-radius:10px}figcaption{font-size:.92em;color:#3b4b66}table{border-collapse:collapse;max-width:100%;width:100%;table-layout:fixed}td,th{border:1px solid #ccd7e8;padding:8px;overflow-wrap:anywhere;vertical-align:top}th{background:#e8effa}details{padding:10px;background:#f3f6fb}blockquote,.note{border-left:4px solid #14a38b;padding:8px 14px;background:#f0faf7}.answer-note{border-left:4px solid #d59a13;padding:10px;background:#fff8e4}</style></head><body><p>Кои действия дават надеждна проверка на резултата?</p><p>Отбележете всички верни твърдения.</p></body></html>",
+          "instruction_format": "html",
+          "options": [
+            {
+              "id": "answer-1",
+              "text": "Изискването описва наблюдаем резултат."
+            },
+            {
+              "id": "answer-2",
+              "text": "Валидаторът проверява правила на кода."
+            },
+            {
+              "id": "answer-3",
+              "text": "Потребителският тест проверява изпълнение на задача."
+            },
+            {
+              "id": "answer-4",
+              "text": "Редакция само в инструментите на браузъра винаги се записва в оригиналния файл."
+            },
+            {
+              "id": "answer-5",
+              "text": "След поправка повторна проверка никога не е необходима."
+            },
+            {
+              "id": "answer-6",
+              "text": "Липсата на синтактични грешки доказва удобство за всеки посетител."
+            }
+          ],
+          "correct_option_ids": [
+            "answer-1",
+            "answer-2",
+            "answer-3"
+          ],
+          "feedback": "Различните проверки имат различен обхват. Валидаторът не замества потребителския тест. Поправката трябва да бъде записана в източника и проверена повторно."
+        },
+        "step_rules": {
+          "allow_ai_hint": false,
+          "ai_feedback": false,
+          "allow_browser": true,
+          "automatic_feedback": true
+        }
+      },
+      {
+        "id": "step-004",
+        "step_content": {
+          "type": "information",
+          "title": "Учебен пример за работа",
+          "instruction": "<!DOCTYPE html><html lang=\"bg\"><head><meta charset=\"utf-8\"><style>body{font-family:Arial,\"DejaVu Sans\",sans-serif;line-height:1.55;color:#172b4d;margin:0;padding:16px;background:#fff}p,li{max-width:85ch}a{color:#174ea6;text-decoration:underline}h2,h3,h4{color:#174ea6}pre{padding:14px;background:#eef3fa;border-left:4px solid #174ea6;white-space:pre-wrap;overflow-wrap:anywhere}code{font-family:Consolas,\"DejaVu Sans Mono\",monospace}img,svg,video{max-width:100%;height:auto}figure{margin:18px 0;padding:10px;background:#f3f6fb;border-radius:10px}figcaption{font-size:.92em;color:#3b4b66}table{border-collapse:collapse;max-width:100%;width:100%;table-layout:fixed}td,th{border:1px solid #ccd7e8;padding:8px;overflow-wrap:anywhere;vertical-align:top}th{background:#e8effa}details{padding:10px;background:#f3f6fb}blockquote,.note{border-left:4px solid #14a38b;padding:8px 14px;background:#f0faf7}.answer-note{border-left:4px solid #d59a13;padding:10px;background:#fff8e4}</style></head><body><p>Използвайте собствените файлове или <a href=\"https://martin-lift.github.io/108/web-design-resources/candidate-drivers/index.html\">отворете примерния сайт</a>. <a href=\"https://martin-lift.github.io/108/web-design-resources/candidate-drivers.zip\" download>Изтеглете четирите страници, CSS и JavaScript</a>, разархивирайте папката и отворете index.html. Запазвайте промените в свое работно копие.</p><figure><img src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/web-design-assets/quality.svg\" alt=\"Наблюдение → Поправка → Повторна проверка\" width=\"800\"><figcaption>Наблюдение → Поправка → Повторна проверка</figcaption></figure></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "allow_ai_hint": false,
+          "ai_feedback": false,
+          "allow_browser": true
+        }
+      },
+      {
+        "id": "step-005",
+        "step_content": {
+          "type": "information",
+          "title": "Elements: какво действително показва страницата",
+          "instruction": "<!DOCTYPE html><html lang=\"bg\"><head><meta charset=\"utf-8\"><style>body{font-family:Arial,\"DejaVu Sans\",sans-serif;line-height:1.55;color:#172b4d;margin:0;padding:16px;background:#fff}p,li{max-width:85ch}a{color:#174ea6;text-decoration:underline}h2,h3,h4{color:#174ea6}pre{padding:14px;background:#eef3fa;border-left:4px solid #174ea6;white-space:pre-wrap;overflow-wrap:anywhere}code{font-family:Consolas,\"DejaVu Sans Mono\",monospace}img,svg,video{max-width:100%;height:auto}figure{margin:18px 0;padding:10px;background:#f3f6fb;border-radius:10px}figcaption{font-size:.92em;color:#3b4b66}table{border-collapse:collapse;max-width:100%;width:100%;table-layout:fixed}td,th{border:1px solid #ccd7e8;padding:8px;overflow-wrap:anywhere;vertical-align:top}th{background:#e8effa}details{padding:10px;background:#f3f6fb}blockquote,.note{border-left:4px solid #14a38b;padding:8px 14px;background:#f0faf7}.answer-note{border-left:4px solid #d59a13;padding:10px;background:#fff8e4}</style></head><body><p>Инструментите за разработчици са част от много браузъри. Отворете ги чрез командата за преглед на елемент или разрешената клавишна комбинация. На управляван компютър използвайте наличните средства или демонстрацията на учителя.</p><p>В Elements или Inspector изберете заглавие и намерете съответния HTML елемент. Представеното дърво е текущият DOM (Document Object Model) и може вече да е променено от JavaScript. Затова го сравняваме с изходния файл, вместо да приемаме, че винаги са еднакви.</p><figure><img src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/web-design-assets/quality.svg\" alt=\"Наблюдение → Поправка → Повторна проверка\" width=\"800\"><figcaption>Наблюдение → Поправка → Повторна проверка</figcaption></figure></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "allow_ai_hint": false,
+          "ai_feedback": false,
+          "allow_browser": true
+        }
+      },
+      {
+        "id": "step-006",
+        "step_content": {
+          "type": "information",
+          "title": "Styles и изчислени стойности",
+          "instruction": "<!DOCTYPE html><html lang=\"bg\"><head><meta charset=\"utf-8\"><style>body{font-family:Arial,\"DejaVu Sans\",sans-serif;line-height:1.55;color:#172b4d;margin:0;padding:16px;background:#fff}p,li{max-width:85ch}a{color:#174ea6;text-decoration:underline}h2,h3,h4{color:#174ea6}pre{padding:14px;background:#eef3fa;border-left:4px solid #174ea6;white-space:pre-wrap;overflow-wrap:anywhere}code{font-family:Consolas,\"DejaVu Sans Mono\",monospace}img,svg,video{max-width:100%;height:auto}figure{margin:18px 0;padding:10px;background:#f3f6fb;border-radius:10px}figcaption{font-size:.92em;color:#3b4b66}table{border-collapse:collapse;max-width:100%;width:100%;table-layout:fixed}td,th{border:1px solid #ccd7e8;padding:8px;overflow-wrap:anywhere;vertical-align:top}th{background:#e8effa}details{padding:10px;background:#f3f6fb}blockquote,.note{border-left:4px solid #14a38b;padding:8px 14px;background:#f0faf7}.answer-note{border-left:4px solid #d59a13;padding:10px;background:#fff8e4}</style></head><body><p>Проверете кои правила задават цвят, размер и отстъпи. Ако правило е заместено от друго, проследете селекторите, реда и каскадата. В областта за изчислените стойности може да видите крайния резултат и блоковия модел.</p><p>Променете временно padding на карта. Ако това решава проблема, нанесете същата обоснована промяна в CSS файла и запишете. Презареждането може да премахне временната редакция в инструментите.</p><figure><img src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/web-design-assets/quality.svg\" alt=\"Наблюдение → Поправка → Повторна проверка\" width=\"800\"><figcaption>Наблюдение → Поправка → Повторна проверка</figcaption></figure></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "allow_ai_hint": false,
+          "ai_feedback": false,
+          "allow_browser": true
+        }
+      },
+      {
+        "id": "step-007",
+        "step_content": {
+          "type": "information",
+          "title": "Console и Network: търсене на причина",
+          "instruction": "<!DOCTYPE html><html lang=\"bg\"><head><meta charset=\"utf-8\"><style>body{font-family:Arial,\"DejaVu Sans\",sans-serif;line-height:1.55;color:#172b4d;margin:0;padding:16px;background:#fff}p,li{max-width:85ch}a{color:#174ea6;text-decoration:underline}h2,h3,h4{color:#174ea6}pre{padding:14px;background:#eef3fa;border-left:4px solid #174ea6;white-space:pre-wrap;overflow-wrap:anywhere}code{font-family:Consolas,\"DejaVu Sans Mono\",monospace}img,svg,video{max-width:100%;height:auto}figure{margin:18px 0;padding:10px;background:#f3f6fb;border-radius:10px}figcaption{font-size:.92em;color:#3b4b66}table{border-collapse:collapse;max-width:100%;width:100%;table-layout:fixed}td,th{border:1px solid #ccd7e8;padding:8px;overflow-wrap:anywhere;vertical-align:top}th{background:#e8effa}details{padding:10px;background:#f3f6fb}blockquote,.note{border-left:4px solid #14a38b;padding:8px 14px;background:#f0faf7}.answer-note{border-left:4px solid #d59a13;padding:10px;background:#fff8e4}</style></head><body><p>При JavaScript грешка прочетете съобщението и посочения файл и ред. Например опит за промяна на свойство на <code>null</code> често означава, че търсеният елемент не е намерен. Проверете идентификатора и момента на изпълнение.</p><p>При липсваща снимка разгледайте адреса и HTTP (Hypertext Transfer Protocol) статуса в Network. 404 и грешка в JavaScript не са едно и също. Работете по една причина: възпроизвеждане, наблюдение, поправка и повторна проверка.</p><figure><img src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/web-design-assets/quality.svg\" alt=\"Наблюдение → Поправка → Повторна проверка\" width=\"800\"><figcaption>Наблюдение → Поправка → Повторна проверка</figcaption></figure></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "allow_ai_hint": false,
+          "ai_feedback": false,
+          "allow_browser": true
+        }
+      },
+      {
+        "id": "step-008",
+        "step_content": {
+          "type": "information",
+          "title": "Пример",
+          "instruction": "<!DOCTYPE html><html lang=\"bg\"><head><meta charset=\"utf-8\"><style>body{font-family:Arial,\"DejaVu Sans\",sans-serif;line-height:1.55;color:#172b4d;margin:0;padding:16px;background:#fff}p,li{max-width:85ch}a{color:#174ea6;text-decoration:underline}h2,h3,h4{color:#174ea6}pre{padding:14px;background:#eef3fa;border-left:4px solid #174ea6;white-space:pre-wrap;overflow-wrap:anywhere}code{font-family:Consolas,\"DejaVu Sans Mono\",monospace}img,svg,video{max-width:100%;height:auto}figure{margin:18px 0;padding:10px;background:#f3f6fb;border-radius:10px}figcaption{font-size:.92em;color:#3b4b66}table{border-collapse:collapse;max-width:100%;width:100%;table-layout:fixed}td,th{border:1px solid #ccd7e8;padding:8px;overflow-wrap:anywhere;vertical-align:top}th{background:#e8effa}details{padding:10px;background:#f3f6fb}blockquote,.note{border-left:4px solid #14a38b;padding:8px 14px;background:#f0faf7}.answer-note{border-left:4px solid #d59a13;padding:10px;background:#fff8e4}</style></head><body><pre><code>const title = document.getElementById(\"club-title\");\nconsole.log(title);\n// Ако резултатът е null, проверете id в HTML\n// и дали скриптът се изпълнява след създаването на елемента.</code></pre><figure><img src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/web-design-assets/quality.svg\" alt=\"Наблюдение → Поправка → Повторна проверка\" width=\"800\"><figcaption>Наблюдение → Поправка → Повторна проверка</figcaption></figure></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "allow_ai_hint": false,
+          "ai_feedback": false,
+          "allow_browser": true
+        }
+      },
+      {
+        "id": "step-009",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Практическа задача",
+          "instruction": "<!DOCTYPE html><html lang=\"bg\"><head><meta charset=\"utf-8\"><style>body{font-family:Arial,\"DejaVu Sans\",sans-serif;line-height:1.55;color:#172b4d;margin:0;padding:16px;background:#fff}p,li{max-width:85ch}a{color:#174ea6;text-decoration:underline}h2,h3,h4{color:#174ea6}pre{padding:14px;background:#eef3fa;border-left:4px solid #174ea6;white-space:pre-wrap;overflow-wrap:anywhere}code{font-family:Consolas,\"DejaVu Sans Mono\",monospace}img,svg,video{max-width:100%;height:auto}figure{margin:18px 0;padding:10px;background:#f3f6fb;border-radius:10px}figcaption{font-size:.92em;color:#3b4b66}table{border-collapse:collapse;max-width:100%;width:100%;table-layout:fixed}td,th{border:1px solid #ccd7e8;padding:8px;overflow-wrap:anywhere;vertical-align:top}th{background:#e8effa}details{padding:10px;background:#f3f6fb}blockquote,.note{border-left:4px solid #14a38b;padding:8px 14px;background:#f0faf7}.answer-note{border-left:4px solid #d59a13;padding:10px;background:#fff8e4}</style></head><body><ol><li>Отворете собствения проект от собствения учебен проект и изберете неговото заглавие в Inspector.</li><li>Запишете крайния размер на шрифта и две свойства от блоковия модел.</li><li>Направете една временна промяна на стил, презаредете и проверете дали е останала. После я нанесете в изходния файл.</li><li>В учебно копие на собствения код сгрешете един id, прочетете съобщението и възстановете правилния идентификатор.</li><li>Съставете отчет: симптом, наблюдение, причина, поправка, резултат след повторна проверка.</li></ol><p><strong>Предавате:</strong> поправените файлове и отчет за един CSS и един JavaScript случай.</p><p class=\"answer-note\">Изпълнете тази свързана задача. В полето запишете резултата по нейните части и конкретните проверки; за програмен проект добавете съществения откъс код. Кратките планове, таблици и анализи се въвеждат тук, без отделен документ за предаване. Работните HTML, CSS, изображения и клипове се пазят в проекта.</p></body></html>",
+          "instruction_format": "html",
+          "reference_answer": "Примерен протокол: преди промяна h1 има computed font-size 32px, padding 16px и border 1px. В Inspector размерът е сменен временно на 36px. След презареждане се връща на 32px. След същата поправка в изходния CSS и записване остава 36px. Стойностите са примерни — записват се реално видените. Изводът е разликата между временен DOM/CSS преглед и трайна редакция на проекта."
+        },
+        "step_rules": {
+          "allow_ai_hint": false,
+          "ai_feedback": false,
+          "allow_browser": true,
+          "automatic_feedback": true
+        }
+      },
+      {
+        "id": "step-010",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Промяната в Inspector записва ли проекта?",
+          "instruction": "<!DOCTYPE html><html lang=\"bg\"><head><meta charset=\"utf-8\"><style>body{font-family:Arial,\"DejaVu Sans\",sans-serif;line-height:1.55;color:#172b4d;margin:0;padding:16px;background:#fff}p,li{max-width:85ch}a{color:#174ea6;text-decoration:underline}h2,h3,h4{color:#174ea6}pre{padding:14px;background:#eef3fa;border-left:4px solid #174ea6;white-space:pre-wrap;overflow-wrap:anywhere}code{font-family:Consolas,\"DejaVu Sans Mono\",monospace}img,svg,video{max-width:100%;height:auto}figure{margin:18px 0;padding:10px;background:#f3f6fb;border-radius:10px}figcaption{font-size:.92em;color:#3b4b66}table{border-collapse:collapse;max-width:100%;width:100%;table-layout:fixed}td,th{border:1px solid #ccd7e8;padding:8px;overflow-wrap:anywhere;vertical-align:top}th{background:#e8effa}details{padding:10px;background:#f3f6fb}blockquote,.note{border-left:4px solid #14a38b;padding:8px 14px;background:#f0faf7}.answer-note{border-left:4px solid #d59a13;padding:10px;background:#fff8e4}</style></head><body><p>Промяната в Inspector записва ли проекта?</p><p>Отговорете със свои думи в 1–3 изречения и добавете кратък пример от обясненото.</p></body></html>",
+          "instruction_format": "html",
+          "reference_answer": "Не автоматично. Нанасяме я в изходния файл и го записваме.\n\nСамопроверка: сравнението трябва да обяснява причината, а примерът да показва същото правило. Възможни са различни верни формулировки."
+        },
+        "step_rules": {
+          "allow_ai_hint": false,
+          "ai_feedback": false,
+          "allow_browser": true,
+          "automatic_feedback": true
+        }
+      },
+      {
+        "id": "step-011",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Какво означава null при търсене по id?",
+          "instruction": "<!DOCTYPE html><html lang=\"bg\"><head><meta charset=\"utf-8\"><style>body{font-family:Arial,\"DejaVu Sans\",sans-serif;line-height:1.55;color:#172b4d;margin:0;padding:16px;background:#fff}p,li{max-width:85ch}a{color:#174ea6;text-decoration:underline}h2,h3,h4{color:#174ea6}pre{padding:14px;background:#eef3fa;border-left:4px solid #174ea6;white-space:pre-wrap;overflow-wrap:anywhere}code{font-family:Consolas,\"DejaVu Sans Mono\",monospace}img,svg,video{max-width:100%;height:auto}figure{margin:18px 0;padding:10px;background:#f3f6fb;border-radius:10px}figcaption{font-size:.92em;color:#3b4b66}table{border-collapse:collapse;max-width:100%;width:100%;table-layout:fixed}td,th{border:1px solid #ccd7e8;padding:8px;overflow-wrap:anywhere;vertical-align:top}th{background:#e8effa}details{padding:10px;background:#f3f6fb}blockquote,.note{border-left:4px solid #14a38b;padding:8px 14px;background:#f0faf7}.answer-note{border-left:4px solid #d59a13;padding:10px;background:#fff8e4}</style></head><body><p>Какво означава null при търсене по id?</p><p>Отговорете със свои думи в 1–3 изречения и добавете кратък пример от обясненото.</p></body></html>",
+          "instruction_format": "html",
+          "reference_answer": "Не е намерен съответният елемент в текущия документ в този момент.\n\nСамопроверка: сравнението трябва да обяснява причината, а примерът да показва същото правило. Възможни са различни верни формулировки."
+        },
+        "step_rules": {
+          "allow_ai_hint": false,
+          "ai_feedback": false,
+          "allow_browser": true,
+          "automatic_feedback": true
+        }
+      },
+      {
+        "id": "step-012",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Как проверяваме дали поправката е трайна?",
+          "instruction": "<!DOCTYPE html><html lang=\"bg\"><head><meta charset=\"utf-8\"><style>body{font-family:Arial,\"DejaVu Sans\",sans-serif;line-height:1.55;color:#172b4d;margin:0;padding:16px;background:#fff}p,li{max-width:85ch}a{color:#174ea6;text-decoration:underline}h2,h3,h4{color:#174ea6}pre{padding:14px;background:#eef3fa;border-left:4px solid #174ea6;white-space:pre-wrap;overflow-wrap:anywhere}code{font-family:Consolas,\"DejaVu Sans Mono\",monospace}img,svg,video{max-width:100%;height:auto}figure{margin:18px 0;padding:10px;background:#f3f6fb;border-radius:10px}figcaption{font-size:.92em;color:#3b4b66}table{border-collapse:collapse;max-width:100%;width:100%;table-layout:fixed}td,th{border:1px solid #ccd7e8;padding:8px;overflow-wrap:anywhere;vertical-align:top}th{background:#e8effa}details{padding:10px;background:#f3f6fb}blockquote,.note{border-left:4px solid #14a38b;padding:8px 14px;background:#f0faf7}.answer-note{border-left:4px solid #d59a13;padding:10px;background:#fff8e4}</style></head><body><p>Как проверяваме дали поправката е трайна?</p><p>Отговорете със свои думи в 1–3 изречения и добавете кратък пример от обясненото.</p></body></html>",
+          "instruction_format": "html",
+          "reference_answer": "Записваме файловете и презареждаме страницата от тях.\n\nСамопроверка: сравнението трябва да обяснява причината, а примерът да показва същото правило. Възможни са различни верни формулировки."
+        },
+        "step_rules": {
+          "allow_ai_hint": false,
+          "ai_feedback": false,
+          "allow_browser": true,
+          "automatic_feedback": true
+        }
+      },
+      {
+        "id": "step-013",
+        "step_content": {
+          "type": "information",
+          "title": "Материали за справка",
+          "instruction": "<!DOCTYPE html><html lang=\"bg\"><head><meta charset=\"utf-8\"><style>body{font-family:Arial,\"DejaVu Sans\",sans-serif;line-height:1.55;color:#172b4d;margin:0;padding:16px;background:#fff}p,li{max-width:85ch}a{color:#174ea6;text-decoration:underline}h2,h3,h4{color:#174ea6}pre{padding:14px;background:#eef3fa;border-left:4px solid #174ea6;white-space:pre-wrap;overflow-wrap:anywhere}code{font-family:Consolas,\"DejaVu Sans Mono\",monospace}img,svg,video{max-width:100%;height:auto}figure{margin:18px 0;padding:10px;background:#f3f6fb;border-radius:10px}figcaption{font-size:.92em;color:#3b4b66}table{border-collapse:collapse;max-width:100%;width:100%;table-layout:fixed}td,th{border:1px solid #ccd7e8;padding:8px;overflow-wrap:anywhere;vertical-align:top}th{background:#e8effa}details{padding:10px;background:#f3f6fb}blockquote,.note{border-left:4px solid #14a38b;padding:8px 14px;background:#f0faf7}.answer-note{border-left:4px solid #d59a13;padding:10px;background:#fff8e4}</style></head><body><ul><li><a href=\"https://developer.chrome.com/docs/devtools/overview\">Chrome DevTools — преглед</a></li><li><a href=\"https://developer.chrome.com/docs/devtools/css\">Chrome DevTools — CSS</a></li></ul><figure><img src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/web-design-assets/quality.svg\" alt=\"Наблюдение → Поправка → Повторна проверка\" width=\"800\"><figcaption>Наблюдение → Поправка → Повторна проверка</figcaption></figure></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "allow_ai_hint": false,
+          "ai_feedback": false,
+          "allow_browser": true
+        }
+      },
+      {
+        "id": "step-014",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Резултат от практическата работа",
+          "instruction": "<!DOCTYPE html><html lang=\"bg\"><head><meta charset=\"utf-8\"><style>body{font-family:Arial,\"DejaVu Sans\",sans-serif;line-height:1.55;color:#172b4d;margin:0;padding:16px;background:#fff}p,li{max-width:85ch}a{color:#174ea6;text-decoration:underline}h2,h3,h4{color:#174ea6}pre{padding:14px;background:#eef3fa;border-left:4px solid #174ea6;white-space:pre-wrap;overflow-wrap:anywhere}code{font-family:Consolas,\"DejaVu Sans Mono\",monospace}img,svg,video{max-width:100%;height:auto}figure{margin:18px 0;padding:10px;background:#f3f6fb;border-radius:10px}figcaption{font-size:.92em;color:#3b4b66}table{border-collapse:collapse;max-width:100%;width:100%;table-layout:fixed}td,th{border:1px solid #ccd7e8;padding:8px;overflow-wrap:anywhere;vertical-align:top}th{background:#e8effa}details{padding:10px;background:#f3f6fb}blockquote,.note{border-left:4px solid #14a38b;padding:8px 14px;background:#f0faf7}.answer-note{border-left:4px solid #d59a13;padding:10px;background:#fff8e4}</style></head><body><p><strong>Диагностицирай една CSS и една JavaScript грешка в учебно копие.</strong></p><p><strong>Критерий:</strong> Различи временна промяна от записана поправка.</p><p>Въведете решението направо в полето за отговор. Подредете свързаните части с кратки надписи и завършете с конкретен резултат от проверката. За създадена страница може да посочите и учебния адрес; не включвайте пароли или лични данни.</p><p>Ориентир за обема: 5–10 кратки реда плюс необходимия код или таблица. Различни решения са допустими, ако покриват критерия.</p></body></html>",
+          "instruction_format": "html",
+          "reference_answer": "Пример: сгрешено id води до ненамерен елемент; в Console се прочита съобщението, сравняват се имената и правилното id се възстановява в изходния файл. Временна промяна в Inspector изчезва след презареждане. Отчетът свързва симптом, наблюдение, причина, записана поправка и повторна проверка."
+        },
+        "step_rules": {
+          "allow_ai_hint": false,
+          "ai_feedback": false,
+          "allow_browser": true,
+          "automatic_feedback": true
+        }
+      },
+      {
+        "id": "step-015",
+        "step_content": {
+          "type": "information",
+          "title": "Запомнете",
+          "instruction": "<!DOCTYPE html><html lang=\"bg\"><head><meta charset=\"utf-8\"><style>body{font-family:Arial,\"DejaVu Sans\",sans-serif;line-height:1.55;color:#172b4d;margin:0;padding:16px;background:#fff}p,li{max-width:85ch}a{color:#174ea6;text-decoration:underline}h2,h3,h4{color:#174ea6}pre{padding:14px;background:#eef3fa;border-left:4px solid #174ea6;white-space:pre-wrap;overflow-wrap:anywhere}code{font-family:Consolas,\"DejaVu Sans Mono\",monospace}img,svg,video{max-width:100%;height:auto}figure{margin:18px 0;padding:10px;background:#f3f6fb;border-radius:10px}figcaption{font-size:.92em;color:#3b4b66}table{border-collapse:collapse;max-width:100%;width:100%;table-layout:fixed}td,th{border:1px solid #ccd7e8;padding:8px;overflow-wrap:anywhere;vertical-align:top}th{background:#e8effa}details{padding:10px;background:#f3f6fb}blockquote,.note{border-left:4px solid #14a38b;padding:8px 14px;background:#f0faf7}.answer-note{border-left:4px solid #d59a13;padding:10px;background:#fff8e4}</style></head><body><ul><li>Проверимото изискване описва наблюдаем резултат.</li><li>Валидаторът проверява правила на кода; потребителският тест проверява изпълнение на задача.</li><li>Публикуването прави подготвените файлове достъпни през адрес.</li></ul><figure><img src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/web-design-assets/quality.svg\" alt=\"Наблюдение → Поправка → Повторна проверка\" width=\"800\"><figcaption>Наблюдение → Поправка → Повторна проверка</figcaption></figure></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "allow_ai_hint": false,
+          "ai_feedback": false,
+          "allow_browser": true
+        }
+      }
+    ]
+  },
+  "mission_rules": {
+    "allow_back_navigation": true,
+    "show_progress_panel": true
+  }
+}

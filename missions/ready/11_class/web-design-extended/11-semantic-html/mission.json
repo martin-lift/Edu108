@@ -1,0 +1,270 @@
+{
+  "mission_version": 4,
+  "mission_id": "e4a597e7-6c8c-47c4-987a-cc9b73976979",
+  "next_mission_id": "5318b76b-0bb6-4a88-93c1-822c413b7bfb",
+  "mission_content": {
+    "title": "HTML — семантична структура на страницата",
+    "description": "Понятия, проверими примери и практическа работа по темата.",
+    "class_name": "11 а",
+    "subject": "Уеб дизайн - разширена подготовка",
+    "category": "Стандартен урок",
+    "lesson": "HTML — семантична структура на страницата",
+    "content_format": "html",
+    "steps": [
+      {
+        "id": "step-001",
+        "step_content": {
+          "type": "information",
+          "title": "За какво е този урок?",
+          "instruction": "<!DOCTYPE html><html lang=\"bg\"><head><meta charset=\"utf-8\"><style>body{font-family:Arial,\"DejaVu Sans\",sans-serif;line-height:1.55;color:#172b4d;margin:0;padding:16px;background:#fff}p,li{max-width:85ch}a{color:#174ea6;text-decoration:underline}h2,h3,h4{color:#174ea6}pre{padding:14px;background:#eef3fa;border-left:4px solid #174ea6;white-space:pre-wrap;overflow-wrap:anywhere}code{font-family:Consolas,\"DejaVu Sans Mono\",monospace}img,svg,video{max-width:100%;height:auto}figure{margin:18px 0;padding:10px;background:#f3f6fb;border-radius:10px}figcaption{font-size:.92em;color:#3b4b66}table{border-collapse:collapse;max-width:100%;width:100%;table-layout:fixed}td,th{border:1px solid #ccd7e8;padding:8px;overflow-wrap:anywhere;vertical-align:top}th{background:#e8effa}details{padding:10px;background:#f3f6fb}blockquote,.note{border-left:4px solid #14a38b;padding:8px 14px;background:#f0faf7}.answer-note{border-left:4px solid #d59a13;padding:10px;background:#fff8e4}</style></head><body><p>Темата обхваща смислови елементи header, nav, main, section и footer.</p><figure><img src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/web-design-assets/web-design-extended/11-semantic-html.svg\" alt=\"Съдържание → HTML структура → Видима страница\" width=\"800\"><figcaption>Съдържание → HTML структура → Видима страница</figcaption></figure><p>Йерархия на заглавията и избор на елемент според съдържанието.</p></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "allow_ai_hint": false,
+          "ai_feedback": false,
+          "allow_browser": true
+        }
+      },
+      {
+        "id": "step-002",
+        "step_content": {
+          "type": "information",
+          "title": "Кратка опора за работата",
+          "instruction": "<!DOCTYPE html><html lang=\"bg\"><head><meta charset=\"utf-8\"><style>body{font-family:Arial,\"DejaVu Sans\",sans-serif;line-height:1.55;color:#172b4d;margin:0;padding:16px;background:#fff}p,li{max-width:85ch}a{color:#174ea6;text-decoration:underline}h2,h3,h4{color:#174ea6}pre{padding:14px;background:#eef3fa;border-left:4px solid #174ea6;white-space:pre-wrap;overflow-wrap:anywhere}code{font-family:Consolas,\"DejaVu Sans Mono\",monospace}img,svg,video{max-width:100%;height:auto}figure{margin:18px 0;padding:10px;background:#f3f6fb;border-radius:10px}figcaption{font-size:.92em;color:#3b4b66}table{border-collapse:collapse;max-width:100%;width:100%;table-layout:fixed}td,th{border:1px solid #ccd7e8;padding:8px;overflow-wrap:anywhere;vertical-align:top}th{background:#e8effa}details{padding:10px;background:#f3f6fb}blockquote,.note{border-left:4px solid #14a38b;padding:8px 14px;background:#f0faf7}.answer-note{border-left:4px solid #d59a13;padding:10px;background:#fff8e4}</style></head><body><p>HTML (HyperText Markup Language) описва съдържанието и структурата. Елементът има предназначение; атрибутът уточнява негово свойство. Например href задава целта на връзка. Семантика означава смисъл: заглавие, меню и основно съдържание имат различни роли.</p><p><strong>Пример:</strong> В примера &lt;a href=&quot;schedule.html&quot;&gt;График&lt;/a&gt; елементът a създава връзка, а атрибутът href задава нейната цел. Заглавието h1 назовава основната тема; nav обозначава навигацията. Така смисълът на съдържанието е записан в структурата. Цветът на връзката е отделна задача за CSS.</p><figure><img src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/web-design-assets/html.svg\" alt=\"Съдържание → HTML структура → Видима страница\" width=\"800\"><figcaption>Съдържание → HTML структура → Видима страница</figcaption></figure></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "allow_ai_hint": false,
+          "ai_feedback": false,
+          "allow_browser": true
+        }
+      },
+      {
+        "id": "step-003",
+        "step_content": {
+          "type": "multiple_choice",
+          "title": "Проверка на понятията",
+          "instruction": "<!DOCTYPE html><html lang=\"bg\"><head><meta charset=\"utf-8\"><style>body{font-family:Arial,\"DejaVu Sans\",sans-serif;line-height:1.55;color:#172b4d;margin:0;padding:16px;background:#fff}p,li{max-width:85ch}a{color:#174ea6;text-decoration:underline}h2,h3,h4{color:#174ea6}pre{padding:14px;background:#eef3fa;border-left:4px solid #174ea6;white-space:pre-wrap;overflow-wrap:anywhere}code{font-family:Consolas,\"DejaVu Sans Mono\",monospace}img,svg,video{max-width:100%;height:auto}figure{margin:18px 0;padding:10px;background:#f3f6fb;border-radius:10px}figcaption{font-size:.92em;color:#3b4b66}table{border-collapse:collapse;max-width:100%;width:100%;table-layout:fixed}td,th{border:1px solid #ccd7e8;padding:8px;overflow-wrap:anywhere;vertical-align:top}th{background:#e8effa}details{padding:10px;background:#f3f6fb}blockquote,.note{border-left:4px solid #14a38b;padding:8px 14px;background:#f0faf7}.answer-note{border-left:4px solid #d59a13;padding:10px;background:#fff8e4}</style></head><body><p>Кои твърдения за HTML и връзката от примера са верни?</p><p>Отбележете всички верни твърдения.</p></body></html>",
+          "instruction_format": "html",
+          "options": [
+            {
+              "id": "answer-1",
+              "text": "HTML описва структурата и съдържанието."
+            },
+            {
+              "id": "answer-2",
+              "text": "Атрибутът href задава целта на връзката."
+            },
+            {
+              "id": "answer-3",
+              "text": "nav и h1 имат една и съща семантична роля."
+            },
+            {
+              "id": "answer-4",
+              "text": "HTML означава програма за компресиране на снимки."
+            },
+            {
+              "id": "answer-5",
+              "text": "Името на атрибута замества целия елемент."
+            },
+            {
+              "id": "answer-6",
+              "text": "Наличието на href доказва, че целевият файл съществува."
+            }
+          ],
+          "correct_option_ids": [
+            "answer-1",
+            "answer-2"
+          ],
+          "feedback": "HTML описва съдържанието, а href задава адреса на връзката. Семантичните елементи имат различни роли. Адресът трябва да бъде проверен: написаната връзка сама по себе си не доказва наличен файл."
+        },
+        "step_rules": {
+          "allow_ai_hint": false,
+          "ai_feedback": false,
+          "allow_browser": true,
+          "automatic_feedback": true
+        }
+      },
+      {
+        "id": "step-004",
+        "step_content": {
+          "type": "information",
+          "title": "Учебен пример за работа",
+          "instruction": "<!DOCTYPE html><html lang=\"bg\"><head><meta charset=\"utf-8\"><style>body{font-family:Arial,\"DejaVu Sans\",sans-serif;line-height:1.55;color:#172b4d;margin:0;padding:16px;background:#fff}p,li{max-width:85ch}a{color:#174ea6;text-decoration:underline}h2,h3,h4{color:#174ea6}pre{padding:14px;background:#eef3fa;border-left:4px solid #174ea6;white-space:pre-wrap;overflow-wrap:anywhere}code{font-family:Consolas,\"DejaVu Sans Mono\",monospace}img,svg,video{max-width:100%;height:auto}figure{margin:18px 0;padding:10px;background:#f3f6fb;border-radius:10px}figcaption{font-size:.92em;color:#3b4b66}table{border-collapse:collapse;max-width:100%;width:100%;table-layout:fixed}td,th{border:1px solid #ccd7e8;padding:8px;overflow-wrap:anywhere;vertical-align:top}th{background:#e8effa}details{padding:10px;background:#f3f6fb}blockquote,.note{border-left:4px solid #14a38b;padding:8px 14px;background:#f0faf7}.answer-note{border-left:4px solid #d59a13;padding:10px;background:#fff8e4}</style></head><body><p>Използвайте собствените файлове или <a href=\"https://martin-lift.github.io/108/web-design-resources/candidate-drivers/index.html\">отворете примерния сайт</a>. <a href=\"https://martin-lift.github.io/108/web-design-resources/candidate-drivers.zip\" download>Изтеглете четирите страници, CSS (Cascading Style Sheets) и JavaScript</a>, разархивирайте папката и отворете index.html. Запазвайте промените в свое работно копие.</p>\n\n<figure><img src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/web-design-assets/html.svg\" alt=\"Съдържание → HTML структура → Видима страница\" width=\"800\"><figcaption>Съдържание → HTML структура → Видима страница</figcaption></figure></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "allow_ai_hint": false,
+          "ai_feedback": false,
+          "allow_browser": true
+        }
+      },
+      {
+        "id": "step-005",
+        "step_content": {
+          "type": "information",
+          "title": "HTML описва смисъл",
+          "instruction": "<!DOCTYPE html><html lang=\"bg\"><head><meta charset=\"utf-8\"><style>body{font-family:Arial,\"DejaVu Sans\",sans-serif;line-height:1.55;color:#172b4d;margin:0;padding:16px;background:#fff}p,li{max-width:85ch}a{color:#174ea6;text-decoration:underline}h2,h3,h4{color:#174ea6}pre{padding:14px;background:#eef3fa;border-left:4px solid #174ea6;white-space:pre-wrap;overflow-wrap:anywhere}code{font-family:Consolas,\"DejaVu Sans Mono\",monospace}img,svg,video{max-width:100%;height:auto}figure{margin:18px 0;padding:10px;background:#f3f6fb;border-radius:10px}figcaption{font-size:.92em;color:#3b4b66}table{border-collapse:collapse;max-width:100%;width:100%;table-layout:fixed}td,th{border:1px solid #ccd7e8;padding:8px;overflow-wrap:anywhere;vertical-align:top}th{background:#e8effa}details{padding:10px;background:#f3f6fb}blockquote,.note{border-left:4px solid #14a38b;padding:8px 14px;background:#f0faf7}.answer-note{border-left:4px solid #d59a13;padding:10px;background:#fff8e4}</style></head><body><p>HTML елементите се записват с тагове и могат да се влагат един в друг: например section съдържа h2 и p. Семантиката добавя въпроса: „Каква роля има това съдържание?“. Едно меню е група от важни връзки, а основната част на страницата съдържа информацията, заради която посетителят я е отворил.</p><p>Можем да оградим почти всичко с <code>div</code>, но той не съобщава специален смисъл. Подходящите елементи правят структурата по-разбираема за хората, които четат кода, и за помощните технологии.</p><p>Два блока могат да изглеждат еднакво с CSS и да имат различна роля в документа. Затова не избираме елемент само по началния му външен вид.</p>\n<figure><img src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/web-design-assets/html.svg\" alt=\"Съдържание → HTML структура → Видима страница\" width=\"800\"><figcaption>Съдържание → HTML структура → Видима страница</figcaption></figure></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "allow_ai_hint": false,
+          "ai_feedback": false,
+          "allow_browser": true
+        }
+      },
+      {
+        "id": "step-006",
+        "step_content": {
+          "type": "information",
+          "title": "Основни области",
+          "instruction": "<!DOCTYPE html><html lang=\"bg\"><head><meta charset=\"utf-8\"><style>body{font-family:Arial,\"DejaVu Sans\",sans-serif;line-height:1.55;color:#172b4d;margin:0;padding:16px;background:#fff}p,li{max-width:85ch}a{color:#174ea6;text-decoration:underline}h2,h3,h4{color:#174ea6}pre{padding:14px;background:#eef3fa;border-left:4px solid #174ea6;white-space:pre-wrap;overflow-wrap:anywhere}code{font-family:Consolas,\"DejaVu Sans Mono\",monospace}img,svg,video{max-width:100%;height:auto}figure{margin:18px 0;padding:10px;background:#f3f6fb;border-radius:10px}figcaption{font-size:.92em;color:#3b4b66}table{border-collapse:collapse;max-width:100%;width:100%;table-layout:fixed}td,th{border:1px solid #ccd7e8;padding:8px;overflow-wrap:anywhere;vertical-align:top}th{background:#e8effa}details{padding:10px;background:#f3f6fb}blockquote,.note{border-left:4px solid #14a38b;padding:8px 14px;background:#f0faf7}.answer-note{border-left:4px solid #d59a13;padding:10px;background:#fff8e4}</style></head><body><div class=\"table-wrap\"><table><thead><tr><th>Елемент</th><th>Подходящо съдържание</th><th>Пример</th></tr></thead><tbody><tr><td><code>header</code></td><td>Въведение към страница или част от нея</td><td>Име на клуба и кратко представяне.</td></tr><tr><td><code>nav</code></td><td>Важни групи навигационни връзки</td><td>Основното меню.</td></tr><tr><td><code>main</code></td><td>Основното съдържание на документа</td><td>Представяне и предстоящи срещи.</td></tr><tr><td><code>section</code></td><td>Тематично обособена част, обикновено със заглавие</td><td>„Следваща среща“.</td></tr><tr><td><code>footer</code></td><td>Заключителна информация за съответната част</td><td>Авторство или свързани контакти.</td></tr></tbody></table></div><p>За обикновената учебна страница използвайте една видима основна област <code>main</code>. Не всяка група връзки изисква <code>nav</code>, а всяка рамка в макета не е непременно отделна <code>section</code>.</p>\n<figure><img src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/web-design-assets/html.svg\" alt=\"Съдържание → HTML структура → Видима страница\" width=\"800\"><figcaption>Съдържание → HTML структура → Видима страница</figcaption></figure></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "allow_ai_hint": false,
+          "ai_feedback": false,
+          "allow_browser": true
+        }
+      },
+      {
+        "id": "step-007",
+        "step_content": {
+          "type": "information",
+          "title": "Заглавията показват връзките",
+          "instruction": "<!DOCTYPE html><html lang=\"bg\"><head><meta charset=\"utf-8\"><style>body{font-family:Arial,\"DejaVu Sans\",sans-serif;line-height:1.55;color:#172b4d;margin:0;padding:16px;background:#fff}p,li{max-width:85ch}a{color:#174ea6;text-decoration:underline}h2,h3,h4{color:#174ea6}pre{padding:14px;background:#eef3fa;border-left:4px solid #174ea6;white-space:pre-wrap;overflow-wrap:anywhere}code{font-family:Consolas,\"DejaVu Sans Mono\",monospace}img,svg,video{max-width:100%;height:auto}figure{margin:18px 0;padding:10px;background:#f3f6fb;border-radius:10px}figcaption{font-size:.92em;color:#3b4b66}table{border-collapse:collapse;max-width:100%;width:100%;table-layout:fixed}td,th{border:1px solid #ccd7e8;padding:8px;overflow-wrap:anywhere;vertical-align:top}th{background:#e8effa}details{padding:10px;background:#f3f6fb}blockquote,.note{border-left:4px solid #14a38b;padding:8px 14px;background:#f0faf7}.answer-note{border-left:4px solid #d59a13;padding:10px;background:#fff8e4}</style></head><body><p>Използвайте ясно основно заглавие <code>h1</code>, а за основните теми — <code>h2</code>. Подтема в тях може да получи <code>h3</code>. Размерът и цветът се задават с CSS; не прескачаме към <code>h4</code> само защото искаме по-дребен текст.</p><pre><code>h1: Училищен клуб\n  h2: За клуба\n  h2: Събития\n    h3: Есенна изложба\n    h3: Пролетна среща\n  h2: Контакти</code></pre><p>Прочетете само заглавията. Ако те описват съдържанието и връзките между частите, посетителят може по-лесно да се ориентира. Текстът „Още“ не е достатъчно конкретен за заглавие на основен раздел.</p>\n<figure><img src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/web-design-assets/html.svg\" alt=\"Съдържание → HTML структура → Видима страница\" width=\"800\"><figcaption>Съдържание → HTML структура → Видима страница</figcaption></figure></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "allow_ai_hint": false,
+          "ai_feedback": false,
+          "allow_browser": true
+        }
+      },
+      {
+        "id": "step-008",
+        "step_content": {
+          "type": "information",
+          "title": "Примерна структура",
+          "instruction": "<!DOCTYPE html><html lang=\"bg\"><head><meta charset=\"utf-8\"><style>body{font-family:Arial,\"DejaVu Sans\",sans-serif;line-height:1.55;color:#172b4d;margin:0;padding:16px;background:#fff}p,li{max-width:85ch}a{color:#174ea6;text-decoration:underline}h2,h3,h4{color:#174ea6}pre{padding:14px;background:#eef3fa;border-left:4px solid #174ea6;white-space:pre-wrap;overflow-wrap:anywhere}code{font-family:Consolas,\"DejaVu Sans Mono\",monospace}img,svg,video{max-width:100%;height:auto}figure{margin:18px 0;padding:10px;background:#f3f6fb;border-radius:10px}figcaption{font-size:.92em;color:#3b4b66}table{border-collapse:collapse;max-width:100%;width:100%;table-layout:fixed}td,th{border:1px solid #ccd7e8;padding:8px;overflow-wrap:anywhere;vertical-align:top}th{background:#e8effa}details{padding:10px;background:#f3f6fb}blockquote,.note{border-left:4px solid #14a38b;padding:8px 14px;background:#f0faf7}.answer-note{border-left:4px solid #d59a13;padding:10px;background:#fff8e4}</style></head><body><pre><code>&lt;header&gt;\n  &lt;h1&gt;Училищен клуб по фотография&lt;/h1&gt;\n  &lt;nav aria-label=\"Основно меню\"&gt;\n    &lt;a href=\"index.html\"&gt;Начало&lt;/a&gt;\n    &lt;a href=\"events.html\"&gt;Събития&lt;/a&gt;\n  &lt;/nav&gt;\n&lt;/header&gt;\n&lt;main&gt;\n  &lt;section aria-labelledby=\"next-meeting\"&gt;\n    &lt;h2 id=\"next-meeting\"&gt;Следваща среща&lt;/h2&gt;\n    &lt;p&gt;Информация за деня, мястото и участието.&lt;/p&gt;\n  &lt;/section&gt;\n&lt;/main&gt;\n&lt;footer&gt;\n  &lt;p&gt;Учебен сайт на клуба.&lt;/p&gt;\n&lt;/footer&gt;</code></pre><p><code>aria-labelledby</code> свързва раздела със заглавието чрез неговото <code>id</code>. Идентификаторът трябва да е уникален в документа и да съвпада точно. <code>aria-label</code> дава различимо име на менюто.</p><p>Примерът описва областите, но не създава окончателни цветове или колони. Елементите не заменят съдържанието: все още трябва да добавите ясни заглавия, смислени връзки и действителни сведения.</p>\n<figure><img src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/web-design-assets/html.svg\" alt=\"Съдържание → HTML структура → Видима страница\" width=\"800\"><figcaption>Съдържание → HTML структура → Видима страница</figcaption></figure></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "allow_ai_hint": false,
+          "ai_feedback": false,
+          "allow_browser": true
+        }
+      },
+      {
+        "id": "step-009",
+        "step_content": {
+          "type": "information",
+          "title": "Упражнение: от макет към документ",
+          "instruction": "<!DOCTYPE html><html lang=\"bg\"><head><meta charset=\"utf-8\"><style>body{font-family:Arial,\"DejaVu Sans\",sans-serif;line-height:1.55;color:#172b4d;margin:0;padding:16px;background:#fff}p,li{max-width:85ch}a{color:#174ea6;text-decoration:underline}h2,h3,h4{color:#174ea6}pre{padding:14px;background:#eef3fa;border-left:4px solid #174ea6;white-space:pre-wrap;overflow-wrap:anywhere}code{font-family:Consolas,\"DejaVu Sans Mono\",monospace}img,svg,video{max-width:100%;height:auto}figure{margin:18px 0;padding:10px;background:#f3f6fb;border-radius:10px}figcaption{font-size:.92em;color:#3b4b66}table{border-collapse:collapse;max-width:100%;width:100%;table-layout:fixed}td,th{border:1px solid #ccd7e8;padding:8px;overflow-wrap:anywhere;vertical-align:top}th{background:#e8effa}details{padding:10px;background:#f3f6fb}blockquote,.note{border-left:4px solid #14a38b;padding:8px 14px;background:#f0faf7}.answer-note{border-left:4px solid #d59a13;padding:10px;background:#fff8e4}</style></head><body><ol><li>Изберете макета от собствения учебен проект и означете менюто, основното съдържание и заключителната част.</li><li>Запишете HTML скелет с <code>header</code>, <code>nav</code>, <code>main</code> и <code>footer</code>.</li><li>Добавете две тематични секции с конкретни заглавия.</li><li>Добавете една подточка с <code>h3</code> само там, където е смислово необходима.</li><li>Отворете страницата без допълнителен CSS и проверете дали редът на съдържанието остава разбираем.</li></ol><p><strong>Предавате:</strong> HTML файла и кратка схема на заглавията. До една избрана секция обяснете защо тя е тематична част, а не просто декоративна рамка.</p>\n<figure><img src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/web-design-assets/design.svg\" alt=\"Цел и аудитория → План и макет → Проверка с посетител\" width=\"800\"><figcaption>Цел и аудитория → План и макет → Проверка с посетител</figcaption></figure></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "allow_ai_hint": false,
+          "ai_feedback": false,
+          "allow_browser": true
+        }
+      },
+      {
+        "id": "step-010",
+        "step_content": {
+          "type": "open_answer",
+          "title": "main означава ли „най-големия правоъгълник“?",
+          "instruction": "<!DOCTYPE html><html lang=\"bg\"><head><meta charset=\"utf-8\"><style>body{font-family:Arial,\"DejaVu Sans\",sans-serif;line-height:1.55;color:#172b4d;margin:0;padding:16px;background:#fff}p,li{max-width:85ch}a{color:#174ea6;text-decoration:underline}h2,h3,h4{color:#174ea6}pre{padding:14px;background:#eef3fa;border-left:4px solid #174ea6;white-space:pre-wrap;overflow-wrap:anywhere}code{font-family:Consolas,\"DejaVu Sans Mono\",monospace}img,svg,video{max-width:100%;height:auto}figure{margin:18px 0;padding:10px;background:#f3f6fb;border-radius:10px}figcaption{font-size:.92em;color:#3b4b66}table{border-collapse:collapse;max-width:100%;width:100%;table-layout:fixed}td,th{border:1px solid #ccd7e8;padding:8px;overflow-wrap:anywhere;vertical-align:top}th{background:#e8effa}details{padding:10px;background:#f3f6fb}blockquote,.note{border-left:4px solid #14a38b;padding:8px 14px;background:#f0faf7}.answer-note{border-left:4px solid #d59a13;padding:10px;background:#fff8e4}</style></head><body><p>main означава ли „най-големия правоъгълник“?</p><p>Отговорете със свои думи в 1–3 изречения и добавете кратък пример от обясненото.</p></body></html>",
+          "instruction_format": "html",
+          "reference_answer": "Не. Той обозначава основното съдържание, независимо от визуалния му размер.\n\nСамопроверка: сравнението трябва да обяснява причината, а примерът да показва същото правило. Възможни са различни верни формулировки."
+        },
+        "step_rules": {
+          "allow_ai_hint": false,
+          "ai_feedback": false,
+          "allow_browser": true,
+          "automatic_feedback": true
+        }
+      },
+      {
+        "id": "step-011",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Как да направим h2 по-дребно?",
+          "instruction": "<!DOCTYPE html><html lang=\"bg\"><head><meta charset=\"utf-8\"><style>body{font-family:Arial,\"DejaVu Sans\",sans-serif;line-height:1.55;color:#172b4d;margin:0;padding:16px;background:#fff}p,li{max-width:85ch}a{color:#174ea6;text-decoration:underline}h2,h3,h4{color:#174ea6}pre{padding:14px;background:#eef3fa;border-left:4px solid #174ea6;white-space:pre-wrap;overflow-wrap:anywhere}code{font-family:Consolas,\"DejaVu Sans Mono\",monospace}img,svg,video{max-width:100%;height:auto}figure{margin:18px 0;padding:10px;background:#f3f6fb;border-radius:10px}figcaption{font-size:.92em;color:#3b4b66}table{border-collapse:collapse;max-width:100%;width:100%;table-layout:fixed}td,th{border:1px solid #ccd7e8;padding:8px;overflow-wrap:anywhere;vertical-align:top}th{background:#e8effa}details{padding:10px;background:#f3f6fb}blockquote,.note{border-left:4px solid #14a38b;padding:8px 14px;background:#f0faf7}.answer-note{border-left:4px solid #d59a13;padding:10px;background:#fff8e4}</style></head><body><p>Как да направим h2 по-дребно?</p><p>Отговорете със свои думи в 1–3 изречения и добавете кратък пример от обясненото.</p></body></html>",
+          "instruction_format": "html",
+          "reference_answer": "С CSS. Не променяме смисловото ниво само заради размера.\n\nСамопроверка: сравнението трябва да обяснява причината, а примерът да показва същото правило. Възможни са различни верни формулировки."
+        },
+        "step_rules": {
+          "allow_ai_hint": false,
+          "ai_feedback": false,
+          "allow_browser": true,
+          "automatic_feedback": true
+        }
+      },
+      {
+        "id": "step-012",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Кога използваме div?",
+          "instruction": "<!DOCTYPE html><html lang=\"bg\"><head><meta charset=\"utf-8\"><style>body{font-family:Arial,\"DejaVu Sans\",sans-serif;line-height:1.55;color:#172b4d;margin:0;padding:16px;background:#fff}p,li{max-width:85ch}a{color:#174ea6;text-decoration:underline}h2,h3,h4{color:#174ea6}pre{padding:14px;background:#eef3fa;border-left:4px solid #174ea6;white-space:pre-wrap;overflow-wrap:anywhere}code{font-family:Consolas,\"DejaVu Sans Mono\",monospace}img,svg,video{max-width:100%;height:auto}figure{margin:18px 0;padding:10px;background:#f3f6fb;border-radius:10px}figcaption{font-size:.92em;color:#3b4b66}table{border-collapse:collapse;max-width:100%;width:100%;table-layout:fixed}td,th{border:1px solid #ccd7e8;padding:8px;overflow-wrap:anywhere;vertical-align:top}th{background:#e8effa}details{padding:10px;background:#f3f6fb}blockquote,.note{border-left:4px solid #14a38b;padding:8px 14px;background:#f0faf7}.answer-note{border-left:4px solid #d59a13;padding:10px;background:#fff8e4}</style></head><body><p>Кога използваме div?</p><p>Отговорете със свои думи в 1–3 изречения и добавете кратък пример от обясненото.</p></body></html>",
+          "instruction_format": "html",
+          "reference_answer": "Когато е нужна обща група без по-подходящ специален смисъл, например за оформление.\n\nСамопроверка: сравнението трябва да обяснява причината, а примерът да показва същото правило. Възможни са различни верни формулировки."
+        },
+        "step_rules": {
+          "allow_ai_hint": false,
+          "ai_feedback": false,
+          "allow_browser": true,
+          "automatic_feedback": true
+        }
+      },
+      {
+        "id": "step-013",
+        "step_content": {
+          "type": "information",
+          "title": "Материали за справка",
+          "instruction": "<!DOCTYPE html><html lang=\"bg\"><head><meta charset=\"utf-8\"><style>body{font-family:Arial,\"DejaVu Sans\",sans-serif;line-height:1.55;color:#172b4d;margin:0;padding:16px;background:#fff}p,li{max-width:85ch}a{color:#174ea6;text-decoration:underline}h2,h3,h4{color:#174ea6}pre{padding:14px;background:#eef3fa;border-left:4px solid #174ea6;white-space:pre-wrap;overflow-wrap:anywhere}code{font-family:Consolas,\"DejaVu Sans Mono\",monospace}img,svg,video{max-width:100%;height:auto}figure{margin:18px 0;padding:10px;background:#f3f6fb;border-radius:10px}figcaption{font-size:.92em;color:#3b4b66}table{border-collapse:collapse;max-width:100%;width:100%;table-layout:fixed}td,th{border:1px solid #ccd7e8;padding:8px;overflow-wrap:anywhere;vertical-align:top}th{background:#e8effa}details{padding:10px;background:#f3f6fb}blockquote,.note{border-left:4px solid #14a38b;padding:8px 14px;background:#f0faf7}.answer-note{border-left:4px solid #d59a13;padding:10px;background:#fff8e4}</style></head><body><ul><li><a href=\"https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Structuring_content/Structuring_documents\">MDN — структура на документи</a></li><li><a href=\"https://www.w3.org/WAI/tutorials/page-structure/regions/\">W3C (World Wide Web Consortium) WAI — области на страницата</a></li></ul><figure><img src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/web-design-assets/html.svg\" alt=\"Съдържание → HTML структура → Видима страница\" width=\"800\"><figcaption>Съдържание → HTML структура → Видима страница</figcaption></figure></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "allow_ai_hint": false,
+          "ai_feedback": false,
+          "allow_browser": true
+        }
+      },
+      {
+        "id": "step-014",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Резултат от практическата работа",
+          "instruction": "<!DOCTYPE html><html lang=\"bg\"><head><meta charset=\"utf-8\"><style>body{font-family:Arial,\"DejaVu Sans\",sans-serif;line-height:1.55;color:#172b4d;margin:0;padding:16px;background:#fff}p,li{max-width:85ch}a{color:#174ea6;text-decoration:underline}h2,h3,h4{color:#174ea6}pre{padding:14px;background:#eef3fa;border-left:4px solid #174ea6;white-space:pre-wrap;overflow-wrap:anywhere}code{font-family:Consolas,\"DejaVu Sans Mono\",monospace}img,svg,video{max-width:100%;height:auto}figure{margin:18px 0;padding:10px;background:#f3f6fb;border-radius:10px}figcaption{font-size:.92em;color:#3b4b66}table{border-collapse:collapse;max-width:100%;width:100%;table-layout:fixed}td,th{border:1px solid #ccd7e8;padding:8px;overflow-wrap:anywhere;vertical-align:top}th{background:#e8effa}details{padding:10px;background:#f3f6fb}blockquote,.note{border-left:4px solid #14a38b;padding:8px 14px;background:#f0faf7}.answer-note{border-left:4px solid #d59a13;padding:10px;background:#fff8e4}</style></head><body><p><strong>Преобразувай макета в семантичен HTML скелет.</strong></p><p><strong>Критерий:</strong> Прочети само заглавията и провери логиката.</p><p>Изпълнете промяната в учебния си проект. В полето поставете съществения код или точния откъс и кратък отчет „вход/действие → очакван резултат → наблюдаван резултат“. Запазете работещите файлове за следваща редакция.</p><p>Ориентир за обема: 5–10 кратки реда плюс необходимия код или таблица. Различни решения са допустими, ако покриват критерия.</p></body></html>",
+          "instruction_format": "html",
+          "reference_answer": "Header представя страницата, nav групира основните връзки, main съдържа основното съдържание, section обособява тема, footer завършва частта. H1 → h2 → h3 показва смисловата йерархия. Прочитът само на заглавията трябва да дава разбираем план. Не избирай по-ниско ниво само за по-дребен текст."
+        },
+        "step_rules": {
+          "allow_ai_hint": false,
+          "ai_feedback": false,
+          "allow_browser": true,
+          "automatic_feedback": true
+        }
+      },
+      {
+        "id": "step-015",
+        "step_content": {
+          "type": "information",
+          "title": "Запомнете",
+          "instruction": "<!DOCTYPE html><html lang=\"bg\"><head><meta charset=\"utf-8\"><style>body{font-family:Arial,\"DejaVu Sans\",sans-serif;line-height:1.55;color:#172b4d;margin:0;padding:16px;background:#fff}p,li{max-width:85ch}a{color:#174ea6;text-decoration:underline}h2,h3,h4{color:#174ea6}pre{padding:14px;background:#eef3fa;border-left:4px solid #174ea6;white-space:pre-wrap;overflow-wrap:anywhere}code{font-family:Consolas,\"DejaVu Sans Mono\",monospace}img,svg,video{max-width:100%;height:auto}figure{margin:18px 0;padding:10px;background:#f3f6fb;border-radius:10px}figcaption{font-size:.92em;color:#3b4b66}table{border-collapse:collapse;max-width:100%;width:100%;table-layout:fixed}td,th{border:1px solid #ccd7e8;padding:8px;overflow-wrap:anywhere;vertical-align:top}th{background:#e8effa}details{padding:10px;background:#f3f6fb}blockquote,.note{border-left:4px solid #14a38b;padding:8px 14px;background:#f0faf7}.answer-note{border-left:4px solid #d59a13;padding:10px;background:#fff8e4}</style></head><body><ul><li>HTML (HyperText Markup Language) описва съдържанието и структурата.</li><li>Елементът има предназначение; атрибутът уточнява негово свойство.</li><li>Например href задава целта на връзка.</li></ul><figure><img src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/web-design-assets/html.svg\" alt=\"Съдържание → HTML структура → Видима страница\" width=\"800\"><figcaption>Съдържание → HTML структура → Видима страница</figcaption></figure></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "allow_ai_hint": false,
+          "ai_feedback": false,
+          "allow_browser": true
+        }
+      }
+    ]
+  },
+  "mission_rules": {
+    "allow_back_navigation": true,
+    "show_progress_panel": true
+  }
+}

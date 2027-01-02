@@ -1,0 +1,514 @@
+{
+  "mission_version": 4,
+  "mission_id": "4056e04e-c173-416c-bfda-49325ee5bfff",
+  "next_mission_id": "4443d914-9df4-4516-acd4-7766536a51e3",
+  "mission_content": {
+    "title": "Основи на HTML. Тагове за текст, хипервръзка, изображение (Упражнение)",
+    "description": "Понятия, проверими примери и практическа работа по темата.",
+    "class_name": "11 а",
+    "subject": "Уеб дизайн - учебна практика",
+    "category": "Стандартен урок",
+    "lesson": "Основи на HTML. Тагове за текст, хипервръзка, изображение (Упражнение)",
+    "content_format": "html",
+    "steps": [
+      {
+        "id": "step-001",
+        "step_content": {
+          "type": "information",
+          "title": "За какво е този урок?",
+          "instruction": "<!DOCTYPE html><html lang=\"bg\"><head><meta charset=\"utf-8\"><style>body{font-family:Arial,\"DejaVu Sans\",sans-serif;line-height:1.55;color:#172b4d;margin:0;padding:16px;background:#fff}p,li{max-width:85ch}a{color:#174ea6;text-decoration:underline}h2,h3,h4{color:#174ea6}pre{padding:14px;background:#eef3fa;border-left:4px solid #174ea6;white-space:pre-wrap;overflow-wrap:anywhere}code{font-family:Consolas,\"DejaVu Sans Mono\",monospace}img,svg,video{max-width:100%;height:auto}figure{margin:18px 0;padding:10px;background:#f3f6fb;border-radius:10px}figcaption{font-size:.92em;color:#3b4b66}table{border-collapse:collapse;max-width:100%;width:100%;table-layout:fixed}td,th{border:1px solid #ccd7e8;padding:8px;overflow-wrap:anywhere;vertical-align:top}th{background:#e8effa}details{padding:10px;background:#f3f6fb}blockquote,.note{border-left:4px solid #14a38b;padding:8px 14px;background:#f0faf7}.answer-note{border-left:4px solid #d59a13;padding:10px;background:#fff8e4}</style></head><body><p>Практическата работа включва заглавия, параграфи, връзки и изображения.</p><figure><img src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/web-design-assets/web-design-practice/11-html-text-links-and-images.svg\" alt=\"Съдържание → HTML структура → Видима страница\" width=\"800\"><figcaption>Съдържание → HTML структура → Видима страница</figcaption></figure><p>Относителни пътища, алтернативен текст и смислена структура.</p></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "allow_ai_hint": false,
+          "ai_feedback": false,
+          "allow_browser": true
+        }
+      },
+      {
+        "id": "step-002",
+        "step_content": {
+          "type": "information",
+          "title": "Кратка опора за работата",
+          "instruction": "<!DOCTYPE html><html lang=\"bg\"><head><meta charset=\"utf-8\"><style>body{font-family:Arial,\"DejaVu Sans\",sans-serif;line-height:1.55;color:#172b4d;margin:0;padding:16px;background:#fff}p,li{max-width:85ch}a{color:#174ea6;text-decoration:underline}h2,h3,h4{color:#174ea6}pre{padding:14px;background:#eef3fa;border-left:4px solid #174ea6;white-space:pre-wrap;overflow-wrap:anywhere}code{font-family:Consolas,\"DejaVu Sans Mono\",monospace}img,svg,video{max-width:100%;height:auto}figure{margin:18px 0;padding:10px;background:#f3f6fb;border-radius:10px}figcaption{font-size:.92em;color:#3b4b66}table{border-collapse:collapse;max-width:100%;width:100%;table-layout:fixed}td,th{border:1px solid #ccd7e8;padding:8px;overflow-wrap:anywhere;vertical-align:top}th{background:#e8effa}details{padding:10px;background:#f3f6fb}blockquote,.note{border-left:4px solid #14a38b;padding:8px 14px;background:#f0faf7}.answer-note{border-left:4px solid #d59a13;padding:10px;background:#fff8e4}</style></head><body><p>HTML (HyperText Markup Language) описва съдържанието и структурата. Елементът има предназначение; атрибутът уточнява негово свойство. Например href задава целта на връзка. Семантика означава смисъл: заглавие, меню и основно съдържание имат различни роли.</p><p><strong>Пример:</strong> В примера &lt;a href=&quot;schedule.html&quot;&gt;График&lt;/a&gt; елементът a създава връзка, а атрибутът href задава нейната цел. Заглавието h1 назовава основната тема; nav обозначава навигацията. Така смисълът на съдържанието е записан в структурата. Цветът на връзката е отделна задача за CSS.</p><figure><img src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/web-design-assets/html.svg\" alt=\"Съдържание → HTML структура → Видима страница\" width=\"800\"><figcaption>Съдържание → HTML структура → Видима страница</figcaption></figure></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "allow_ai_hint": false,
+          "ai_feedback": false,
+          "allow_browser": true
+        }
+      },
+      {
+        "id": "step-003",
+        "step_content": {
+          "type": "multiple_choice",
+          "title": "Проверка на понятията",
+          "instruction": "<!DOCTYPE html><html lang=\"bg\"><head><meta charset=\"utf-8\"><style>body{font-family:Arial,\"DejaVu Sans\",sans-serif;line-height:1.55;color:#172b4d;margin:0;padding:16px;background:#fff}p,li{max-width:85ch}a{color:#174ea6;text-decoration:underline}h2,h3,h4{color:#174ea6}pre{padding:14px;background:#eef3fa;border-left:4px solid #174ea6;white-space:pre-wrap;overflow-wrap:anywhere}code{font-family:Consolas,\"DejaVu Sans Mono\",monospace}img,svg,video{max-width:100%;height:auto}figure{margin:18px 0;padding:10px;background:#f3f6fb;border-radius:10px}figcaption{font-size:.92em;color:#3b4b66}table{border-collapse:collapse;max-width:100%;width:100%;table-layout:fixed}td,th{border:1px solid #ccd7e8;padding:8px;overflow-wrap:anywhere;vertical-align:top}th{background:#e8effa}details{padding:10px;background:#f3f6fb}blockquote,.note{border-left:4px solid #14a38b;padding:8px 14px;background:#f0faf7}.answer-note{border-left:4px solid #d59a13;padding:10px;background:#fff8e4}</style></head><body><p>Кои твърдения за HTML и връзката от примера са верни?</p><p>Отбележете всички верни твърдения.</p></body></html>",
+          "instruction_format": "html",
+          "options": [
+            {
+              "id": "answer-1",
+              "text": "HTML описва структурата и съдържанието."
+            },
+            {
+              "id": "answer-2",
+              "text": "Атрибутът href задава целта на връзката."
+            },
+            {
+              "id": "answer-3",
+              "text": "nav и h1 имат една и съща семантична роля."
+            },
+            {
+              "id": "answer-4",
+              "text": "HTML означава програма за компресиране на снимки."
+            },
+            {
+              "id": "answer-5",
+              "text": "Името на атрибута замества целия елемент."
+            },
+            {
+              "id": "answer-6",
+              "text": "Наличието на href доказва, че целевият файл съществува."
+            }
+          ],
+          "correct_option_ids": [
+            "answer-1",
+            "answer-2"
+          ],
+          "feedback": "HTML описва съдържанието, а href задава адреса на връзката. Семантичните елементи имат различни роли. Адресът трябва да бъде проверен: написаната връзка сама по себе си не доказва наличен файл."
+        },
+        "step_rules": {
+          "allow_ai_hint": false,
+          "ai_feedback": false,
+          "allow_browser": true,
+          "automatic_feedback": true
+        }
+      },
+      {
+        "id": "step-004",
+        "step_content": {
+          "type": "information",
+          "title": "Работна среда",
+          "instruction": "<!DOCTYPE html><html lang=\"bg\"><head><meta charset=\"utf-8\"><style>body{font-family:Arial,\"DejaVu Sans\",sans-serif;line-height:1.55;color:#172b4d;margin:0;padding:16px;background:#fff}p,li{max-width:85ch}a{color:#174ea6;text-decoration:underline}h2,h3,h4{color:#174ea6}pre{padding:14px;background:#eef3fa;border-left:4px solid #174ea6;white-space:pre-wrap;overflow-wrap:anywhere}code{font-family:Consolas,\"DejaVu Sans Mono\",monospace}img,svg,video{max-width:100%;height:auto}figure{margin:18px 0;padding:10px;background:#f3f6fb;border-radius:10px}figcaption{font-size:.92em;color:#3b4b66}table{border-collapse:collapse;max-width:100%;width:100%;table-layout:fixed}td,th{border:1px solid #ccd7e8;padding:8px;overflow-wrap:anywhere;vertical-align:top}th{background:#e8effa}details{padding:10px;background:#f3f6fb}blockquote,.note{border-left:4px solid #14a38b;padding:8px 14px;background:#f0faf7}.answer-note{border-left:4px solid #d59a13;padding:10px;background:#fff8e4}</style></head><body><p>В <a href=\"https://codepen.io/pen/\">CodePen</a> панелът HTML съдържа видимото съдържание, CSS (Cascading Style Sheets) — правилата за оформление, а JavaScript — действията. Прегледът показва резултата. В HTML панела не е нужно да поставяте целия документ с html, head и body. При работа с локален файл тези части са нужни. При смяна на средата пренасяйте съдържанието в правилните места, а не всички панели в един блок.</p><figure><img src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/web-design-assets/html.svg\" alt=\"Съдържание → HTML структура → Видима страница\" width=\"800\"><figcaption>Съдържание → HTML структура → Видима страница</figcaption></figure></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "allow_ai_hint": false,
+          "ai_feedback": false,
+          "allow_browser": true
+        }
+      },
+      {
+        "id": "step-005",
+        "step_content": {
+          "type": "information",
+          "title": "Учебен пример за работа",
+          "instruction": "<!DOCTYPE html><html lang=\"bg\"><head><meta charset=\"utf-8\"><style>body{font-family:Arial,\"DejaVu Sans\",sans-serif;line-height:1.55;color:#172b4d;margin:0;padding:16px;background:#fff}p,li{max-width:85ch}a{color:#174ea6;text-decoration:underline}h2,h3,h4{color:#174ea6}pre{padding:14px;background:#eef3fa;border-left:4px solid #174ea6;white-space:pre-wrap;overflow-wrap:anywhere}code{font-family:Consolas,\"DejaVu Sans Mono\",monospace}img,svg,video{max-width:100%;height:auto}figure{margin:18px 0;padding:10px;background:#f3f6fb;border-radius:10px}figcaption{font-size:.92em;color:#3b4b66}table{border-collapse:collapse;max-width:100%;width:100%;table-layout:fixed}td,th{border:1px solid #ccd7e8;padding:8px;overflow-wrap:anywhere;vertical-align:top}th{background:#e8effa}details{padding:10px;background:#f3f6fb}blockquote,.note{border-left:4px solid #14a38b;padding:8px 14px;background:#f0faf7}.answer-note{border-left:4px solid #d59a13;padding:10px;background:#fff8e4}</style></head><body><p>Използвайте собствените файлове или <a href=\"https://martin-lift.github.io/108/web-design-resources/candidate-drivers/index.html\">отворете примерния сайт</a>. <a href=\"https://martin-lift.github.io/108/web-design-resources/candidate-drivers.zip\" download>Изтеглете четирите страници, CSS и JavaScript</a>, разархивирайте папката и отворете index.html. Запазвайте промените в свое работно копие.</p>\n\n\n<div class=\"note\"><strong>Работим само с един файл.</strong> Изтеглете упражнителния HTML файл, запазете го на компютъра си и го отваряйте едновременно в текстов редактор и в браузър. Всички задачи в този урок се изпълняват върху него. Не са необходими допълнителни папки, Word документи, изображения или други файлове.<p>Изтегли файла за упражнение</p></div>\n<figure><img src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/web-design-assets/html.svg\" alt=\"Съдържание → HTML структура → Видима страница\" width=\"800\"><figcaption>Съдържание → HTML структура → Видима страница</figcaption></figure></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "allow_ai_hint": false,
+          "ai_feedback": false,
+          "allow_browser": true
+        }
+      },
+      {
+        "id": "step-006",
+        "step_content": {
+          "type": "information",
+          "title": "Заглавия",
+          "instruction": "<!DOCTYPE html><html lang=\"bg\"><head><meta charset=\"utf-8\"><style>body{font-family:Arial,\"DejaVu Sans\",sans-serif;line-height:1.55;color:#172b4d;margin:0;padding:16px;background:#fff}p,li{max-width:85ch}a{color:#174ea6;text-decoration:underline}h2,h3,h4{color:#174ea6}pre{padding:14px;background:#eef3fa;border-left:4px solid #174ea6;white-space:pre-wrap;overflow-wrap:anywhere}code{font-family:Consolas,\"DejaVu Sans Mono\",monospace}img,svg,video{max-width:100%;height:auto}figure{margin:18px 0;padding:10px;background:#f3f6fb;border-radius:10px}figcaption{font-size:.92em;color:#3b4b66}table{border-collapse:collapse;max-width:100%;width:100%;table-layout:fixed}td,th{border:1px solid #ccd7e8;padding:8px;overflow-wrap:anywhere;vertical-align:top}th{background:#e8effa}details{padding:10px;background:#f3f6fb}blockquote,.note{border-left:4px solid #14a38b;padding:8px 14px;background:#f0faf7}.answer-note{border-left:4px solid #d59a13;padding:10px;background:#fff8e4}</style></head><body><p>HTML използва <code>&lt;h1&gt;</code> до <code>&lt;h6&gt;</code>. <code>&lt;h1&gt;</code> е главното заглавие, а останалите означават по-ниски нива.</p>\n<figure><img src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/web-design-assets/html.svg\" alt=\"Съдържание → HTML структура → Видима страница\" width=\"800\"><figcaption>Съдържание → HTML структура → Видима страница</figcaption></figure></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "allow_ai_hint": false,
+          "ai_feedback": false,
+          "allow_browser": true
+        }
+      },
+      {
+        "id": "step-007",
+        "step_content": {
+          "type": "information",
+          "title": "Параграф",
+          "instruction": "<!DOCTYPE html><html lang=\"bg\"><head><meta charset=\"utf-8\"><style>body{font-family:Arial,\"DejaVu Sans\",sans-serif;line-height:1.55;color:#172b4d;margin:0;padding:16px;background:#fff}p,li{max-width:85ch}a{color:#174ea6;text-decoration:underline}h2,h3,h4{color:#174ea6}pre{padding:14px;background:#eef3fa;border-left:4px solid #174ea6;white-space:pre-wrap;overflow-wrap:anywhere}code{font-family:Consolas,\"DejaVu Sans Mono\",monospace}img,svg,video{max-width:100%;height:auto}figure{margin:18px 0;padding:10px;background:#f3f6fb;border-radius:10px}figcaption{font-size:.92em;color:#3b4b66}table{border-collapse:collapse;max-width:100%;width:100%;table-layout:fixed}td,th{border:1px solid #ccd7e8;padding:8px;overflow-wrap:anywhere;vertical-align:top}th{background:#e8effa}details{padding:10px;background:#f3f6fb}blockquote,.note{border-left:4px solid #14a38b;padding:8px 14px;background:#f0faf7}.answer-note{border-left:4px solid #d59a13;padding:10px;background:#fff8e4}</style></head><body><p>Отделен параграф се създава с <code>&lt;p&gt;</code>.</p>\n<figure><img src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/web-design-assets/html.svg\" alt=\"Съдържание → HTML структура → Видима страница\" width=\"800\"><figcaption>Съдържание → HTML структура → Видима страница</figcaption></figure></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "allow_ai_hint": false,
+          "ai_feedback": false,
+          "allow_browser": true
+        }
+      },
+      {
+        "id": "step-008",
+        "step_content": {
+          "type": "information",
+          "title": "Форматиране на текст",
+          "instruction": "<!DOCTYPE html><html lang=\"bg\"><head><meta charset=\"utf-8\"><style>body{font-family:Arial,\"DejaVu Sans\",sans-serif;line-height:1.55;color:#172b4d;margin:0;padding:16px;background:#fff}p,li{max-width:85ch}a{color:#174ea6;text-decoration:underline}h2,h3,h4{color:#174ea6}pre{padding:14px;background:#eef3fa;border-left:4px solid #174ea6;white-space:pre-wrap;overflow-wrap:anywhere}code{font-family:Consolas,\"DejaVu Sans Mono\",monospace}img,svg,video{max-width:100%;height:auto}figure{margin:18px 0;padding:10px;background:#f3f6fb;border-radius:10px}figcaption{font-size:.92em;color:#3b4b66}table{border-collapse:collapse;max-width:100%;width:100%;table-layout:fixed}td,th{border:1px solid #ccd7e8;padding:8px;overflow-wrap:anywhere;vertical-align:top}th{background:#e8effa}details{padding:10px;background:#f3f6fb}blockquote,.note{border-left:4px solid #14a38b;padding:8px 14px;background:#f0faf7}.answer-note{border-left:4px solid #d59a13;padding:10px;background:#fff8e4}</style></head><body><ul><li><code>&lt;strong&gt;</code> – важен текст;</li><li><code>&lt;em&gt;</code> – акцент;</li><li><code>&lt;b&gt;</code> – удебелен текст;</li><li><code>&lt;i&gt;</code> – курсив;</li><li><code>&lt;u&gt;</code> – подчертан текст;</li><li><code>&lt;del&gt;</code> – задраскан текст;</li><li><code>&lt;sub&gt;</code> и <code>&lt;sup&gt;</code> – долен и горен индекс.</li></ul>\n<figure><img src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/web-design-assets/html.svg\" alt=\"Съдържание → HTML структура → Видима страница\" width=\"800\"><figcaption>Съдържание → HTML структура → Видима страница</figcaption></figure></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "allow_ai_hint": false,
+          "ai_feedback": false,
+          "allow_browser": true
+        }
+      },
+      {
+        "id": "step-009",
+        "step_content": {
+          "type": "information",
+          "title": "Нов ред",
+          "instruction": "<!DOCTYPE html><html lang=\"bg\"><head><meta charset=\"utf-8\"><style>body{font-family:Arial,\"DejaVu Sans\",sans-serif;line-height:1.55;color:#172b4d;margin:0;padding:16px;background:#fff}p,li{max-width:85ch}a{color:#174ea6;text-decoration:underline}h2,h3,h4{color:#174ea6}pre{padding:14px;background:#eef3fa;border-left:4px solid #174ea6;white-space:pre-wrap;overflow-wrap:anywhere}code{font-family:Consolas,\"DejaVu Sans Mono\",monospace}img,svg,video{max-width:100%;height:auto}figure{margin:18px 0;padding:10px;background:#f3f6fb;border-radius:10px}figcaption{font-size:.92em;color:#3b4b66}table{border-collapse:collapse;max-width:100%;width:100%;table-layout:fixed}td,th{border:1px solid #ccd7e8;padding:8px;overflow-wrap:anywhere;vertical-align:top}th{background:#e8effa}details{padding:10px;background:#f3f6fb}blockquote,.note{border-left:4px solid #14a38b;padding:8px 14px;background:#f0faf7}.answer-note{border-left:4px solid #d59a13;padding:10px;background:#fff8e4}</style></head><body><p><code>&lt;br&gt;</code> преминава на нов ред, без да започва нов параграф.</p>\n<figure><img src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/web-design-assets/html.svg\" alt=\"Съдържание → HTML структура → Видима страница\" width=\"800\"><figcaption>Съдържание → HTML структура → Видима страница</figcaption></figure></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "allow_ai_hint": false,
+          "ai_feedback": false,
+          "allow_browser": true
+        }
+      },
+      {
+        "id": "step-010",
+        "step_content": {
+          "type": "information",
+          "title": "Други текстови елементи",
+          "instruction": "<!DOCTYPE html><html lang=\"bg\"><head><meta charset=\"utf-8\"><style>body{font-family:Arial,\"DejaVu Sans\",sans-serif;line-height:1.55;color:#172b4d;margin:0;padding:16px;background:#fff}p,li{max-width:85ch}a{color:#174ea6;text-decoration:underline}h2,h3,h4{color:#174ea6}pre{padding:14px;background:#eef3fa;border-left:4px solid #174ea6;white-space:pre-wrap;overflow-wrap:anywhere}code{font-family:Consolas,\"DejaVu Sans Mono\",monospace}img,svg,video{max-width:100%;height:auto}figure{margin:18px 0;padding:10px;background:#f3f6fb;border-radius:10px}figcaption{font-size:.92em;color:#3b4b66}table{border-collapse:collapse;max-width:100%;width:100%;table-layout:fixed}td,th{border:1px solid #ccd7e8;padding:8px;overflow-wrap:anywhere;vertical-align:top}th{background:#e8effa}details{padding:10px;background:#f3f6fb}blockquote,.note{border-left:4px solid #14a38b;padding:8px 14px;background:#f0faf7}.answer-note{border-left:4px solid #d59a13;padding:10px;background:#fff8e4}</style></head><body><p><code>&lt;blockquote&gt;</code> се използва за блоков цитат, а <code>&lt;pre&gt;</code> запазва интервалите и новите редове от HTML кода.</p>\n<figure><img src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/web-design-assets/html.svg\" alt=\"Съдържание → HTML структура → Видима страница\" width=\"800\"><figcaption>Съдържание → HTML структура → Видима страница</figcaption></figure></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "allow_ai_hint": false,
+          "ai_feedback": false,
+          "allow_browser": true
+        }
+      },
+      {
+        "id": "step-011",
+        "step_content": {
+          "type": "information",
+          "title": "Контейнерът div",
+          "instruction": "<!DOCTYPE html><html lang=\"bg\"><head><meta charset=\"utf-8\"><style>body{font-family:Arial,\"DejaVu Sans\",sans-serif;line-height:1.55;color:#172b4d;margin:0;padding:16px;background:#fff}p,li{max-width:85ch}a{color:#174ea6;text-decoration:underline}h2,h3,h4{color:#174ea6}pre{padding:14px;background:#eef3fa;border-left:4px solid #174ea6;white-space:pre-wrap;overflow-wrap:anywhere}code{font-family:Consolas,\"DejaVu Sans Mono\",monospace}img,svg,video{max-width:100%;height:auto}figure{margin:18px 0;padding:10px;background:#f3f6fb;border-radius:10px}figcaption{font-size:.92em;color:#3b4b66}table{border-collapse:collapse;max-width:100%;width:100%;table-layout:fixed}td,th{border:1px solid #ccd7e8;padding:8px;overflow-wrap:anywhere;vertical-align:top}th{background:#e8effa}details{padding:10px;background:#f3f6fb}blockquote,.note{border-left:4px solid #14a38b;padding:8px 14px;background:#f0faf7}.answer-note{border-left:4px solid #d59a13;padding:10px;background:#fff8e4}</style></head><body><p><code>&lt;div&gt;</code> е контейнер, с който групираме свързани елементи.</p>\n\n\n\n<figure><img src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/web-design-assets/html.svg\" alt=\"Съдържание → HTML структура → Видима страница\" width=\"800\"><figcaption>Съдържание → HTML структура → Видима страница</figcaption></figure></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "allow_ai_hint": false,
+          "ai_feedback": false,
+          "allow_browser": true
+        }
+      },
+      {
+        "id": "step-012",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Контейнерът div — практика",
+          "instruction": "<!DOCTYPE html><html lang=\"bg\"><head><meta charset=\"utf-8\"><style>body{font-family:Arial,\"DejaVu Sans\",sans-serif;line-height:1.55;color:#172b4d;margin:0;padding:16px;background:#fff}p,li{max-width:85ch}a{color:#174ea6;text-decoration:underline}h2,h3,h4{color:#174ea6}pre{padding:14px;background:#eef3fa;border-left:4px solid #174ea6;white-space:pre-wrap;overflow-wrap:anywhere}code{font-family:Consolas,\"DejaVu Sans Mono\",monospace}img,svg,video{max-width:100%;height:auto}figure{margin:18px 0;padding:10px;background:#f3f6fb;border-radius:10px}figcaption{font-size:.92em;color:#3b4b66}table{border-collapse:collapse;max-width:100%;width:100%;table-layout:fixed}td,th{border:1px solid #ccd7e8;padding:8px;overflow-wrap:anywhere;vertical-align:top}th{background:#e8effa}details{padding:10px;background:#f3f6fb}blockquote,.note{border-left:4px solid #14a38b;padding:8px 14px;background:#f0faf7}.answer-note{border-left:4px solid #d59a13;padding:10px;background:#fff8e4}</style></head><body><strong>Задача 1.</strong> Отворете изтегления <code>11-practice-karlovo.html</code> в текстов редактор. Намерете трите блока за забележителности с <code>id=\"1\"</code>, <code>id=\"2\"</code> и <code>id=\"3\"</code>. След това отворете същия файл в браузър и сравнете HTML кода с това, което виждате.<p class=\"answer-note\">Въведете този резултат направо в полето. Дайте конкретен пример или кратък отчет от проверката. Не е необходим отделен документ за краткия отговор.</p></body></html>",
+          "instruction_format": "html",
+          "reference_answer": "Примерен отчет: упражнителният HTML има три различими блока с id=\"1\", id=\"2\" и id=\"3\". Всеки е намерен в кода и съпоставен с видимото съдържание. ID се пазят уникални. Файлът е отворен и в редактор, и в браузър; в отчета се посочва кой блок какво показва, без да се приема, че кодът и прегледът са две различни копия."
+        },
+        "step_rules": {
+          "allow_ai_hint": false,
+          "ai_feedback": false,
+          "allow_browser": true,
+          "automatic_feedback": true
+        }
+      },
+      {
+        "id": "step-013",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Контейнерът div — практика",
+          "instruction": "<!DOCTYPE html><html lang=\"bg\"><head><meta charset=\"utf-8\"><style>body{font-family:Arial,\"DejaVu Sans\",sans-serif;line-height:1.55;color:#172b4d;margin:0;padding:16px;background:#fff}p,li{max-width:85ch}a{color:#174ea6;text-decoration:underline}h2,h3,h4{color:#174ea6}pre{padding:14px;background:#eef3fa;border-left:4px solid #174ea6;white-space:pre-wrap;overflow-wrap:anywhere}code{font-family:Consolas,\"DejaVu Sans Mono\",monospace}img,svg,video{max-width:100%;height:auto}figure{margin:18px 0;padding:10px;background:#f3f6fb;border-radius:10px}figcaption{font-size:.92em;color:#3b4b66}table{border-collapse:collapse;max-width:100%;width:100%;table-layout:fixed}td,th{border:1px solid #ccd7e8;padding:8px;overflow-wrap:anywhere;vertical-align:top}th{background:#e8effa}details{padding:10px;background:#f3f6fb}blockquote,.note{border-left:4px solid #14a38b;padding:8px 14px;background:#f0faf7}.answer-note{border-left:4px solid #d59a13;padding:10px;background:#fff8e4}</style></head><body><strong>Задача 2.</strong> В блокове 2 и 3 имената на забележителностите са написани като <code>&lt;p&gt;</code>. Променете ги на <code>&lt;h2&gt;</code>. Запазете файла и презаредете страницата.<p class=\"answer-note\">Въведете този резултат направо в полето. Дайте конкретен пример или кратък отчет от проверката. Не е необходим отделен документ за краткия отговор.</p></body></html>",
+          "instruction_format": "html",
+          "reference_answer": "Примерен откъс: <h2>Исторически музей – Карлово</h2>. Заглавията на блокове 2 и 3 са h2, защото са равнопоставени раздели под главното h1. След запис и презареждане промените са видими. Не се избира заглавен елемент единствено заради размера му; размерът може да се настройва чрез CSS."
+        },
+        "step_rules": {
+          "allow_ai_hint": false,
+          "ai_feedback": false,
+          "allow_browser": true,
+          "automatic_feedback": true
+        }
+      },
+      {
+        "id": "step-014",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Контейнерът div — практика",
+          "instruction": "<!DOCTYPE html><html lang=\"bg\"><head><meta charset=\"utf-8\"><style>body{font-family:Arial,\"DejaVu Sans\",sans-serif;line-height:1.55;color:#172b4d;margin:0;padding:16px;background:#fff}p,li{max-width:85ch}a{color:#174ea6;text-decoration:underline}h2,h3,h4{color:#174ea6}pre{padding:14px;background:#eef3fa;border-left:4px solid #174ea6;white-space:pre-wrap;overflow-wrap:anywhere}code{font-family:Consolas,\"DejaVu Sans Mono\",monospace}img,svg,video{max-width:100%;height:auto}figure{margin:18px 0;padding:10px;background:#f3f6fb;border-radius:10px}figcaption{font-size:.92em;color:#3b4b66}table{border-collapse:collapse;max-width:100%;width:100%;table-layout:fixed}td,th{border:1px solid #ccd7e8;padding:8px;overflow-wrap:anywhere;vertical-align:top}th{background:#e8effa}details{padding:10px;background:#f3f6fb}blockquote,.note{border-left:4px solid #14a38b;padding:8px 14px;background:#f0faf7}.answer-note{border-left:4px solid #d59a13;padding:10px;background:#fff8e4}</style></head><body><strong>Задача 3.</strong> В блока за Исторически музей – Карлово допълнете съществуващия текст. Оставете текста в един параграф, добавете поне два нови реда с <code>&lt;br&gt;</code> и маркирайте важна фраза с <code>&lt;strong&gt;</code>.<p class=\"answer-note\">Въведете този резултат направо в полето. Дайте конкретен пример или кратък отчет от проверката. Не е необходим отделен документ за краткия отговор.</p></body></html>",
+          "instruction_format": "html",
+          "reference_answer": "Примерна структура: <p>Първа част на описанието.<br>Втора част.<br><strong>Важна проверена информация.</strong></p>. Запазен е един параграф с поне два явни нови реда и значима фраза. Историческите сведения се проверяват, а примерният текст тук показва само HTML структурата. Не се използват случайни много br за оформление на цялата страница."
+        },
+        "step_rules": {
+          "allow_ai_hint": false,
+          "ai_feedback": false,
+          "allow_browser": true,
+          "automatic_feedback": true
+        }
+      },
+      {
+        "id": "step-015",
+        "step_content": {
+          "type": "information",
+          "title": "Хипервръзка",
+          "instruction": "<!DOCTYPE html><html lang=\"bg\"><head><meta charset=\"utf-8\"><style>body{font-family:Arial,\"DejaVu Sans\",sans-serif;line-height:1.55;color:#172b4d;margin:0;padding:16px;background:#fff}p,li{max-width:85ch}a{color:#174ea6;text-decoration:underline}h2,h3,h4{color:#174ea6}pre{padding:14px;background:#eef3fa;border-left:4px solid #174ea6;white-space:pre-wrap;overflow-wrap:anywhere}code{font-family:Consolas,\"DejaVu Sans Mono\",monospace}img,svg,video{max-width:100%;height:auto}figure{margin:18px 0;padding:10px;background:#f3f6fb;border-radius:10px}figcaption{font-size:.92em;color:#3b4b66}table{border-collapse:collapse;max-width:100%;width:100%;table-layout:fixed}td,th{border:1px solid #ccd7e8;padding:8px;overflow-wrap:anywhere;vertical-align:top}th{background:#e8effa}details{padding:10px;background:#f3f6fb}blockquote,.note{border-left:4px solid #14a38b;padding:8px 14px;background:#f0faf7}.answer-note{border-left:4px solid #d59a13;padding:10px;background:#fff8e4}</style></head><body><p><code>&lt;a&gt;</code> създава хипервръзка, а <code>href</code> задава нейния адрес.</p><pre><code>&lt;a href=\"https://mon.bg\"&gt;Връзка към МОН&lt;/a&gt;</code></pre>\n<figure><img src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/web-design-assets/html.svg\" alt=\"Съдържание → HTML структура → Видима страница\" width=\"800\"><figcaption>Съдържание → HTML структура → Видима страница</figcaption></figure></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "allow_ai_hint": false,
+          "ai_feedback": false,
+          "allow_browser": true
+        }
+      },
+      {
+        "id": "step-016",
+        "step_content": {
+          "type": "information",
+          "title": "Връзка към файл",
+          "instruction": "<!DOCTYPE html><html lang=\"bg\"><head><meta charset=\"utf-8\"><style>body{font-family:Arial,\"DejaVu Sans\",sans-serif;line-height:1.55;color:#172b4d;margin:0;padding:16px;background:#fff}p,li{max-width:85ch}a{color:#174ea6;text-decoration:underline}h2,h3,h4{color:#174ea6}pre{padding:14px;background:#eef3fa;border-left:4px solid #174ea6;white-space:pre-wrap;overflow-wrap:anywhere}code{font-family:Consolas,\"DejaVu Sans Mono\",monospace}img,svg,video{max-width:100%;height:auto}figure{margin:18px 0;padding:10px;background:#f3f6fb;border-radius:10px}figcaption{font-size:.92em;color:#3b4b66}table{border-collapse:collapse;max-width:100%;width:100%;table-layout:fixed}td,th{border:1px solid #ccd7e8;padding:8px;overflow-wrap:anywhere;vertical-align:top}th{background:#e8effa}details{padding:10px;background:#f3f6fb}blockquote,.note{border-left:4px solid #14a38b;padding:8px 14px;background:#f0faf7}.answer-note{border-left:4px solid #d59a13;padding:10px;background:#fff8e4}</style></head><body><p>Когато целевият файл е в същата папка, може да използваме относителен адрес, например <code>href=\"index.html\"</code>.</p>\n<figure><img src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/web-design-assets/html.svg\" alt=\"Съдържание → HTML структура → Видима страница\" width=\"800\"><figcaption>Съдържание → HTML структура → Видима страница</figcaption></figure></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "allow_ai_hint": false,
+          "ai_feedback": false,
+          "allow_browser": true
+        }
+      },
+      {
+        "id": "step-017",
+        "step_content": {
+          "type": "information",
+          "title": "Връзка към външен сайт",
+          "instruction": "<!DOCTYPE html><html lang=\"bg\"><head><meta charset=\"utf-8\"><style>body{font-family:Arial,\"DejaVu Sans\",sans-serif;line-height:1.55;color:#172b4d;margin:0;padding:16px;background:#fff}p,li{max-width:85ch}a{color:#174ea6;text-decoration:underline}h2,h3,h4{color:#174ea6}pre{padding:14px;background:#eef3fa;border-left:4px solid #174ea6;white-space:pre-wrap;overflow-wrap:anywhere}code{font-family:Consolas,\"DejaVu Sans Mono\",monospace}img,svg,video{max-width:100%;height:auto}figure{margin:18px 0;padding:10px;background:#f3f6fb;border-radius:10px}figcaption{font-size:.92em;color:#3b4b66}table{border-collapse:collapse;max-width:100%;width:100%;table-layout:fixed}td,th{border:1px solid #ccd7e8;padding:8px;overflow-wrap:anywhere;vertical-align:top}th{background:#e8effa}details{padding:10px;background:#f3f6fb}blockquote,.note{border-left:4px solid #14a38b;padding:8px 14px;background:#f0faf7}.answer-note{border-left:4px solid #d59a13;padding:10px;background:#fff8e4}</style></head><body><p>За външен сайт използваме пълен URL (Uniform Resource Locator) адрес.</p>\n<figure><img src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/web-design-assets/html.svg\" alt=\"Съдържание → HTML структура → Видима страница\" width=\"800\"><figcaption>Съдържание → HTML структура → Видима страница</figcaption></figure></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "allow_ai_hint": false,
+          "ai_feedback": false,
+          "allow_browser": true
+        }
+      },
+      {
+        "id": "step-018",
+        "step_content": {
+          "type": "information",
+          "title": "Връзка към място в същата страница",
+          "instruction": "<!DOCTYPE html><html lang=\"bg\"><head><meta charset=\"utf-8\"><style>body{font-family:Arial,\"DejaVu Sans\",sans-serif;line-height:1.55;color:#172b4d;margin:0;padding:16px;background:#fff}p,li{max-width:85ch}a{color:#174ea6;text-decoration:underline}h2,h3,h4{color:#174ea6}pre{padding:14px;background:#eef3fa;border-left:4px solid #174ea6;white-space:pre-wrap;overflow-wrap:anywhere}code{font-family:Consolas,\"DejaVu Sans Mono\",monospace}img,svg,video{max-width:100%;height:auto}figure{margin:18px 0;padding:10px;background:#f3f6fb;border-radius:10px}figcaption{font-size:.92em;color:#3b4b66}table{border-collapse:collapse;max-width:100%;width:100%;table-layout:fixed}td,th{border:1px solid #ccd7e8;padding:8px;overflow-wrap:anywhere;vertical-align:top}th{background:#e8effa}details{padding:10px;background:#f3f6fb}blockquote,.note{border-left:4px solid #14a38b;padding:8px 14px;background:#f0faf7}.answer-note{border-left:4px solid #d59a13;padding:10px;background:#fff8e4}</style></head><body><p>В упражнителния файл вече има елемент с <code>id=\"2\"</code>. Връзката <code>href=\"#2\"</code> отвежда директно до него.</p>\n<figure><img src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/web-design-assets/html.svg\" alt=\"Съдържание → HTML структура → Видима страница\" width=\"800\"><figcaption>Съдържание → HTML структура → Видима страница</figcaption></figure></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "allow_ai_hint": false,
+          "ai_feedback": false,
+          "allow_browser": true
+        }
+      },
+      {
+        "id": "step-019",
+        "step_content": {
+          "type": "information",
+          "title": "Нов раздел",
+          "instruction": "<!DOCTYPE html><html lang=\"bg\"><head><meta charset=\"utf-8\"><style>body{font-family:Arial,\"DejaVu Sans\",sans-serif;line-height:1.55;color:#172b4d;margin:0;padding:16px;background:#fff}p,li{max-width:85ch}a{color:#174ea6;text-decoration:underline}h2,h3,h4{color:#174ea6}pre{padding:14px;background:#eef3fa;border-left:4px solid #174ea6;white-space:pre-wrap;overflow-wrap:anywhere}code{font-family:Consolas,\"DejaVu Sans Mono\",monospace}img,svg,video{max-width:100%;height:auto}figure{margin:18px 0;padding:10px;background:#f3f6fb;border-radius:10px}figcaption{font-size:.92em;color:#3b4b66}table{border-collapse:collapse;max-width:100%;width:100%;table-layout:fixed}td,th{border:1px solid #ccd7e8;padding:8px;overflow-wrap:anywhere;vertical-align:top}th{background:#e8effa}details{padding:10px;background:#f3f6fb}blockquote,.note{border-left:4px solid #14a38b;padding:8px 14px;background:#f0faf7}.answer-note{border-left:4px solid #d59a13;padding:10px;background:#fff8e4}</style></head><body><p><code>target=\"_blank\"</code> отваря връзката в нов раздел. При външни връзки може да се добави <code>rel=\"noopener noreferrer\"</code>.</p>\n\n<figure><img src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/web-design-assets/html.svg\" alt=\"Съдържание → HTML структура → Видима страница\" width=\"800\"><figcaption>Съдържание → HTML структура → Видима страница</figcaption></figure></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "allow_ai_hint": false,
+          "ai_feedback": false,
+          "allow_browser": true
+        }
+      },
+      {
+        "id": "step-020",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Нов раздел — практика",
+          "instruction": "<!DOCTYPE html><html lang=\"bg\"><head><meta charset=\"utf-8\"><style>body{font-family:Arial,\"DejaVu Sans\",sans-serif;line-height:1.55;color:#172b4d;margin:0;padding:16px;background:#fff}p,li{max-width:85ch}a{color:#174ea6;text-decoration:underline}h2,h3,h4{color:#174ea6}pre{padding:14px;background:#eef3fa;border-left:4px solid #174ea6;white-space:pre-wrap;overflow-wrap:anywhere}code{font-family:Consolas,\"DejaVu Sans Mono\",monospace}img,svg,video{max-width:100%;height:auto}figure{margin:18px 0;padding:10px;background:#f3f6fb;border-radius:10px}figcaption{font-size:.92em;color:#3b4b66}table{border-collapse:collapse;max-width:100%;width:100%;table-layout:fixed}td,th{border:1px solid #ccd7e8;padding:8px;overflow-wrap:anywhere;vertical-align:top}th{background:#e8effa}details{padding:10px;background:#f3f6fb}blockquote,.note{border-left:4px solid #14a38b;padding:8px 14px;background:#f0faf7}.answer-note{border-left:4px solid #d59a13;padding:10px;background:#fff8e4}</style></head><body><strong>Задача 4.</strong> В блок 2 намерете текста „виж на картата“. Превърнете го в хипервръзка към реалното местоположение на Исторически музей – Карлово в <a href=\"https://www.google.com/maps/\">Google Maps</a>. Направете връзката да се отваря в нов раздел. В блок 1 има готов пример.<p class=\"answer-note\">Въведете този резултат направо в полето. Дайте конкретен пример или кратък отчет от проверката. Не е необходим отделен документ за краткия отговор.</p></body></html>",
+          "instruction_format": "html",
+          "reference_answer": "Примерна структура: <a href=\"ПРОВЕРЕН_АДРЕС_В_GOOGLE_MAPS\" target=\"_blank\" rel=\"noopener noreferrer\">Виж на картата: Исторически музей – Карлово</a>. Адресът се взема след реална проверка на местоположението, а не се измисля. След запис връзката е отворена и целта е проверена. Описателният надпис е по-полезен от неясното „тук“."
+        },
+        "step_rules": {
+          "allow_ai_hint": false,
+          "ai_feedback": false,
+          "allow_browser": true,
+          "automatic_feedback": true
+        }
+      },
+      {
+        "id": "step-021",
+        "step_content": {
+          "type": "information",
+          "title": "Изображение",
+          "instruction": "<!DOCTYPE html><html lang=\"bg\"><head><meta charset=\"utf-8\"><style>body{font-family:Arial,\"DejaVu Sans\",sans-serif;line-height:1.55;color:#172b4d;margin:0;padding:16px;background:#fff}p,li{max-width:85ch}a{color:#174ea6;text-decoration:underline}h2,h3,h4{color:#174ea6}pre{padding:14px;background:#eef3fa;border-left:4px solid #174ea6;white-space:pre-wrap;overflow-wrap:anywhere}code{font-family:Consolas,\"DejaVu Sans Mono\",monospace}img,svg,video{max-width:100%;height:auto}figure{margin:18px 0;padding:10px;background:#f3f6fb;border-radius:10px}figcaption{font-size:.92em;color:#3b4b66}table{border-collapse:collapse;max-width:100%;width:100%;table-layout:fixed}td,th{border:1px solid #ccd7e8;padding:8px;overflow-wrap:anywhere;vertical-align:top}th{background:#e8effa}details{padding:10px;background:#f3f6fb}blockquote,.note{border-left:4px solid #14a38b;padding:8px 14px;background:#f0faf7}.answer-note{border-left:4px solid #d59a13;padding:10px;background:#fff8e4}</style></head><body><p>Изображение се добавя с <code>&lt;img&gt;</code>. Най-важните атрибути са <code>src</code> и <code>alt</code>.</p>\n<figure><img src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/web-design-assets/html.svg\" alt=\"Съдържание → HTML структура → Видима страница\" width=\"800\"><figcaption>Съдържание → HTML структура → Видима страница</figcaption></figure></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "allow_ai_hint": false,
+          "ai_feedback": false,
+          "allow_browser": true
+        }
+      },
+      {
+        "id": "step-022",
+        "step_content": {
+          "type": "information",
+          "title": "Адрес на изображението",
+          "instruction": "<!DOCTYPE html><html lang=\"bg\"><head><meta charset=\"utf-8\"><style>body{font-family:Arial,\"DejaVu Sans\",sans-serif;line-height:1.55;color:#172b4d;margin:0;padding:16px;background:#fff}p,li{max-width:85ch}a{color:#174ea6;text-decoration:underline}h2,h3,h4{color:#174ea6}pre{padding:14px;background:#eef3fa;border-left:4px solid #174ea6;white-space:pre-wrap;overflow-wrap:anywhere}code{font-family:Consolas,\"DejaVu Sans Mono\",monospace}img,svg,video{max-width:100%;height:auto}figure{margin:18px 0;padding:10px;background:#f3f6fb;border-radius:10px}figcaption{font-size:.92em;color:#3b4b66}table{border-collapse:collapse;max-width:100%;width:100%;table-layout:fixed}td,th{border:1px solid #ccd7e8;padding:8px;overflow-wrap:anywhere;vertical-align:top}th{background:#e8effa}details{padding:10px;background:#f3f6fb}blockquote,.note{border-left:4px solid #14a38b;padding:8px 14px;background:#f0faf7}.answer-note{border-left:4px solid #d59a13;padding:10px;background:#fff8e4}</style></head><body><p>В това упражнение няма отделна папка с картинки. Затова използвайте абсолютен URL към подходящо изображение в интернет, за което имате право на използване.</p><pre><code>&lt;img src=\"https://example.com/photo.jpg\" alt=\"Описание на изображението\"&gt;</code></pre>\n<figure><img src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/web-design-assets/web.svg\" alt=\"Браузър → Заявка → Отговор\" width=\"800\"><figcaption>Браузър → Заявка → Отговор</figcaption></figure></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "allow_ai_hint": false,
+          "ai_feedback": false,
+          "allow_browser": true
+        }
+      },
+      {
+        "id": "step-023",
+        "step_content": {
+          "type": "information",
+          "title": "Какво е относителен път",
+          "instruction": "<!DOCTYPE html><html lang=\"bg\"><head><meta charset=\"utf-8\"><style>body{font-family:Arial,\"DejaVu Sans\",sans-serif;line-height:1.55;color:#172b4d;margin:0;padding:16px;background:#fff}p,li{max-width:85ch}a{color:#174ea6;text-decoration:underline}h2,h3,h4{color:#174ea6}pre{padding:14px;background:#eef3fa;border-left:4px solid #174ea6;white-space:pre-wrap;overflow-wrap:anywhere}code{font-family:Consolas,\"DejaVu Sans Mono\",monospace}img,svg,video{max-width:100%;height:auto}figure{margin:18px 0;padding:10px;background:#f3f6fb;border-radius:10px}figcaption{font-size:.92em;color:#3b4b66}table{border-collapse:collapse;max-width:100%;width:100%;table-layout:fixed}td,th{border:1px solid #ccd7e8;padding:8px;overflow-wrap:anywhere;vertical-align:top}th{background:#e8effa}details{padding:10px;background:#f3f6fb}blockquote,.note{border-left:4px solid #14a38b;padding:8px 14px;background:#f0faf7}.answer-note{border-left:4px solid #d59a13;padding:10px;background:#fff8e4}</style></head><body><p>Ако в бъдещ проект имате <code>photo.jpg</code> до HTML файла, адресът е <code>src=\"photo.jpg\"</code>. Ако изображението е в подпапка <code>images</code>, адресът е <code>src=\"images/photo.jpg\"</code>. В настоящото упражнение не е необходимо да създавате такива файлове или папки.</p>\n<figure><img src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/web-design-assets/html.svg\" alt=\"Съдържание → HTML структура → Видима страница\" width=\"800\"><figcaption>Съдържание → HTML структура → Видима страница</figcaption></figure></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "allow_ai_hint": false,
+          "ai_feedback": false,
+          "allow_browser": true
+        }
+      },
+      {
+        "id": "step-024",
+        "step_content": {
+          "type": "information",
+          "title": "Alt текст",
+          "instruction": "<!DOCTYPE html><html lang=\"bg\"><head><meta charset=\"utf-8\"><style>body{font-family:Arial,\"DejaVu Sans\",sans-serif;line-height:1.55;color:#172b4d;margin:0;padding:16px;background:#fff}p,li{max-width:85ch}a{color:#174ea6;text-decoration:underline}h2,h3,h4{color:#174ea6}pre{padding:14px;background:#eef3fa;border-left:4px solid #174ea6;white-space:pre-wrap;overflow-wrap:anywhere}code{font-family:Consolas,\"DejaVu Sans Mono\",monospace}img,svg,video{max-width:100%;height:auto}figure{margin:18px 0;padding:10px;background:#f3f6fb;border-radius:10px}figcaption{font-size:.92em;color:#3b4b66}table{border-collapse:collapse;max-width:100%;width:100%;table-layout:fixed}td,th{border:1px solid #ccd7e8;padding:8px;overflow-wrap:anywhere;vertical-align:top}th{background:#e8effa}details{padding:10px;background:#f3f6fb}blockquote,.note{border-left:4px solid #14a38b;padding:8px 14px;background:#f0faf7}.answer-note{border-left:4px solid #d59a13;padding:10px;background:#fff8e4}</style></head><body><p><code>alt</code> описва смисъла на изображението. Той е важен за достъпността и се използва, когато изображението не може да бъде показано.</p>\n<figure><img src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/web-design-assets/html.svg\" alt=\"Съдържание → HTML структура → Видима страница\" width=\"800\"><figcaption>Съдържание → HTML структура → Видима страница</figcaption></figure></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "allow_ai_hint": false,
+          "ai_feedback": false,
+          "allow_browser": true
+        }
+      },
+      {
+        "id": "step-025",
+        "step_content": {
+          "type": "information",
+          "title": "Размер",
+          "instruction": "<!DOCTYPE html><html lang=\"bg\"><head><meta charset=\"utf-8\"><style>body{font-family:Arial,\"DejaVu Sans\",sans-serif;line-height:1.55;color:#172b4d;margin:0;padding:16px;background:#fff}p,li{max-width:85ch}a{color:#174ea6;text-decoration:underline}h2,h3,h4{color:#174ea6}pre{padding:14px;background:#eef3fa;border-left:4px solid #174ea6;white-space:pre-wrap;overflow-wrap:anywhere}code{font-family:Consolas,\"DejaVu Sans Mono\",monospace}img,svg,video{max-width:100%;height:auto}figure{margin:18px 0;padding:10px;background:#f3f6fb;border-radius:10px}figcaption{font-size:.92em;color:#3b4b66}table{border-collapse:collapse;max-width:100%;width:100%;table-layout:fixed}td,th{border:1px solid #ccd7e8;padding:8px;overflow-wrap:anywhere;vertical-align:top}th{background:#e8effa}details{padding:10px;background:#f3f6fb}blockquote,.note{border-left:4px solid #14a38b;padding:8px 14px;background:#f0faf7}.answer-note{border-left:4px solid #d59a13;padding:10px;background:#fff8e4}</style></head><body><p><code>width</code> и <code>height</code> могат да задават размерите на изображението. Внимавайте да не нарушавате пропорциите му.</p>\n<figure><img src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/web-design-assets/html.svg\" alt=\"Съдържание → HTML структура → Видима страница\" width=\"800\"><figcaption>Съдържание → HTML структура → Видима страница</figcaption></figure></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "allow_ai_hint": false,
+          "ai_feedback": false,
+          "allow_browser": true
+        }
+      },
+      {
+        "id": "step-026",
+        "step_content": {
+          "type": "information",
+          "title": "Изображение като връзка",
+          "instruction": "<!DOCTYPE html><html lang=\"bg\"><head><meta charset=\"utf-8\"><style>body{font-family:Arial,\"DejaVu Sans\",sans-serif;line-height:1.55;color:#172b4d;margin:0;padding:16px;background:#fff}p,li{max-width:85ch}a{color:#174ea6;text-decoration:underline}h2,h3,h4{color:#174ea6}pre{padding:14px;background:#eef3fa;border-left:4px solid #174ea6;white-space:pre-wrap;overflow-wrap:anywhere}code{font-family:Consolas,\"DejaVu Sans Mono\",monospace}img,svg,video{max-width:100%;height:auto}figure{margin:18px 0;padding:10px;background:#f3f6fb;border-radius:10px}figcaption{font-size:.92em;color:#3b4b66}table{border-collapse:collapse;max-width:100%;width:100%;table-layout:fixed}td,th{border:1px solid #ccd7e8;padding:8px;overflow-wrap:anywhere;vertical-align:top}th{background:#e8effa}details{padding:10px;background:#f3f6fb}blockquote,.note{border-left:4px solid #14a38b;padding:8px 14px;background:#f0faf7}.answer-note{border-left:4px solid #d59a13;padding:10px;background:#fff8e4}</style></head><body><pre><code>&lt;a href=\"https://example.com\"&gt;\n  &lt;img src=\"https://example.com/photo.jpg\" alt=\"Описание\"&gt;\n&lt;/a&gt;</code></pre>\n\n\n<figure><img src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/web-design-assets/html.svg\" alt=\"Съдържание → HTML структура → Видима страница\" width=\"800\"><figcaption>Съдържание → HTML структура → Видима страница</figcaption></figure></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "allow_ai_hint": false,
+          "ai_feedback": false,
+          "allow_browser": true
+        }
+      },
+      {
+        "id": "step-027",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Изображение като връзка — практика",
+          "instruction": "<!DOCTYPE html><html lang=\"bg\"><head><meta charset=\"utf-8\"><style>body{font-family:Arial,\"DejaVu Sans\",sans-serif;line-height:1.55;color:#172b4d;margin:0;padding:16px;background:#fff}p,li{max-width:85ch}a{color:#174ea6;text-decoration:underline}h2,h3,h4{color:#174ea6}pre{padding:14px;background:#eef3fa;border-left:4px solid #174ea6;white-space:pre-wrap;overflow-wrap:anywhere}code{font-family:Consolas,\"DejaVu Sans Mono\",monospace}img,svg,video{max-width:100%;height:auto}figure{margin:18px 0;padding:10px;background:#f3f6fb;border-radius:10px}figcaption{font-size:.92em;color:#3b4b66}table{border-collapse:collapse;max-width:100%;width:100%;table-layout:fixed}td,th{border:1px solid #ccd7e8;padding:8px;overflow-wrap:anywhere;vertical-align:top}th{background:#e8effa}details{padding:10px;background:#f3f6fb}blockquote,.note{border-left:4px solid #14a38b;padding:8px 14px;background:#f0faf7}.answer-note{border-left:4px solid #d59a13;padding:10px;background:#fff8e4}</style></head><body><strong>Задача 5.</strong> В упражнителния файл намерете блока <strong>„Упражнение с изображение“</strong>. Добавете в него снимка на Карлово или негова забележителност чрез абсолютен URL. Добавете подходящ <code>alt</code> и задайте <code>width=\"400\"</code>. Запазете и проверете резултата.<p class=\"answer-note\">Въведете този резултат направо в полето. Дайте конкретен пример или кратък отчет от проверката. Не е необходим отделен документ за краткия отговор.</p></body></html>",
+          "instruction_format": "html",
+          "reference_answer": "Примерна структура: <img src=\"ПРЯК_HTTPS_АДРЕС_НА_РАЗРЕШЕНА_СНИМКА\" alt=\"Смислено описание на показания обект\" width=\"600\">. Използван е действителен пряк адрес към изображението и са проверени разрешението за употреба, зареждането и пропорциите. Не се поставя адрес на страница с резултати от търсене вместо адрес на самата снимка."
+        },
+        "step_rules": {
+          "allow_ai_hint": false,
+          "ai_feedback": false,
+          "allow_browser": true,
+          "automatic_feedback": true
+        }
+      },
+      {
+        "id": "step-028",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Изображение като връзка — практика",
+          "instruction": "<!DOCTYPE html><html lang=\"bg\"><head><meta charset=\"utf-8\"><style>body{font-family:Arial,\"DejaVu Sans\",sans-serif;line-height:1.55;color:#172b4d;margin:0;padding:16px;background:#fff}p,li{max-width:85ch}a{color:#174ea6;text-decoration:underline}h2,h3,h4{color:#174ea6}pre{padding:14px;background:#eef3fa;border-left:4px solid #174ea6;white-space:pre-wrap;overflow-wrap:anywhere}code{font-family:Consolas,\"DejaVu Sans Mono\",monospace}img,svg,video{max-width:100%;height:auto}figure{margin:18px 0;padding:10px;background:#f3f6fb;border-radius:10px}figcaption{font-size:.92em;color:#3b4b66}table{border-collapse:collapse;max-width:100%;width:100%;table-layout:fixed}td,th{border:1px solid #ccd7e8;padding:8px;overflow-wrap:anywhere;vertical-align:top}th{background:#e8effa}details{padding:10px;background:#f3f6fb}blockquote,.note{border-left:4px solid #14a38b;padding:8px 14px;background:#f0faf7}.answer-note{border-left:4px solid #d59a13;padding:10px;background:#fff8e4}</style></head><body><strong>Задача 6.</strong> Променете ширината на изображението и сравнете резултата. След това направете изображението хипервръзка към страница с повече информация за показания обект.<p class=\"answer-note\">Въведете този резултат направо в полето. Дайте конкретен пример или кратък отчет от проверката. Не е необходим отделен документ за краткия отговор.</p></body></html>",
+          "instruction_format": "html",
+          "reference_answer": "Пример: същото изображение е сравнено при ширина 600 и 300 пиксела със запазени пропорции, после е поставено вътре в a с проверен адрес към информация за обекта. Alt остава смислен и целта на връзката е ясна. Кликването и клавиатурното активиране са проверени. Само смяна на числото не доказва, че тесният изглед е подходящ."
+        },
+        "step_rules": {
+          "allow_ai_hint": false,
+          "ai_feedback": false,
+          "allow_browser": true,
+          "automatic_feedback": true
+        }
+      },
+      {
+        "id": "step-029",
+        "step_content": {
+          "type": "information",
+          "title": "Проверка след всяка задача",
+          "instruction": "<!DOCTYPE html><html lang=\"bg\"><head><meta charset=\"utf-8\"><style>body{font-family:Arial,\"DejaVu Sans\",sans-serif;line-height:1.55;color:#172b4d;margin:0;padding:16px;background:#fff}p,li{max-width:85ch}a{color:#174ea6;text-decoration:underline}h2,h3,h4{color:#174ea6}pre{padding:14px;background:#eef3fa;border-left:4px solid #174ea6;white-space:pre-wrap;overflow-wrap:anywhere}code{font-family:Consolas,\"DejaVu Sans Mono\",monospace}img,svg,video{max-width:100%;height:auto}figure{margin:18px 0;padding:10px;background:#f3f6fb;border-radius:10px}figcaption{font-size:.92em;color:#3b4b66}table{border-collapse:collapse;max-width:100%;width:100%;table-layout:fixed}td,th{border:1px solid #ccd7e8;padding:8px;overflow-wrap:anywhere;vertical-align:top}th{background:#e8effa}details{padding:10px;background:#f3f6fb}blockquote,.note{border-left:4px solid #14a38b;padding:8px 14px;background:#f0faf7}.answer-note{border-left:4px solid #d59a13;padding:10px;background:#fff8e4}</style></head><body><p>След промяна натиснете Save в редактора и Refresh в браузъра. Така веднага ще виждате резултата от HTML кода.</p>\n<figure><img src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/web-design-assets/quality.svg\" alt=\"Наблюдение → Поправка → Повторна проверка\" width=\"800\"><figcaption>Наблюдение → Поправка → Повторна проверка</figcaption></figure></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "allow_ai_hint": false,
+          "ai_feedback": false,
+          "allow_browser": true
+        }
+      },
+      {
+        "id": "step-030",
+        "step_content": {
+          "type": "information",
+          "title": "Важно",
+          "instruction": "<!DOCTYPE html><html lang=\"bg\"><head><meta charset=\"utf-8\"><style>body{font-family:Arial,\"DejaVu Sans\",sans-serif;line-height:1.55;color:#172b4d;margin:0;padding:16px;background:#fff}p,li{max-width:85ch}a{color:#174ea6;text-decoration:underline}h2,h3,h4{color:#174ea6}pre{padding:14px;background:#eef3fa;border-left:4px solid #174ea6;white-space:pre-wrap;overflow-wrap:anywhere}code{font-family:Consolas,\"DejaVu Sans Mono\",monospace}img,svg,video{max-width:100%;height:auto}figure{margin:18px 0;padding:10px;background:#f3f6fb;border-radius:10px}figcaption{font-size:.92em;color:#3b4b66}table{border-collapse:collapse;max-width:100%;width:100%;table-layout:fixed}td,th{border:1px solid #ccd7e8;padding:8px;overflow-wrap:anywhere;vertical-align:top}th{background:#e8effa}details{padding:10px;background:#f3f6fb}blockquote,.note{border-left:4px solid #14a38b;padding:8px 14px;background:#f0faf7}.answer-note{border-left:4px solid #d59a13;padding:10px;background:#fff8e4}</style></head><body><ul><li>Пишете таговете и атрибутите с малки букви.</li><li>Поставяйте стойностите на атрибутите в кавички.</li><li>Подреждайте кода с отстъпи, за да бъде четим.</li><li>Всички упражнения от този урок се изпълняват само върху изтегления <code>11-practice-karlovo.html</code>.</li></ul>\n\n<figure><img src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/web-design-assets/html.svg\" alt=\"Съдържание → HTML структура → Видима страница\" width=\"800\"><figcaption>Съдържание → HTML структура → Видима страница</figcaption></figure></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "allow_ai_hint": false,
+          "ai_feedback": false,
+          "allow_browser": true
+        }
+      },
+      {
+        "id": "step-031",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Резултат от практическата работа",
+          "instruction": "<!DOCTYPE html><html lang=\"bg\"><head><meta charset=\"utf-8\"><style>body{font-family:Arial,\"DejaVu Sans\",sans-serif;line-height:1.55;color:#172b4d;margin:0;padding:16px;background:#fff}p,li{max-width:85ch}a{color:#174ea6;text-decoration:underline}h2,h3,h4{color:#174ea6}pre{padding:14px;background:#eef3fa;border-left:4px solid #174ea6;white-space:pre-wrap;overflow-wrap:anywhere}code{font-family:Consolas,\"DejaVu Sans Mono\",monospace}img,svg,video{max-width:100%;height:auto}figure{margin:18px 0;padding:10px;background:#f3f6fb;border-radius:10px}figcaption{font-size:.92em;color:#3b4b66}table{border-collapse:collapse;max-width:100%;width:100%;table-layout:fixed}td,th{border:1px solid #ccd7e8;padding:8px;overflow-wrap:anywhere;vertical-align:top}th{background:#e8effa}details{padding:10px;background:#f3f6fb}blockquote,.note{border-left:4px solid #14a38b;padding:8px 14px;background:#f0faf7}.answer-note{border-left:4px solid #d59a13;padding:10px;background:#fff8e4}</style></head><body><p><strong>Добави съдържание, вътрешна връзка и собствено изображение.</strong></p><p><strong>Критерий:</strong> Провери заглавията, целите на връзките и alt.</p><p>Изпълнете промяната в учебния си проект. В полето поставете съществения код или точния откъс и кратък отчет „вход/действие → очакван резултат → наблюдаван резултат“. Запазете работещите файлове за следваща редакция.</p><p>Ориентир за обема: 5–10 кратки реда плюс необходимия код или таблица. Различни решения са допустими, ако покриват критерия.</p></body></html>",
+          "instruction_format": "html",
+          "reference_answer": "Пример: h1 представя темата, абзацът обяснява съдържанието, а връзката към графика има конкретен надпис и правилен href. Изображението сочи към действителен файл и има alt за важната информация. Външната връзка и връзката към вътрешна страница се проверяват поотделно. Запиши съществените HTML фрагменти и наблюдавания резултат."
+        },
+        "step_rules": {
+          "allow_ai_hint": false,
+          "ai_feedback": false,
+          "allow_browser": true,
+          "automatic_feedback": true
+        }
+      },
+      {
+        "id": "step-032",
+        "step_content": {
+          "type": "information",
+          "title": "Запомнете",
+          "instruction": "<!DOCTYPE html><html lang=\"bg\"><head><meta charset=\"utf-8\"><style>body{font-family:Arial,\"DejaVu Sans\",sans-serif;line-height:1.55;color:#172b4d;margin:0;padding:16px;background:#fff}p,li{max-width:85ch}a{color:#174ea6;text-decoration:underline}h2,h3,h4{color:#174ea6}pre{padding:14px;background:#eef3fa;border-left:4px solid #174ea6;white-space:pre-wrap;overflow-wrap:anywhere}code{font-family:Consolas,\"DejaVu Sans Mono\",monospace}img,svg,video{max-width:100%;height:auto}figure{margin:18px 0;padding:10px;background:#f3f6fb;border-radius:10px}figcaption{font-size:.92em;color:#3b4b66}table{border-collapse:collapse;max-width:100%;width:100%;table-layout:fixed}td,th{border:1px solid #ccd7e8;padding:8px;overflow-wrap:anywhere;vertical-align:top}th{background:#e8effa}details{padding:10px;background:#f3f6fb}blockquote,.note{border-left:4px solid #14a38b;padding:8px 14px;background:#f0faf7}.answer-note{border-left:4px solid #d59a13;padding:10px;background:#fff8e4}</style></head><body><ul><li>HTML (HyperText Markup Language) описва съдържанието и структурата.</li><li>Елементът има предназначение; атрибутът уточнява негово свойство.</li><li>Например href задава целта на връзка.</li></ul><figure><img src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/web-design-assets/html.svg\" alt=\"Съдържание → HTML структура → Видима страница\" width=\"800\"><figcaption>Съдържание → HTML структура → Видима страница</figcaption></figure></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "allow_ai_hint": false,
+          "ai_feedback": false,
+          "allow_browser": true
+        }
+      }
+    ]
+  },
+  "mission_rules": {
+    "allow_back_navigation": true,
+    "show_progress_panel": true
+  }
+}

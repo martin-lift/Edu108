@@ -1,0 +1,406 @@
+{
+  "mission_version": 4,
+  "mission_id": "ccc859d2-f004-476e-bb53-ddb322e732be",
+  "next_mission_id": "835b4cd7-c3af-4f9c-80f4-aaf9b5fbab48",
+  "mission_content": {
+    "title": "Стандарт HTTP",
+    "description": "Понятия, проверими примери и практическа работа по темата.",
+    "class_name": "11 а",
+    "subject": "Уеб дизайн - разширена подготовка",
+    "category": "Стандартен урок",
+    "lesson": "Стандарт HTTP",
+    "content_format": "html",
+    "steps": [
+      {
+        "id": "step-001",
+        "step_content": {
+          "type": "information",
+          "title": "За какво е този урок?",
+          "instruction": "<!DOCTYPE html><html lang=\"bg\"><head><meta charset=\"utf-8\"><style>body{font-family:Arial,\"DejaVu Sans\",sans-serif;line-height:1.55;color:#172b4d;margin:0;padding:16px;background:#fff}p,li{max-width:85ch}a{color:#174ea6;text-decoration:underline}h2,h3,h4{color:#174ea6}pre{padding:14px;background:#eef3fa;border-left:4px solid #174ea6;white-space:pre-wrap;overflow-wrap:anywhere}code{font-family:Consolas,\"DejaVu Sans Mono\",monospace}img,svg,video{max-width:100%;height:auto}figure{margin:18px 0;padding:10px;background:#f3f6fb;border-radius:10px}figcaption{font-size:.92em;color:#3b4b66}table{border-collapse:collapse;max-width:100%;width:100%;table-layout:fixed}td,th{border:1px solid #ccd7e8;padding:8px;overflow-wrap:anywhere;vertical-align:top}th{background:#e8effa}details{padding:10px;background:#f3f6fb}blockquote,.note{border-left:4px solid #14a38b;padding:8px 14px;background:#f0faf7}.answer-note{border-left:4px solid #d59a13;padding:10px;background:#fff8e4}</style></head><body><p>Темата обхваща hTTP заявка и отговор между браузъра и сървъра.</p><figure><img src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/web-design-assets/web-design-extended/04-http-protocol.svg\" alt=\"Браузър → Заявка → Отговор\" width=\"800\"><figcaption>Браузър → Заявка → Отговор</figcaption></figure><p>Методи GET и POST, кодове за състояние 200, 404 и 500. Разлика между HTTP (Hypertext Transfer Protocol) и HTTPS (Hypertext Transfer Protocol Secure).</p></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "allow_ai_hint": false,
+          "ai_feedback": false,
+          "allow_browser": true
+        }
+      },
+      {
+        "id": "step-002",
+        "step_content": {
+          "type": "information",
+          "title": "Кратка опора за работата",
+          "instruction": "<!DOCTYPE html><html lang=\"bg\"><head><meta charset=\"utf-8\"><style>body{font-family:Arial,\"DejaVu Sans\",sans-serif;line-height:1.55;color:#172b4d;margin:0;padding:16px;background:#fff}p,li{max-width:85ch}a{color:#174ea6;text-decoration:underline}h2,h3,h4{color:#174ea6}pre{padding:14px;background:#eef3fa;border-left:4px solid #174ea6;white-space:pre-wrap;overflow-wrap:anywhere}code{font-family:Consolas,\"DejaVu Sans Mono\",monospace}img,svg,video{max-width:100%;height:auto}figure{margin:18px 0;padding:10px;background:#f3f6fb;border-radius:10px}figcaption{font-size:.92em;color:#3b4b66}table{border-collapse:collapse;max-width:100%;width:100%;table-layout:fixed}td,th{border:1px solid #ccd7e8;padding:8px;overflow-wrap:anywhere;vertical-align:top}th{background:#e8effa}details{padding:10px;background:#f3f6fb}blockquote,.note{border-left:4px solid #14a38b;padding:8px 14px;background:#f0faf7}.answer-note{border-left:4px solid #d59a13;padding:10px;background:#fff8e4}</style></head><body><p>Уеб страница е отделен документ, а сайтът обединява свързани страници. Браузърът показва получените ресурси. Сървърът ги предоставя в отговор на заявка. Домейнът е име, хостингът е услуга за предоставяне на сайта, а пътят посочва ресурс.</p>\n\n\n\n<p><strong>Пример:</strong> Браузърът изпраща заявка за страница с график. Сървърът връща HTML документа и нужните ресурси. Графикът е една страница от по-големия сайт. В адреса https://example.org/schedule.html името example.org е домейнът, а /schedule.html е пътят до ресурса.</p><figure><img src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/web-design-assets/web.svg\" alt=\"Браузър → Заявка → Отговор\" width=\"800\"><figcaption>Браузър → Заявка → Отговор</figcaption></figure></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "allow_ai_hint": false,
+          "ai_feedback": false,
+          "allow_browser": true
+        }
+      },
+      {
+        "id": "step-003",
+        "step_content": {
+          "type": "multiple_choice",
+          "title": "Проверка на понятията",
+          "instruction": "<!DOCTYPE html><html lang=\"bg\"><head><meta charset=\"utf-8\"><style>body{font-family:Arial,\"DejaVu Sans\",sans-serif;line-height:1.55;color:#172b4d;margin:0;padding:16px;background:#fff}p,li{max-width:85ch}a{color:#174ea6;text-decoration:underline}h2,h3,h4{color:#174ea6}pre{padding:14px;background:#eef3fa;border-left:4px solid #174ea6;white-space:pre-wrap;overflow-wrap:anywhere}code{font-family:Consolas,\"DejaVu Sans Mono\",monospace}img,svg,video{max-width:100%;height:auto}figure{margin:18px 0;padding:10px;background:#f3f6fb;border-radius:10px}figcaption{font-size:.92em;color:#3b4b66}table{border-collapse:collapse;max-width:100%;width:100%;table-layout:fixed}td,th{border:1px solid #ccd7e8;padding:8px;overflow-wrap:anywhere;vertical-align:top}th{background:#e8effa}details{padding:10px;background:#f3f6fb}blockquote,.note{border-left:4px solid #14a38b;padding:8px 14px;background:#f0faf7}.answer-note{border-left:4px solid #d59a13;padding:10px;background:#fff8e4}</style></head><body><p>Кои твърдения описват правилно страницата и нейното отваряне?</p><p>Отбележете всички верни твърдения.</p></body></html>",
+          "instruction_format": "html",
+          "options": [
+            {
+              "id": "answer-1",
+              "text": "Сайтът може да обединява няколко свързани страници."
+            },
+            {
+              "id": "answer-2",
+              "text": "Браузърът показва получените ресурси."
+            },
+            {
+              "id": "answer-3",
+              "text": "Сървърът предоставя ресурси в отговор на заявка."
+            },
+            {
+              "id": "answer-4",
+              "text": "Пътят в адреса посочва ресурс."
+            },
+            {
+              "id": "answer-5",
+              "text": "Домейнът е същото като целия HTML документ."
+            },
+            {
+              "id": "answer-6",
+              "text": "Хостинг е друго име за търсачка."
+            }
+          ],
+          "correct_option_ids": [
+            "answer-1",
+            "answer-2",
+            "answer-3",
+            "answer-4"
+          ],
+          "feedback": "Сайтът свързва страници; браузърът заявява и показва ресурси, а сървърът ги предоставя. Домейнът е име в адреса, пътят посочва ресурс. Хостингът е услуга за предоставяне на сайта, а не търсачка."
+        },
+        "step_rules": {
+          "allow_ai_hint": false,
+          "ai_feedback": false,
+          "allow_browser": true,
+          "automatic_feedback": true
+        }
+      },
+      {
+        "id": "step-004",
+        "step_content": {
+          "type": "information",
+          "title": "Какво е HTTP?",
+          "instruction": "<!DOCTYPE html><html lang=\"bg\"><head><meta charset=\"utf-8\"><style>body{font-family:Arial,\"DejaVu Sans\",sans-serif;line-height:1.55;color:#172b4d;margin:0;padding:16px;background:#fff}p,li{max-width:85ch}a{color:#174ea6;text-decoration:underline}h2,h3,h4{color:#174ea6}pre{padding:14px;background:#eef3fa;border-left:4px solid #174ea6;white-space:pre-wrap;overflow-wrap:anywhere}code{font-family:Consolas,\"DejaVu Sans Mono\",monospace}img,svg,video{max-width:100%;height:auto}figure{margin:18px 0;padding:10px;background:#f3f6fb;border-radius:10px}figcaption{font-size:.92em;color:#3b4b66}table{border-collapse:collapse;max-width:100%;width:100%;table-layout:fixed}td,th{border:1px solid #ccd7e8;padding:8px;overflow-wrap:anywhere;vertical-align:top}th{background:#e8effa}details{padding:10px;background:#f3f6fb}blockquote,.note{border-left:4px solid #14a38b;padding:8px 14px;background:#f0faf7}.answer-note{border-left:4px solid #d59a13;padding:10px;background:#fff8e4}</style></head><body>\n<p><strong>HTTP</strong> (<em>Hypertext Transfer Protocol</em>, „протокол за пренос на хипертекст“) е набор от правила за обмен на съобщения между <strong>клиент</strong> и <strong>сървър</strong> в уеб пространството. Протоколът се стандартизира от IETF (Инженерната работна група за интернет).</p>\n<div class=\"terms\">\n<div class=\"term\"><strong>Клиент</strong> Програма, която изпраща заявка. Най-често това е уеб браузър, но може да е и мобилно приложение.</div>\n<div class=\"term\"><strong>Сървър</strong> Компютърна система или програма, която обработва заявката и връща отговор.</div>\n<div class=\"term\"><strong>Ресурс</strong> Това, което искаме да получим или обработим: HTML (HyperText Markup Language) страница, снимка, CSS (Cascading Style Sheets), JavaScript или данни.</div>\n<div class=\"term\"><strong>URL (Uniform Resource Locator) адрес</strong> Адрес, който указва къде се намира ресурсът, например <code>https://example.com/news</code>.</div>\n</div>\n<p class=\"note\"><strong>Важно:</strong> <strong>HTML</strong> описва структурата на уеб страница. <strong>HTTP</strong> описва как се обменят заявки и отговори. Това не е едно и също.</p>\n\n\n\n<figure><img src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/web-design-assets/web.svg\" alt=\"Браузър → Заявка → Отговор\" width=\"800\"><figcaption>Браузър → Заявка → Отговор</figcaption></figure></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "allow_ai_hint": false,
+          "ai_feedback": false,
+          "allow_browser": true
+        }
+      },
+      {
+        "id": "step-005",
+        "step_content": {
+          "type": "information",
+          "title": "Как се зарежда една страница?",
+          "instruction": "<!DOCTYPE html><html lang=\"bg\"><head><meta charset=\"utf-8\"><style>body{font-family:Arial,\"DejaVu Sans\",sans-serif;line-height:1.55;color:#172b4d;margin:0;padding:16px;background:#fff}p,li{max-width:85ch}a{color:#174ea6;text-decoration:underline}h2,h3,h4{color:#174ea6}pre{padding:14px;background:#eef3fa;border-left:4px solid #174ea6;white-space:pre-wrap;overflow-wrap:anywhere}code{font-family:Consolas,\"DejaVu Sans Mono\",monospace}img,svg,video{max-width:100%;height:auto}figure{margin:18px 0;padding:10px;background:#f3f6fb;border-radius:10px}figcaption{font-size:.92em;color:#3b4b66}table{border-collapse:collapse;max-width:100%;width:100%;table-layout:fixed}td,th{border:1px solid #ccd7e8;padding:8px;overflow-wrap:anywhere;vertical-align:top}th{background:#e8effa}details{padding:10px;background:#f3f6fb}blockquote,.note{border-left:4px solid #14a38b;padding:8px 14px;background:#f0faf7}.answer-note{border-left:4px solid #d59a13;padding:10px;background:#fff8e4}</style></head><body>\n<div class=\"diagram\" role=\"group\" aria-label=\"Схема: браузърът изпраща HTTP заявка към сървъра, а сървърът връща HTTP отговор\">\n<div class=\"actor\"><strong>Браузър (клиент)</strong> Потребителят отваря адрес</div>\n<div class=\"exchange\"><div class=\"arrow\">HTTP заявка →</div><div class=\"arrow\">← HTTP отговор</div></div>\n<div class=\"actor\"><strong>Уеб сървър</strong> Намира или създава искания ресурс</div>\n</div>\n<ol>\n<li>Пишеш <code>https://example.com/</code> в адресната лента.</li>\n<li>Браузърът намира адреса на сървъра чрез DNS (Domain Name System) (система за превръщане на имена на сайтове в мрежови адреси) и установява подходяща връзка.</li>\n<li>Браузърът изпраща <strong>HTTP заявка</strong> за страницата.</li>\n<li>Сървърът връща <strong>HTTP отговор</strong> със статус, заглавки и евентуално съдържание.</li>\n<li>Браузърът прочита HTML. Ако са необходими CSS, изображения или JavaScript, обикновено изпраща допълнителни заявки.</li>\n</ol>\n<p class=\"example\"><strong>Пример:</strong> Една видима страница може да изисква 1 заявка за HTML, 1 за CSS, 2 за изображения и 1 за JavaScript — общо 5 отделни заявки.</p>\n\n\n\n<figure><img src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/web-design-assets/web.svg\" alt=\"Браузър → Заявка → Отговор\" width=\"800\"><figcaption>Браузър → Заявка → Отговор</figcaption></figure></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "allow_ai_hint": false,
+          "ai_feedback": false,
+          "allow_browser": true
+        }
+      },
+      {
+        "id": "step-006",
+        "step_content": {
+          "type": "information",
+          "title": "Как изглежда HTTP заявка (от браузер към сървър)?",
+          "instruction": "<!DOCTYPE html><html lang=\"bg\"><head><meta charset=\"utf-8\"><style>body{font-family:Arial,\"DejaVu Sans\",sans-serif;line-height:1.55;color:#172b4d;margin:0;padding:16px;background:#fff}p,li{max-width:85ch}a{color:#174ea6;text-decoration:underline}h2,h3,h4{color:#174ea6}pre{padding:14px;background:#eef3fa;border-left:4px solid #174ea6;white-space:pre-wrap;overflow-wrap:anywhere}code{font-family:Consolas,\"DejaVu Sans Mono\",monospace}img,svg,video{max-width:100%;height:auto}figure{margin:18px 0;padding:10px;background:#f3f6fb;border-radius:10px}figcaption{font-size:.92em;color:#3b4b66}table{border-collapse:collapse;max-width:100%;width:100%;table-layout:fixed}td,th{border:1px solid #ccd7e8;padding:8px;overflow-wrap:anywhere;vertical-align:top}th{background:#e8effa}details{padding:10px;background:#f3f6fb}blockquote,.note{border-left:4px solid #14a38b;padding:8px 14px;background:#f0faf7}.answer-note{border-left:4px solid #d59a13;padding:10px;background:#fff8e4}</style></head><body>\n<p>За да разберем структурата, ще използваме четимия текстов запис на <strong>HTTP/1.1</strong>. В по-новите версии съобщенията се пренасят по различен начин, но идеите за метод, адрес, заглавки и статус остават.</p>\n<pre><code>GET /index.html HTTP/1.1\nHost: example.com\nAccept: text/html\n\n</code></pre>\n<ul>\n<li><code>GET</code> е <strong>метод</strong> — искаме да получим ресурс.</li>\n<li><code>/index.html</code> е <strong>път</strong> към ресурса.</li>\n<li><code>HTTP/1.1</code> е версията в този пример.</li>\n<li><code>Host: example.com</code> и <code>Accept: text/html</code> са <strong>заглавки</strong> (<em>headers</em>) — допълнителна информация за заявката.</li>\n<li>Празният ред отделя заглавките от евентуално <strong>тяло</strong> (<em>body</em>) с данни. Показаната GET заявка няма тяло.</li>\n</ul>\n\n\n\n<figure><img src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/web-design-assets/web.svg\" alt=\"Браузър → Заявка → Отговор\" width=\"800\"><figcaption>Браузър → Заявка → Отговор</figcaption></figure></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "allow_ai_hint": false,
+          "ai_feedback": false,
+          "allow_browser": true
+        }
+      },
+      {
+        "id": "step-007",
+        "step_content": {
+          "type": "information",
+          "title": "Как изглежда HTTP отговор (от сървър към браузер)?",
+          "instruction": "<!DOCTYPE html><html lang=\"bg\"><head><meta charset=\"utf-8\"><style>body{font-family:Arial,\"DejaVu Sans\",sans-serif;line-height:1.55;color:#172b4d;margin:0;padding:16px;background:#fff}p,li{max-width:85ch}a{color:#174ea6;text-decoration:underline}h2,h3,h4{color:#174ea6}pre{padding:14px;background:#eef3fa;border-left:4px solid #174ea6;white-space:pre-wrap;overflow-wrap:anywhere}code{font-family:Consolas,\"DejaVu Sans Mono\",monospace}img,svg,video{max-width:100%;height:auto}figure{margin:18px 0;padding:10px;background:#f3f6fb;border-radius:10px}figcaption{font-size:.92em;color:#3b4b66}table{border-collapse:collapse;max-width:100%;width:100%;table-layout:fixed}td,th{border:1px solid #ccd7e8;padding:8px;overflow-wrap:anywhere;vertical-align:top}th{background:#e8effa}details{padding:10px;background:#f3f6fb}blockquote,.note{border-left:4px solid #14a38b;padding:8px 14px;background:#f0faf7}.answer-note{border-left:4px solid #d59a13;padding:10px;background:#fff8e4}</style></head><body>\n<pre><code>HTTP/1.1 200 OK\nContent-Type: text/html; charset=utf-8\n\n&lt;!doctype html&gt;\n&lt;html lang=\"bg\"&gt;\n  &lt;body&gt;&lt;h1&gt;Здравей!&lt;/h1&gt;&lt;/body&gt;\n&lt;/html&gt;</code></pre>\n<ul>\n<li><code>200 OK</code> е <strong>статус</strong>: заявката е успешна.</li>\n<li><code>Content-Type</code> е заглавка, която описва формата на съдържанието — тук HTML.</li>\n<li>След празния ред започва <strong>тялото на отговора</strong> — примерната HTML страница.</li>\n</ul>\n<p>Не всеки отговор съдържа тяло. Например <code>204 No Content</code> и <code>304 Not Modified</code> нямат тяло на отговора.</p>\n\n\n\n<figure><img src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/web-design-assets/web.svg\" alt=\"Браузър → Заявка → Отговор\" width=\"800\"><figcaption>Браузър → Заявка → Отговор</figcaption></figure></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "allow_ai_hint": false,
+          "ai_feedback": false,
+          "allow_browser": true
+        }
+      },
+      {
+        "id": "step-008",
+        "step_content": {
+          "type": "information",
+          "title": "Най-използвани HTTP методи",
+          "instruction": "<!DOCTYPE html><html lang=\"bg\"><head><meta charset=\"utf-8\"><style>body{font-family:Arial,\"DejaVu Sans\",sans-serif;line-height:1.55;color:#172b4d;margin:0;padding:16px;background:#fff}p,li{max-width:85ch}a{color:#174ea6;text-decoration:underline}h2,h3,h4{color:#174ea6}pre{padding:14px;background:#eef3fa;border-left:4px solid #174ea6;white-space:pre-wrap;overflow-wrap:anywhere}code{font-family:Consolas,\"DejaVu Sans Mono\",monospace}img,svg,video{max-width:100%;height:auto}figure{margin:18px 0;padding:10px;background:#f3f6fb;border-radius:10px}figcaption{font-size:.92em;color:#3b4b66}table{border-collapse:collapse;max-width:100%;width:100%;table-layout:fixed}td,th{border:1px solid #ccd7e8;padding:8px;overflow-wrap:anywhere;vertical-align:top}th{background:#e8effa}details{padding:10px;background:#f3f6fb}blockquote,.note{border-left:4px solid #14a38b;padding:8px 14px;background:#f0faf7}.answer-note{border-left:4px solid #d59a13;padding:10px;background:#fff8e4}</style></head><body>\n<p>Методът показва <strong>какво действие се иска</strong> от сървъра. Не всички сайтове поддържат всички методи.</p>\n<div class=\"table-scroll\"><table>\n<thead><tr><th>Метод</th><th>За какво служи?</th><th>Пример</th></tr></thead>\n<tbody>\n<tr><td><strong>GET</strong></td><td>Получаване на ресурс, без заявено изменение на състоянието му</td><td>Отваряне на новина</td></tr>\n<tr><td><strong>POST</strong></td><td>Изпращане на данни за обработка</td><td>Изпращане на форма за регистрация</td></tr>\n<tr><td><strong>PUT</strong></td><td>Създаване или замяна на представянето на ресурс на даден адрес</td><td>Пълна замяна на запис чрез API (Application Programming Interface)</td></tr>\n<tr><td><strong>PATCH</strong></td><td>Частична промяна на ресурс (определен в отделен стандарт)</td><td>Промяна само на телефонния номер</td></tr>\n<tr><td><strong>DELETE</strong></td><td>Заявяване на премахване на връзката на ресурс с адреса му</td><td>Изтриване на запис чрез API</td></tr>\n<tr><td><strong>HEAD</strong></td><td>Като GET, но без съдържанието на отговора</td><td>Проверка на заглавки</td></tr>\n</tbody>\n</table></div>\n<p class=\"example\"><strong>Пример:</strong> Когато четеш статия, браузърът обикновено използва <code>GET</code>. Когато изпращаш формуляр с <code>method=\"post\"</code>, браузърът изпраща <code>POST</code> заявка.</p>\n<pre><code>&lt;form action=\"/zapisvane\" method=\"post\"&gt;\n  &lt;label for=\"ime\"&gt;Име:&lt;/label&gt;\n  &lt;input id=\"ime\" name=\"ime\" required&gt;\n  &lt;button type=\"submit\"&gt;Изпрати&lt;/button&gt;\n&lt;/form&gt;</code></pre>\n<p><strong>Внимание:</strong> Това е пример за HTML код, а не работеща форма. За реално записване е необходим сървър, който обработва заявката. <code>POST</code> сам по себе си не означава криптиране — за защита на преноса използваме HTTPS.</p>\n\n\n\n<figure><img src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/web-design-assets/web.svg\" alt=\"Браузър → Заявка → Отговор\" width=\"800\"><figcaption>Браузър → Заявка → Отговор</figcaption></figure></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "allow_ai_hint": false,
+          "ai_feedback": false,
+          "allow_browser": true
+        }
+      },
+      {
+        "id": "step-009",
+        "step_content": {
+          "type": "information",
+          "title": "Какво означават кодовете на отговорите?",
+          "instruction": "<!DOCTYPE html><html lang=\"bg\"><head><meta charset=\"utf-8\"><style>body{font-family:Arial,\"DejaVu Sans\",sans-serif;line-height:1.55;color:#172b4d;margin:0;padding:16px;background:#fff}p,li{max-width:85ch}a{color:#174ea6;text-decoration:underline}h2,h3,h4{color:#174ea6}pre{padding:14px;background:#eef3fa;border-left:4px solid #174ea6;white-space:pre-wrap;overflow-wrap:anywhere}code{font-family:Consolas,\"DejaVu Sans Mono\",monospace}img,svg,video{max-width:100%;height:auto}figure{margin:18px 0;padding:10px;background:#f3f6fb;border-radius:10px}figcaption{font-size:.92em;color:#3b4b66}table{border-collapse:collapse;max-width:100%;width:100%;table-layout:fixed}td,th{border:1px solid #ccd7e8;padding:8px;overflow-wrap:anywhere;vertical-align:top}th{background:#e8effa}details{padding:10px;background:#f3f6fb}blockquote,.note{border-left:4px solid #14a38b;padding:8px 14px;background:#f0faf7}.answer-note{border-left:4px solid #d59a13;padding:10px;background:#fff8e4}</style></head><body>\n<p>Сървърът връща трицифрен <strong>HTTP статус код</strong>. Първата цифра указва общата група.</p>\n<div class=\"table-scroll\"><table>\n<thead><tr><th>Група</th><th>Значение</th><th>Чести примери</th></tr></thead>\n<tbody>\n<tr><td><strong>1xx</strong></td><td>Информационен отговор</td><td><code>100 Continue</code></td></tr>\n<tr><td><strong>2xx</strong></td><td>Успешна заявка</td><td><code>200 OK</code>, <code>201 Created</code></td></tr>\n<tr><td><strong>3xx</strong></td><td>Пренасочване или повторно използване на кеширано съдържание</td><td><code>301 Moved Permanently</code>, <code>304 Not Modified</code></td></tr>\n<tr><td><strong>4xx</strong></td><td>Проблем със заявката или достъпа</td><td><code>400 Bad Request</code>, <code>401 Unauthorized</code>, <code>403 Forbidden</code>, <code>404 Not Found</code></td></tr>\n<tr><td><strong>5xx</strong></td><td>Сървърът не може да изпълни заявката</td><td><code>500 Internal Server Error</code>, <code>503 Service Unavailable</code></td></tr>\n</tbody>\n</table></div>\n<p class=\"note\"><strong>Запомни:</strong> <code>404</code> означава, че исканият ресурс не е намерен (не непременно че целият сайт е спрял). <code>500</code> означава проблем при обработката от страна на сървъра.</p>\n\n\n\n<figure><img src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/web-design-assets/forms.svg\" alt=\"Цел на въпроса → Пробни отговори → Обоснован извод\" width=\"800\"><figcaption>Цел на въпроса → Пробни отговори → Обоснован извод</figcaption></figure></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "allow_ai_hint": false,
+          "ai_feedback": false,
+          "allow_browser": true
+        }
+      },
+      {
+        "id": "step-010",
+        "step_content": {
+          "type": "information",
+          "title": "HTTP и HTTPS – каква е разликата?",
+          "instruction": "<!DOCTYPE html><html lang=\"bg\"><head><meta charset=\"utf-8\"><style>body{font-family:Arial,\"DejaVu Sans\",sans-serif;line-height:1.55;color:#172b4d;margin:0;padding:16px;background:#fff}p,li{max-width:85ch}a{color:#174ea6;text-decoration:underline}h2,h3,h4{color:#174ea6}pre{padding:14px;background:#eef3fa;border-left:4px solid #174ea6;white-space:pre-wrap;overflow-wrap:anywhere}code{font-family:Consolas,\"DejaVu Sans Mono\",monospace}img,svg,video{max-width:100%;height:auto}figure{margin:18px 0;padding:10px;background:#f3f6fb;border-radius:10px}figcaption{font-size:.92em;color:#3b4b66}table{border-collapse:collapse;max-width:100%;width:100%;table-layout:fixed}td,th{border:1px solid #ccd7e8;padding:8px;overflow-wrap:anywhere;vertical-align:top}th{background:#e8effa}details{padding:10px;background:#f3f6fb}blockquote,.note{border-left:4px solid #14a38b;padding:8px 14px;background:#f0faf7}.answer-note{border-left:4px solid #d59a13;padding:10px;background:#fff8e4}</style></head><body>\n<p><strong>HTTPS</strong> е HTTP комуникация, защитена с <strong>TLS (Transport Layer Security)</strong> (протокол за защита на връзката). Той осигурява криптиране на пренасяните данни, защита срещу незабелязана подмяна и проверка на самоличността на сървъра чрез сертификат.</p>\n<ul>\n<li><code>http://</code> – няма TLS защита на HTTP обмена.</li>\n<li><code>https://</code> – връзката е защитена чрез TLS.</li>\n</ul>\n<p class=\"example\"><strong>Пример:</strong> При влизане в профил браузърът изпраща данни към сървъра. HTTPS защитава тези данни при преноса им по мрежата.</p>\n<p class=\"note\"><strong>Важна уговорка:</strong> Катинарчето и HTTPS не доказват, че самият сайт е честен или безопасен. Те показват, че връзката е защитена и че сертификатът е проверен.</p>\n\n\n\n<figure><img src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/web-design-assets/web.svg\" alt=\"Браузър → Заявка → Отговор\" width=\"800\"><figcaption>Браузър → Заявка → Отговор</figcaption></figure></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "allow_ai_hint": false,
+          "ai_feedback": false,
+          "allow_browser": true
+        }
+      },
+      {
+        "id": "step-011",
+        "step_content": {
+          "type": "information",
+          "title": "Как HTTP помага на сайтовете да „помнят“?",
+          "instruction": "<!DOCTYPE html><html lang=\"bg\"><head><meta charset=\"utf-8\"><style>body{font-family:Arial,\"DejaVu Sans\",sans-serif;line-height:1.55;color:#172b4d;margin:0;padding:16px;background:#fff}p,li{max-width:85ch}a{color:#174ea6;text-decoration:underline}h2,h3,h4{color:#174ea6}pre{padding:14px;background:#eef3fa;border-left:4px solid #174ea6;white-space:pre-wrap;overflow-wrap:anywhere}code{font-family:Consolas,\"DejaVu Sans Mono\",monospace}img,svg,video{max-width:100%;height:auto}figure{margin:18px 0;padding:10px;background:#f3f6fb;border-radius:10px}figcaption{font-size:.92em;color:#3b4b66}table{border-collapse:collapse;max-width:100%;width:100%;table-layout:fixed}td,th{border:1px solid #ccd7e8;padding:8px;overflow-wrap:anywhere;vertical-align:top}th{background:#e8effa}details{padding:10px;background:#f3f6fb}blockquote,.note{border-left:4px solid #14a38b;padding:8px 14px;background:#f0faf7}.answer-note{border-left:4px solid #d59a13;padding:10px;background:#fff8e4}</style></head><body>\n<p>HTTP е <strong>протокол без състояние</strong> (<em>stateless</em>): сам по себе си не изисква сървърът да помни предишните заявки. На практика сайтовете създават сесии с помощта на <strong>бисквитки (cookies)</strong> или други механизми.</p>\n<p><strong>Пример:</strong> След влизане в училищен портал браузърът може да изпраща бисквитка със сесиен идентификатор при следващите заявки. Така сървърът разпознава сесията. Бисквитката не е самата парола.</p>\n<p>Сайтовете могат да използват и <strong>кеш</strong> — временно запазени копия на ресурси, за да не се изтеглят излишно при всяко посещение. HTTP заглавки като <code>Cache-Control</code> определят условията.</p>\n\n\n\n<figure><img src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/web-design-assets/web.svg\" alt=\"Браузър → Заявка → Отговор\" width=\"800\"><figcaption>Браузър → Заявка → Отговор</figcaption></figure></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "allow_ai_hint": false,
+          "ai_feedback": false,
+          "allow_browser": true
+        }
+      },
+      {
+        "id": "step-012",
+        "step_content": {
+          "type": "information",
+          "title": "HTTP се използва и извън видимите уеб страници",
+          "instruction": "<!DOCTYPE html><html lang=\"bg\"><head><meta charset=\"utf-8\"><style>body{font-family:Arial,\"DejaVu Sans\",sans-serif;line-height:1.55;color:#172b4d;margin:0;padding:16px;background:#fff}p,li{max-width:85ch}a{color:#174ea6;text-decoration:underline}h2,h3,h4{color:#174ea6}pre{padding:14px;background:#eef3fa;border-left:4px solid #174ea6;white-space:pre-wrap;overflow-wrap:anywhere}code{font-family:Consolas,\"DejaVu Sans Mono\",monospace}img,svg,video{max-width:100%;height:auto}figure{margin:18px 0;padding:10px;background:#f3f6fb;border-radius:10px}figcaption{font-size:.92em;color:#3b4b66}table{border-collapse:collapse;max-width:100%;width:100%;table-layout:fixed}td,th{border:1px solid #ccd7e8;padding:8px;overflow-wrap:anywhere;vertical-align:top}th{background:#e8effa}details{padding:10px;background:#f3f6fb}blockquote,.note{border-left:4px solid #14a38b;padding:8px 14px;background:#f0faf7}.answer-note{border-left:4px solid #d59a13;padding:10px;background:#fff8e4}</style></head><body>\n<p>Мобилни приложения и програми могат да изпращат HTTP заявки към <strong>API</strong> (<em>Application Programming Interface</em> — интерфейс, чрез който програми обменят данни). Често отговорът е <strong>JSON</strong>, а не HTML.</p>\n<pre><code>GET /api/klubove HTTP/1.1\nHost: school.example\nAccept: application/json</code></pre>\n<pre><code>HTTP/1.1 200 OK\nContent-Type: application/json\n\n{\"klubove\":[\"Роботика\",\"Фотография\"]}</code></pre>\n<p><span class=\"tag\">Примерни, не реални адреси</span> Показаните заявки и отговори илюстрират формата и не са извлечени от истински сървър.</p>\n<p><strong>Версии:</strong> HTTP/1.1, HTTP/2 и HTTP/3 запазват основните понятия. HTTP/2 използва двоични кадри и позволява много заявки по една връзка; HTTP/3 използва QUIC вместо TCP за преноса.</p>\n\n\n\n<figure><img src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/web-design-assets/web.svg\" alt=\"Браузър → Заявка → Отговор\" width=\"800\"><figcaption>Браузър → Заявка → Отговор</figcaption></figure></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "allow_ai_hint": false,
+          "ai_feedback": false,
+          "allow_browser": true
+        }
+      },
+      {
+        "id": "step-013",
+        "step_content": {
+          "type": "information",
+          "title": "Практика: разгледай истинска HTTP заявка",
+          "instruction": "<!DOCTYPE html><html lang=\"bg\"><head><meta charset=\"utf-8\"><style>body{font-family:Arial,\"DejaVu Sans\",sans-serif;line-height:1.55;color:#172b4d;margin:0;padding:16px;background:#fff}p,li{max-width:85ch}a{color:#174ea6;text-decoration:underline}h2,h3,h4{color:#174ea6}pre{padding:14px;background:#eef3fa;border-left:4px solid #174ea6;white-space:pre-wrap;overflow-wrap:anywhere}code{font-family:Consolas,\"DejaVu Sans Mono\",monospace}img,svg,video{max-width:100%;height:auto}figure{margin:18px 0;padding:10px;background:#f3f6fb;border-radius:10px}figcaption{font-size:.92em;color:#3b4b66}table{border-collapse:collapse;max-width:100%;width:100%;table-layout:fixed}td,th{border:1px solid #ccd7e8;padding:8px;overflow-wrap:anywhere;vertical-align:top}th{background:#e8effa}details{padding:10px;background:#f3f6fb}blockquote,.note{border-left:4px solid #14a38b;padding:8px 14px;background:#f0faf7}.answer-note{border-left:4px solid #d59a13;padding:10px;background:#fff8e4}</style></head><body>\n<p>Изпълни тези стъпки в Chrome, Edge или Firefox на компютър:</p>\n<ol>\n<li>Отвори този урок в браузър.</li>\n<li>Натисни <kbd>F12</kbd> (или <kbd>Ctrl+Shift+I</kbd>) и избери раздела <strong>Network</strong> („Мрежа“).</li>\n<li>Презареди страницата с <kbd>Ctrl+R</kbd>.</li>\n<li>Избери заявката за HTML документа (често с тип <code>document</code>).</li>\n<li>Намери <strong>Request URL</strong>, <strong>Request Method</strong>, <strong>Status Code</strong> и заглавката <strong>Content-Type</strong>.</li>\n<li>Потърси и други заявки (например за изображения или JavaScript, ако има такива на отворена страница). Сравни техните типове.</li>\n</ol>\n<p class=\"exercise\"><strong>Запиши в тетрадката:</strong> URL на заявката, използван метод, статус код, тип на получения ресурс и защо браузърът е направил заявката. Разделът Network показва реалното поведение на браузъра.</p>\n<h3>Допълнителен опит: изпрати заявка от тази страница</h3>\n<p>Бутонът прави <strong>истинска GET заявка</strong> към списъка с уроци на същия сайт и показва получения отговор. Нужна е мрежова връзка и урокът да е отворен през уеб сървър (например <a href=\"https://pages.github.com/\">GitHub Pages</a>), а не директно като локален <code>file://</code> файл.</p>\n<span class=\"demo-control\">[Изпрати GET заявка]</span>\n<output id=\"request-result\" aria-live=\"polite\">Все още не е изпратена заявка.</output>\n\n\n\n<figure><img src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/web-design-assets/web.svg\" alt=\"Браузър → Заявка → Отговор\" width=\"800\"><figcaption>Браузър → Заявка → Отговор</figcaption></figure></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "allow_ai_hint": false,
+          "ai_feedback": false,
+          "allow_browser": true
+        }
+      },
+      {
+        "id": "step-014",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Участници в обмена",
+          "instruction": "<!DOCTYPE html><html lang=\"bg\"><head><meta charset=\"utf-8\"><style>body{font-family:Arial,\"DejaVu Sans\",sans-serif;line-height:1.55;color:#172b4d;margin:0;padding:16px;background:#fff}p,li{max-width:85ch}a{color:#174ea6;text-decoration:underline}h2,h3,h4{color:#174ea6}pre{padding:14px;background:#eef3fa;border-left:4px solid #174ea6;white-space:pre-wrap;overflow-wrap:anywhere}code{font-family:Consolas,\"DejaVu Sans Mono\",monospace}img,svg,video{max-width:100%;height:auto}figure{margin:18px 0;padding:10px;background:#f3f6fb;border-radius:10px}figcaption{font-size:.92em;color:#3b4b66}table{border-collapse:collapse;max-width:100%;width:100%;table-layout:fixed}td,th{border:1px solid #ccd7e8;padding:8px;overflow-wrap:anywhere;vertical-align:top}th{background:#e8effa}details{padding:10px;background:#f3f6fb}blockquote,.note{border-left:4px solid #14a38b;padding:8px 14px;background:#f0faf7}.answer-note{border-left:4px solid #d59a13;padding:10px;background:#fff8e4}</style></head><body><p><strong>Разпознай:</strong> обясни с по едно изречение какво правят клиентът, сървърът и HTTP.</p><p>Запишете един ясен отговор със собствен пример; при наблюдение посочете действително видените стойности.</p></body></html>",
+          "instruction_format": "html",
+          "reference_answer": "Клиентът изпраща заявката, сървърът отговаря, а HTTP определя общия начин за тази размяна. Например браузър иска HTML документ и получава статус, заглавки и тяло. Браузърът после показва получените ресурси."
+        },
+        "step_rules": {
+          "allow_ai_hint": false,
+          "ai_feedback": false,
+          "allow_browser": true,
+          "automatic_feedback": true
+        }
+      },
+      {
+        "id": "step-015",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Прочетете една заявка",
+          "instruction": "<!DOCTYPE html><html lang=\"bg\"><head><meta charset=\"utf-8\"><style>body{font-family:Arial,\"DejaVu Sans\",sans-serif;line-height:1.55;color:#172b4d;margin:0;padding:16px;background:#fff}p,li{max-width:85ch}a{color:#174ea6;text-decoration:underline}h2,h3,h4{color:#174ea6}pre{padding:14px;background:#eef3fa;border-left:4px solid #174ea6;white-space:pre-wrap;overflow-wrap:anywhere}code{font-family:Consolas,\"DejaVu Sans Mono\",monospace}img,svg,video{max-width:100%;height:auto}figure{margin:18px 0;padding:10px;background:#f3f6fb;border-radius:10px}figcaption{font-size:.92em;color:#3b4b66}table{border-collapse:collapse;max-width:100%;width:100%;table-layout:fixed}td,th{border:1px solid #ccd7e8;padding:8px;overflow-wrap:anywhere;vertical-align:top}th{background:#e8effa}details{padding:10px;background:#f3f6fb}blockquote,.note{border-left:4px solid #14a38b;padding:8px 14px;background:#f0faf7}.answer-note{border-left:4px solid #d59a13;padding:10px;background:#fff8e4}</style></head><body><p><strong>Намери:</strong> в Network избери заявка и запиши нейния метод, статус и две заглавки.</p><p>Запишете един ясен отговор със собствен пример; при наблюдение посочете действително видените стойности.</p></body></html>",
+          "instruction_format": "html",
+          "reference_answer": "Пример за запис, не реално измерване: GET /index.html; статус 200; Content-Type: text/html; Cache-Control: max-age=60. В отговора се записват действително видените метод, статус и две заглавки от избраната заявка. Не се копират стойности на сесийни бисквитки или токени."
+        },
+        "step_rules": {
+          "allow_ai_hint": false,
+          "ai_feedback": false,
+          "allow_browser": true,
+          "automatic_feedback": true
+        }
+      },
+      {
+        "id": "step-016",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Изберете метод",
+          "instruction": "<!DOCTYPE html><html lang=\"bg\"><head><meta charset=\"utf-8\"><style>body{font-family:Arial,\"DejaVu Sans\",sans-serif;line-height:1.55;color:#172b4d;margin:0;padding:16px;background:#fff}p,li{max-width:85ch}a{color:#174ea6;text-decoration:underline}h2,h3,h4{color:#174ea6}pre{padding:14px;background:#eef3fa;border-left:4px solid #174ea6;white-space:pre-wrap;overflow-wrap:anywhere}code{font-family:Consolas,\"DejaVu Sans Mono\",monospace}img,svg,video{max-width:100%;height:auto}figure{margin:18px 0;padding:10px;background:#f3f6fb;border-radius:10px}figcaption{font-size:.92em;color:#3b4b66}table{border-collapse:collapse;max-width:100%;width:100%;table-layout:fixed}td,th{border:1px solid #ccd7e8;padding:8px;overflow-wrap:anywhere;vertical-align:top}th{background:#e8effa}details{padding:10px;background:#f3f6fb}blockquote,.note{border-left:4px solid #14a38b;padding:8px 14px;background:#f0faf7}.answer-note{border-left:4px solid #d59a13;padding:10px;background:#fff8e4}</style></head><body><p><strong>Сравни:</strong> какво ще използваш при четене на новина и при изпращане на форма — GET или POST? Защо?</p><p>Запишете един ясен отговор със собствен пример; при наблюдение посочете действително видените стойности.</p></body></html>",
+          "instruction_format": "html",
+          "reference_answer": "Пример: четене на новина обичайно използва GET; формуляр, който създава запис, обичайно изпраща POST. Методът се избира според предназначението, а не само защото има бутон. POST сам по себе си не осигурява поверителност."
+        },
+        "step_rules": {
+          "allow_ai_hint": false,
+          "ai_feedback": false,
+          "allow_browser": true,
+          "automatic_feedback": true
+        }
+      },
+      {
+        "id": "step-017",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Разтълкувайте статус",
+          "instruction": "<!DOCTYPE html><html lang=\"bg\"><head><meta charset=\"utf-8\"><style>body{font-family:Arial,\"DejaVu Sans\",sans-serif;line-height:1.55;color:#172b4d;margin:0;padding:16px;background:#fff}p,li{max-width:85ch}a{color:#174ea6;text-decoration:underline}h2,h3,h4{color:#174ea6}pre{padding:14px;background:#eef3fa;border-left:4px solid #174ea6;white-space:pre-wrap;overflow-wrap:anywhere}code{font-family:Consolas,\"DejaVu Sans Mono\",monospace}img,svg,video{max-width:100%;height:auto}figure{margin:18px 0;padding:10px;background:#f3f6fb;border-radius:10px}figcaption{font-size:.92em;color:#3b4b66}table{border-collapse:collapse;max-width:100%;width:100%;table-layout:fixed}td,th{border:1px solid #ccd7e8;padding:8px;overflow-wrap:anywhere;vertical-align:top}th{background:#e8effa}details{padding:10px;background:#f3f6fb}blockquote,.note{border-left:4px solid #14a38b;padding:8px 14px;background:#f0faf7}.answer-note{border-left:4px solid #d59a13;padding:10px;background:#fff8e4}</style></head><body><p><strong>Разтълкувай:</strong> каква е разликата между <code>200</code>, <code>404</code> и <code>500</code>? Кой участник би трябвало да провери проблема?</p><p>Запишете един ясен отговор със собствен пример; при наблюдение посочете действително видените стойности.</p></body></html>",
+          "instruction_format": "html",
+          "reference_answer": "200 означава успешна обработка; 404 — ресурсът не е намерен; 500 — вътрешен сървърен проблем. При 404 се проверява адресът и наличието на ресурса; при 500 отговорният администратор проверява сървъра. Кодът не установява сам точната причина."
+        },
+        "step_rules": {
+          "allow_ai_hint": false,
+          "ai_feedback": false,
+          "allow_browser": true,
+          "automatic_feedback": true
+        }
+      },
+      {
+        "id": "step-018",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Защитен пренос",
+          "instruction": "<!DOCTYPE html><html lang=\"bg\"><head><meta charset=\"utf-8\"><style>body{font-family:Arial,\"DejaVu Sans\",sans-serif;line-height:1.55;color:#172b4d;margin:0;padding:16px;background:#fff}p,li{max-width:85ch}a{color:#174ea6;text-decoration:underline}h2,h3,h4{color:#174ea6}pre{padding:14px;background:#eef3fa;border-left:4px solid #174ea6;white-space:pre-wrap;overflow-wrap:anywhere}code{font-family:Consolas,\"DejaVu Sans Mono\",monospace}img,svg,video{max-width:100%;height:auto}figure{margin:18px 0;padding:10px;background:#f3f6fb;border-radius:10px}figcaption{font-size:.92em;color:#3b4b66}table{border-collapse:collapse;max-width:100%;width:100%;table-layout:fixed}td,th{border:1px solid #ccd7e8;padding:8px;overflow-wrap:anywhere;vertical-align:top}th{background:#e8effa}details{padding:10px;background:#f3f6fb}blockquote,.note{border-left:4px solid #14a38b;padding:8px 14px;background:#f0faf7}.answer-note{border-left:4px solid #d59a13;padding:10px;background:#fff8e4}</style></head><body><p><strong>Защити:</strong> обясни защо форма за парола трябва да се изпраща през HTTPS, а не през HTTP.</p><p>Запишете един ясен отговор със собствен пример; при наблюдение посочете действително видените стойности.</p></body></html>",
+          "instruction_format": "html",
+          "reference_answer": "Форма за парола трябва да се използва през HTTPS, който защитава връзката при пренос. Обикновеният HTTP не осигурява тази защита. HTTPS не замества правилната обработка и съхранение на пароли в самото приложение и POST не е негов заместител."
+        },
+        "step_rules": {
+          "allow_ai_hint": false,
+          "ai_feedback": false,
+          "allow_browser": true,
+          "automatic_feedback": true
+        }
+      },
+      {
+        "id": "step-019",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Ресурси на страницата",
+          "instruction": "<!DOCTYPE html><html lang=\"bg\"><head><meta charset=\"utf-8\"><style>body{font-family:Arial,\"DejaVu Sans\",sans-serif;line-height:1.55;color:#172b4d;margin:0;padding:16px;background:#fff}p,li{max-width:85ch}a{color:#174ea6;text-decoration:underline}h2,h3,h4{color:#174ea6}pre{padding:14px;background:#eef3fa;border-left:4px solid #174ea6;white-space:pre-wrap;overflow-wrap:anywhere}code{font-family:Consolas,\"DejaVu Sans Mono\",monospace}img,svg,video{max-width:100%;height:auto}figure{margin:18px 0;padding:10px;background:#f3f6fb;border-radius:10px}figcaption{font-size:.92em;color:#3b4b66}table{border-collapse:collapse;max-width:100%;width:100%;table-layout:fixed}td,th{border:1px solid #ccd7e8;padding:8px;overflow-wrap:anywhere;vertical-align:top}th{background:#e8effa}details{padding:10px;background:#f3f6fb}blockquote,.note{border-left:4px solid #14a38b;padding:8px 14px;background:#f0faf7}.answer-note{border-left:4px solid #d59a13;padding:10px;background:#fff8e4}</style></head><body><p><strong>Проследи:</strong> зареди страница с картинки и стилове и обясни защо виждаш повече от една заявка.</p><p>Запишете един ясен отговор със собствен пример; при наблюдение посочете действително видените стойности.</p></body></html>",
+          "instruction_format": "html",
+          "reference_answer": "HTML документът може да посочи отделни CSS, изображения и скриптове. Браузърът изпраща допълнителни заявки за тях, затова една видима страница може да има много редове в Network. Броят не е равен на броя посетители."
+        },
+        "step_rules": {
+          "allow_ai_hint": false,
+          "ai_feedback": false,
+          "allow_browser": true,
+          "automatic_feedback": true
+        }
+      },
+      {
+        "id": "step-020",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Заявяване и потвърждение",
+          "instruction": "<!DOCTYPE html><html lang=\"bg\"><head><meta charset=\"utf-8\"><style>body{font-family:Arial,\"DejaVu Sans\",sans-serif;line-height:1.55;color:#172b4d;margin:0;padding:16px;background:#fff}p,li{max-width:85ch}a{color:#174ea6;text-decoration:underline}h2,h3,h4{color:#174ea6}pre{padding:14px;background:#eef3fa;border-left:4px solid #174ea6;white-space:pre-wrap;overflow-wrap:anywhere}code{font-family:Consolas,\"DejaVu Sans Mono\",monospace}img,svg,video{max-width:100%;height:auto}figure{margin:18px 0;padding:10px;background:#f3f6fb;border-radius:10px}figcaption{font-size:.92em;color:#3b4b66}table{border-collapse:collapse;max-width:100%;width:100%;table-layout:fixed}td,th{border:1px solid #ccd7e8;padding:8px;overflow-wrap:anywhere;vertical-align:top}th{background:#e8effa}details{padding:10px;background:#f3f6fb}blockquote,.note{border-left:4px solid #14a38b;padding:8px 14px;background:#f0faf7}.answer-note{border-left:4px solid #d59a13;padding:10px;background:#fff8e4}</style></head><body><p><strong>Предложи:</strong> сайт за училищен клуб има бутон „Запиши се“. Опиши каква заявка може да изпрати и какво потвърждение трябва да получи ученикът.</p><p>Запишете един ясен отговор със собствен пример; при наблюдение посочете действително видените стойности.</p></body></html>",
+          "instruction_format": "html",
+          "reference_answer": "Пример: „Запиши се“ изпраща POST с нужните учебни данни към определен адрес; сървърът валидира и връща разбираемо потвърждение или конкретна грешка. Само смяна на текста на бутона не доказва запис. Учебният отговор не включва реални лични данни."
+        },
+        "step_rules": {
+          "allow_ai_hint": false,
+          "ai_feedback": false,
+          "allow_browser": true,
+          "automatic_feedback": true
+        }
+      },
+      {
+        "id": "step-021",
+        "step_content": {
+          "type": "information",
+          "title": "Въпроси за самопроверка",
+          "instruction": "<!DOCTYPE html><html lang=\"bg\"><head><meta charset=\"utf-8\"><style>body{font-family:Arial,\"DejaVu Sans\",sans-serif;line-height:1.55;color:#172b4d;margin:0;padding:16px;background:#fff}p,li{max-width:85ch}a{color:#174ea6;text-decoration:underline}h2,h3,h4{color:#174ea6}pre{padding:14px;background:#eef3fa;border-left:4px solid #174ea6;white-space:pre-wrap;overflow-wrap:anywhere}code{font-family:Consolas,\"DejaVu Sans Mono\",monospace}img,svg,video{max-width:100%;height:auto}figure{margin:18px 0;padding:10px;background:#f3f6fb;border-radius:10px}figcaption{font-size:.92em;color:#3b4b66}table{border-collapse:collapse;max-width:100%;width:100%;table-layout:fixed}td,th{border:1px solid #ccd7e8;padding:8px;overflow-wrap:anywhere;vertical-align:top}th{background:#e8effa}details{padding:10px;background:#f3f6fb}blockquote,.note{border-left:4px solid #14a38b;padding:8px 14px;background:#f0faf7}.answer-note{border-left:4px solid #d59a13;padding:10px;background:#fff8e4}</style></head><body>\n<details><summary>1. HTTP и HTML една и съща технология ли са?</summary><p>Не. HTTP определя обмена на заявки и отговори, а HTML описва структурата на страницата.</p></details>\n<details><summary>2. Каква е ролята на GET и POST?</summary><p>GET изисква представяне на ресурс. POST изпраща данни, които сървърът да обработи според правилата на конкретния адрес.</p></details>\n<details><summary>3. Каква е разликата между 404 и 500?</summary><p>404: исканият ресурс не е намерен. 500: вътрешна грешка на сървъра при обработката.</p></details>\n<details><summary>4. Защо HTTPS е предпочитан пред HTTP?</summary><p>HTTPS защитава обмена чрез TLS: криптиране, проверка на сървъра и защита на целостта на пренасяните данни.</p></details>\n<details><summary>5. Защо една страница може да създаде много HTTP заявки?</summary><p>Защото HTML документът може да препраща към отделни ресурси: CSS, снимки, скриптове, шрифтове и други.</p></details>\n<p class=\"note\"><strong>Основна идея:</strong> Уеб комуникацията следва модела <strong>заявка → отговор</strong>. Клиентът иска ресурс или действие, а сървърът връща резултат със статус, заглавки и, когато е приложимо, съдържание.</p>\n\n\n\n<figure><img src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/web-design-assets/quality.svg\" alt=\"Наблюдение → Поправка → Повторна проверка\" width=\"800\"><figcaption>Наблюдение → Поправка → Повторна проверка</figcaption></figure></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "allow_ai_hint": false,
+          "ai_feedback": false,
+          "allow_browser": true
+        }
+      },
+      {
+        "id": "step-022",
+        "step_content": {
+          "type": "information",
+          "title": "Допълнителни материали",
+          "instruction": "<!DOCTYPE html><html lang=\"bg\"><head><meta charset=\"utf-8\"><style>body{font-family:Arial,\"DejaVu Sans\",sans-serif;line-height:1.55;color:#172b4d;margin:0;padding:16px;background:#fff}p,li{max-width:85ch}a{color:#174ea6;text-decoration:underline}h2,h3,h4{color:#174ea6}pre{padding:14px;background:#eef3fa;border-left:4px solid #174ea6;white-space:pre-wrap;overflow-wrap:anywhere}code{font-family:Consolas,\"DejaVu Sans Mono\",monospace}img,svg,video{max-width:100%;height:auto}figure{margin:18px 0;padding:10px;background:#f3f6fb;border-radius:10px}figcaption{font-size:.92em;color:#3b4b66}table{border-collapse:collapse;max-width:100%;width:100%;table-layout:fixed}td,th{border:1px solid #ccd7e8;padding:8px;overflow-wrap:anywhere;vertical-align:top}th{background:#e8effa}details{padding:10px;background:#f3f6fb}blockquote,.note{border-left:4px solid #14a38b;padding:8px 14px;background:#f0faf7}.answer-note{border-left:4px solid #d59a13;padding:10px;background:#fff8e4}</style></head><body>\n<ul>\n<li><a href=\"https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/Overview\" target=\"_blank\" rel=\"noopener noreferrer\">MDN: Overview of HTTP</a> — обяснения и схеми (английски).</li>\n<li><a href=\"https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/Messages\" target=\"_blank\" rel=\"noopener noreferrer\">MDN: HTTP messages</a> — устройство на заявка и отговор (английски).</li>\n<li><a href=\"https://www.rfc-editor.org/rfc/rfc9110.html\" target=\"_blank\" rel=\"noopener noreferrer\">RFC 9110: HTTP Semantics</a> — техническият стандарт за методи, статуси и семантика (английски).</li>\n</ul>\n\n<figure><img src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/web-design-assets/web.svg\" alt=\"Браузър → Заявка → Отговор\" width=\"800\"><figcaption>Браузър → Заявка → Отговор</figcaption></figure></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "allow_ai_hint": false,
+          "ai_feedback": false,
+          "allow_browser": true
+        }
+      },
+      {
+        "id": "step-023",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Резултат от практическата работа",
+          "instruction": "<!DOCTYPE html><html lang=\"bg\"><head><meta charset=\"utf-8\"><style>body{font-family:Arial,\"DejaVu Sans\",sans-serif;line-height:1.55;color:#172b4d;margin:0;padding:16px;background:#fff}p,li{max-width:85ch}a{color:#174ea6;text-decoration:underline}h2,h3,h4{color:#174ea6}pre{padding:14px;background:#eef3fa;border-left:4px solid #174ea6;white-space:pre-wrap;overflow-wrap:anywhere}code{font-family:Consolas,\"DejaVu Sans Mono\",monospace}img,svg,video{max-width:100%;height:auto}figure{margin:18px 0;padding:10px;background:#f3f6fb;border-radius:10px}figcaption{font-size:.92em;color:#3b4b66}table{border-collapse:collapse;max-width:100%;width:100%;table-layout:fixed}td,th{border:1px solid #ccd7e8;padding:8px;overflow-wrap:anywhere;vertical-align:top}th{background:#e8effa}details{padding:10px;background:#f3f6fb}blockquote,.note{border-left:4px solid #14a38b;padding:8px 14px;background:#f0faf7}.answer-note{border-left:4px solid #d59a13;padding:10px;background:#fff8e4}</style></head><body><p><strong>Разчети примерна HTTP заявка и отговор.</strong></p><p><strong>Критерий:</strong> Свържи метода, статуса и ресурса без да ги смесваш.</p><p>Въведете решението направо в полето за отговор. Подредете свързаните части с кратки надписи и завършете с конкретен резултат от проверката. За създадена страница може да посочите и учебния адрес; не включвайте пароли или лични данни.</p><p>Ориентир за обема: 5–10 кратки реда плюс необходимия код или таблица. Различни решения са допустими, ако покриват критерия.</p></body></html>",
+          "instruction_format": "html",
+          "reference_answer": "GET заявява ресурс, а POST често изпраща данни за обработка. Статус 200 означава успешна заявка, 404 — ненамерен ресурс, 500 — сървърна грешка. Липса на връзка не е автоматично HTTP отговор 404. При наблюдението запиши метода, адреса и получения статус, вместо да ги смесваш."
+        },
+        "step_rules": {
+          "allow_ai_hint": false,
+          "ai_feedback": false,
+          "allow_browser": true,
+          "automatic_feedback": true
+        }
+      },
+      {
+        "id": "step-024",
+        "step_content": {
+          "type": "information",
+          "title": "Запомнете",
+          "instruction": "<!DOCTYPE html><html lang=\"bg\"><head><meta charset=\"utf-8\"><style>body{font-family:Arial,\"DejaVu Sans\",sans-serif;line-height:1.55;color:#172b4d;margin:0;padding:16px;background:#fff}p,li{max-width:85ch}a{color:#174ea6;text-decoration:underline}h2,h3,h4{color:#174ea6}pre{padding:14px;background:#eef3fa;border-left:4px solid #174ea6;white-space:pre-wrap;overflow-wrap:anywhere}code{font-family:Consolas,\"DejaVu Sans Mono\",monospace}img,svg,video{max-width:100%;height:auto}figure{margin:18px 0;padding:10px;background:#f3f6fb;border-radius:10px}figcaption{font-size:.92em;color:#3b4b66}table{border-collapse:collapse;max-width:100%;width:100%;table-layout:fixed}td,th{border:1px solid #ccd7e8;padding:8px;overflow-wrap:anywhere;vertical-align:top}th{background:#e8effa}details{padding:10px;background:#f3f6fb}blockquote,.note{border-left:4px solid #14a38b;padding:8px 14px;background:#f0faf7}.answer-note{border-left:4px solid #d59a13;padding:10px;background:#fff8e4}</style></head><body><ul><li>Уеб страница е отделен документ, а сайтът обединява свързани страници.</li><li>Браузърът показва получените ресурси.</li><li>Сървърът ги предоставя в отговор на заявка.</li></ul><figure><img src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/web-design-assets/web.svg\" alt=\"Браузър → Заявка → Отговор\" width=\"800\"><figcaption>Браузър → Заявка → Отговор</figcaption></figure></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "allow_ai_hint": false,
+          "ai_feedback": false,
+          "allow_browser": true
+        }
+      }
+    ]
+  },
+  "mission_rules": {
+    "allow_back_navigation": true,
+    "show_progress_panel": true
+  }
+}

@@ -1,0 +1,483 @@
+{
+  "mission_version": 4,
+  "mission_id": "2681125a-0ad8-469f-8e19-6057f1ed5948",
+  "next_mission_id": "dcc5da3d-c3e1-461e-97fd-94cdaa2da9da",
+  "mission_content": {
+    "title": "Създаване на уеб сайт чрез използване на система за управление на уеб съдържание",
+    "description": "Понятия, проверими примери и практическа работа по темата.",
+    "class_name": "11 а",
+    "subject": "Уеб дизайн - СПП",
+    "category": "Стандартен урок",
+    "lesson": "Създаване на уеб сайт чрез използване на система за управление на уеб съдържание",
+    "content_format": "html",
+    "steps": [
+      {
+        "id": "step-001",
+        "step_content": {
+          "type": "information",
+          "title": "За какво е този урок?",
+          "instruction": "<!DOCTYPE html><html lang=\"bg\"><head><meta charset=\"utf-8\"><style>body{font-family:Arial,\"DejaVu Sans\",sans-serif;line-height:1.55;color:#172b4d;margin:0;padding:16px;background:#fff}p,li{max-width:85ch}a{color:#174ea6;text-decoration:underline}h2,h3,h4{color:#174ea6}pre{padding:14px;background:#eef3fa;border-left:4px solid #174ea6;white-space:pre-wrap;overflow-wrap:anywhere}code{font-family:Consolas,\"DejaVu Sans Mono\",monospace}img,svg,video{max-width:100%;height:auto}figure{margin:18px 0;padding:10px;background:#f3f6fb;border-radius:10px}figcaption{font-size:.92em;color:#3b4b66}table{border-collapse:collapse;max-width:100%;width:100%;table-layout:fixed}td,th{border:1px solid #ccd7e8;padding:8px;overflow-wrap:anywhere;vertical-align:top}th{background:#e8effa}details{padding:10px;background:#f3f6fb}blockquote,.note{border-left:4px solid #14a38b;padding:8px 14px;background:#f0faf7}.answer-note{border-left:4px solid #d59a13;padding:10px;background:#fff8e4}</style></head><body><p>Темата обхваща административен панел, настройки и начални страници.</p><figure><img src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/web-design-assets/web-design-spp/32-creating-a-wordpress-website.svg\" alt=\"Съдържание → Редакция и преглед → Проверен сайт\" width=\"800\"><figcaption>Съдържание → Редакция и преглед → Проверен сайт</figcaption></figure><p>Демонстрация на инсталация на WordPress; учениците работят в <a href=\"https://wordpress.com/\">WordPress.com</a>.</p></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "allow_ai_hint": false,
+          "ai_feedback": false,
+          "allow_browser": true
+        }
+      },
+      {
+        "id": "step-002",
+        "step_content": {
+          "type": "information",
+          "title": "Кратка опора за работата",
+          "instruction": "<!DOCTYPE html><html lang=\"bg\"><head><meta charset=\"utf-8\"><style>body{font-family:Arial,\"DejaVu Sans\",sans-serif;line-height:1.55;color:#172b4d;margin:0;padding:16px;background:#fff}p,li{max-width:85ch}a{color:#174ea6;text-decoration:underline}h2,h3,h4{color:#174ea6}pre{padding:14px;background:#eef3fa;border-left:4px solid #174ea6;white-space:pre-wrap;overflow-wrap:anywhere}code{font-family:Consolas,\"DejaVu Sans Mono\",monospace}img,svg,video{max-width:100%;height:auto}figure{margin:18px 0;padding:10px;background:#f3f6fb;border-radius:10px}figcaption{font-size:.92em;color:#3b4b66}table{border-collapse:collapse;max-width:100%;width:100%;table-layout:fixed}td,th{border:1px solid #ccd7e8;padding:8px;overflow-wrap:anywhere;vertical-align:top}th{background:#e8effa}details{padding:10px;background:#f3f6fb}blockquote,.note{border-left:4px solid #14a38b;padding:8px 14px;background:#f0faf7}.answer-note{border-left:4px solid #d59a13;padding:10px;background:#fff8e4}</style></head><body><p>CMS (Content Management System) е система за управление на съдържание. Страницата съдържа относително постоянна информация, а публикацията е част от поток новини. Темата определя оформлението; разширението добавя възможности. <a href=\"https://wordpress.com/\">WordPress.com</a> е управлявана услуга; собствена WordPress инсталация изисква отделна организация на поддръжката.</p><div class=\"note\"><strong>За вашия учебен проект.</strong> За практическата работа използвайте готовия безплатен <a href=\"https://wordpress.com/\">WordPress.com</a> сайт от подготвения проект. Разделите за сървър, FTP и база данни обясняват собствена инсталация и не са стъпки за вашия акаунт. Примерът „Карлово“ може да се изпълни със собствени текстове и изображения по избраната тема. За текущия блоков редактор следвайте и практическата част в края на урока. <a href=\"https://martin-lift.github.io/108/Web%20design%20-%20SPP/32-Creating-a-WordPress-Website.html#course-practice\">Към практическата работа</a>.</div><details class=\"contents\"><summary>Теми в урока</summary><ol><li><a href=\"https://martin-lift.github.io/108/Web%20design%20-%20SPP/32-Creating-a-WordPress-Website.html#topic-1\">Инсталиране на система за управление на уеб съдържание</a></li><li><a href=\"https://martin-lift.github.io/108/Web%20design%20-%20SPP/32-Creating-a-WordPress-Website.html#topic-2\">Необходим сървърен софтуер</a></li><li><a href=\"https://martin-lift.github.io/108/Web%20design%20-%20SPP/32-Creating-a-WordPress-Website.html#topic-3\">Автоматичен инсталатор</a></li><li><a href=\"https://martin-lift.github.io/108/Web%20design%20-%20SPP/32-Creating-a-WordPress-Website.html#topic-4\">Ръчно качване на WordPress</a></li><li><a href=\"https://martin-lift.github.io/108/Web%20design%20-%20SPP/32-Creating-a-WordPress-Website.html#topic-5\">Настройки на сайта и администратора</a></li><li><a href=\"https://martin-lift.github.io/108/Web%20design%20-%20SPP/32-Creating-a-WordPress-Website.html#topic-6\">Създаване на уеб сайт</a></li><li><a href=\"https://martin-lift.github.io/108/Web%20design%20-%20SPP/32-Creating-a-WordPress-Website.html#topic-7\">Таблото на WordPress</a></li><li><a href=\"https://martin-lift.github.io/108/Web%20design%20-%20SPP/32-Creating-a-WordPress-Website.html#topic-8\">Задача 1.</a></li><li><a href=\"https://martin-lift.github.io/108/Web%20design%20-%20SPP/32-Creating-a-WordPress-Website.html#topic-9\">Настройки на външния вид</a></li><li><a href=\"https://martin-lift.github.io/108/Web%20design%20-%20SPP/32-Creating-a-WordPress-Website.html#topic-10\">Тематични шаблони в WordPress</a></li><li><a href=\"https://martin-lift.github.io/108/Web%20design%20-%20SPP/32-Creating-a-WordPress-Website.html#topic-11\">Задача 2.</a></li><li><a href=\"https://martin-lift.github.io/108/Web%20design%20-%20SPP/32-Creating-a-WordPress-Website.html#topic-12\">Създаване и управляване на публикации и страници</a></li><li><a href=\"https://martin-lift.github.io/108/Web%20design%20-%20SPP/32-Creating-a-WordPress-Website.html#topic-13\">Страници</a></li><li><a href=\"https://martin-lift.github.io/108/Web%20design%20-%20SPP/32-Creating-a-WordPress-Website.html#topic-14\">Публикации</a></li><li><a href=\"https://martin-lift.github.io/108/Web%20design%20-%20SPP/32-Creating-a-WordPress-Website.html#topic-15\">Блок-редактор и тема</a></li><li><a href=\"https://martin-lift.github.io/108/Web%20design%20-%20SPP/32-Creating-a-WordPress-Website.html#topic-16\">Задача 3.</a></li><li><a href=\"https://martin-lift.github.io/108/Web%20design%20-%20SPP/32-Creating-a-WordPress-Website.html#topic-17\">Управление на съществуващите страници</a></li><li><a href=\"https://martin-lift.github.io/108/Web%20design%20-%20SPP/32-Creating-a-WordPress-Website.html#topic-18\">Задача 4.</a></li><li><a href=\"https://martin-lift.github.io/108/Web%20design%20-%20SPP/32-Creating-a-WordPress-Website.html#topic-19\">Управление на публикациите</a></li><li><a href=\"https://martin-lift.github.io/108/Web%20design%20-%20SPP/32-Creating-a-WordPress-Website.html#topic-20\">Избор на начална страница</a></li><li><a href=\"https://martin-lift.github.io/108/Web%20design%20-%20SPP/32-Creating-a-WordPress-Website.html#topic-21\">Упътване</a></li><li><a href=\"https://martin-lift.github.io/108/Web%20design%20-%20SPP/32-Creating-a-WordPress-Website.html#topic-22\">Въпроси и допълнителни задачи</a></li><li><a href=\"https://martin-lift.github.io/108/Web%20design%20-%20SPP/32-Creating-a-WordPress-Website.html#topic-23\">Класически и блокови теми</a></li><li><a href=\"https://martin-lift.github.io/108/Web%20design%20-%20SPP/32-Creating-a-WordPress-Website.html#topic-24\">Онлайн инструменти и полезни връзки</a></li></ol></details>\n<p><strong>Пример:</strong> Например „Контакти“ е постоянна страница, а „Начало на нов курс“ е новинарска публикация. Темата определя общия вид на сайта. Разширение може да добави нова възможност. Преди публикуване се използва преглед и се проверява менюто. Поддръжката зависи и от това дали услугата е управлявана или самостоятелна инсталация.</p><figure><img src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/web-design-assets/cms.svg\" alt=\"Съдържание → Редакция и преглед → Проверен сайт\" width=\"800\"><figcaption>Съдържание → Редакция и преглед → Проверен сайт</figcaption></figure></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "allow_ai_hint": false,
+          "ai_feedback": false,
+          "allow_browser": true
+        }
+      },
+      {
+        "id": "step-003",
+        "step_content": {
+          "type": "multiple_choice",
+          "title": "Проверка на понятията",
+          "instruction": "<!DOCTYPE html><html lang=\"bg\"><head><meta charset=\"utf-8\"><style>body{font-family:Arial,\"DejaVu Sans\",sans-serif;line-height:1.55;color:#172b4d;margin:0;padding:16px;background:#fff}p,li{max-width:85ch}a{color:#174ea6;text-decoration:underline}h2,h3,h4{color:#174ea6}pre{padding:14px;background:#eef3fa;border-left:4px solid #174ea6;white-space:pre-wrap;overflow-wrap:anywhere}code{font-family:Consolas,\"DejaVu Sans Mono\",monospace}img,svg,video{max-width:100%;height:auto}figure{margin:18px 0;padding:10px;background:#f3f6fb;border-radius:10px}figcaption{font-size:.92em;color:#3b4b66}table{border-collapse:collapse;max-width:100%;width:100%;table-layout:fixed}td,th{border:1px solid #ccd7e8;padding:8px;overflow-wrap:anywhere;vertical-align:top}th{background:#e8effa}details{padding:10px;background:#f3f6fb}blockquote,.note{border-left:4px solid #14a38b;padding:8px 14px;background:#f0faf7}.answer-note{border-left:4px solid #d59a13;padding:10px;background:#fff8e4}</style></head><body><p>Кои разграничения при CMS са правилни?</p><p>Отбележете всички верни твърдения.</p></body></html>",
+          "instruction_format": "html",
+          "options": [
+            {
+              "id": "answer-1",
+              "text": "Постоянната информация обичайно се подрежда в страници."
+            },
+            {
+              "id": "answer-2",
+              "text": "Публикациите могат да образуват поток новини."
+            },
+            {
+              "id": "answer-3",
+              "text": "Темата определя оформлението."
+            },
+            {
+              "id": "answer-4",
+              "text": "Разширението е задължително новинарска статия."
+            },
+            {
+              "id": "answer-5",
+              "text": "Управлявана услуга и собствена инсталация изискват напълно еднаква организация на поддръжката."
+            },
+            {
+              "id": "answer-6",
+              "text": "Прегледът на чернова автоматично я публикува за всички."
+            }
+          ],
+          "correct_option_ids": [
+            "answer-1",
+            "answer-2",
+            "answer-3"
+          ],
+          "feedback": "Страници и публикации имат различно предназначение. Темата определя оформлението, разширенията добавят възможности. Прегледът не е публикуване. Отговорностите за поддръжка зависят от използваната услуга."
+        },
+        "step_rules": {
+          "allow_ai_hint": false,
+          "ai_feedback": false,
+          "allow_browser": true,
+          "automatic_feedback": true
+        }
+      },
+      {
+        "id": "step-004",
+        "step_content": {
+          "type": "information",
+          "title": "Инсталиране на система за управление на уеб съдържание",
+          "instruction": "<!DOCTYPE html><html lang=\"bg\"><head><meta charset=\"utf-8\"><style>body{font-family:Arial,\"DejaVu Sans\",sans-serif;line-height:1.55;color:#172b4d;margin:0;padding:16px;background:#fff}p,li{max-width:85ch}a{color:#174ea6;text-decoration:underline}h2,h3,h4{color:#174ea6}pre{padding:14px;background:#eef3fa;border-left:4px solid #174ea6;white-space:pre-wrap;overflow-wrap:anywhere}code{font-family:Consolas,\"DejaVu Sans Mono\",monospace}img,svg,video{max-width:100%;height:auto}figure{margin:18px 0;padding:10px;background:#f3f6fb;border-radius:10px}figcaption{font-size:.92em;color:#3b4b66}table{border-collapse:collapse;max-width:100%;width:100%;table-layout:fixed}td,th{border:1px solid #ccd7e8;padding:8px;overflow-wrap:anywhere;vertical-align:top}th{background:#e8effa}details{padding:10px;background:#f3f6fb}blockquote,.note{border-left:4px solid #14a38b;padding:8px 14px;background:#f0faf7}.answer-note{border-left:4px solid #d59a13;padding:10px;background:#fff8e4}</style></head><body>\n<p>Системата за управление на съдържание, с която ще работим, е WordPress. Системата може да се ползва по два начина: или директно в интернет, в сайта <strong><a href=\"https://wordpress.com/\">wordpress.com</a></strong>, или за индивидуална употреба – WordPress пакетът се инсталира на собствен компютър, който изпълнява функциите на сървър.</p><figure><img alt=\"Табло на WordPress\" decoding=\"async\" loading=\"lazy\" src=\"https://wordpress.org/documentation/files/2018/10/500px-dashboard.png\"><figcaption>Лявото меню води към публикации, страници, външен вид, потребители и настройки. В центъра има обобщена информация. Подредбата може да се различава според версията и разширенията. <a href=\"https://wordpress.org/documentation/article/dashboard-screen/\" rel=\"noopener noreferrer\" target=\"_blank\">Източник: WordPress</a>.</figcaption></figure>\n</body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "allow_ai_hint": false,
+          "ai_feedback": false,
+          "allow_browser": true
+        }
+      },
+      {
+        "id": "step-005",
+        "step_content": {
+          "type": "information",
+          "title": "Необходим сървърен софтуер",
+          "instruction": "<!DOCTYPE html><html lang=\"bg\"><head><meta charset=\"utf-8\"><style>body{font-family:Arial,\"DejaVu Sans\",sans-serif;line-height:1.55;color:#172b4d;margin:0;padding:16px;background:#fff}p,li{max-width:85ch}a{color:#174ea6;text-decoration:underline}h2,h3,h4{color:#174ea6}pre{padding:14px;background:#eef3fa;border-left:4px solid #174ea6;white-space:pre-wrap;overflow-wrap:anywhere}code{font-family:Consolas,\"DejaVu Sans Mono\",monospace}img,svg,video{max-width:100%;height:auto}figure{margin:18px 0;padding:10px;background:#f3f6fb;border-radius:10px}figcaption{font-size:.92em;color:#3b4b66}table{border-collapse:collapse;max-width:100%;width:100%;table-layout:fixed}td,th{border:1px solid #ccd7e8;padding:8px;overflow-wrap:anywhere;vertical-align:top}th{background:#e8effa}details{padding:10px;background:#f3f6fb}blockquote,.note{border-left:4px solid #14a38b;padding:8px 14px;background:#f0faf7}.answer-note{border-left:4px solid #d59a13;padding:10px;background:#fff8e4}</style></head><body><p>За да инсталирате системата WordPress на вашия компютър (сървър), на него трябва да е инсталиран следният софтуер: уеб сървър (Apache или Nginx), скриптовият език PHP и сървър за управление на базата данни (MySQL или MariaDB).</p>\n<figure><img src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/web-design-assets/web.svg\" alt=\"Браузър → Заявка → Отговор\" width=\"800\"><figcaption>Браузър → Заявка → Отговор</figcaption></figure></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "allow_ai_hint": false,
+          "ai_feedback": false,
+          "allow_browser": true
+        }
+      },
+      {
+        "id": "step-006",
+        "step_content": {
+          "type": "information",
+          "title": "Автоматичен инсталатор",
+          "instruction": "<!DOCTYPE html><html lang=\"bg\"><head><meta charset=\"utf-8\"><style>body{font-family:Arial,\"DejaVu Sans\",sans-serif;line-height:1.55;color:#172b4d;margin:0;padding:16px;background:#fff}p,li{max-width:85ch}a{color:#174ea6;text-decoration:underline}h2,h3,h4{color:#174ea6}pre{padding:14px;background:#eef3fa;border-left:4px solid #174ea6;white-space:pre-wrap;overflow-wrap:anywhere}code{font-family:Consolas,\"DejaVu Sans Mono\",monospace}img,svg,video{max-width:100%;height:auto}figure{margin:18px 0;padding:10px;background:#f3f6fb;border-radius:10px}figcaption{font-size:.92em;color:#3b4b66}table{border-collapse:collapse;max-width:100%;width:100%;table-layout:fixed}td,th{border:1px solid #ccd7e8;padding:8px;overflow-wrap:anywhere;vertical-align:top}th{background:#e8effa}details{padding:10px;background:#f3f6fb}blockquote,.note{border-left:4px solid #14a38b;padding:8px 14px;background:#f0faf7}.answer-note{border-left:4px solid #d59a13;padding:10px;background:#fff8e4}</style></head><body><p>Голяма част от фирмите, които предлагат хостинг услуги, разполагат с автоматични инсталатори, чрез които системата WordPress се инсталира лесно, като се следват съответните стъпки.</p>\n<figure><img src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/web-design-assets/cms.svg\" alt=\"Съдържание → Редакция и преглед → Проверен сайт\" width=\"800\"><figcaption>Съдържание → Редакция и преглед → Проверен сайт</figcaption></figure></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "allow_ai_hint": false,
+          "ai_feedback": false,
+          "allow_browser": true
+        }
+      },
+      {
+        "id": "step-007",
+        "step_content": {
+          "type": "information",
+          "title": "Ръчно качване на WordPress",
+          "instruction": "<!DOCTYPE html><html lang=\"bg\"><head><meta charset=\"utf-8\"><style>body{font-family:Arial,\"DejaVu Sans\",sans-serif;line-height:1.55;color:#172b4d;margin:0;padding:16px;background:#fff}p,li{max-width:85ch}a{color:#174ea6;text-decoration:underline}h2,h3,h4{color:#174ea6}pre{padding:14px;background:#eef3fa;border-left:4px solid #174ea6;white-space:pre-wrap;overflow-wrap:anywhere}code{font-family:Consolas,\"DejaVu Sans Mono\",monospace}img,svg,video{max-width:100%;height:auto}figure{margin:18px 0;padding:10px;background:#f3f6fb;border-radius:10px}figcaption{font-size:.92em;color:#3b4b66}table{border-collapse:collapse;max-width:100%;width:100%;table-layout:fixed}td,th{border:1px solid #ccd7e8;padding:8px;overflow-wrap:anywhere;vertical-align:top}th{background:#e8effa}details{padding:10px;background:#f3f6fb}blockquote,.note{border-left:4px solid #14a38b;padding:8px 14px;background:#f0faf7}.answer-note{border-left:4px solid #d59a13;padding:10px;background:#fff8e4}</style></head><body><p>Друг начин да извършите инсталация на WordPress е да качите своите файлове на сървър посредством FTP клиент. За тази цел трябва да имате хостинг, който да отговаря на изискванията, за да работи WordPress нормално.</p>\n<p>За да инсталирате системата за управление на съдържание WordPress на сървър, следвайте следните стъпки:</p>\n<ol>\n<li>Изтеглете WordPress от сайта <strong><a href=\"https://bg.wordpress.org/download/\" rel=\"noopener noreferrer\" target=\"_blank\">https://bg.wordpress.org/download/</a></strong>.</li>\n<li>Разархивирайте пакета. Качете папката \"wordpress\" в директорията на сървъра, която сте определили за бъдещия сайт. Можете да използвате контролния панел или FTP клиент. Проверете файла и целевата папка преди прехвърляне.</li>\n<li>Създайте MySQL база данни през контролния панел на хостинга: от раздел <em>Databases</em> избираме <em>MySQL Databases</em>. В полето <em>New Database</em> посочваме име за новата база данни и кликваме бутона <em>Create</em>.</li>\n<li>Стартирайте в браузъра URL (Uniform Resource Locator) адреса, който отговаря на директорията от т. 2. Отваря се форма, в която трябва да напишете името на базата данни от т. 3, потребителското име и паролата. Тях ще намерите в настройките на акаунта от раздела <em>Accounts</em> на вашия профил.</li>\n</ol>\n<figure><img src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/web-design-assets/cms.svg\" alt=\"Съдържание → Редакция и преглед → Проверен сайт\" width=\"800\"><figcaption>Съдържание → Редакция и преглед → Проверен сайт</figcaption></figure></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "allow_ai_hint": false,
+          "ai_feedback": false,
+          "allow_browser": true
+        }
+      },
+      {
+        "id": "step-008",
+        "step_content": {
+          "type": "information",
+          "title": "Настройки на сайта и администратора",
+          "instruction": "<!DOCTYPE html><html lang=\"bg\"><head><meta charset=\"utf-8\"><style>body{font-family:Arial,\"DejaVu Sans\",sans-serif;line-height:1.55;color:#172b4d;margin:0;padding:16px;background:#fff}p,li{max-width:85ch}a{color:#174ea6;text-decoration:underline}h2,h3,h4{color:#174ea6}pre{padding:14px;background:#eef3fa;border-left:4px solid #174ea6;white-space:pre-wrap;overflow-wrap:anywhere}code{font-family:Consolas,\"DejaVu Sans Mono\",monospace}img,svg,video{max-width:100%;height:auto}figure{margin:18px 0;padding:10px;background:#f3f6fb;border-radius:10px}figcaption{font-size:.92em;color:#3b4b66}table{border-collapse:collapse;max-width:100%;width:100%;table-layout:fixed}td,th{border:1px solid #ccd7e8;padding:8px;overflow-wrap:anywhere;vertical-align:top}th{background:#e8effa}details{padding:10px;background:#f3f6fb}blockquote,.note{border-left:4px solid #14a38b;padding:8px 14px;background:#f0faf7}.answer-note{border-left:4px solid #d59a13;padding:10px;background:#fff8e4}</style></head><body><p>В следващата форма задайте заглавие на сайта, име, парола и имейл на администратора му. Кликнете бутона <em>Инсталиране</em>. При успешно завършване на процеса ще се появи прозорец за логване.</p>\n<figure><img src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/web-design-assets/cms.svg\" alt=\"Съдържание → Редакция и преглед → Проверен сайт\" width=\"800\"><figcaption>Съдържание → Редакция и преглед → Проверен сайт</figcaption></figure></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "allow_ai_hint": false,
+          "ai_feedback": false,
+          "allow_browser": true
+        }
+      },
+      {
+        "id": "step-009",
+        "step_content": {
+          "type": "information",
+          "title": "Създаване на уеб сайт",
+          "instruction": "<!DOCTYPE html><html lang=\"bg\"><head><meta charset=\"utf-8\"><style>body{font-family:Arial,\"DejaVu Sans\",sans-serif;line-height:1.55;color:#172b4d;margin:0;padding:16px;background:#fff}p,li{max-width:85ch}a{color:#174ea6;text-decoration:underline}h2,h3,h4{color:#174ea6}pre{padding:14px;background:#eef3fa;border-left:4px solid #174ea6;white-space:pre-wrap;overflow-wrap:anywhere}code{font-family:Consolas,\"DejaVu Sans Mono\",monospace}img,svg,video{max-width:100%;height:auto}figure{margin:18px 0;padding:10px;background:#f3f6fb;border-radius:10px}figcaption{font-size:.92em;color:#3b4b66}table{border-collapse:collapse;max-width:100%;width:100%;table-layout:fixed}td,th{border:1px solid #ccd7e8;padding:8px;overflow-wrap:anywhere;vertical-align:top}th{background:#e8effa}details{padding:10px;background:#f3f6fb}blockquote,.note{border-left:4px solid #14a38b;padding:8px 14px;background:#f0faf7}.answer-note{border-left:4px solid #d59a13;padding:10px;background:#fff8e4}</style></head><body>\n<p>Всичко, което желаете да правите в системата WordPress, се извършва през административния ѝ панел. При нейното зареждане, за да влезете в административния панел, трябва да въведете потребителско име и парола. Тези данни са зададени при инсталацията на системата.</p>\n<figure><img src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/web-design-assets/cms.svg\" alt=\"Съдържание → Редакция и преглед → Проверен сайт\" width=\"800\"><figcaption>Съдържание → Редакция и преглед → Проверен сайт</figcaption></figure></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "allow_ai_hint": false,
+          "ai_feedback": false,
+          "allow_browser": true
+        }
+      },
+      {
+        "id": "step-010",
+        "step_content": {
+          "type": "information",
+          "title": "Таблото на WordPress",
+          "instruction": "<!DOCTYPE html><html lang=\"bg\"><head><meta charset=\"utf-8\"><style>body{font-family:Arial,\"DejaVu Sans\",sans-serif;line-height:1.55;color:#172b4d;margin:0;padding:16px;background:#fff}p,li{max-width:85ch}a{color:#174ea6;text-decoration:underline}h2,h3,h4{color:#174ea6}pre{padding:14px;background:#eef3fa;border-left:4px solid #174ea6;white-space:pre-wrap;overflow-wrap:anywhere}code{font-family:Consolas,\"DejaVu Sans Mono\",monospace}img,svg,video{max-width:100%;height:auto}figure{margin:18px 0;padding:10px;background:#f3f6fb;border-radius:10px}figcaption{font-size:.92em;color:#3b4b66}table{border-collapse:collapse;max-width:100%;width:100%;table-layout:fixed}td,th{border:1px solid #ccd7e8;padding:8px;overflow-wrap:anywhere;vertical-align:top}th{background:#e8effa}details{padding:10px;background:#f3f6fb}blockquote,.note{border-left:4px solid #14a38b;padding:8px 14px;background:#f0faf7}.answer-note{border-left:4px solid #d59a13;padding:10px;background:#fff8e4}</style></head><body><p>Административният панел има <strong>Табло</strong>, което се показва след влизане в системата и на което виждате накратко активностите, като последно добавени публикации, страници, коментари и др. В лявата му част е разположено неговото меню.</p>\n<p>От административния панел може да създадете нов уеб сайт, да извършвате промени и настройки във вече създаден сайт.</p>\n<figure><img src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/web-design-assets/cms.svg\" alt=\"Съдържание → Редакция и преглед → Проверен сайт\" width=\"800\"><figcaption>Съдържание → Редакция и преглед → Проверен сайт</figcaption></figure></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "allow_ai_hint": false,
+          "ai_feedback": false,
+          "allow_browser": true
+        }
+      },
+      {
+        "id": "step-011",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Задача 1.",
+          "instruction": "<!DOCTYPE html><html lang=\"bg\"><head><meta charset=\"utf-8\"><style>body{font-family:Arial,\"DejaVu Sans\",sans-serif;line-height:1.55;color:#172b4d;margin:0;padding:16px;background:#fff}p,li{max-width:85ch}a{color:#174ea6;text-decoration:underline}h2,h3,h4{color:#174ea6}pre{padding:14px;background:#eef3fa;border-left:4px solid #174ea6;white-space:pre-wrap;overflow-wrap:anywhere}code{font-family:Consolas,\"DejaVu Sans Mono\",monospace}img,svg,video{max-width:100%;height:auto}figure{margin:18px 0;padding:10px;background:#f3f6fb;border-radius:10px}figcaption{font-size:.92em;color:#3b4b66}table{border-collapse:collapse;max-width:100%;width:100%;table-layout:fixed}td,th{border:1px solid #ccd7e8;padding:8px;overflow-wrap:anywhere;vertical-align:top}th{background:#e8effa}details{padding:10px;background:#f3f6fb}blockquote,.note{border-left:4px solid #14a38b;padding:8px 14px;background:#f0faf7}.answer-note{border-left:4px solid #d59a13;padding:10px;background:#fff8e4}</style></head><body><p class=\"task\"><strong>Задача 1. Създайте уеб сайт \"Карлово – история и настояще\" чрез системата WordPress.</strong></p>\n<p>За да създадете сайт, кликнете върху бутона <strong>Настройки на сайта</strong>. Отваря се прозорец, в който се извършват настройки на сайта. В лявата част на прозореца е менюто за настройки на сайта, а в дясната част е неговата визуализация. След като зададете желаните настройки, от менюто изберете бутона <strong>Активиране и публикуване</strong>, за да създадете сайта.</p>\n<p class=\"answer-note\">Въведете резултата от тази задача в полето: конкретно решение, използван откъс или адрес и резултат от проверката. Плановете и анализите се пишат тук без отделен документ за предаване. Реалните работни файлове се пазят в проекта.</p></body></html>",
+          "instruction_format": "html",
+          "reference_answer": "Пример: учебен CMS сайт има ясно заглавие, описание и план с начална страница, информация, галерия и контакти. Използва се разрешена услуга и се записва действителният учебен адрес. „Карлово“ може да остане тема на примера, а собственият дългосрочен проект е „Кандидат-шофьори“. Не се твърди, че само регистрацията е създала всички страници. В отговора се описва реалният етап и следващото необходимо действие."
+        },
+        "step_rules": {
+          "allow_ai_hint": false,
+          "ai_feedback": false,
+          "allow_browser": true,
+          "automatic_feedback": true
+        }
+      },
+      {
+        "id": "step-012",
+        "step_content": {
+          "type": "information",
+          "title": "Настройки на външния вид",
+          "instruction": "<!DOCTYPE html><html lang=\"bg\"><head><meta charset=\"utf-8\"><style>body{font-family:Arial,\"DejaVu Sans\",sans-serif;line-height:1.55;color:#172b4d;margin:0;padding:16px;background:#fff}p,li{max-width:85ch}a{color:#174ea6;text-decoration:underline}h2,h3,h4{color:#174ea6}pre{padding:14px;background:#eef3fa;border-left:4px solid #174ea6;white-space:pre-wrap;overflow-wrap:anywhere}code{font-family:Consolas,\"DejaVu Sans Mono\",monospace}img,svg,video{max-width:100%;height:auto}figure{margin:18px 0;padding:10px;background:#f3f6fb;border-radius:10px}figcaption{font-size:.92em;color:#3b4b66}table{border-collapse:collapse;max-width:100%;width:100%;table-layout:fixed}td,th{border:1px solid #ccd7e8;padding:8px;overflow-wrap:anywhere;vertical-align:top}th{background:#e8effa}details{padding:10px;background:#f3f6fb}blockquote,.note{border-left:4px solid #14a38b;padding:8px 14px;background:#f0faf7}.answer-note{border-left:4px solid #d59a13;padding:10px;background:#fff8e4}</style></head><body><p>Опции в менюто за настройки на сайт:</p>\n<ul>\n<li>В секцията \"Преглед на тема\" можете да смените предложената тема.</li>\n<li>В секцията \"Theme Options\" можете да разгледате различните опции за избраната тема.</li>\n<li>В секцията \"Идентичност на сайта\" добавете лого на сайта и изпишете неговото заглавие – \"Карлово – история и настояще\". За лого на сайта вмъкнете файла <strong>Karlovo-gerb.gif</strong> от папката \"Site\\Images\" към материалите на учебника.</li>\n<li>В секцията \"Цветове\" можете да изберете цвят на заглавния текст и цвят на фона.</li>\n<li>В секцията \"Заглавно изображение\" добавете файла <strong>home-page-image.jpg</strong> от папката \"Site\\Images\" към материалите на учебника.</li>\n<li>В секцията \"Менюта\" можете да създадете и да настроите менюто на сайта.</li>\n<li>В секцията \"Джаджи\" можете да изтривате или да добавяте нови джаджи в сайта.</li>\n<li>В секцията \"Допълнителен CSS (Cascading Style Sheets)\" може да добавите CSS код, така че да промените външния вид и оформлението на сайта.</li>\n</ul>\n<figure><img src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/web-design-assets/cms.svg\" alt=\"Съдържание → Редакция и преглед → Проверен сайт\" width=\"800\"><figcaption>Съдържание → Редакция и преглед → Проверен сайт</figcaption></figure></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "allow_ai_hint": false,
+          "ai_feedback": false,
+          "allow_browser": true
+        }
+      },
+      {
+        "id": "step-013",
+        "step_content": {
+          "type": "information",
+          "title": "Тематични шаблони в WordPress",
+          "instruction": "<!DOCTYPE html><html lang=\"bg\"><head><meta charset=\"utf-8\"><style>body{font-family:Arial,\"DejaVu Sans\",sans-serif;line-height:1.55;color:#172b4d;margin:0;padding:16px;background:#fff}p,li{max-width:85ch}a{color:#174ea6;text-decoration:underline}h2,h3,h4{color:#174ea6}pre{padding:14px;background:#eef3fa;border-left:4px solid #174ea6;white-space:pre-wrap;overflow-wrap:anywhere}code{font-family:Consolas,\"DejaVu Sans Mono\",monospace}img,svg,video{max-width:100%;height:auto}figure{margin:18px 0;padding:10px;background:#f3f6fb;border-radius:10px}figcaption{font-size:.92em;color:#3b4b66}table{border-collapse:collapse;max-width:100%;width:100%;table-layout:fixed}td,th{border:1px solid #ccd7e8;padding:8px;overflow-wrap:anywhere;vertical-align:top}th{background:#e8effa}details{padding:10px;background:#f3f6fb}blockquote,.note{border-left:4px solid #14a38b;padding:8px 14px;background:#f0faf7}.answer-note{border-left:4px solid #d59a13;padding:10px;background:#fff8e4}</style></head><body>\n<p>Системата <strong>WordPress</strong> предлага възможност за използване на готови тематични шаблони за изграждане на уеб сайт. Уеб шаблонът (template) е съвкупност от файлове, които визуализират съдържанието на сайта. Теми за WordPress има на официалния сайт на системата: <strong><a href=\"https://bg.wordpress.org/themes/\" rel=\"noopener noreferrer\" target=\"_blank\">https://bg.wordpress.org/themes/</a></strong>.</p>\n<figure><img src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/web-design-assets/cms.svg\" alt=\"Съдържание → Редакция и преглед → Проверен сайт\" width=\"800\"><figcaption>Съдържание → Редакция и преглед → Проверен сайт</figcaption></figure></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "allow_ai_hint": false,
+          "ai_feedback": false,
+          "allow_browser": true
+        }
+      },
+      {
+        "id": "step-014",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Задача 2.",
+          "instruction": "<!DOCTYPE html><html lang=\"bg\"><head><meta charset=\"utf-8\"><style>body{font-family:Arial,\"DejaVu Sans\",sans-serif;line-height:1.55;color:#172b4d;margin:0;padding:16px;background:#fff}p,li{max-width:85ch}a{color:#174ea6;text-decoration:underline}h2,h3,h4{color:#174ea6}pre{padding:14px;background:#eef3fa;border-left:4px solid #174ea6;white-space:pre-wrap;overflow-wrap:anywhere}code{font-family:Consolas,\"DejaVu Sans Mono\",monospace}img,svg,video{max-width:100%;height:auto}figure{margin:18px 0;padding:10px;background:#f3f6fb;border-radius:10px}figcaption{font-size:.92em;color:#3b4b66}table{border-collapse:collapse;max-width:100%;width:100%;table-layout:fixed}td,th{border:1px solid #ccd7e8;padding:8px;overflow-wrap:anywhere;vertical-align:top}th{background:#e8effa}details{padding:10px;background:#f3f6fb}blockquote,.note{border-left:4px solid #14a38b;padding:8px 14px;background:#f0faf7}.answer-note{border-left:4px solid #d59a13;padding:10px;background:#fff8e4}</style></head><body><p class=\"task\"><strong>Задача 2. Инсталирайте нова тема на вашия сайт.</strong></p>\n<ul>\n<li>В административния панел на системата изберете менюто <strong>Външен вид/Теми</strong>.</li>\n<li>Отваря се страница, в която се визуализират темите, инсталирани в WordPress.</li>\n<li>Задръжте курсора на мишката върху някой от тях и ще видите следните опции – подробности за темата, преглед на живо, активиране</li>\n<li>За да инсталирате темата на вашия сайт, щракнете върху бутона <strong>Активиране</strong>.</li>\n<li>За да потърсите и инсталирате нова тема, щракнете на <strong>Добавяне на нова</strong>.</li>\n</ul>\n<p class=\"answer-note\">Въведете резултата от тази задача в полето: конкретно решение, използван откъс или адрес и резултат от проверката. Плановете и анализите се пишат тук без отделен документ за предаване. Реалните работни файлове се пазят в проекта.</p></body></html>",
+          "instruction_format": "html",
+          "reference_answer": "Примерен отчет: избрана е налична тема; в прегледа са проверени заглавието, менюто, текстът и тесният изглед; след активиране публичната страница е проверена отново. Темата променя представянето, а не заменя съдържанието. Ако планът не разрешава нова инсталация, използва се налична тема и ограничението се записва. Няма универсално разположение на бутоните при всички версии."
+        },
+        "step_rules": {
+          "allow_ai_hint": false,
+          "ai_feedback": false,
+          "allow_browser": true,
+          "automatic_feedback": true
+        }
+      },
+      {
+        "id": "step-015",
+        "step_content": {
+          "type": "information",
+          "title": "Създаване и управляване на публикации и страници",
+          "instruction": "<!DOCTYPE html><html lang=\"bg\"><head><meta charset=\"utf-8\"><style>body{font-family:Arial,\"DejaVu Sans\",sans-serif;line-height:1.55;color:#172b4d;margin:0;padding:16px;background:#fff}p,li{max-width:85ch}a{color:#174ea6;text-decoration:underline}h2,h3,h4{color:#174ea6}pre{padding:14px;background:#eef3fa;border-left:4px solid #174ea6;white-space:pre-wrap;overflow-wrap:anywhere}code{font-family:Consolas,\"DejaVu Sans Mono\",monospace}img,svg,video{max-width:100%;height:auto}figure{margin:18px 0;padding:10px;background:#f3f6fb;border-radius:10px}figcaption{font-size:.92em;color:#3b4b66}table{border-collapse:collapse;max-width:100%;width:100%;table-layout:fixed}td,th{border:1px solid #ccd7e8;padding:8px;overflow-wrap:anywhere;vertical-align:top}th{background:#e8effa}details{padding:10px;background:#f3f6fb}blockquote,.note{border-left:4px solid #14a38b;padding:8px 14px;background:#f0faf7}.answer-note{border-left:4px solid #d59a13;padding:10px;background:#fff8e4}</style></head><body>\n<p>Добавянето на нови публикации и страници към уеб сайт се извършва чрез администраторския панел чрез секциите <strong>Публикации</strong> и <strong>Страници</strong>. Основните начини за организиране на добавената информация са йерархично подреждане на страници и подстраници в <strong>Категории</strong>, по <strong>Етикети</strong> (тагове) и в <strong>Менюта</strong>.</p>\n<figure><img src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/web-design-assets/cms.svg\" alt=\"Съдържание → Редакция и преглед → Проверен сайт\" width=\"800\"><figcaption>Съдържание → Редакция и преглед → Проверен сайт</figcaption></figure></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "allow_ai_hint": false,
+          "ai_feedback": false,
+          "allow_browser": true
+        }
+      },
+      {
+        "id": "step-016",
+        "step_content": {
+          "type": "information",
+          "title": "Страници",
+          "instruction": "<!DOCTYPE html><html lang=\"bg\"><head><meta charset=\"utf-8\"><style>body{font-family:Arial,\"DejaVu Sans\",sans-serif;line-height:1.55;color:#172b4d;margin:0;padding:16px;background:#fff}p,li{max-width:85ch}a{color:#174ea6;text-decoration:underline}h2,h3,h4{color:#174ea6}pre{padding:14px;background:#eef3fa;border-left:4px solid #174ea6;white-space:pre-wrap;overflow-wrap:anywhere}code{font-family:Consolas,\"DejaVu Sans Mono\",monospace}img,svg,video{max-width:100%;height:auto}figure{margin:18px 0;padding:10px;background:#f3f6fb;border-radius:10px}figcaption{font-size:.92em;color:#3b4b66}table{border-collapse:collapse;max-width:100%;width:100%;table-layout:fixed}td,th{border:1px solid #ccd7e8;padding:8px;overflow-wrap:anywhere;vertical-align:top}th{background:#e8effa}details{padding:10px;background:#f3f6fb}blockquote,.note{border-left:4px solid #14a38b;padding:8px 14px;background:#f0faf7}.answer-note{border-left:4px solid #d59a13;padding:10px;background:#fff8e4}</style></head><body><p>Страниците съдържат информация, която стои самостоятелно и не се организира в категории или с етикети. Те обикновено са елементи в менюто на сайта.</p>\n<figure><img src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/web-design-assets/cms.svg\" alt=\"Съдържание → Редакция и преглед → Проверен сайт\" width=\"800\"><figcaption>Съдържание → Редакция и преглед → Проверен сайт</figcaption></figure></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "allow_ai_hint": false,
+          "ai_feedback": false,
+          "allow_browser": true
+        }
+      },
+      {
+        "id": "step-017",
+        "step_content": {
+          "type": "information",
+          "title": "Публикации",
+          "instruction": "<!DOCTYPE html><html lang=\"bg\"><head><meta charset=\"utf-8\"><style>body{font-family:Arial,\"DejaVu Sans\",sans-serif;line-height:1.55;color:#172b4d;margin:0;padding:16px;background:#fff}p,li{max-width:85ch}a{color:#174ea6;text-decoration:underline}h2,h3,h4{color:#174ea6}pre{padding:14px;background:#eef3fa;border-left:4px solid #174ea6;white-space:pre-wrap;overflow-wrap:anywhere}code{font-family:Consolas,\"DejaVu Sans Mono\",monospace}img,svg,video{max-width:100%;height:auto}figure{margin:18px 0;padding:10px;background:#f3f6fb;border-radius:10px}figcaption{font-size:.92em;color:#3b4b66}table{border-collapse:collapse;max-width:100%;width:100%;table-layout:fixed}td,th{border:1px solid #ccd7e8;padding:8px;overflow-wrap:anywhere;vertical-align:top}th{background:#e8effa}details{padding:10px;background:#f3f6fb}blockquote,.note{border-left:4px solid #14a38b;padding:8px 14px;background:#f0faf7}.answer-note{border-left:4px solid #d59a13;padding:10px;background:#fff8e4}</style></head><body><p>Публикациите в сайта може да се организират в категории и етикети и се използват за публикуване на новини, помощни статии и др. Те могат да бъдат в различни формати (стандартен, бележка, цитат и др.).</p>\n<figure><img src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/web-design-assets/cms.svg\" alt=\"Съдържание → Редакция и преглед → Проверен сайт\" width=\"800\"><figcaption>Съдържание → Редакция и преглед → Проверен сайт</figcaption></figure></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "allow_ai_hint": false,
+          "ai_feedback": false,
+          "allow_browser": true
+        }
+      },
+      {
+        "id": "step-018",
+        "step_content": {
+          "type": "information",
+          "title": "Блок-редактор и тема",
+          "instruction": "<!DOCTYPE html><html lang=\"bg\"><head><meta charset=\"utf-8\"><style>body{font-family:Arial,\"DejaVu Sans\",sans-serif;line-height:1.55;color:#172b4d;margin:0;padding:16px;background:#fff}p,li{max-width:85ch}a{color:#174ea6;text-decoration:underline}h2,h3,h4{color:#174ea6}pre{padding:14px;background:#eef3fa;border-left:4px solid #174ea6;white-space:pre-wrap;overflow-wrap:anywhere}code{font-family:Consolas,\"DejaVu Sans Mono\",monospace}img,svg,video{max-width:100%;height:auto}figure{margin:18px 0;padding:10px;background:#f3f6fb;border-radius:10px}figcaption{font-size:.92em;color:#3b4b66}table{border-collapse:collapse;max-width:100%;width:100%;table-layout:fixed}td,th{border:1px solid #ccd7e8;padding:8px;overflow-wrap:anywhere;vertical-align:top}th{background:#e8effa}details{padding:10px;background:#f3f6fb}blockquote,.note{border-left:4px solid #14a38b;padding:8px 14px;background:#f0faf7}.answer-note{border-left:4px solid #d59a13;padding:10px;background:#fff8e4}</style></head><body><p>Видът на страницата (публикацията) в блок-редактора, цветовете, визуалните елементи и оформлението се определят от използваната тема.</p>\n<figure><img src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/web-design-assets/cms.svg\" alt=\"Съдържание → Редакция и преглед → Проверен сайт\" width=\"800\"><figcaption>Съдържание → Редакция и преглед → Проверен сайт</figcaption></figure></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "allow_ai_hint": false,
+          "ai_feedback": false,
+          "allow_browser": true
+        }
+      },
+      {
+        "id": "step-019",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Задача 3.",
+          "instruction": "<!DOCTYPE html><html lang=\"bg\"><head><meta charset=\"utf-8\"><style>body{font-family:Arial,\"DejaVu Sans\",sans-serif;line-height:1.55;color:#172b4d;margin:0;padding:16px;background:#fff}p,li{max-width:85ch}a{color:#174ea6;text-decoration:underline}h2,h3,h4{color:#174ea6}pre{padding:14px;background:#eef3fa;border-left:4px solid #174ea6;white-space:pre-wrap;overflow-wrap:anywhere}code{font-family:Consolas,\"DejaVu Sans Mono\",monospace}img,svg,video{max-width:100%;height:auto}figure{margin:18px 0;padding:10px;background:#f3f6fb;border-radius:10px}figcaption{font-size:.92em;color:#3b4b66}table{border-collapse:collapse;max-width:100%;width:100%;table-layout:fixed}td,th{border:1px solid #ccd7e8;padding:8px;overflow-wrap:anywhere;vertical-align:top}th{background:#e8effa}details{padding:10px;background:#f3f6fb}blockquote,.note{border-left:4px solid #14a38b;padding:8px 14px;background:#f0faf7}.answer-note{border-left:4px solid #d59a13;padding:10px;background:#fff8e4}</style></head><body><p class=\"task\"><strong>Задача 3. Създайте страница \"Забележителности\" в уеб сайта \"Карлово – история и настояще\".</strong></p>\n<ul>\n<li>За да създадете страницата в административния панел, изберете <strong>Страници/Добавяне</strong>.</li>\n<li><strong>Отваря се страница</strong>, в която трябва да въведете нейното име. За да я съхраните като чернова, натиснете <strong>Save Draft</strong>.</li>\n<li>Съдържанието на страницата може да е съставено от различни типове и форми от информация, съдържащи се в отделни обособени блок-редактори. Освен текст, в страницата може да се добавят изображения, медия, видео и др.</li>\n<li>Публикувайте страницата, като изберете бутон <strong>Публикуване</strong>.</li>\n</ul>\n<p class=\"answer-note\">Въведете резултата от тази задача в полето: конкретно решение, използван откъс или адрес и резултат от проверката. Плановете и анализите се пишат тук без отделен документ за предаване. Реалните работни файлове се пазят в проекта.</p></body></html>",
+          "instruction_format": "html",
+          "reference_answer": "Пример: постоянна страница „Забележителности“ има различимо заглавие, подреден текст, разрешено изображение и връзка в менюто. Първо е записана като чернова, после е прегледана и публикувана при разрешен достъп. При „Кандидат-шофьори“ същият модел може да е страница „Подготовка“. Самопроверка: страницата има постоянен адрес и не е объркана с публикация или категория."
+        },
+        "step_rules": {
+          "allow_ai_hint": false,
+          "ai_feedback": false,
+          "allow_browser": true,
+          "automatic_feedback": true
+        }
+      },
+      {
+        "id": "step-020",
+        "step_content": {
+          "type": "information",
+          "title": "Управление на съществуващите страници",
+          "instruction": "<!DOCTYPE html><html lang=\"bg\"><head><meta charset=\"utf-8\"><style>body{font-family:Arial,\"DejaVu Sans\",sans-serif;line-height:1.55;color:#172b4d;margin:0;padding:16px;background:#fff}p,li{max-width:85ch}a{color:#174ea6;text-decoration:underline}h2,h3,h4{color:#174ea6}pre{padding:14px;background:#eef3fa;border-left:4px solid #174ea6;white-space:pre-wrap;overflow-wrap:anywhere}code{font-family:Consolas,\"DejaVu Sans Mono\",monospace}img,svg,video{max-width:100%;height:auto}figure{margin:18px 0;padding:10px;background:#f3f6fb;border-radius:10px}figcaption{font-size:.92em;color:#3b4b66}table{border-collapse:collapse;max-width:100%;width:100%;table-layout:fixed}td,th{border:1px solid #ccd7e8;padding:8px;overflow-wrap:anywhere;vertical-align:top}th{background:#e8effa}details{padding:10px;background:#f3f6fb}blockquote,.note{border-left:4px solid #14a38b;padding:8px 14px;background:#f0faf7}.answer-note{border-left:4px solid #d59a13;padding:10px;background:#fff8e4}</style></head><body><p>Създадените страници се намират в секцията <strong>Страници/Всички</strong>. Там можете да редактирате, да преглеждате, да изтривате всички съществуващи страници.</p>\n<figure><img src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/web-design-assets/cms.svg\" alt=\"Съдържание → Редакция и преглед → Проверен сайт\" width=\"800\"><figcaption>Съдържание → Редакция и преглед → Проверен сайт</figcaption></figure></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "allow_ai_hint": false,
+          "ai_feedback": false,
+          "allow_browser": true
+        }
+      },
+      {
+        "id": "step-021",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Задача 4.",
+          "instruction": "<!DOCTYPE html><html lang=\"bg\"><head><meta charset=\"utf-8\"><style>body{font-family:Arial,\"DejaVu Sans\",sans-serif;line-height:1.55;color:#172b4d;margin:0;padding:16px;background:#fff}p,li{max-width:85ch}a{color:#174ea6;text-decoration:underline}h2,h3,h4{color:#174ea6}pre{padding:14px;background:#eef3fa;border-left:4px solid #174ea6;white-space:pre-wrap;overflow-wrap:anywhere}code{font-family:Consolas,\"DejaVu Sans Mono\",monospace}img,svg,video{max-width:100%;height:auto}figure{margin:18px 0;padding:10px;background:#f3f6fb;border-radius:10px}figcaption{font-size:.92em;color:#3b4b66}table{border-collapse:collapse;max-width:100%;width:100%;table-layout:fixed}td,th{border:1px solid #ccd7e8;padding:8px;overflow-wrap:anywhere;vertical-align:top}th{background:#e8effa}details{padding:10px;background:#f3f6fb}blockquote,.note{border-left:4px solid #14a38b;padding:8px 14px;background:#f0faf7}.answer-note{border-left:4px solid #d59a13;padding:10px;background:#fff8e4}</style></head><body><p class=\"task\"><strong>Задача 4. Добавете публикация \"Празник на розата\" във вашия уеб сайт.</strong></p>\n<ul>\n<li>За да добавите нова публикация, изберете от административния панел <strong>Публикации/Добавяне</strong>.</li>\n<li>Въведете името на публикацията.</li>\n<li>За да активирате публикацията, изберете бутон <strong>Публикуване</strong>.</li>\n</ul>\n<p class=\"answer-note\">Въведете резултата от тази задача в полето: конкретно решение, използван откъс или адрес и резултат от проверката. Плановете и анализите се пишат тук без отделен документ за предаване. Реалните работни файлове се пазят в проекта.</p></body></html>",
+          "instruction_format": "html",
+          "reference_answer": "Пример: новинарска публикация „Празник на розата“ е подредена в категория „Събития“, съдържа проверен текст и разрешено изображение. При собствения проект аналогът може да е „Начало на нов курс“. Проверени са заглавието, категорията, адресът и публичният вид. Публикацията участва в новинарския поток; постоянната страница има друго предназначение. Не се измислят факти за реално събитие."
+        },
+        "step_rules": {
+          "allow_ai_hint": false,
+          "ai_feedback": false,
+          "allow_browser": true,
+          "automatic_feedback": true
+        }
+      },
+      {
+        "id": "step-022",
+        "step_content": {
+          "type": "information",
+          "title": "Управление на публикациите",
+          "instruction": "<!DOCTYPE html><html lang=\"bg\"><head><meta charset=\"utf-8\"><style>body{font-family:Arial,\"DejaVu Sans\",sans-serif;line-height:1.55;color:#172b4d;margin:0;padding:16px;background:#fff}p,li{max-width:85ch}a{color:#174ea6;text-decoration:underline}h2,h3,h4{color:#174ea6}pre{padding:14px;background:#eef3fa;border-left:4px solid #174ea6;white-space:pre-wrap;overflow-wrap:anywhere}code{font-family:Consolas,\"DejaVu Sans Mono\",monospace}img,svg,video{max-width:100%;height:auto}figure{margin:18px 0;padding:10px;background:#f3f6fb;border-radius:10px}figcaption{font-size:.92em;color:#3b4b66}table{border-collapse:collapse;max-width:100%;width:100%;table-layout:fixed}td,th{border:1px solid #ccd7e8;padding:8px;overflow-wrap:anywhere;vertical-align:top}th{background:#e8effa}details{padding:10px;background:#f3f6fb}blockquote,.note{border-left:4px solid #14a38b;padding:8px 14px;background:#f0faf7}.answer-note{border-left:4px solid #d59a13;padding:10px;background:#fff8e4}</style></head><body><p>Всички публикации се намират в секцията <strong>Публикации/Всички</strong>, откъдето можете да ги редактирате, преглеждате и изтривате.</p>\n<figure><img src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/web-design-assets/cms.svg\" alt=\"Съдържание → Редакция и преглед → Проверен сайт\" width=\"800\"><figcaption>Съдържание → Редакция и преглед → Проверен сайт</figcaption></figure></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "allow_ai_hint": false,
+          "ai_feedback": false,
+          "allow_browser": true
+        }
+      },
+      {
+        "id": "step-023",
+        "step_content": {
+          "type": "information",
+          "title": "Избор на начална страница",
+          "instruction": "<!DOCTYPE html><html lang=\"bg\"><head><meta charset=\"utf-8\"><style>body{font-family:Arial,\"DejaVu Sans\",sans-serif;line-height:1.55;color:#172b4d;margin:0;padding:16px;background:#fff}p,li{max-width:85ch}a{color:#174ea6;text-decoration:underline}h2,h3,h4{color:#174ea6}pre{padding:14px;background:#eef3fa;border-left:4px solid #174ea6;white-space:pre-wrap;overflow-wrap:anywhere}code{font-family:Consolas,\"DejaVu Sans Mono\",monospace}img,svg,video{max-width:100%;height:auto}figure{margin:18px 0;padding:10px;background:#f3f6fb;border-radius:10px}figcaption{font-size:.92em;color:#3b4b66}table{border-collapse:collapse;max-width:100%;width:100%;table-layout:fixed}td,th{border:1px solid #ccd7e8;padding:8px;overflow-wrap:anywhere;vertical-align:top}th{background:#e8effa}details{padding:10px;background:#f3f6fb}blockquote,.note{border-left:4px solid #14a38b;padding:8px 14px;background:#f0faf7}.answer-note{border-left:4px solid #d59a13;padding:10px;background:#fff8e4}</style></head><body>\n<p>По подразбиране в системата WordPress като начална страница се показват <strong>Последни публикации</strong>. Ако желаете, можете да зададете начална страница да бъде някоя от създадените от вас. Този избор се извършва от менюто <strong>Настройки/Четене</strong> на административния панел.</p>\n<p>Отваря се страница <strong>Настройки за четене</strong>. Маркирайте опцията <strong>Статична страница</strong> и от падащото меню <strong>Начална страница</strong> можете да изберете страницата, която желаете да се показва.</p>\n<figure><img src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/web-design-assets/cms.svg\" alt=\"Съдържание → Редакция и преглед → Проверен сайт\" width=\"800\"><figcaption>Съдържание → Редакция и преглед → Проверен сайт</figcaption></figure></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "allow_ai_hint": false,
+          "ai_feedback": false,
+          "allow_browser": true
+        }
+      },
+      {
+        "id": "step-024",
+        "step_content": {
+          "type": "information",
+          "title": "Упътване",
+          "instruction": "<!DOCTYPE html><html lang=\"bg\"><head><meta charset=\"utf-8\"><style>body{font-family:Arial,\"DejaVu Sans\",sans-serif;line-height:1.55;color:#172b4d;margin:0;padding:16px;background:#fff}p,li{max-width:85ch}a{color:#174ea6;text-decoration:underline}h2,h3,h4{color:#174ea6}pre{padding:14px;background:#eef3fa;border-left:4px solid #174ea6;white-space:pre-wrap;overflow-wrap:anywhere}code{font-family:Consolas,\"DejaVu Sans Mono\",monospace}img,svg,video{max-width:100%;height:auto}figure{margin:18px 0;padding:10px;background:#f3f6fb;border-radius:10px}figcaption{font-size:.92em;color:#3b4b66}table{border-collapse:collapse;max-width:100%;width:100%;table-layout:fixed}td,th{border:1px solid #ccd7e8;padding:8px;overflow-wrap:anywhere;vertical-align:top}th{background:#e8effa}details{padding:10px;background:#f3f6fb}blockquote,.note{border-left:4px solid #14a38b;padding:8px 14px;background:#f0faf7}.answer-note{border-left:4px solid #d59a13;padding:10px;background:#fff8e4}</style></head><body>\n<p>При работа със системата WordPress най-удобно би било да отворите административния панел и сайта в отделни раздели на браузъра и само да презареждате сайта, след като извършите някаква промяна в панела.</p>\n<figure><img src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/web-design-assets/cms.svg\" alt=\"Съдържание → Редакция и преглед → Проверен сайт\" width=\"800\"><figcaption>Съдържание → Редакция и преглед → Проверен сайт</figcaption></figure></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "allow_ai_hint": false,
+          "ai_feedback": false,
+          "allow_browser": true
+        }
+      },
+      {
+        "id": "step-025",
+        "step_content": {
+          "type": "information",
+          "title": "Въпроси и допълнителни задачи",
+          "instruction": "<!DOCTYPE html><html lang=\"bg\"><head><meta charset=\"utf-8\"><style>body{font-family:Arial,\"DejaVu Sans\",sans-serif;line-height:1.55;color:#172b4d;margin:0;padding:16px;background:#fff}p,li{max-width:85ch}a{color:#174ea6;text-decoration:underline}h2,h3,h4{color:#174ea6}pre{padding:14px;background:#eef3fa;border-left:4px solid #174ea6;white-space:pre-wrap;overflow-wrap:anywhere}code{font-family:Consolas,\"DejaVu Sans Mono\",monospace}img,svg,video{max-width:100%;height:auto}figure{margin:18px 0;padding:10px;background:#f3f6fb;border-radius:10px}figcaption{font-size:.92em;color:#3b4b66}table{border-collapse:collapse;max-width:100%;width:100%;table-layout:fixed}td,th{border:1px solid #ccd7e8;padding:8px;overflow-wrap:anywhere;vertical-align:top}th{background:#e8effa}details{padding:10px;background:#f3f6fb}blockquote,.note{border-left:4px solid #14a38b;padding:8px 14px;background:#f0faf7}.answer-note{border-left:4px solid #d59a13;padding:10px;background:#fff8e4}</style></head><body>\n<ol>\n<li>Създайте страница \"Природа\" и \"Празници\" в уеб сайта \"Карлово – история и настояще\".</li>\n<li>Добавете нова публикация в уеб сайта \"Карлово – история и настояще\".</li>\n</ol>\n<figure><img src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/web-design-assets/cms.svg\" alt=\"Съдържание → Редакция и преглед → Проверен сайт\" width=\"800\"><figcaption>Съдържание → Редакция и преглед → Проверен сайт</figcaption></figure></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "allow_ai_hint": false,
+          "ai_feedback": false,
+          "allow_browser": true
+        }
+      },
+      {
+        "id": "step-026",
+        "step_content": {
+          "type": "information",
+          "title": "Класически и блокови теми",
+          "instruction": "<!DOCTYPE html><html lang=\"bg\"><head><meta charset=\"utf-8\"><style>body{font-family:Arial,\"DejaVu Sans\",sans-serif;line-height:1.55;color:#172b4d;margin:0;padding:16px;background:#fff}p,li{max-width:85ch}a{color:#174ea6;text-decoration:underline}h2,h3,h4{color:#174ea6}pre{padding:14px;background:#eef3fa;border-left:4px solid #174ea6;white-space:pre-wrap;overflow-wrap:anywhere}code{font-family:Consolas,\"DejaVu Sans Mono\",monospace}img,svg,video{max-width:100%;height:auto}figure{margin:18px 0;padding:10px;background:#f3f6fb;border-radius:10px}figcaption{font-size:.92em;color:#3b4b66}table{border-collapse:collapse;max-width:100%;width:100%;table-layout:fixed}td,th{border:1px solid #ccd7e8;padding:8px;overflow-wrap:anywhere;vertical-align:top}th{background:#e8effa}details{padding:10px;background:#f3f6fb}blockquote,.note{border-left:4px solid #14a38b;padding:8px 14px;background:#f0faf7}.answer-note{border-left:4px solid #d59a13;padding:10px;background:#fff8e4}</style></head><body><p>Описаните менюта за персонализиране са характерни за класическите теми. При блокова тема Външен вид → Редактор отваря Site Editor за шаблони, стилове и навигация. Ако дадена опция липсва, използвайте съответния инструмент на активната тема. Страниците могат да имат родителски страници, но по подразбиране категориите и етикетите се отнасят за публикации. Основните блокове се предоставят от WordPress; темата и разширенията могат да добавят блокове и настройки.</p><p>При ръчна инсталация създайте и потребител на базата данни с нужните права, запишете точния адрес на сървъра за база данни и попълнете тези данни в инсталатора. За прехвърляне използвайте защитения метод, поддържан от хостинга, например SFTP или HTTPS (Hypertext Transfer Protocol Secure) файлов мениджър.</p><figure><img src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/web-design-assets/cms.svg\" alt=\"Съдържание → Редакция и преглед → Проверен сайт\" width=\"800\"><figcaption>Съдържание → Редакция и преглед → Проверен сайт</figcaption></figure></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "allow_ai_hint": false,
+          "ai_feedback": false,
+          "allow_browser": true
+        }
+      },
+      {
+        "id": "step-027",
+        "step_content": {
+          "type": "information",
+          "title": "Онлайн инструменти и полезни връзки",
+          "instruction": "<!DOCTYPE html><html lang=\"bg\"><head><meta charset=\"utf-8\"><style>body{font-family:Arial,\"DejaVu Sans\",sans-serif;line-height:1.55;color:#172b4d;margin:0;padding:16px;background:#fff}p,li{max-width:85ch}a{color:#174ea6;text-decoration:underline}h2,h3,h4{color:#174ea6}pre{padding:14px;background:#eef3fa;border-left:4px solid #174ea6;white-space:pre-wrap;overflow-wrap:anywhere}code{font-family:Consolas,\"DejaVu Sans Mono\",monospace}img,svg,video{max-width:100%;height:auto}figure{margin:18px 0;padding:10px;background:#f3f6fb;border-radius:10px}figcaption{font-size:.92em;color:#3b4b66}table{border-collapse:collapse;max-width:100%;width:100%;table-layout:fixed}td,th{border:1px solid #ccd7e8;padding:8px;overflow-wrap:anywhere;vertical-align:top}th{background:#e8effa}details{padding:10px;background:#f3f6fb}blockquote,.note{border-left:4px solid #14a38b;padding:8px 14px;background:#f0faf7}.answer-note{border-left:4px solid #d59a13;padding:10px;background:#fff8e4}</style></head><body><ul><li><a href=\"https://bg.wordpress.org/\" rel=\"noopener noreferrer\" target=\"_blank\">WordPress.org</a></li><li><a href=\"https://wordpress.com/\" rel=\"noopener noreferrer\" target=\"_blank\">WordPress.com</a></li><li><a href=\"https://bg.wordpress.org/themes/\" rel=\"noopener noreferrer\" target=\"_blank\">Теми за WordPress</a></li></ul><figure><img src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/web-design-assets/cms.svg\" alt=\"Съдържание → Редакция и преглед → Проверен сайт\" width=\"800\"><figcaption>Съдържание → Редакция и преглед → Проверен сайт</figcaption></figure></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "allow_ai_hint": false,
+          "ai_feedback": false,
+          "allow_browser": true
+        }
+      },
+      {
+        "id": "step-028",
+        "step_content": {
+          "type": "information",
+          "title": "Първи страници в готовия WordPress.com сайт",
+          "instruction": "<!DOCTYPE html><html lang=\"bg\"><head><meta charset=\"utf-8\"><style>body{font-family:Arial,\"DejaVu Sans\",sans-serif;line-height:1.55;color:#172b4d;margin:0;padding:16px;background:#fff}p,li{max-width:85ch}a{color:#174ea6;text-decoration:underline}h2,h3,h4{color:#174ea6}pre{padding:14px;background:#eef3fa;border-left:4px solid #174ea6;white-space:pre-wrap;overflow-wrap:anywhere}code{font-family:Consolas,\"DejaVu Sans Mono\",monospace}img,svg,video{max-width:100%;height:auto}figure{margin:18px 0;padding:10px;background:#f3f6fb;border-radius:10px}figcaption{font-size:.92em;color:#3b4b66}table{border-collapse:collapse;max-width:100%;width:100%;table-layout:fixed}td,th{border:1px solid #ccd7e8;padding:8px;overflow-wrap:anywhere;vertical-align:top}th{background:#e8effa}details{padding:10px;background:#f3f6fb}blockquote,.note{border-left:4px solid #14a38b;padding:8px 14px;background:#f0faf7}.answer-note{border-left:4px solid #d59a13;padding:10px;background:#fff8e4}</style></head><body><p>Продължете сайта Няма нужда от инсталиране или нов акаунт. Създайте структурата за избраната от вас тема.</p><ol><li>От таблото отворете Pages/Страници → Add page/Добавяне. Въведете заглавие „За проекта“.</li><li>Добавете блок Paragraph/Абзац с кратко представяне и блок Heading/Заглавие за дейностите. Използвайте плюс за нов блок.</li><li>Запазете чернова и я прегледайте. След това публикувайте страницата, когато съдържанието е готово.</li><li>Създайте „Начало“, „Галерия“ и „Контакт“ по същия начин. Попълнете ги с кратък собствен текст, вместо да оставяте празни заглавия.</li><li>Настройте „Начало“ като начална страница според възможностите на темата. При вариант със статична начална страница потърсете Settings → Reading; при някои блокови теми началото се оформя чрез шаблона Front Page в редактора.</li><li>Отворете страниците в посетителски изглед. Добавянето им в менюто и окончателната подредба ще упражните при работата по проекта.</li></ol><p><strong>Проверка:</strong> имате четири страници с ясно предназначение; различавате чернова от публикувано съдържание; можете да отворите и редактирате вече създадена страница. Не бъркайте публикуването на страница с пускането на целия сайт за външни посетители.</p><p><a href=\"https://wordpress.com/support/pages/\">WordPress.com: създаване и публикуване на страница</a></p><figure><img src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/web-design-assets/cms.svg\" alt=\"Съдържание → Редакция и преглед → Проверен сайт\" width=\"800\"><figcaption>Съдържание → Редакция и преглед → Проверен сайт</figcaption></figure></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "allow_ai_hint": false,
+          "ai_feedback": false,
+          "allow_browser": true
+        }
+      },
+      {
+        "id": "step-029",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Резултат от практическата работа",
+          "instruction": "<!DOCTYPE html><html lang=\"bg\"><head><meta charset=\"utf-8\"><style>body{font-family:Arial,\"DejaVu Sans\",sans-serif;line-height:1.55;color:#172b4d;margin:0;padding:16px;background:#fff}p,li{max-width:85ch}a{color:#174ea6;text-decoration:underline}h2,h3,h4{color:#174ea6}pre{padding:14px;background:#eef3fa;border-left:4px solid #174ea6;white-space:pre-wrap;overflow-wrap:anywhere}code{font-family:Consolas,\"DejaVu Sans Mono\",monospace}img,svg,video{max-width:100%;height:auto}figure{margin:18px 0;padding:10px;background:#f3f6fb;border-radius:10px}figcaption{font-size:.92em;color:#3b4b66}table{border-collapse:collapse;max-width:100%;width:100%;table-layout:fixed}td,th{border:1px solid #ccd7e8;padding:8px;overflow-wrap:anywhere;vertical-align:top}th{background:#e8effa}details{padding:10px;background:#f3f6fb}blockquote,.note{border-left:4px solid #14a38b;padding:8px 14px;background:#f0faf7}.answer-note{border-left:4px solid #d59a13;padding:10px;background:#fff8e4}</style></head><body><p><strong>Създай начална страница и постоянна страница за подготовката.</strong></p><p><strong>Критерий:</strong> Провери кое е съдържание и кое обща настройка.</p><p>Въведете решението направо в полето за отговор. Подредете свързаните части с кратки надписи и завършете с конкретен резултат от проверката. За създадена страница може да посочите и учебния адрес; не включвайте пароли или лични данни.</p><p>Ориентир за обема: 5–10 кратки реда плюс необходимия код или таблица. Различни решения са допустими, ако покриват критерия.</p></body></html>",
+          "instruction_format": "html",
+          "reference_answer": "Пример: Начало обяснява предназначението, а Подготовка съдържа постоянни материали. Редакцията на абзац променя конкретната страница; промяната на обща заглавна част може да се вижда на много страници. Собствената инсталация и WordPress.com имат различна организация на поддръжката. Провери страниците като посетител, не само в редактора."
+        },
+        "step_rules": {
+          "allow_ai_hint": false,
+          "ai_feedback": false,
+          "allow_browser": true,
+          "automatic_feedback": true
+        }
+      },
+      {
+        "id": "step-030",
+        "step_content": {
+          "type": "information",
+          "title": "Запомнете",
+          "instruction": "<!DOCTYPE html><html lang=\"bg\"><head><meta charset=\"utf-8\"><style>body{font-family:Arial,\"DejaVu Sans\",sans-serif;line-height:1.55;color:#172b4d;margin:0;padding:16px;background:#fff}p,li{max-width:85ch}a{color:#174ea6;text-decoration:underline}h2,h3,h4{color:#174ea6}pre{padding:14px;background:#eef3fa;border-left:4px solid #174ea6;white-space:pre-wrap;overflow-wrap:anywhere}code{font-family:Consolas,\"DejaVu Sans Mono\",monospace}img,svg,video{max-width:100%;height:auto}figure{margin:18px 0;padding:10px;background:#f3f6fb;border-radius:10px}figcaption{font-size:.92em;color:#3b4b66}table{border-collapse:collapse;max-width:100%;width:100%;table-layout:fixed}td,th{border:1px solid #ccd7e8;padding:8px;overflow-wrap:anywhere;vertical-align:top}th{background:#e8effa}details{padding:10px;background:#f3f6fb}blockquote,.note{border-left:4px solid #14a38b;padding:8px 14px;background:#f0faf7}.answer-note{border-left:4px solid #d59a13;padding:10px;background:#fff8e4}</style></head><body><ul><li>CMS (Content Management System) е система за управление на съдържание.</li><li>Страницата съдържа относително постоянна информация, а публикацията е част от поток новини.</li><li>Темата определя оформлението; разширението добавя възможности.</li></ul><figure><img src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/web-design-assets/cms.svg\" alt=\"Съдържание → Редакция и преглед → Проверен сайт\" width=\"800\"><figcaption>Съдържание → Редакция и преглед → Проверен сайт</figcaption></figure></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "allow_ai_hint": false,
+          "ai_feedback": false,
+          "allow_browser": true
+        }
+      }
+    ]
+  },
+  "mission_rules": {
+    "allow_back_navigation": true,
+    "show_progress_panel": true
+  }
+}

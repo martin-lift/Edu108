@@ -1,0 +1,336 @@
+{
+  "mission_version": 4,
+  "mission_id": "fa0032d0-463c-40aa-b1f9-ef338a207a29",
+  "next_mission_id": "128798c9-6552-482b-8a56-1b3ee329394c",
+  "mission_content": {
+    "title": "Web site и клиент сървър - основна концепция",
+    "description": "Понятия, проверими примери и практическа работа по темата.",
+    "class_name": "11 а",
+    "subject": "Уеб дизайн - разширена подготовка",
+    "category": "Стандартен урок",
+    "lesson": "Web site и клиент сървър - основна концепция",
+    "content_format": "html",
+    "steps": [
+      {
+        "id": "step-001",
+        "step_content": {
+          "type": "information",
+          "title": "За какво е този урок?",
+          "instruction": "<!DOCTYPE html><html lang=\"bg\"><head><meta charset=\"utf-8\"><style>body{font-family:Arial,\"DejaVu Sans\",sans-serif;line-height:1.55;color:#172b4d;margin:0;padding:16px;background:#fff}p,li{max-width:85ch}a{color:#174ea6;text-decoration:underline}h2,h3,h4{color:#174ea6}pre{padding:14px;background:#eef3fa;border-left:4px solid #174ea6;white-space:pre-wrap;overflow-wrap:anywhere}code{font-family:Consolas,\"DejaVu Sans Mono\",monospace}img,svg,video{max-width:100%;height:auto}figure{margin:18px 0;padding:10px;background:#f3f6fb;border-radius:10px}figcaption{font-size:.92em;color:#3b4b66}table{border-collapse:collapse;max-width:100%;width:100%;table-layout:fixed}td,th{border:1px solid #ccd7e8;padding:8px;overflow-wrap:anywhere;vertical-align:top}th{background:#e8effa}details{padding:10px;background:#f3f6fb}blockquote,.note{border-left:4px solid #14a38b;padding:8px 14px;background:#f0faf7}.answer-note{border-left:4px solid #d59a13;padding:10px;background:#fff8e4}</style></head><body><p>Темата обхваща уеб сайт и уеб страница.</p><figure><img src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/web-design-assets/web-design-extended/01-website-and-client-server.svg\" alt=\"Браузър → Заявка → Отговор\" width=\"800\"><figcaption>Браузър → Заявка → Отговор</figcaption></figure><p>Роли на браузъра и сървъра. Проследяване на заявка и отговор при отваряне на страница.</p></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "allow_ai_hint": false,
+          "ai_feedback": false,
+          "allow_browser": true
+        }
+      },
+      {
+        "id": "step-002",
+        "step_content": {
+          "type": "information",
+          "title": "Кратка опора за работата",
+          "instruction": "<!DOCTYPE html><html lang=\"bg\"><head><meta charset=\"utf-8\"><style>body{font-family:Arial,\"DejaVu Sans\",sans-serif;line-height:1.55;color:#172b4d;margin:0;padding:16px;background:#fff}p,li{max-width:85ch}a{color:#174ea6;text-decoration:underline}h2,h3,h4{color:#174ea6}pre{padding:14px;background:#eef3fa;border-left:4px solid #174ea6;white-space:pre-wrap;overflow-wrap:anywhere}code{font-family:Consolas,\"DejaVu Sans Mono\",monospace}img,svg,video{max-width:100%;height:auto}figure{margin:18px 0;padding:10px;background:#f3f6fb;border-radius:10px}figcaption{font-size:.92em;color:#3b4b66}table{border-collapse:collapse;max-width:100%;width:100%;table-layout:fixed}td,th{border:1px solid #ccd7e8;padding:8px;overflow-wrap:anywhere;vertical-align:top}th{background:#e8effa}details{padding:10px;background:#f3f6fb}blockquote,.note{border-left:4px solid #14a38b;padding:8px 14px;background:#f0faf7}.answer-note{border-left:4px solid #d59a13;padding:10px;background:#fff8e4}</style></head><body><p>Уеб страница е отделен документ, а сайтът обединява свързани страници. Браузърът показва получените ресурси. Сървърът ги предоставя в отговор на заявка. Домейнът е име, хостингът е услуга за предоставяне на сайта, а пътят посочва ресурс.</p>\n\n<p><strong>Пример:</strong> Браузърът изпраща заявка за страница с график. Сървърът връща HTML документа и нужните ресурси. Графикът е една страница от по-големия сайт. В адреса https://example.org/schedule.html името example.org е домейнът, а /schedule.html е пътят до ресурса.</p><figure><img src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/web-design-assets/web.svg\" alt=\"Браузър → Заявка → Отговор\" width=\"800\"><figcaption>Браузър → Заявка → Отговор</figcaption></figure></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "allow_ai_hint": false,
+          "ai_feedback": false,
+          "allow_browser": true
+        }
+      },
+      {
+        "id": "step-003",
+        "step_content": {
+          "type": "multiple_choice",
+          "title": "Проверка на понятията",
+          "instruction": "<!DOCTYPE html><html lang=\"bg\"><head><meta charset=\"utf-8\"><style>body{font-family:Arial,\"DejaVu Sans\",sans-serif;line-height:1.55;color:#172b4d;margin:0;padding:16px;background:#fff}p,li{max-width:85ch}a{color:#174ea6;text-decoration:underline}h2,h3,h4{color:#174ea6}pre{padding:14px;background:#eef3fa;border-left:4px solid #174ea6;white-space:pre-wrap;overflow-wrap:anywhere}code{font-family:Consolas,\"DejaVu Sans Mono\",monospace}img,svg,video{max-width:100%;height:auto}figure{margin:18px 0;padding:10px;background:#f3f6fb;border-radius:10px}figcaption{font-size:.92em;color:#3b4b66}table{border-collapse:collapse;max-width:100%;width:100%;table-layout:fixed}td,th{border:1px solid #ccd7e8;padding:8px;overflow-wrap:anywhere;vertical-align:top}th{background:#e8effa}details{padding:10px;background:#f3f6fb}blockquote,.note{border-left:4px solid #14a38b;padding:8px 14px;background:#f0faf7}.answer-note{border-left:4px solid #d59a13;padding:10px;background:#fff8e4}</style></head><body><p>Кои твърдения описват правилно страницата и нейното отваряне?</p><p>Отбележете всички верни твърдения.</p></body></html>",
+          "instruction_format": "html",
+          "options": [
+            {
+              "id": "answer-1",
+              "text": "Сайтът може да обединява няколко свързани страници."
+            },
+            {
+              "id": "answer-2",
+              "text": "Браузърът показва получените ресурси."
+            },
+            {
+              "id": "answer-3",
+              "text": "Сървърът предоставя ресурси в отговор на заявка."
+            },
+            {
+              "id": "answer-4",
+              "text": "Пътят в адреса посочва ресурс."
+            },
+            {
+              "id": "answer-5",
+              "text": "Домейнът е същото като целия HTML документ."
+            },
+            {
+              "id": "answer-6",
+              "text": "Хостинг е друго име за търсачка."
+            }
+          ],
+          "correct_option_ids": [
+            "answer-1",
+            "answer-2",
+            "answer-3",
+            "answer-4"
+          ],
+          "feedback": "Сайтът свързва страници; браузърът заявява и показва ресурси, а сървърът ги предоставя. Домейнът е име в адреса, пътят посочва ресурс. Хостингът е услуга за предоставяне на сайта, а не търсачка."
+        },
+        "step_rules": {
+          "allow_ai_hint": false,
+          "ai_feedback": false,
+          "allow_browser": true,
+          "automatic_feedback": true
+        }
+      },
+      {
+        "id": "step-004",
+        "step_content": {
+          "type": "information",
+          "title": "Уеб страница и уеб сайт",
+          "instruction": "<!DOCTYPE html><html lang=\"bg\"><head><meta charset=\"utf-8\"><style>body{font-family:Arial,\"DejaVu Sans\",sans-serif;line-height:1.55;color:#172b4d;margin:0;padding:16px;background:#fff}p,li{max-width:85ch}a{color:#174ea6;text-decoration:underline}h2,h3,h4{color:#174ea6}pre{padding:14px;background:#eef3fa;border-left:4px solid #174ea6;white-space:pre-wrap;overflow-wrap:anywhere}code{font-family:Consolas,\"DejaVu Sans Mono\",monospace}img,svg,video{max-width:100%;height:auto}figure{margin:18px 0;padding:10px;background:#f3f6fb;border-radius:10px}figcaption{font-size:.92em;color:#3b4b66}table{border-collapse:collapse;max-width:100%;width:100%;table-layout:fixed}td,th{border:1px solid #ccd7e8;padding:8px;overflow-wrap:anywhere;vertical-align:top}th{background:#e8effa}details{padding:10px;background:#f3f6fb}blockquote,.note{border-left:4px solid #14a38b;padding:8px 14px;background:#f0faf7}.answer-note{border-left:4px solid #d59a13;padding:10px;background:#fff8e4}</style></head><body><h3>Уеб страница</h3><p>Информацията в интернет е организирана в уеб страници. Те са хипертекстови документи и могат да съдържат текст, изображения, видео и други компоненти.</p>\n<p>Браузърът обработва HTML (HyperText Markup Language) документа и свързаните с него ресурси, за да покаже страницата. Една страница може да бъде предварително записана или генерирана при заявка. Съдържанието ѝ може да се променя и след зареждането.</p><p><strong>Пример:</strong> страницата „Контакти“ съдържа адрес и телефон, а страницата „Новини“ показва списък с публикации. Всяка има собствено предназначение в сайта.</p><h3>Уеб сайт</h3><p>Уеб сайтът е съвкупност от функционално свързани страници със сходен дизайн и общо предназначение.</p>\n<p>Страниците в сайта са обединени от обща цел, навигация и визуална идентичност. Сайтът може да се обслужва от един или много сървъри; броят им не определя дали страниците принадлежат към един сайт.</p><p><strong>Пример:</strong> училищен сайт включва „Начало“, „За нас“, „Прием“, „Новини“ и „Контакти“. Менюто свързва тези страници, а логото и цветовете ги правят разпознаваеми.</p><h3>Сайтът като файлове</h3><p>Уеб сайтът използва файлове и други ресурси, които сървърът предоставя при заявка. Обикновено до него се достига чрез име на домейн.</p>\n<p>При статичен сайт файловете могат да бъдат организирани в папки за стилове, изображения и скриптове. При динамичен сайт част от съдържанието се съхранява в база данни и сървърна програма създава HTML отговор при поискване. Затова един адрес невинаги съответства на отделен HTML файл.</p><pre><code>school/\n  index.html\n  contacts.html\n  css/style.css\n  js/main.js\n  images/logo.png</code></pre><p>Домейнът е удобно име за достъп. Самите файлове могат да се местят между сървъри, без непременно да се сменя домейнът.</p><p><strong>Пример:</strong> началната страница на учебния сайт представя предметите. Страницата на този урок е отделен документ. Двете принадлежат към един учебен сайт и са свързани с хипервръзки.</p><figure><img src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/web-design-assets/web.svg\" alt=\"Браузър → Заявка → Отговор\" width=\"800\"><figcaption>Браузър → Заявка → Отговор</figcaption></figure></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "allow_ai_hint": false,
+          "ai_feedback": false,
+          "allow_browser": true
+        }
+      },
+      {
+        "id": "step-005",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Уеб страница и уеб сайт — практика",
+          "instruction": "<!DOCTYPE html><html lang=\"bg\"><head><meta charset=\"utf-8\"><style>body{font-family:Arial,\"DejaVu Sans\",sans-serif;line-height:1.55;color:#172b4d;margin:0;padding:16px;background:#fff}p,li{max-width:85ch}a{color:#174ea6;text-decoration:underline}h2,h3,h4{color:#174ea6}pre{padding:14px;background:#eef3fa;border-left:4px solid #174ea6;white-space:pre-wrap;overflow-wrap:anywhere}code{font-family:Consolas,\"DejaVu Sans Mono\",monospace}img,svg,video{max-width:100%;height:auto}figure{margin:18px 0;padding:10px;background:#f3f6fb;border-radius:10px}figcaption{font-size:.92em;color:#3b4b66}table{border-collapse:collapse;max-width:100%;width:100%;table-layout:fixed}td,th{border:1px solid #ccd7e8;padding:8px;overflow-wrap:anywhere;vertical-align:top}th{background:#e8effa}details{padding:10px;background:#f3f6fb}blockquote,.note{border-left:4px solid #14a38b;padding:8px 14px;background:#f0faf7}.answer-note{border-left:4px solid #d59a13;padding:10px;background:#fff8e4}</style></head><body><strong>Задача.</strong> Отворете два урока в различни раздели на браузъра. Сравнете адресите им. Коя част е обща и коя посочва различната страница?<p class=\"answer-note\">Въведете този резултат направо в полето. Дайте конкретен пример или кратък отчет от проверката. Не е необходим отделен документ за краткия отговор.</p></body></html>",
+          "instruction_format": "html",
+          "reference_answer": "Пример: два адреса имат общи схема HTTPS и домейн martin-lift.github.io, а пътищата след /108/ посочват различни HTML ресурси. Записват се реално отворените адреси и общата и различната им част. Името в раздела на браузъра не е непременно името на файла."
+        },
+        "step_rules": {
+          "allow_ai_hint": false,
+          "ai_feedback": false,
+          "allow_browser": true,
+          "automatic_feedback": true
+        }
+      },
+      {
+        "id": "step-006",
+        "step_content": {
+          "type": "information",
+          "title": "Клиент и сървър",
+          "instruction": "<!DOCTYPE html><html lang=\"bg\"><head><meta charset=\"utf-8\"><style>body{font-family:Arial,\"DejaVu Sans\",sans-serif;line-height:1.55;color:#172b4d;margin:0;padding:16px;background:#fff}p,li{max-width:85ch}a{color:#174ea6;text-decoration:underline}h2,h3,h4{color:#174ea6}pre{padding:14px;background:#eef3fa;border-left:4px solid #174ea6;white-space:pre-wrap;overflow-wrap:anywhere}code{font-family:Consolas,\"DejaVu Sans Mono\",monospace}img,svg,video{max-width:100%;height:auto}figure{margin:18px 0;padding:10px;background:#f3f6fb;border-radius:10px}figcaption{font-size:.92em;color:#3b4b66}table{border-collapse:collapse;max-width:100%;width:100%;table-layout:fixed}td,th{border:1px solid #ccd7e8;padding:8px;overflow-wrap:anywhere;vertical-align:top}th{background:#e8effa}details{padding:10px;background:#f3f6fb}blockquote,.note{border-left:4px solid #14a38b;padding:8px 14px;background:#f0faf7}.answer-note{border-left:4px solid #d59a13;padding:10px;background:#fff8e4}</style></head><body><div id=\"source-client-server\"><h3>Клиент–сървър</h3><p>Работата и обменът на данни в интернет се основават на архитектурата <strong>клиент–сървър</strong>.</p>\n<p>Клиентът започва общуването със заявка, а сървърът връща отговор. Обменът се извършва по общи правила — протоколи. Един сървър може да обслужва много клиенти, а една страница често използва ресурси от няколко сървъра.</p><p><strong>Пример:</strong> браузърът заявява училищния сайт, сървърът връща HTML, след което браузърът заявява отделно стила и логото.</p><h3>Клиент</h3><p>Клиентът, например уеб браузърът, изпраща заявка и очаква отговор.</p>\n<p>Браузърът е клиентска програма, която изпраща заявки, показва документи и изпълнява JavaScript. Примери са Firefox, Chrome, Safari и Edge. Клиент може да бъде и мобилно приложение, което получава данни от уеб услуга.</p><p><strong>Пример:</strong> когато ученик избере „Новини“, браузърът изпраща заявка за съответния ресурс. Натискането на бутон обаче може и само да промени вече заредената страница, без нова заявка.</p><h3>Сървър</h3><p>Сървърът съхранява ресурси, приема заявки, обработва ги и предоставя услуги и данни на клиентите.</p>\n<p>Думата „сървър“ може да означава компютър или работеща на него програма. Уеб сървърът получава HTTP (Hypertext Transfer Protocol) заявки и връща съдържание или съобщение за грешка. При нужда използва приложение и база данни.</p><p><strong>Пример:</strong> при отваряне на новина сървърното приложение намира текста в базата данни и го включва в HTML отговора. Ако ресурсът липсва, сървърът обикновено връща статус <code>404</code>.</p></div><div class=\"table-wrap\"><table><thead><tr><th scope=\"col\">Роля</th><th scope=\"col\">Какво прави?</th><th scope=\"col\">В нашия пример</th></tr></thead><tbody><tr><td>Клиент</td><td>Изпраща заявка, получава данни и представя резултата.</td><td>Браузърът на вашия компютър или телефон.</td></tr><tr><td>Сървър</td><td>Приема заявката и връща ресурс или съобщение за резултата.</td><td>Уеб сървърът, от който се предоставят файловете на учебния сайт.</td></tr></tbody></table></div><div class=\"flow\" role=\"img\" aria-label=\"Браузърът изпраща заявка към сървъра. Сървърът връща отговор към браузъра.\"><span>Браузър (клиент)</span><strong>→ заявка →</strong><span>Уеб сървър</span><strong>→ отговор →</strong><span>Браузър</span></div><figure><img src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/web-design-assets/web.svg\" alt=\"Браузър → Заявка → Отговор\" width=\"800\"><figcaption>Браузър → Заявка → Отговор</figcaption></figure></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "allow_ai_hint": false,
+          "ai_feedback": false,
+          "allow_browser": true
+        }
+      },
+      {
+        "id": "step-007",
+        "step_content": {
+          "type": "information",
+          "title": "Адресът на ресурса",
+          "instruction": "<!DOCTYPE html><html lang=\"bg\"><head><meta charset=\"utf-8\"><style>body{font-family:Arial,\"DejaVu Sans\",sans-serif;line-height:1.55;color:#172b4d;margin:0;padding:16px;background:#fff}p,li{max-width:85ch}a{color:#174ea6;text-decoration:underline}h2,h3,h4{color:#174ea6}pre{padding:14px;background:#eef3fa;border-left:4px solid #174ea6;white-space:pre-wrap;overflow-wrap:anywhere}code{font-family:Consolas,\"DejaVu Sans Mono\",monospace}img,svg,video{max-width:100%;height:auto}figure{margin:18px 0;padding:10px;background:#f3f6fb;border-radius:10px}figcaption{font-size:.92em;color:#3b4b66}table{border-collapse:collapse;max-width:100%;width:100%;table-layout:fixed}td,th{border:1px solid #ccd7e8;padding:8px;overflow-wrap:anywhere;vertical-align:top}th{background:#e8effa}details{padding:10px;background:#f3f6fb}blockquote,.note{border-left:4px solid #14a38b;padding:8px 14px;background:#f0faf7}.answer-note{border-left:4px solid #d59a13;padding:10px;background:#fff8e4}</style></head><body><p>За да поиска страница, браузърът трябва да знае нейния адрес. Разгледайте:</p><pre>https://martin-lift.github.io/108/Web-design-12/index.html</pre><ul><li><code>https</code> — схемата на адреса; указва използване на HTTP със защитена връзка.</li><li><code>martin-lift.github.io</code> — името на хоста, към който се обръщаме.</li><li><code>/108/Web-design-12/index.html</code> — пътят до ресурса.</li></ul><p>При адрес, завършващ с <code>/</code>, сървърът често предоставя начален документ, например <code>index.html</code>. Това зависи от настройките му.</p><p><strong>DNS (Domain Name System)</strong> е система, чрез която името на хоста може да бъде свързано с IP адрес. Тя не превръща целия URL (Uniform Resource Locator) в IP адрес: пътят указва кой ресурс искаме от съответния сървър.</p><figure><img src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/web-design-assets/web.svg\" alt=\"Браузър → Заявка → Отговор\" width=\"800\"><figcaption>Браузър → Заявка → Отговор</figcaption></figure></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "allow_ai_hint": false,
+          "ai_feedback": false,
+          "allow_browser": true
+        }
+      },
+      {
+        "id": "step-008",
+        "step_content": {
+          "type": "information",
+          "title": "От адреса до видимата страница",
+          "instruction": "<!DOCTYPE html><html lang=\"bg\"><head><meta charset=\"utf-8\"><style>body{font-family:Arial,\"DejaVu Sans\",sans-serif;line-height:1.55;color:#172b4d;margin:0;padding:16px;background:#fff}p,li{max-width:85ch}a{color:#174ea6;text-decoration:underline}h2,h3,h4{color:#174ea6}pre{padding:14px;background:#eef3fa;border-left:4px solid #174ea6;white-space:pre-wrap;overflow-wrap:anywhere}code{font-family:Consolas,\"DejaVu Sans Mono\",monospace}img,svg,video{max-width:100%;height:auto}figure{margin:18px 0;padding:10px;background:#f3f6fb;border-radius:10px}figcaption{font-size:.92em;color:#3b4b66}table{border-collapse:collapse;max-width:100%;width:100%;table-layout:fixed}td,th{border:1px solid #ccd7e8;padding:8px;overflow-wrap:anywhere;vertical-align:top}th{background:#e8effa}details{padding:10px;background:#f3f6fb}blockquote,.note{border-left:4px solid #14a38b;padding:8px 14px;background:#f0faf7}.answer-note{border-left:4px solid #d59a13;padding:10px;background:#fff8e4}</style></head><body><h3>HTTP</h3><p><strong>HTTP (Hypertext Transfer Protocol)</strong> е протокол за обмен на хипертекстова информация между уеб браузър и уеб сървър.</p>\n<p>HTTP определя формата и смисъла на заявките и отговорите. Методът <code>GET</code> служи за получаване на ресурс, а <code>POST</code> често изпраща данни за обработка. Отговорът съдържа статус, заглавни полета и обикновено съдържание.</p><p><strong>Примери за статуси:</strong> <code>200 OK</code> — успешна заявка; <code>404 Not Found</code> — ресурсът не е намерен; <code>500 Internal Server Error</code> — грешка на сървъра.</p><p><strong>HTTPS (Hypertext Transfer Protocol Secure)</strong> защитава HTTP обмена чрез TLS (Transport Layer Security): криптира връзката и позволява проверка на самоличността на сървъра чрез сертификат. Катинарчето не гарантира, че съдържанието на сайта е достоверно.</p><h3>Последователност на зареждането</h3><p>Браузърът изпраща заявка към сървъра, получава ресурсите на страницата и ги визуализира за потребителя.</p><ol><li>Потребителят въвежда адрес или избира връзка.</li><li>При нужда DNS намира IP адреса, съответстващ на името на хоста.</li><li>Браузърът установява връзка, а при HTTPS — и защитена сесия.</li><li>Изпраща HTTP заявка и получава отговор.</li><li>Обработва HTML и заявява необходимите CSS (Cascading Style Sheets), изображения и скриптове.</li><li>Изчислява оформлението и изобразява страницата; скриптовете могат да я променят.</li></ol><p><strong>Пример:</strong> текстът на новината може да се покаже преди голямата снимка. При повторно посещение браузърът може да използва кеширани ресурси, вместо да изтегля всичко отначало.</p><div class=\"note\">Това е опростен модел. Част от ресурсите може вече да са запазени в кеша на браузъра. Една видима страница обикновено изисква повече от една заявка.</div><h3>Как разбираме резултата?</h3><ul><li><code>200 OK</code> — заявката е изпълнена успешно.</li><li><code>404 Not Found</code> — сървърът не намира поискания ресурс.</li><li><code>500 Internal Server Error</code> — при обработката е възникнала грешка на сървъра.</li></ul><p>Грешен адрес може да доведе до 404. При липса на връзка със сървъра браузърът може да покаже собствено съобщение; това не означава, че е получил HTTP отговор 404.</p><figure><img src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/web-design-assets/web.svg\" alt=\"Браузър → Заявка → Отговор\" width=\"800\"><figcaption>Браузър → Заявка → Отговор</figcaption></figure></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "allow_ai_hint": false,
+          "ai_feedback": false,
+          "allow_browser": true
+        }
+      },
+      {
+        "id": "step-009",
+        "step_content": {
+          "type": "information",
+          "title": "Статично и динамично съдържание",
+          "instruction": "<!DOCTYPE html><html lang=\"bg\"><head><meta charset=\"utf-8\"><style>body{font-family:Arial,\"DejaVu Sans\",sans-serif;line-height:1.55;color:#172b4d;margin:0;padding:16px;background:#fff}p,li{max-width:85ch}a{color:#174ea6;text-decoration:underline}h2,h3,h4{color:#174ea6}pre{padding:14px;background:#eef3fa;border-left:4px solid #174ea6;white-space:pre-wrap;overflow-wrap:anywhere}code{font-family:Consolas,\"DejaVu Sans Mono\",monospace}img,svg,video{max-width:100%;height:auto}figure{margin:18px 0;padding:10px;background:#f3f6fb;border-radius:10px}figcaption{font-size:.92em;color:#3b4b66}table{border-collapse:collapse;max-width:100%;width:100%;table-layout:fixed}td,th{border:1px solid #ccd7e8;padding:8px;overflow-wrap:anywhere;vertical-align:top}th{background:#e8effa}details{padding:10px;background:#f3f6fb}blockquote,.note{border-left:4px solid #14a38b;padding:8px 14px;background:#f0faf7}.answer-note{border-left:4px solid #d59a13;padding:10px;background:#fff8e4}</style></head><body><p>При <strong>статичен сайт</strong> сървърът предоставя предварително подготвени файлове. Такива са HTML файловете на тези уроци. Браузърът може да изпълнява JavaScript и да добавя взаимодействие и в статичен сайт.</p><p>При <strong>динамично генериране на съдържание</strong> сървърна програма може да създава отговора според заявката, например да извлича налични книги от база данни. Много сайтове съчетават двата подхода.</p><p>Отварянето на файл с адрес <code>file:///...</code> показва локален документ. То не е равнозначно на получаване на документа от отдалечен уеб сървър чрез HTTPS.</p><figure><img src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/web-design-assets/web.svg\" alt=\"Браузър → Заявка → Отговор\" width=\"800\"><figcaption>Браузър → Заявка → Отговор</figcaption></figure></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "allow_ai_hint": false,
+          "ai_feedback": false,
+          "allow_browser": true
+        }
+      },
+      {
+        "id": "step-010",
+        "step_content": {
+          "type": "information",
+          "title": "Наблюдение в браузъра",
+          "instruction": "<!DOCTYPE html><html lang=\"bg\"><head><meta charset=\"utf-8\"><style>body{font-family:Arial,\"DejaVu Sans\",sans-serif;line-height:1.55;color:#172b4d;margin:0;padding:16px;background:#fff}p,li{max-width:85ch}a{color:#174ea6;text-decoration:underline}h2,h3,h4{color:#174ea6}pre{padding:14px;background:#eef3fa;border-left:4px solid #174ea6;white-space:pre-wrap;overflow-wrap:anywhere}code{font-family:Consolas,\"DejaVu Sans Mono\",monospace}img,svg,video{max-width:100%;height:auto}figure{margin:18px 0;padding:10px;background:#f3f6fb;border-radius:10px}figcaption{font-size:.92em;color:#3b4b66}table{border-collapse:collapse;max-width:100%;width:100%;table-layout:fixed}td,th{border:1px solid #ccd7e8;padding:8px;overflow-wrap:anywhere;vertical-align:top}th{background:#e8effa}details{padding:10px;background:#f3f6fb}blockquote,.note{border-left:4px solid #14a38b;padding:8px 14px;background:#f0faf7}.answer-note{border-left:4px solid #d59a13;padding:10px;background:#fff8e4}</style></head><body><ol><li>Отворете този урок през публичния му HTTPS адрес.</li><li>Отворете инструментите за разработчици от менюто на браузъра или с <kbd>F12</kbd>, когато клавишът е достъпен.</li><li>Изберете раздел <strong>Network / Мрежа</strong> и презаредете страницата.</li><li>Намерете заявката за HTML документа и тази за <code>style.css</code>.</li><li>Запишете адреса, метода и кода за резултата на една заявка. Ако ресурсът идва от кеш, отбележете го.</li></ol><p>Ако инструментите са ограничени на учебния компютър, проследете демонстрацията на учителя и попълнете същите три полета.</p><figure><img src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/web-design-assets/web.svg\" alt=\"Браузър → Заявка → Отговор\" width=\"800\"><figcaption>Браузър → Заявка → Отговор</figcaption></figure></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "allow_ai_hint": false,
+          "ai_feedback": false,
+          "allow_browser": true
+        }
+      },
+      {
+        "id": "step-011",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Наблюдение в браузъра — практика",
+          "instruction": "<!DOCTYPE html><html lang=\"bg\"><head><meta charset=\"utf-8\"><style>body{font-family:Arial,\"DejaVu Sans\",sans-serif;line-height:1.55;color:#172b4d;margin:0;padding:16px;background:#fff}p,li{max-width:85ch}a{color:#174ea6;text-decoration:underline}h2,h3,h4{color:#174ea6}pre{padding:14px;background:#eef3fa;border-left:4px solid #174ea6;white-space:pre-wrap;overflow-wrap:anywhere}code{font-family:Consolas,\"DejaVu Sans Mono\",monospace}img,svg,video{max-width:100%;height:auto}figure{margin:18px 0;padding:10px;background:#f3f6fb;border-radius:10px}figcaption{font-size:.92em;color:#3b4b66}table{border-collapse:collapse;max-width:100%;width:100%;table-layout:fixed}td,th{border:1px solid #ccd7e8;padding:8px;overflow-wrap:anywhere;vertical-align:top}th{background:#e8effa}details{padding:10px;background:#f3f6fb}blockquote,.note{border-left:4px solid #14a38b;padding:8px 14px;background:#f0faf7}.answer-note{border-left:4px solid #d59a13;padding:10px;background:#fff8e4}</style></head><body><strong>Обяснете със свои думи:</strong> кой изпрати заявката, кой върна отговора и кой превърна HTML и CSS във видимата страница?<p class=\"answer-note\">Въведете този резултат направо в полето. Дайте конкретен пример или кратък отчет от проверката. Не е необходим отделен документ за краткия отговор.</p></body></html>",
+          "instruction_format": "html",
+          "reference_answer": "Пример: браузърът изпраща заявката; сървърът предоставя отговора с HTML и ресурсите; браузърът интерпретира структурата и CSS и показва страницата. За изображения и стилове може да има допълнителни заявки. Търсачката не е задължителен участник при отваряне на известен адрес."
+        },
+        "step_rules": {
+          "allow_ai_hint": false,
+          "ai_feedback": false,
+          "allow_browser": true,
+          "automatic_feedback": true
+        }
+      },
+      {
+        "id": "step-012",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Сайтът и страницата едно и също ли са?",
+          "instruction": "<!DOCTYPE html><html lang=\"bg\"><head><meta charset=\"utf-8\"><style>body{font-family:Arial,\"DejaVu Sans\",sans-serif;line-height:1.55;color:#172b4d;margin:0;padding:16px;background:#fff}p,li{max-width:85ch}a{color:#174ea6;text-decoration:underline}h2,h3,h4{color:#174ea6}pre{padding:14px;background:#eef3fa;border-left:4px solid #174ea6;white-space:pre-wrap;overflow-wrap:anywhere}code{font-family:Consolas,\"DejaVu Sans Mono\",monospace}img,svg,video{max-width:100%;height:auto}figure{margin:18px 0;padding:10px;background:#f3f6fb;border-radius:10px}figcaption{font-size:.92em;color:#3b4b66}table{border-collapse:collapse;max-width:100%;width:100%;table-layout:fixed}td,th{border:1px solid #ccd7e8;padding:8px;overflow-wrap:anywhere;vertical-align:top}th{background:#e8effa}details{padding:10px;background:#f3f6fb}blockquote,.note{border-left:4px solid #14a38b;padding:8px 14px;background:#f0faf7}.answer-note{border-left:4px solid #d59a13;padding:10px;background:#fff8e4}</style></head><body><p>Сайтът и страницата едно и също ли са?</p><p>Отговорете със свои думи в 1–3 изречения и добавете кратък пример от обясненото.</p></body></html>",
+          "instruction_format": "html",
+          "reference_answer": "Страницата е отделен документ. Сайтът организира свързани страници и ресурси с общо предназначение.\n\nСамопроверка: сравнението трябва да обяснява причината, а примерът да показва същото правило. Възможни са различни верни формулировки."
+        },
+        "step_rules": {
+          "allow_ai_hint": false,
+          "ai_feedback": false,
+          "allow_browser": true,
+          "automatic_feedback": true
+        }
+      },
+      {
+        "id": "step-013",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Кой показва текста и цветовете на екрана?",
+          "instruction": "<!DOCTYPE html><html lang=\"bg\"><head><meta charset=\"utf-8\"><style>body{font-family:Arial,\"DejaVu Sans\",sans-serif;line-height:1.55;color:#172b4d;margin:0;padding:16px;background:#fff}p,li{max-width:85ch}a{color:#174ea6;text-decoration:underline}h2,h3,h4{color:#174ea6}pre{padding:14px;background:#eef3fa;border-left:4px solid #174ea6;white-space:pre-wrap;overflow-wrap:anywhere}code{font-family:Consolas,\"DejaVu Sans Mono\",monospace}img,svg,video{max-width:100%;height:auto}figure{margin:18px 0;padding:10px;background:#f3f6fb;border-radius:10px}figcaption{font-size:.92em;color:#3b4b66}table{border-collapse:collapse;max-width:100%;width:100%;table-layout:fixed}td,th{border:1px solid #ccd7e8;padding:8px;overflow-wrap:anywhere;vertical-align:top}th{background:#e8effa}details{padding:10px;background:#f3f6fb}blockquote,.note{border-left:4px solid #14a38b;padding:8px 14px;background:#f0faf7}.answer-note{border-left:4px solid #d59a13;padding:10px;background:#fff8e4}</style></head><body><p>Кой показва текста и цветовете на екрана?</p><p>Отговорете със свои думи в 1–3 изречения и добавете кратък пример от обясненото.</p></body></html>",
+          "instruction_format": "html",
+          "reference_answer": "Браузърът обработва получените ресурси и представя страницата.\n\nСамопроверка: сравнението трябва да обяснява причината, а примерът да показва същото правило. Възможни са различни верни формулировки."
+        },
+        "step_rules": {
+          "allow_ai_hint": false,
+          "ai_feedback": false,
+          "allow_browser": true,
+          "automatic_feedback": true
+        }
+      },
+      {
+        "id": "step-014",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Каква е разликата между заявка и отговор?",
+          "instruction": "<!DOCTYPE html><html lang=\"bg\"><head><meta charset=\"utf-8\"><style>body{font-family:Arial,\"DejaVu Sans\",sans-serif;line-height:1.55;color:#172b4d;margin:0;padding:16px;background:#fff}p,li{max-width:85ch}a{color:#174ea6;text-decoration:underline}h2,h3,h4{color:#174ea6}pre{padding:14px;background:#eef3fa;border-left:4px solid #174ea6;white-space:pre-wrap;overflow-wrap:anywhere}code{font-family:Consolas,\"DejaVu Sans Mono\",monospace}img,svg,video{max-width:100%;height:auto}figure{margin:18px 0;padding:10px;background:#f3f6fb;border-radius:10px}figcaption{font-size:.92em;color:#3b4b66}table{border-collapse:collapse;max-width:100%;width:100%;table-layout:fixed}td,th{border:1px solid #ccd7e8;padding:8px;overflow-wrap:anywhere;vertical-align:top}th{background:#e8effa}details{padding:10px;background:#f3f6fb}blockquote,.note{border-left:4px solid #14a38b;padding:8px 14px;background:#f0faf7}.answer-note{border-left:4px solid #d59a13;padding:10px;background:#fff8e4}</style></head><body><p>Каква е разликата между заявка и отговор?</p><p>Отговорете със свои думи в 1–3 изречения и добавете кратък пример от обясненото.</p></body></html>",
+          "instruction_format": "html",
+          "reference_answer": "Заявката е искането на клиента, а отговорът е резултатът, върнат от сървъра.\n\nСамопроверка: сравнението трябва да обяснява причината, а примерът да показва същото правило. Възможни са различни верни формулировки."
+        },
+        "step_rules": {
+          "allow_ai_hint": false,
+          "ai_feedback": false,
+          "allow_browser": true,
+          "automatic_feedback": true
+        }
+      },
+      {
+        "id": "step-015",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Какво означава 404?",
+          "instruction": "<!DOCTYPE html><html lang=\"bg\"><head><meta charset=\"utf-8\"><style>body{font-family:Arial,\"DejaVu Sans\",sans-serif;line-height:1.55;color:#172b4d;margin:0;padding:16px;background:#fff}p,li{max-width:85ch}a{color:#174ea6;text-decoration:underline}h2,h3,h4{color:#174ea6}pre{padding:14px;background:#eef3fa;border-left:4px solid #174ea6;white-space:pre-wrap;overflow-wrap:anywhere}code{font-family:Consolas,\"DejaVu Sans Mono\",monospace}img,svg,video{max-width:100%;height:auto}figure{margin:18px 0;padding:10px;background:#f3f6fb;border-radius:10px}figcaption{font-size:.92em;color:#3b4b66}table{border-collapse:collapse;max-width:100%;width:100%;table-layout:fixed}td,th{border:1px solid #ccd7e8;padding:8px;overflow-wrap:anywhere;vertical-align:top}th{background:#e8effa}details{padding:10px;background:#f3f6fb}blockquote,.note{border-left:4px solid #14a38b;padding:8px 14px;background:#f0faf7}.answer-note{border-left:4px solid #d59a13;padding:10px;background:#fff8e4}</style></head><body><p>Какво означава 404?</p><p>Отговорете със свои думи в 1–3 изречения и добавете кратък пример от обясненото.</p></body></html>",
+          "instruction_format": "html",
+          "reference_answer": "Сървърът е върнал отговор, че не намира поискания ресурс. Проверяваме адреса и пътя.\n\nСамопроверка: сравнението трябва да обяснява причината, а примерът да показва същото правило. Възможни са различни верни формулировки."
+        },
+        "step_rules": {
+          "allow_ai_hint": false,
+          "ai_feedback": false,
+          "allow_browser": true,
+          "automatic_feedback": true
+        }
+      },
+      {
+        "id": "step-016",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Защо една страница може да създаде няколко заявки?",
+          "instruction": "<!DOCTYPE html><html lang=\"bg\"><head><meta charset=\"utf-8\"><style>body{font-family:Arial,\"DejaVu Sans\",sans-serif;line-height:1.55;color:#172b4d;margin:0;padding:16px;background:#fff}p,li{max-width:85ch}a{color:#174ea6;text-decoration:underline}h2,h3,h4{color:#174ea6}pre{padding:14px;background:#eef3fa;border-left:4px solid #174ea6;white-space:pre-wrap;overflow-wrap:anywhere}code{font-family:Consolas,\"DejaVu Sans Mono\",monospace}img,svg,video{max-width:100%;height:auto}figure{margin:18px 0;padding:10px;background:#f3f6fb;border-radius:10px}figcaption{font-size:.92em;color:#3b4b66}table{border-collapse:collapse;max-width:100%;width:100%;table-layout:fixed}td,th{border:1px solid #ccd7e8;padding:8px;overflow-wrap:anywhere;vertical-align:top}th{background:#e8effa}details{padding:10px;background:#f3f6fb}blockquote,.note{border-left:4px solid #14a38b;padding:8px 14px;background:#f0faf7}.answer-note{border-left:4px solid #d59a13;padding:10px;background:#fff8e4}</style></head><body><p>Защо една страница може да създаде няколко заявки?</p><p>Отговорете със свои думи в 1–3 изречения и добавете кратък пример от обясненото.</p></body></html>",
+          "instruction_format": "html",
+          "reference_answer": "HTML документът може да използва отделни CSS файлове, изображения и други ресурси, които браузърът също трябва да получи.\n\nСамопроверка: сравнението трябва да обяснява причината, а примерът да показва същото правило. Възможни са различни верни формулировки."
+        },
+        "step_rules": {
+          "allow_ai_hint": false,
+          "ai_feedback": false,
+          "allow_browser": true,
+          "automatic_feedback": true
+        }
+      },
+      {
+        "id": "step-017",
+        "step_content": {
+          "type": "information",
+          "title": "Материали за справка",
+          "instruction": "<!DOCTYPE html><html lang=\"bg\"><head><meta charset=\"utf-8\"><style>body{font-family:Arial,\"DejaVu Sans\",sans-serif;line-height:1.55;color:#172b4d;margin:0;padding:16px;background:#fff}p,li{max-width:85ch}a{color:#174ea6;text-decoration:underline}h2,h3,h4{color:#174ea6}pre{padding:14px;background:#eef3fa;border-left:4px solid #174ea6;white-space:pre-wrap;overflow-wrap:anywhere}code{font-family:Consolas,\"DejaVu Sans Mono\",monospace}img,svg,video{max-width:100%;height:auto}figure{margin:18px 0;padding:10px;background:#f3f6fb;border-radius:10px}figcaption{font-size:.92em;color:#3b4b66}table{border-collapse:collapse;max-width:100%;width:100%;table-layout:fixed}td,th{border:1px solid #ccd7e8;padding:8px;overflow-wrap:anywhere;vertical-align:top}th{background:#e8effa}details{padding:10px;background:#f3f6fb}blockquote,.note{border-left:4px solid #14a38b;padding:8px 14px;background:#f0faf7}.answer-note{border-left:4px solid #d59a13;padding:10px;background:#fff8e4}</style></head><body><p>Уеб страница, уеб сайт и клиент–сървър — учебник.</p><p>Проверено по <a href=\"https://developer.mozilla.org/en-US/docs/Learn_web_development/Getting_started/Web_standards/How_the_web_works\">MDN — How the web works</a> (на английски).</p><figure><img src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/web-design-assets/web.svg\" alt=\"Браузър → Заявка → Отговор\" width=\"800\"><figcaption>Браузър → Заявка → Отговор</figcaption></figure></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "allow_ai_hint": false,
+          "ai_feedback": false,
+          "allow_browser": true
+        }
+      },
+      {
+        "id": "step-018",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Резултат от практическата работа",
+          "instruction": "<!DOCTYPE html><html lang=\"bg\"><head><meta charset=\"utf-8\"><style>body{font-family:Arial,\"DejaVu Sans\",sans-serif;line-height:1.55;color:#172b4d;margin:0;padding:16px;background:#fff}p,li{max-width:85ch}a{color:#174ea6;text-decoration:underline}h2,h3,h4{color:#174ea6}pre{padding:14px;background:#eef3fa;border-left:4px solid #174ea6;white-space:pre-wrap;overflow-wrap:anywhere}code{font-family:Consolas,\"DejaVu Sans Mono\",monospace}img,svg,video{max-width:100%;height:auto}figure{margin:18px 0;padding:10px;background:#f3f6fb;border-radius:10px}figcaption{font-size:.92em;color:#3b4b66}table{border-collapse:collapse;max-width:100%;width:100%;table-layout:fixed}td,th{border:1px solid #ccd7e8;padding:8px;overflow-wrap:anywhere;vertical-align:top}th{background:#e8effa}details{padding:10px;background:#f3f6fb}blockquote,.note{border-left:4px solid #14a38b;padding:8px 14px;background:#f0faf7}.answer-note{border-left:4px solid #d59a13;padding:10px;background:#fff8e4}</style></head><body><p><strong>Проследи отварянето на страница от „Кандидат-шофьори“.</strong></p><p><strong>Критерий:</strong> Различи действията на браузъра и сървъра.</p><p>Въведете решението направо в полето за отговор. Подредете свързаните части с кратки надписи и завършете с конкретен резултат от проверката. За създадена страница може да посочите и учебния адрес; не включвайте пароли или лични данни.</p><p>Ориентир за обема: 5–10 кратки реда плюс необходимия код или таблица. Различни решения са допустими, ако покриват критерия.</p></body></html>",
+          "instruction_format": "html",
+          "reference_answer": "Пример: браузърът заявява началния HTML, сървърът връща отговор, след което могат да последват заявки за CSS и изображения. Браузърът изобразява резултата. Натискане на бутон може да промени вече заредена страница без нова заявка. Разграничи локално отваряне на файл от получаване чрез HTTPS."
+        },
+        "step_rules": {
+          "allow_ai_hint": false,
+          "ai_feedback": false,
+          "allow_browser": true,
+          "automatic_feedback": true
+        }
+      },
+      {
+        "id": "step-019",
+        "step_content": {
+          "type": "information",
+          "title": "Запомнете",
+          "instruction": "<!DOCTYPE html><html lang=\"bg\"><head><meta charset=\"utf-8\"><style>body{font-family:Arial,\"DejaVu Sans\",sans-serif;line-height:1.55;color:#172b4d;margin:0;padding:16px;background:#fff}p,li{max-width:85ch}a{color:#174ea6;text-decoration:underline}h2,h3,h4{color:#174ea6}pre{padding:14px;background:#eef3fa;border-left:4px solid #174ea6;white-space:pre-wrap;overflow-wrap:anywhere}code{font-family:Consolas,\"DejaVu Sans Mono\",monospace}img,svg,video{max-width:100%;height:auto}figure{margin:18px 0;padding:10px;background:#f3f6fb;border-radius:10px}figcaption{font-size:.92em;color:#3b4b66}table{border-collapse:collapse;max-width:100%;width:100%;table-layout:fixed}td,th{border:1px solid #ccd7e8;padding:8px;overflow-wrap:anywhere;vertical-align:top}th{background:#e8effa}details{padding:10px;background:#f3f6fb}blockquote,.note{border-left:4px solid #14a38b;padding:8px 14px;background:#f0faf7}.answer-note{border-left:4px solid #d59a13;padding:10px;background:#fff8e4}</style></head><body><ul><li>Уеб страница е отделен документ, а сайтът обединява свързани страници.</li><li>Браузърът показва получените ресурси.</li><li>Сървърът ги предоставя в отговор на заявка.</li></ul><figure><img src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/web-design-assets/web.svg\" alt=\"Браузър → Заявка → Отговор\" width=\"800\"><figcaption>Браузър → Заявка → Отговор</figcaption></figure></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "allow_ai_hint": false,
+          "ai_feedback": false,
+          "allow_browser": true
+        }
+      }
+    ]
+  },
+  "mission_rules": {
+    "allow_back_navigation": true,
+    "show_progress_panel": true
+  }
+}

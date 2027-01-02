@@ -1,0 +1,349 @@
+{
+  "mission_version": 4,
+  "mission_id": "b82a4e7f-179c-4d7f-85ac-37d46e6ff8a4",
+  "next_mission_id": "04373fde-5664-4c33-b115-22f1153978ba",
+  "mission_content": {
+    "title": "Системи за управление на уеб съдържание",
+    "description": "Понятия, проверими примери и практическа работа по темата.",
+    "class_name": "11 а",
+    "subject": "Уеб дизайн - СПП",
+    "category": "Стандартен урок",
+    "lesson": "Системи за управление на уеб съдържание",
+    "content_format": "html",
+    "steps": [
+      {
+        "id": "step-001",
+        "step_content": {
+          "type": "information",
+          "title": "За какво е този урок?",
+          "instruction": "<!DOCTYPE html><html lang=\"bg\"><head><meta charset=\"utf-8\"><style>body{font-family:Arial,\"DejaVu Sans\",sans-serif;line-height:1.55;color:#172b4d;margin:0;padding:16px;background:#fff}p,li{max-width:85ch}a{color:#174ea6;text-decoration:underline}h2,h3,h4{color:#174ea6}pre{padding:14px;background:#eef3fa;border-left:4px solid #174ea6;white-space:pre-wrap;overflow-wrap:anywhere}code{font-family:Consolas,\"DejaVu Sans Mono\",monospace}img,svg,video{max-width:100%;height:auto}figure{margin:18px 0;padding:10px;background:#f3f6fb;border-radius:10px}figcaption{font-size:.92em;color:#3b4b66}table{border-collapse:collapse;max-width:100%;width:100%;table-layout:fixed}td,th{border:1px solid #ccd7e8;padding:8px;overflow-wrap:anywhere;vertical-align:top}th{background:#e8effa}details{padding:10px;background:#f3f6fb}blockquote,.note{border-left:4px solid #14a38b;padding:8px 14px;background:#f0faf7}.answer-note{border-left:4px solid #d59a13;padding:10px;background:#fff8e4}</style></head><body><p>Темата обхваща предназначение и компоненти на CMS (Content Management System).</p><figure><img src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/web-design-assets/web-design-spp/30-content-management-systems.svg\" alt=\"Съдържание → Редакция и преглед → Проверен сайт\" width=\"800\"><figcaption>Съдържание → Редакция и преглед → Проверен сайт</figcaption></figure><p><a href=\"https://wordpress.com/\">WordPress.com</a> и собствена WordPress инсталация. Страници, публикации и съхранение на съдържанието.</p></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "allow_ai_hint": false,
+          "ai_feedback": false,
+          "allow_browser": true
+        }
+      },
+      {
+        "id": "step-002",
+        "step_content": {
+          "type": "information",
+          "title": "Кратка опора за работата",
+          "instruction": "<!DOCTYPE html><html lang=\"bg\"><head><meta charset=\"utf-8\"><style>body{font-family:Arial,\"DejaVu Sans\",sans-serif;line-height:1.55;color:#172b4d;margin:0;padding:16px;background:#fff}p,li{max-width:85ch}a{color:#174ea6;text-decoration:underline}h2,h3,h4{color:#174ea6}pre{padding:14px;background:#eef3fa;border-left:4px solid #174ea6;white-space:pre-wrap;overflow-wrap:anywhere}code{font-family:Consolas,\"DejaVu Sans Mono\",monospace}img,svg,video{max-width:100%;height:auto}figure{margin:18px 0;padding:10px;background:#f3f6fb;border-radius:10px}figcaption{font-size:.92em;color:#3b4b66}table{border-collapse:collapse;max-width:100%;width:100%;table-layout:fixed}td,th{border:1px solid #ccd7e8;padding:8px;overflow-wrap:anywhere;vertical-align:top}th{background:#e8effa}details{padding:10px;background:#f3f6fb}blockquote,.note{border-left:4px solid #14a38b;padding:8px 14px;background:#f0faf7}.answer-note{border-left:4px solid #d59a13;padding:10px;background:#fff8e4}</style></head><body><p>CMS (Content Management System) е система за управление на съдържание. Страницата съдържа относително постоянна информация, а публикацията е част от поток новини. Темата определя оформлението; разширението добавя възможности. <a href=\"https://wordpress.com/\">WordPress.com</a> е управлявана услуга; собствена WordPress инсталация изисква отделна организация на поддръжката.</p><details class=\"contents\"><summary>Теми в урока</summary><ol><li><a href=\"https://martin-lift.github.io/108/Web%20design%20-%20SPP/30-Content-Management-Systems.html#topic-1\">Същност, предназначение и архитектура на CMS</a></li><li><a href=\"https://martin-lift.github.io/108/Web%20design%20-%20SPP/30-Content-Management-Systems.html#topic-2\">Възможности на CMS</a></li><li><a href=\"https://martin-lift.github.io/108/Web%20design%20-%20SPP/30-Content-Management-Systems.html#topic-3\">Критерии за избор на CMS</a></li><li><a href=\"https://martin-lift.github.io/108/Web%20design%20-%20SPP/30-Content-Management-Systems.html#topic-4\">Основни компоненти на CMS</a></li><li><a href=\"https://martin-lift.github.io/108/Web%20design%20-%20SPP/30-Content-Management-Systems.html#topic-5\">Съхранение в база данни</a></li><li><a href=\"https://martin-lift.github.io/108/Web%20design%20-%20SPP/30-Content-Management-Systems.html#topic-6\">Популярни системи за управление на уеб съдържание:</a></li><li><a href=\"https://martin-lift.github.io/108/Web%20design%20-%20SPP/30-Content-Management-Systems.html#topic-7\">Обновяване на WordPress</a></li><li><a href=\"https://martin-lift.github.io/108/Web%20design%20-%20SPP/30-Content-Management-Systems.html#topic-8\">WordPress като услуга и собствена инсталация</a></li><li><a href=\"https://martin-lift.github.io/108/Web%20design%20-%20SPP/30-Content-Management-Systems.html#topic-9\">Производителност на CMS</a></li><li><a href=\"https://martin-lift.github.io/108/Web%20design%20-%20SPP/30-Content-Management-Systems.html#topic-10\">Трислойна архитектура на система за управление на уеб съдържание</a></li><li><a href=\"https://martin-lift.github.io/108/Web%20design%20-%20SPP/30-Content-Management-Systems.html#topic-11\">Обработка на заявка в три слоя</a></li><li><a href=\"https://martin-lift.github.io/108/Web%20design%20-%20SPP/30-Content-Management-Systems.html#topic-12\">Въпроси и задачи</a></li><li><a href=\"https://martin-lift.github.io/108/Web%20design%20-%20SPP/30-Content-Management-Systems.html#topic-13\">Как да разбираме архитектурата</a></li><li><a href=\"https://martin-lift.github.io/108/Web%20design%20-%20SPP/30-Content-Management-Systems.html#topic-14\">Основни понятия</a></li><li><a href=\"https://martin-lift.github.io/108/Web%20design%20-%20SPP/30-Content-Management-Systems.html#topic-15\">Онлайн инструменти и полезни връзки</a></li></ol></details>\n<p><strong>Пример:</strong> Например „Контакти“ е постоянна страница, а „Начало на нов курс“ е новинарска публикация. Темата определя общия вид на сайта. Разширение може да добави нова възможност. Преди публикуване се използва преглед и се проверява менюто. Поддръжката зависи и от това дали услугата е управлявана или самостоятелна инсталация.</p><figure><img src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/web-design-assets/cms.svg\" alt=\"Съдържание → Редакция и преглед → Проверен сайт\" width=\"800\"><figcaption>Съдържание → Редакция и преглед → Проверен сайт</figcaption></figure></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "allow_ai_hint": false,
+          "ai_feedback": false,
+          "allow_browser": true
+        }
+      },
+      {
+        "id": "step-003",
+        "step_content": {
+          "type": "multiple_choice",
+          "title": "Проверка на понятията",
+          "instruction": "<!DOCTYPE html><html lang=\"bg\"><head><meta charset=\"utf-8\"><style>body{font-family:Arial,\"DejaVu Sans\",sans-serif;line-height:1.55;color:#172b4d;margin:0;padding:16px;background:#fff}p,li{max-width:85ch}a{color:#174ea6;text-decoration:underline}h2,h3,h4{color:#174ea6}pre{padding:14px;background:#eef3fa;border-left:4px solid #174ea6;white-space:pre-wrap;overflow-wrap:anywhere}code{font-family:Consolas,\"DejaVu Sans Mono\",monospace}img,svg,video{max-width:100%;height:auto}figure{margin:18px 0;padding:10px;background:#f3f6fb;border-radius:10px}figcaption{font-size:.92em;color:#3b4b66}table{border-collapse:collapse;max-width:100%;width:100%;table-layout:fixed}td,th{border:1px solid #ccd7e8;padding:8px;overflow-wrap:anywhere;vertical-align:top}th{background:#e8effa}details{padding:10px;background:#f3f6fb}blockquote,.note{border-left:4px solid #14a38b;padding:8px 14px;background:#f0faf7}.answer-note{border-left:4px solid #d59a13;padding:10px;background:#fff8e4}</style></head><body><p>Кои разграничения при CMS са правилни?</p><p>Отбележете всички верни твърдения.</p></body></html>",
+          "instruction_format": "html",
+          "options": [
+            {
+              "id": "answer-1",
+              "text": "Постоянната информация обичайно се подрежда в страници."
+            },
+            {
+              "id": "answer-2",
+              "text": "Публикациите могат да образуват поток новини."
+            },
+            {
+              "id": "answer-3",
+              "text": "Темата определя оформлението."
+            },
+            {
+              "id": "answer-4",
+              "text": "Разширението е задължително новинарска статия."
+            },
+            {
+              "id": "answer-5",
+              "text": "Управлявана услуга и собствена инсталация изискват напълно еднаква организация на поддръжката."
+            },
+            {
+              "id": "answer-6",
+              "text": "Прегледът на чернова автоматично я публикува за всички."
+            }
+          ],
+          "correct_option_ids": [
+            "answer-1",
+            "answer-2",
+            "answer-3"
+          ],
+          "feedback": "Страници и публикации имат различно предназначение. Темата определя оформлението, разширенията добавят възможности. Прегледът не е публикуване. Отговорностите за поддръжка зависят от използваната услуга."
+        },
+        "step_rules": {
+          "allow_ai_hint": false,
+          "ai_feedback": false,
+          "allow_browser": true,
+          "automatic_feedback": true
+        }
+      },
+      {
+        "id": "step-004",
+        "step_content": {
+          "type": "information",
+          "title": "Същност, предназначение и архитектура на CMS",
+          "instruction": "<!DOCTYPE html><html lang=\"bg\"><head><meta charset=\"utf-8\"><style>body{font-family:Arial,\"DejaVu Sans\",sans-serif;line-height:1.55;color:#172b4d;margin:0;padding:16px;background:#fff}p,li{max-width:85ch}a{color:#174ea6;text-decoration:underline}h2,h3,h4{color:#174ea6}pre{padding:14px;background:#eef3fa;border-left:4px solid #174ea6;white-space:pre-wrap;overflow-wrap:anywhere}code{font-family:Consolas,\"DejaVu Sans Mono\",monospace}img,svg,video{max-width:100%;height:auto}figure{margin:18px 0;padding:10px;background:#f3f6fb;border-radius:10px}figcaption{font-size:.92em;color:#3b4b66}table{border-collapse:collapse;max-width:100%;width:100%;table-layout:fixed}td,th{border:1px solid #ccd7e8;padding:8px;overflow-wrap:anywhere;vertical-align:top}th{background:#e8effa}details{padding:10px;background:#f3f6fb}blockquote,.note{border-left:4px solid #14a38b;padding:8px 14px;background:#f0faf7}.answer-note{border-left:4px solid #d59a13;padding:10px;background:#fff8e4}</style></head><body>\n<p><strong>Система за управление на уеб съдържанието (CMS)</strong> (англ. <em>Content Management System – CMS</em>) е вид софтуер, който позволява създаване, публикуване и редактиране на уеб сайт. Целта на такива системи е да улеснят изграждането на динамичен уеб сайт с възможности за лесна промяна в съдържанието му по всяко време не само от програмисти, уеб дизайнери, а и от хора без специализирани технически знания. Тази технология цели да се намали максимално нуждата от ръчно писане на код. Това позволява на ползвателите на системите да се съсредоточат върху създаването и редактирането на самото съдържание, а не върху използваните технологии. Системите за управление на съдържанието се използват за съхраняване, контролиране и публикуване на новини и съобщения, упътвания, рекламни материали и др.</p><figure><img alt=\"Динамичен сайт със сървърно приложение и база данни\" decoding=\"async\" loading=\"lazy\" src=\"https://developer.mozilla.org/en-US/docs/Learn_web_development/Extensions/Server-side/First_steps/Client-Server_overview/web_application_with_html_and_steps.png\"><figcaption>Проследете заявката от браузъра до приложението и базата данни, а след това обратно. Така разграничавате интерфейса, обработката и съхранението. <a href=\"https://developer.mozilla.org/en-US/docs/Learn_web_development/Extensions/Server-side/First_steps/Client-Server_overview\" rel=\"noopener noreferrer\" target=\"_blank\">Източник: MDN</a>.</figcaption></figure>\n</body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "allow_ai_hint": false,
+          "ai_feedback": false,
+          "allow_browser": true
+        }
+      },
+      {
+        "id": "step-005",
+        "step_content": {
+          "type": "information",
+          "title": "Възможности на CMS",
+          "instruction": "<!DOCTYPE html><html lang=\"bg\"><head><meta charset=\"utf-8\"><style>body{font-family:Arial,\"DejaVu Sans\",sans-serif;line-height:1.55;color:#172b4d;margin:0;padding:16px;background:#fff}p,li{max-width:85ch}a{color:#174ea6;text-decoration:underline}h2,h3,h4{color:#174ea6}pre{padding:14px;background:#eef3fa;border-left:4px solid #174ea6;white-space:pre-wrap;overflow-wrap:anywhere}code{font-family:Consolas,\"DejaVu Sans Mono\",monospace}img,svg,video{max-width:100%;height:auto}figure{margin:18px 0;padding:10px;background:#f3f6fb;border-radius:10px}figcaption{font-size:.92em;color:#3b4b66}table{border-collapse:collapse;max-width:100%;width:100%;table-layout:fixed}td,th{border:1px solid #ccd7e8;padding:8px;overflow-wrap:anywhere;vertical-align:top}th{background:#e8effa}details{padding:10px;background:#f3f6fb}blockquote,.note{border-left:4px solid #14a38b;padding:8px 14px;background:#f0faf7}.answer-note{border-left:4px solid #d59a13;padding:10px;background:#fff8e4}</style></head><body><p>Основните характеристики на една завършена система за управление на уеб съдържанието са:</p>\n<ul>\n<li>Лесно и бързо публикуване на документи и материали.</li>\n<li>Идентификация на потребителите и разпределянето им в групи с различни права за достъп.</li>\n<li>Възможността да се дава определено ниво на достъп до категории от съдържанието или до отделни документи в него.</li>\n<li>Съхранение онлайн на всякакви видове материали (изображения, видео, документи, програми и др.).</li>\n</ul>\n<figure><img src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/web-design-assets/cms.svg\" alt=\"Съдържание → Редакция и преглед → Проверен сайт\" width=\"800\"><figcaption>Съдържание → Редакция и преглед → Проверен сайт</figcaption></figure></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "allow_ai_hint": false,
+          "ai_feedback": false,
+          "allow_browser": true
+        }
+      },
+      {
+        "id": "step-006",
+        "step_content": {
+          "type": "information",
+          "title": "Критерии за избор на CMS",
+          "instruction": "<!DOCTYPE html><html lang=\"bg\"><head><meta charset=\"utf-8\"><style>body{font-family:Arial,\"DejaVu Sans\",sans-serif;line-height:1.55;color:#172b4d;margin:0;padding:16px;background:#fff}p,li{max-width:85ch}a{color:#174ea6;text-decoration:underline}h2,h3,h4{color:#174ea6}pre{padding:14px;background:#eef3fa;border-left:4px solid #174ea6;white-space:pre-wrap;overflow-wrap:anywhere}code{font-family:Consolas,\"DejaVu Sans Mono\",monospace}img,svg,video{max-width:100%;height:auto}figure{margin:18px 0;padding:10px;background:#f3f6fb;border-radius:10px}figcaption{font-size:.92em;color:#3b4b66}table{border-collapse:collapse;max-width:100%;width:100%;table-layout:fixed}td,th{border:1px solid #ccd7e8;padding:8px;overflow-wrap:anywhere;vertical-align:top}th{background:#e8effa}details{padding:10px;background:#f3f6fb}blockquote,.note{border-left:4px solid #14a38b;padding:8px 14px;background:#f0faf7}.answer-note{border-left:4px solid #d59a13;padding:10px;background:#fff8e4}</style></head><body><p>При избора на CMS за изграждане на даден уеб сайт трябва да се обърне внимание на няколко важни фактора:</p>\n<ul>\n<li>Брой на лицата, използващи системата.</li>\n<li>Сложност на дизайна – ако всичките страници използват подобно оформление, тогава системата за управление на съдържанието може много по-лесно да бъде внедрена.</li>\n<li>SEO (Search Engine Optimization) оптимизация – CMS трябва да дава възможност за лесно оптимизиране на сайта</li>\n</ul>\n<figure><img src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/web-design-assets/cms.svg\" alt=\"Съдържание → Редакция и преглед → Проверен сайт\" width=\"800\"><figcaption>Съдържание → Редакция и преглед → Проверен сайт</figcaption></figure></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "allow_ai_hint": false,
+          "ai_feedback": false,
+          "allow_browser": true
+        }
+      },
+      {
+        "id": "step-007",
+        "step_content": {
+          "type": "information",
+          "title": "Основни компоненти на CMS",
+          "instruction": "<!DOCTYPE html><html lang=\"bg\"><head><meta charset=\"utf-8\"><style>body{font-family:Arial,\"DejaVu Sans\",sans-serif;line-height:1.55;color:#172b4d;margin:0;padding:16px;background:#fff}p,li{max-width:85ch}a{color:#174ea6;text-decoration:underline}h2,h3,h4{color:#174ea6}pre{padding:14px;background:#eef3fa;border-left:4px solid #174ea6;white-space:pre-wrap;overflow-wrap:anywhere}code{font-family:Consolas,\"DejaVu Sans Mono\",monospace}img,svg,video{max-width:100%;height:auto}figure{margin:18px 0;padding:10px;background:#f3f6fb;border-radius:10px}figcaption{font-size:.92em;color:#3b4b66}table{border-collapse:collapse;max-width:100%;width:100%;table-layout:fixed}td,th{border:1px solid #ccd7e8;padding:8px;overflow-wrap:anywhere;vertical-align:top}th{background:#e8effa}details{padding:10px;background:#f3f6fb}blockquote,.note{border-left:4px solid #14a38b;padding:8px 14px;background:#f0faf7}.answer-note{border-left:4px solid #d59a13;padding:10px;background:#fff8e4}</style></head><body><p>Функционалността на системата за управление на съдържанието може да се раздели на следните основни компоненти:</p>\n<ul>\n<li><strong>Създаване на съдържание</strong> – нови страници или обновяване на съдържание без необходимост да се владее HTML (HyperText Markup Language) код.</li>\n<li><strong>Управление на съдържание.</strong> След като една страница бъде създадена, тя се съхранява в хранилище на системата за управление на съдържанието.</li>\n<li><strong>Публикуване.</strong> Когато съдържанието е вече в завършен вид в хранилището, то може да бъде публикувано в интернет. Системите за управление на съдържанието притежават и използват мощни средства за публикуване, които позволяват предварително дефинираните външен вид и подредба на сайта да бъдат автоматично приложени върху новото съдържание по време на публикуването му. Тя изцяло автоматизира процеса на публикуване на съдържанието.</li>\n</ul>\n<figure><img src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/web-design-assets/cms.svg\" alt=\"Съдържание → Редакция и преглед → Проверен сайт\" width=\"800\"><figcaption>Съдържание → Редакция и преглед → Проверен сайт</figcaption></figure></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "allow_ai_hint": false,
+          "ai_feedback": false,
+          "allow_browser": true
+        }
+      },
+      {
+        "id": "step-008",
+        "step_content": {
+          "type": "information",
+          "title": "Съхранение в база данни",
+          "instruction": "<!DOCTYPE html><html lang=\"bg\"><head><meta charset=\"utf-8\"><style>body{font-family:Arial,\"DejaVu Sans\",sans-serif;line-height:1.55;color:#172b4d;margin:0;padding:16px;background:#fff}p,li{max-width:85ch}a{color:#174ea6;text-decoration:underline}h2,h3,h4{color:#174ea6}pre{padding:14px;background:#eef3fa;border-left:4px solid #174ea6;white-space:pre-wrap;overflow-wrap:anywhere}code{font-family:Consolas,\"DejaVu Sans Mono\",monospace}img,svg,video{max-width:100%;height:auto}figure{margin:18px 0;padding:10px;background:#f3f6fb;border-radius:10px}figcaption{font-size:.92em;color:#3b4b66}table{border-collapse:collapse;max-width:100%;width:100%;table-layout:fixed}td,th{border:1px solid #ccd7e8;padding:8px;overflow-wrap:anywhere;vertical-align:top}th{background:#e8effa}details{padding:10px;background:#f3f6fb}blockquote,.note{border-left:4px solid #14a38b;padding:8px 14px;background:#f0faf7}.answer-note{border-left:4px solid #d59a13;padding:10px;background:#fff8e4}</style></head><body><p>Съдържанието и цялата информация в CMS обикновено се съхраняват в базирана на сървър система за управление на бази данни (СУБД). Данните, съхранявани в СУБД, се извличат и преобразуват в html страници или други документи. След това страниците, контролирани и публикувани от системата за управление на съдържанието, могат да бъдат видени от посетителите на сайта.</p>\n<figure><img src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/web-design-assets/cms.svg\" alt=\"Съдържание → Редакция и преглед → Проверен сайт\" width=\"800\"><figcaption>Съдържание → Редакция и преглед → Проверен сайт</figcaption></figure></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "allow_ai_hint": false,
+          "ai_feedback": false,
+          "allow_browser": true
+        }
+      },
+      {
+        "id": "step-009",
+        "step_content": {
+          "type": "information",
+          "title": "Популярни системи за управление на уеб съдържание:",
+          "instruction": "<!DOCTYPE html><html lang=\"bg\"><head><meta charset=\"utf-8\"><style>body{font-family:Arial,\"DejaVu Sans\",sans-serif;line-height:1.55;color:#172b4d;margin:0;padding:16px;background:#fff}p,li{max-width:85ch}a{color:#174ea6;text-decoration:underline}h2,h3,h4{color:#174ea6}pre{padding:14px;background:#eef3fa;border-left:4px solid #174ea6;white-space:pre-wrap;overflow-wrap:anywhere}code{font-family:Consolas,\"DejaVu Sans Mono\",monospace}img,svg,video{max-width:100%;height:auto}figure{margin:18px 0;padding:10px;background:#f3f6fb;border-radius:10px}figcaption{font-size:.92em;color:#3b4b66}table{border-collapse:collapse;max-width:100%;width:100%;table-layout:fixed}td,th{border:1px solid #ccd7e8;padding:8px;overflow-wrap:anywhere;vertical-align:top}th{background:#e8effa}details{padding:10px;background:#f3f6fb}blockquote,.note{border-left:4px solid #14a38b;padding:8px 14px;background:#f0faf7}.answer-note{border-left:4px solid #d59a13;padding:10px;background:#fff8e4}</style></head><body>\n<ul>\n<li><strong>Wordpress</strong> е сред най-известните системи за създаване на сайтове. Тя е безплатна компютърна програма с отворен код, написана на езика PHP и използваща система за управление на база данни MySQL.</li>\n</ul>\n<figure><img src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/web-design-assets/cms.svg\" alt=\"Съдържание → Редакция и преглед → Проверен сайт\" width=\"800\"><figcaption>Съдържание → Редакция и преглед → Проверен сайт</figcaption></figure></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "allow_ai_hint": false,
+          "ai_feedback": false,
+          "allow_browser": true
+        }
+      },
+      {
+        "id": "step-010",
+        "step_content": {
+          "type": "information",
+          "title": "Обновяване на WordPress",
+          "instruction": "<!DOCTYPE html><html lang=\"bg\"><head><meta charset=\"utf-8\"><style>body{font-family:Arial,\"DejaVu Sans\",sans-serif;line-height:1.55;color:#172b4d;margin:0;padding:16px;background:#fff}p,li{max-width:85ch}a{color:#174ea6;text-decoration:underline}h2,h3,h4{color:#174ea6}pre{padding:14px;background:#eef3fa;border-left:4px solid #174ea6;white-space:pre-wrap;overflow-wrap:anywhere}code{font-family:Consolas,\"DejaVu Sans Mono\",monospace}img,svg,video{max-width:100%;height:auto}figure{margin:18px 0;padding:10px;background:#f3f6fb;border-radius:10px}figcaption{font-size:.92em;color:#3b4b66}table{border-collapse:collapse;max-width:100%;width:100%;table-layout:fixed}td,th{border:1px solid #ccd7e8;padding:8px;overflow-wrap:anywhere;vertical-align:top}th{background:#e8effa}details{padding:10px;background:#f3f6fb}blockquote,.note{border-left:4px solid #14a38b;padding:8px 14px;background:#f0faf7}.answer-note{border-left:4px solid #d59a13;padding:10px;background:#fff8e4}</style></head><body><p>В разработката и поддръжката на системата WordPress се включват много програмисти доброволци и тя непрекъснато се обновява. Поради тази причина е възможно част от пояснителните изображения в темата да не отговарят на реалната визия към момента на изучаване на темата.</p>\n<figure><img src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/web-design-assets/cms.svg\" alt=\"Съдържание → Редакция и преглед → Проверен сайт\" width=\"800\"><figcaption>Съдържание → Редакция и преглед → Проверен сайт</figcaption></figure></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "allow_ai_hint": false,
+          "ai_feedback": false,
+          "allow_browser": true
+        }
+      },
+      {
+        "id": "step-011",
+        "step_content": {
+          "type": "information",
+          "title": "WordPress като услуга и собствена инсталация",
+          "instruction": "<!DOCTYPE html><html lang=\"bg\"><head><meta charset=\"utf-8\"><style>body{font-family:Arial,\"DejaVu Sans\",sans-serif;line-height:1.55;color:#172b4d;margin:0;padding:16px;background:#fff}p,li{max-width:85ch}a{color:#174ea6;text-decoration:underline}h2,h3,h4{color:#174ea6}pre{padding:14px;background:#eef3fa;border-left:4px solid #174ea6;white-space:pre-wrap;overflow-wrap:anywhere}code{font-family:Consolas,\"DejaVu Sans Mono\",monospace}img,svg,video{max-width:100%;height:auto}figure{margin:18px 0;padding:10px;background:#f3f6fb;border-radius:10px}figcaption{font-size:.92em;color:#3b4b66}table{border-collapse:collapse;max-width:100%;width:100%;table-layout:fixed}td,th{border:1px solid #ccd7e8;padding:8px;overflow-wrap:anywhere;vertical-align:top}th{background:#e8effa}details{padding:10px;background:#f3f6fb}blockquote,.note{border-left:4px solid #14a38b;padding:8px 14px;background:#f0faf7}.answer-note{border-left:4px solid #d59a13;padding:10px;background:#fff8e4}</style></head><body><p>Системата може да се ползва по два начина: в сайта <strong>bg.wordpress.org</strong> в интернет или да се инсталира на собствен компютър, който да изпълнява функциите на сървър. Основните предимствата на Wordpress са бързата и лесна инсталация, преведен е на български език, предлага лесен административен панел, голям набор от безплатни теми (themes) и плъгини (plugins).</p>\n<figure><img src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/web-design-assets/cms.svg\" alt=\"Съдържание → Редакция и преглед → Проверен сайт\" width=\"800\"><figcaption>Съдържание → Редакция и преглед → Проверен сайт</figcaption></figure></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "allow_ai_hint": false,
+          "ai_feedback": false,
+          "allow_browser": true
+        }
+      },
+      {
+        "id": "step-012",
+        "step_content": {
+          "type": "information",
+          "title": "Производителност на CMS",
+          "instruction": "<!DOCTYPE html><html lang=\"bg\"><head><meta charset=\"utf-8\"><style>body{font-family:Arial,\"DejaVu Sans\",sans-serif;line-height:1.55;color:#172b4d;margin:0;padding:16px;background:#fff}p,li{max-width:85ch}a{color:#174ea6;text-decoration:underline}h2,h3,h4{color:#174ea6}pre{padding:14px;background:#eef3fa;border-left:4px solid #174ea6;white-space:pre-wrap;overflow-wrap:anywhere}code{font-family:Consolas,\"DejaVu Sans Mono\",monospace}img,svg,video{max-width:100%;height:auto}figure{margin:18px 0;padding:10px;background:#f3f6fb;border-radius:10px}figcaption{font-size:.92em;color:#3b4b66}table{border-collapse:collapse;max-width:100%;width:100%;table-layout:fixed}td,th{border:1px solid #ccd7e8;padding:8px;overflow-wrap:anywhere;vertical-align:top}th{background:#e8effa}details{padding:10px;background:#f3f6fb}blockquote,.note{border-left:4px solid #14a38b;padding:8px 14px;background:#f0faf7}.answer-note{border-left:4px solid #d59a13;padding:10px;background:#fff8e4}</style></head><body><p>Недостатък на системата е, че прави прекалено много запитвания към базата данни, което може да доведе до загубата на производителност.</p>\n<ul>\n<li><strong>Joomla</strong> е безплатна система за управление на съдържанието с отворен код, написана на езиците PHP и JavaScript и използваща система за управление на база данни MySQL. Тя изисква минимален набор от инструменти по време на първоначалната инсталация. Това намалява претрупването на административния панел с ненужни елементи, както и натоварването на сървъра, и спестява място за хостинг. Има интерфейс на български. Основните компоненти са модули, плъгини и шаблони.</li>\n<li><strong>Drupal</strong> е безплатна система за управление на съдържанието, написана на езика PHP и използваща система за управление на база данни MySQL. Архитектурата на Drupal позволява да се използва за изграждане на различни видове сайтове – от блогове и новинарски сайтове до информационни архиви или социални мрежи. Функционалността по подразбиране може да бъде увеличена чрез свързване на допълнителни разширения – модули.</li>\n</ul>\n<figure><img src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/web-design-assets/cms.svg\" alt=\"Съдържание → Редакция и преглед → Проверен сайт\" width=\"800\"><figcaption>Съдържание → Редакция и преглед → Проверен сайт</figcaption></figure></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "allow_ai_hint": false,
+          "ai_feedback": false,
+          "allow_browser": true
+        }
+      },
+      {
+        "id": "step-013",
+        "step_content": {
+          "type": "information",
+          "title": "Трислойна архитектура на система за управление на уеб съдържание",
+          "instruction": "<!DOCTYPE html><html lang=\"bg\"><head><meta charset=\"utf-8\"><style>body{font-family:Arial,\"DejaVu Sans\",sans-serif;line-height:1.55;color:#172b4d;margin:0;padding:16px;background:#fff}p,li{max-width:85ch}a{color:#174ea6;text-decoration:underline}h2,h3,h4{color:#174ea6}pre{padding:14px;background:#eef3fa;border-left:4px solid #174ea6;white-space:pre-wrap;overflow-wrap:anywhere}code{font-family:Consolas,\"DejaVu Sans Mono\",monospace}img,svg,video{max-width:100%;height:auto}figure{margin:18px 0;padding:10px;background:#f3f6fb;border-radius:10px}figcaption{font-size:.92em;color:#3b4b66}table{border-collapse:collapse;max-width:100%;width:100%;table-layout:fixed}td,th{border:1px solid #ccd7e8;padding:8px;overflow-wrap:anywhere;vertical-align:top}th{background:#e8effa}details{padding:10px;background:#f3f6fb}blockquote,.note{border-left:4px solid #14a38b;padding:8px 14px;background:#f0faf7}.answer-note{border-left:4px solid #d59a13;padding:10px;background:#fff8e4}</style></head><body>\n<p>Съвременните системи за управление на уеб съдържанието са изградени с трислойна архитектура от типа клиент – сървър, в която интерфейсът, обработката на приложения и съхранението и обработката на данни са логически разделени на отделни слоеве:</p>\n<ul>\n<li>Клиентски слой (front-end) – графичен интерфейс (уеб браузър), който няма връзка към базата данни. Той служи за прякото взаимодействие с потребителя и изпращането на заявки към бизнес слоя.</li>\n<li>Бизнес слой (business tier) – включва сървър за приложения, който служи за обработка на данните и работните процеси. Той комуникира както с клиентския слой, така и с базите данни.</li>\n<li>Слой с данни (back-end) – включва сървър с база данни, като комуникира само с бизнес слоя и служи за съхранение на данни и тяхното използване.</li>\n</ul>\n<figure><img src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/web-design-assets/cms.svg\" alt=\"Съдържание → Редакция и преглед → Проверен сайт\" width=\"800\"><figcaption>Съдържание → Редакция и преглед → Проверен сайт</figcaption></figure></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "allow_ai_hint": false,
+          "ai_feedback": false,
+          "allow_browser": true
+        }
+      },
+      {
+        "id": "step-014",
+        "step_content": {
+          "type": "information",
+          "title": "Обработка на заявка в три слоя",
+          "instruction": "<!DOCTYPE html><html lang=\"bg\"><head><meta charset=\"utf-8\"><style>body{font-family:Arial,\"DejaVu Sans\",sans-serif;line-height:1.55;color:#172b4d;margin:0;padding:16px;background:#fff}p,li{max-width:85ch}a{color:#174ea6;text-decoration:underline}h2,h3,h4{color:#174ea6}pre{padding:14px;background:#eef3fa;border-left:4px solid #174ea6;white-space:pre-wrap;overflow-wrap:anywhere}code{font-family:Consolas,\"DejaVu Sans Mono\",monospace}img,svg,video{max-width:100%;height:auto}figure{margin:18px 0;padding:10px;background:#f3f6fb;border-radius:10px}figcaption{font-size:.92em;color:#3b4b66}table{border-collapse:collapse;max-width:100%;width:100%;table-layout:fixed}td,th{border:1px solid #ccd7e8;padding:8px;overflow-wrap:anywhere;vertical-align:top}th{background:#e8effa}details{padding:10px;background:#f3f6fb}blockquote,.note{border-left:4px solid #14a38b;padding:8px 14px;background:#f0faf7}.answer-note{border-left:4px solid #d59a13;padding:10px;background:#fff8e4}</style></head><body><p>Начин на работа при трислойната архитектура:</p>\n<ol>\n<li>Потребителският уеб браузър изпраща заявка за определена уеб страница.</li>\n<li>В бизнес слоя сървърът за приложения получава тази заявка, започва да изпълнява програмния код, установява връзка със слоя с данни и изпраща към него съответната заявка.</li>\n<li>В слоя с данни сървърът с база данни получава заявката, обработва я и изпраща резултатите обратно на сървъра за приложения.</li>\n<li>Сървърът за приложения форматира върнатата заявка във вид на HTML файл и изпраща резултата на браузъра, където потребителят може да го види.</li>\n</ol>\n<figure><img src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/web-design-assets/cms.svg\" alt=\"Съдържание → Редакция и преглед → Проверен сайт\" width=\"800\"><figcaption>Съдържание → Редакция и преглед → Проверен сайт</figcaption></figure></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "allow_ai_hint": false,
+          "ai_feedback": false,
+          "allow_browser": true
+        }
+      },
+      {
+        "id": "step-015",
+        "step_content": {
+          "type": "information",
+          "title": "Въпроси и задачи",
+          "instruction": "<!DOCTYPE html><html lang=\"bg\"><head><meta charset=\"utf-8\"><style>body{font-family:Arial,\"DejaVu Sans\",sans-serif;line-height:1.55;color:#172b4d;margin:0;padding:16px;background:#fff}p,li{max-width:85ch}a{color:#174ea6;text-decoration:underline}h2,h3,h4{color:#174ea6}pre{padding:14px;background:#eef3fa;border-left:4px solid #174ea6;white-space:pre-wrap;overflow-wrap:anywhere}code{font-family:Consolas,\"DejaVu Sans Mono\",monospace}img,svg,video{max-width:100%;height:auto}figure{margin:18px 0;padding:10px;background:#f3f6fb;border-radius:10px}figcaption{font-size:.92em;color:#3b4b66}table{border-collapse:collapse;max-width:100%;width:100%;table-layout:fixed}td,th{border:1px solid #ccd7e8;padding:8px;overflow-wrap:anywhere;vertical-align:top}th{background:#e8effa}details{padding:10px;background:#f3f6fb}blockquote,.note{border-left:4px solid #14a38b;padding:8px 14px;background:#f0faf7}.answer-note{border-left:4px solid #d59a13;padding:10px;background:#fff8e4}</style></head><body>\n<ol>\n<li>Какво представляват системите за управление на уеб съдържание?</li>\n<li>Кои са основните характеристики на системите за управление на уеб съдържание?</li>\n<li>Опишете начина на работа на трислойната архитектура.</li>\n<li>Изгответе кратък текстов документ за <strong>CMS Drupal</strong>. Споделете документа със своите съученици в интернет.</li>\n</ol>\n<figure><img src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/web-design-assets/cms.svg\" alt=\"Съдържание → Редакция и преглед → Проверен сайт\" width=\"800\"><figcaption>Съдържание → Редакция и преглед → Проверен сайт</figcaption></figure></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "allow_ai_hint": false,
+          "ai_feedback": false,
+          "allow_browser": true
+        }
+      },
+      {
+        "id": "step-016",
+        "step_content": {
+          "type": "information",
+          "title": "Как да разбираме архитектурата",
+          "instruction": "<!DOCTYPE html><html lang=\"bg\"><head><meta charset=\"utf-8\"><style>body{font-family:Arial,\"DejaVu Sans\",sans-serif;line-height:1.55;color:#172b4d;margin:0;padding:16px;background:#fff}p,li{max-width:85ch}a{color:#174ea6;text-decoration:underline}h2,h3,h4{color:#174ea6}pre{padding:14px;background:#eef3fa;border-left:4px solid #174ea6;white-space:pre-wrap;overflow-wrap:anywhere}code{font-family:Consolas,\"DejaVu Sans Mono\",monospace}img,svg,video{max-width:100%;height:auto}figure{margin:18px 0;padding:10px;background:#f3f6fb;border-radius:10px}figcaption{font-size:.92em;color:#3b4b66}table{border-collapse:collapse;max-width:100%;width:100%;table-layout:fixed}td,th{border:1px solid #ccd7e8;padding:8px;overflow-wrap:anywhere;vertical-align:top}th{background:#e8effa}details{padding:10px;background:#f3f6fb}blockquote,.note{border-left:4px solid #14a38b;padding:8px 14px;background:#f0faf7}.answer-note{border-left:4px solid #d59a13;padding:10px;background:#fff8e4}</style></head><body><p>Трите слоя са логическо разделение на отговорностите и не е задължително да са на три отделни компютъра. В този урок back-end обозначава слоя с данни, но в практиката думата често означава цялата сървърна част, включително приложението. Браузърът не трябва да получава паролата на базата данни.</p><p>WordPress.org предоставя софтуер и документация, а <a href=\"https://wordpress.com/\">WordPress.com</a> е хоствана услуга. Производителността на всяка CMS зависи от хостинга, кеширането, съдържанието, темите, разширенията и заявките към базата. Освен MySQL съответните системи могат да поддържат и други бази данни според версията.</p><figure><img src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/web-design-assets/cms.svg\" alt=\"Съдържание → Редакция и преглед → Проверен сайт\" width=\"800\"><figcaption>Съдържание → Редакция и преглед → Проверен сайт</figcaption></figure></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "allow_ai_hint": false,
+          "ai_feedback": false,
+          "allow_browser": true
+        }
+      },
+      {
+        "id": "step-017",
+        "step_content": {
+          "type": "information",
+          "title": "Основни понятия",
+          "instruction": "<!DOCTYPE html><html lang=\"bg\"><head><meta charset=\"utf-8\"><style>body{font-family:Arial,\"DejaVu Sans\",sans-serif;line-height:1.55;color:#172b4d;margin:0;padding:16px;background:#fff}p,li{max-width:85ch}a{color:#174ea6;text-decoration:underline}h2,h3,h4{color:#174ea6}pre{padding:14px;background:#eef3fa;border-left:4px solid #174ea6;white-space:pre-wrap;overflow-wrap:anywhere}code{font-family:Consolas,\"DejaVu Sans Mono\",monospace}img,svg,video{max-width:100%;height:auto}figure{margin:18px 0;padding:10px;background:#f3f6fb;border-radius:10px}figcaption{font-size:.92em;color:#3b4b66}table{border-collapse:collapse;max-width:100%;width:100%;table-layout:fixed}td,th{border:1px solid #ccd7e8;padding:8px;overflow-wrap:anywhere;vertical-align:top}th{background:#e8effa}details{padding:10px;background:#f3f6fb}blockquote,.note{border-left:4px solid #14a38b;padding:8px 14px;background:#f0faf7}.answer-note{border-left:4px solid #d59a13;padding:10px;background:#fff8e4}</style></head><body>\n<p><strong>Система за управление на съдържанието (Content Management System, CMS)</strong> – вид софтуер, който позволява създаване, публикуване и редактиране на уеб сайт.</p>\n<p><strong>Клиентски слой (front-end)</strong> – служи за прякото взаимодействие с потребителя и изпращане на заявки към бизнес слоя.</p>\n<p><strong>Бизнес слой (business tier)</strong> – служи за обработка на данните и работните процеси.</p>\n<p><strong>Слой за данни (back-end)</strong> – служи за съхранение на данни и тяхното използване.</p>\n<figure><img src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/web-design-assets/cms.svg\" alt=\"Съдържание → Редакция и преглед → Проверен сайт\" width=\"800\"><figcaption>Съдържание → Редакция и преглед → Проверен сайт</figcaption></figure></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "allow_ai_hint": false,
+          "ai_feedback": false,
+          "allow_browser": true
+        }
+      },
+      {
+        "id": "step-018",
+        "step_content": {
+          "type": "information",
+          "title": "Онлайн инструменти и полезни връзки",
+          "instruction": "<!DOCTYPE html><html lang=\"bg\"><head><meta charset=\"utf-8\"><style>body{font-family:Arial,\"DejaVu Sans\",sans-serif;line-height:1.55;color:#172b4d;margin:0;padding:16px;background:#fff}p,li{max-width:85ch}a{color:#174ea6;text-decoration:underline}h2,h3,h4{color:#174ea6}pre{padding:14px;background:#eef3fa;border-left:4px solid #174ea6;white-space:pre-wrap;overflow-wrap:anywhere}code{font-family:Consolas,\"DejaVu Sans Mono\",monospace}img,svg,video{max-width:100%;height:auto}figure{margin:18px 0;padding:10px;background:#f3f6fb;border-radius:10px}figcaption{font-size:.92em;color:#3b4b66}table{border-collapse:collapse;max-width:100%;width:100%;table-layout:fixed}td,th{border:1px solid #ccd7e8;padding:8px;overflow-wrap:anywhere;vertical-align:top}th{background:#e8effa}details{padding:10px;background:#f3f6fb}blockquote,.note{border-left:4px solid #14a38b;padding:8px 14px;background:#f0faf7}.answer-note{border-left:4px solid #d59a13;padding:10px;background:#fff8e4}</style></head><body><ul><li><a href=\"https://bg.wordpress.org/\" rel=\"noopener noreferrer\" target=\"_blank\">WordPress.org</a></li><li><a href=\"https://wordpress.com/\" rel=\"noopener noreferrer\" target=\"_blank\">WordPress.com</a></li><li><a href=\"https://www.joomla.org/\" rel=\"noopener noreferrer\" target=\"_blank\">Joomla</a></li><li><a href=\"https://www.drupal.org/\" rel=\"noopener noreferrer\" target=\"_blank\">Drupal</a></li></ul><figure><img src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/web-design-assets/cms.svg\" alt=\"Съдържание → Редакция и преглед → Проверен сайт\" width=\"800\"><figcaption>Съдържание → Редакция и преглед → Проверен сайт</figcaption></figure></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "allow_ai_hint": false,
+          "ai_feedback": false,
+          "allow_browser": true
+        }
+      },
+      {
+        "id": "step-019",
+        "step_content": {
+          "type": "information",
+          "title": "CMS и избор на начин за работа",
+          "instruction": "<!DOCTYPE html><html lang=\"bg\"><head><meta charset=\"utf-8\"><style>body{font-family:Arial,\"DejaVu Sans\",sans-serif;line-height:1.55;color:#172b4d;margin:0;padding:16px;background:#fff}p,li{max-width:85ch}a{color:#174ea6;text-decoration:underline}h2,h3,h4{color:#174ea6}pre{padding:14px;background:#eef3fa;border-left:4px solid #174ea6;white-space:pre-wrap;overflow-wrap:anywhere}code{font-family:Consolas,\"DejaVu Sans Mono\",monospace}img,svg,video{max-width:100%;height:auto}figure{margin:18px 0;padding:10px;background:#f3f6fb;border-radius:10px}figcaption{font-size:.92em;color:#3b4b66}table{border-collapse:collapse;max-width:100%;width:100%;table-layout:fixed}td,th{border:1px solid #ccd7e8;padding:8px;overflow-wrap:anywhere;vertical-align:top}th{background:#e8effa}details{padding:10px;background:#f3f6fb}blockquote,.note{border-left:4px solid #14a38b;padding:8px 14px;background:#f0faf7}.answer-note{border-left:4px solid #d59a13;padding:10px;background:#fff8e4}</style></head><body><p>Системата за управление на съдържание отделя ежедневното редактиране от ръчното писане на целия HTML. Съдържанието се въвежда през административен интерфейс, а темата определя представянето му.</p><table><thead><tr><th scope=\"col\">Понятие</th><th scope=\"col\">Роля</th></tr></thead><tbody><tr><td>Страница</td><td>Постоянно съдържание: „За нас“, „Контакт“</td></tr><tr><td>Публикация</td><td>Новина или статия, обикновено с дата и категория</td></tr><tr><td>Тема</td><td>Общ външен вид и шаблони</td></tr><tr><td>Приставка</td><td>Допълнителна функция</td></tr><tr><td>Потребителска роля</td><td>Разрешени действия за съответния акаунт</td></tr></tbody></table><h3>WordPress.com и собствена WordPress инсталация</h3><p>WordPress е софтуер, който може да се инсталира на подходящ хостинг. <a href=\"https://wordpress.com/\">WordPress.com</a> е управлявана услуга, която предоставя готова среда. В следващите упражнения използвайте безплатен <a href=\"https://wordpress.com/\">WordPress.com</a> сайт: не е нужно да настройвате PHP, база данни или FTP. При собствена инсталация тези части и поддръжката им са отговорност на собственика и хостинга.</p><p><strong>Задача:</strong> планирайте сайт за клуба с постоянни страници, раздел „Новини“ и контактна форма. Разпределете примерни материали в страници и публикации и обяснете избора.</p><details><summary>Къде е подходяща новината за следващата изложба?</summary><p>Като публикация в категория „Събития“. Основната информация за клуба остава на постоянна страница.</p></details><p><a href=\"https://wordpress.com/support/com-vs-org/\">WordPress.com и самостоятелно хостван WordPress</a></p><figure><img src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/web-design-assets/cms.svg\" alt=\"Съдържание → Редакция и преглед → Проверен сайт\" width=\"800\"><figcaption>Съдържание → Редакция и преглед → Проверен сайт</figcaption></figure></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "allow_ai_hint": false,
+          "ai_feedback": false,
+          "allow_browser": true
+        }
+      },
+      {
+        "id": "step-020",
+        "step_content": {
+          "type": "open_answer",
+          "title": "Резултат от практическата работа",
+          "instruction": "<!DOCTYPE html><html lang=\"bg\"><head><meta charset=\"utf-8\"><style>body{font-family:Arial,\"DejaVu Sans\",sans-serif;line-height:1.55;color:#172b4d;margin:0;padding:16px;background:#fff}p,li{max-width:85ch}a{color:#174ea6;text-decoration:underline}h2,h3,h4{color:#174ea6}pre{padding:14px;background:#eef3fa;border-left:4px solid #174ea6;white-space:pre-wrap;overflow-wrap:anywhere}code{font-family:Consolas,\"DejaVu Sans Mono\",monospace}img,svg,video{max-width:100%;height:auto}figure{margin:18px 0;padding:10px;background:#f3f6fb;border-radius:10px}figcaption{font-size:.92em;color:#3b4b66}table{border-collapse:collapse;max-width:100%;width:100%;table-layout:fixed}td,th{border:1px solid #ccd7e8;padding:8px;overflow-wrap:anywhere;vertical-align:top}th{background:#e8effa}details{padding:10px;background:#f3f6fb}blockquote,.note{border-left:4px solid #14a38b;padding:8px 14px;background:#f0faf7}.answer-note{border-left:4px solid #d59a13;padding:10px;background:#fff8e4}</style></head><body><p><strong>Сравни статичната версия, конструктора и система за управление на съдържанието.</strong></p><p><strong>Критерий:</strong> Посочи задача, за която всеки подход е удобен.</p><p>Въведете решението направо в полето за отговор. Подредете свързаните части с кратки надписи и завършете с конкретен резултат от проверката. За създадена страница може да посочите и учебния адрес; не включвайте пароли или лични данни.</p><p>Ориентир за обема: 5–10 кратки реда плюс необходимия код или таблица. Различни решения са допустими, ако покриват критерия.</p></body></html>",
+          "instruction_format": "html",
+          "reference_answer": "Статичната версия се редактира чрез файлове; визуалният конструктор подрежда съдържание чрез готови инструменти; CMS организира редактиране и публикуване. За често обновявани новини са полезни публикации, категории и роли. Обоснови избора чрез съдържание, налични възможности и поддръжка, а не чрез твърдение, че един подход винаги е най-добър."
+        },
+        "step_rules": {
+          "allow_ai_hint": false,
+          "ai_feedback": false,
+          "allow_browser": true,
+          "automatic_feedback": true
+        }
+      },
+      {
+        "id": "step-021",
+        "step_content": {
+          "type": "information",
+          "title": "Запомнете",
+          "instruction": "<!DOCTYPE html><html lang=\"bg\"><head><meta charset=\"utf-8\"><style>body{font-family:Arial,\"DejaVu Sans\",sans-serif;line-height:1.55;color:#172b4d;margin:0;padding:16px;background:#fff}p,li{max-width:85ch}a{color:#174ea6;text-decoration:underline}h2,h3,h4{color:#174ea6}pre{padding:14px;background:#eef3fa;border-left:4px solid #174ea6;white-space:pre-wrap;overflow-wrap:anywhere}code{font-family:Consolas,\"DejaVu Sans Mono\",monospace}img,svg,video{max-width:100%;height:auto}figure{margin:18px 0;padding:10px;background:#f3f6fb;border-radius:10px}figcaption{font-size:.92em;color:#3b4b66}table{border-collapse:collapse;max-width:100%;width:100%;table-layout:fixed}td,th{border:1px solid #ccd7e8;padding:8px;overflow-wrap:anywhere;vertical-align:top}th{background:#e8effa}details{padding:10px;background:#f3f6fb}blockquote,.note{border-left:4px solid #14a38b;padding:8px 14px;background:#f0faf7}.answer-note{border-left:4px solid #d59a13;padding:10px;background:#fff8e4}</style></head><body><ul><li>CMS (Content Management System) е система за управление на съдържание.</li><li>Страницата съдържа относително постоянна информация, а публикацията е част от поток новини.</li><li>Темата определя оформлението; разширението добавя възможности.</li></ul><figure><img src=\"https://raw.githubusercontent.com/martin-lift/Edu108/main/missions/ready/11_class/web-design-assets/cms.svg\" alt=\"Съдържание → Редакция и преглед → Проверен сайт\" width=\"800\"><figcaption>Съдържание → Редакция и преглед → Проверен сайт</figcaption></figure></body></html>",
+          "instruction_format": "html"
+        },
+        "step_rules": {
+          "allow_ai_hint": false,
+          "ai_feedback": false,
+          "allow_browser": true
+        }
+      }
+    ]
+  },
+  "mission_rules": {
+    "allow_back_navigation": true,
+    "show_progress_panel": true
+  }
+}
